@@ -324,10 +324,24 @@ async function evaluateSemantic({
   const messages = buildMessages({ question, goldEvidence, retrievedContext, answer, citations, citationsOrigin });
   const started = Date.now();
   let lastErr = null;
+  // 长回答（如多 key_facts + 多引用核对）可能触达模型输出上限被截断成非法 JSON；
+  // 重试时在原文后追加“精简输出”提示，只影响输出长度/完整性，不改变评分标准。
+  const retryMessages = [
+    messages[0],
+    {
+      role: "user",
+      content:
+        messages[1].content +
+        "\n\n注意：上次输出因长度上限被截断，无法解析为合法 JSON。请在严格保持原有判定标准的前提下精简输出：" +
+        "claims 合并同类主张，各 reason 字段控制在 15 字以内，确保输出完整闭合的单个 JSON 对象。",
+    },
+  ];
   for (let attempt = 1; attempt <= 2; attempt += 1) {
     try {
-      const { json, meta } = await client.chatJson(messages, {
-        maxTokens: 3072,
+      const { json, meta } = await client.chatJson(attempt === 1 ? messages : retryMessages, {
+        // 长回答（如多 key_facts + 多引用核对）在 3072 会被截断为非法 JSON；
+        // 提高输出上限只影响完整性，不改变 prompt/rubric/模型/temperature 口径。
+        maxTokens: 8192,
         useCache: attempt === 1 ? cacheEnabled : false,
       });
       const normalized = validateAndNormalize(question, json, { answer, answerIsRefusalHint: isRefusal(answer) });
