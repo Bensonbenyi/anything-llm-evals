@@ -1,0 +1,224 @@
+{
+  "run_id": "gate-validation-degraded",
+  "suite": "quick",
+  "variant": "baseline",
+  "variant_definition": {
+    "variant_name": "baseline",
+    "variant_version": "baseline-v1",
+    "variant_description": "冻结基线：默认 System Prompt，topN=4、similarityThreshold=0.25、vectorSearchMode=default",
+    "variant_definition_file": "evals/harness/variants.json",
+    "system_prompt_mode": "unchanged",
+    "system_prompt_file": null,
+    "system_prompt_file_sha256": null,
+    "original_prompt_sha256": "214d8fc8e485812f9d0e7e7d0a05564e60328118b6ac87eafdd0af4c11d62ce2",
+    "final_prompt_sha256": "214d8fc8e485812f9d0e7e7d0a05564e60328118b6ac87eafdd0af4c11d62ce2",
+    "workspace_overrides": {},
+    "server_env": {},
+    "notes": null,
+    "effective_config": {
+      "topN": 4,
+      "similarityThreshold": 0.25,
+      "vectorSearchMode": "default"
+    }
+  },
+  "variant_apply": {
+    "applied": false,
+    "patch_keys": []
+  },
+  "variant_restore": {
+    "restored": false,
+    "reason": "no change applied"
+  },
+  "started_at": "2026-12-19T03:32:28.203Z",
+  "finished_at": "2026-12-19T03:38:06.072Z",
+  "base_url": "http://localhost:3002",
+  "phoenix_url": "http://localhost:6006",
+  "phoenix_project": "anythingllm-rag-eval",
+  "workspace": {
+    "slug": "rag-eval-corpus-full-v2",
+    "id": 8,
+    "chunks": 5378,
+    "config": {
+      "topN": 4,
+      "similarityThreshold": 0.25,
+      "vectorSearchMode": "default"
+    }
+  },
+  "dataset_version": "formal-v3.0",
+  "qset_version": "qset-v3-formal-1",
+  "corpus_id": "corpus-full-v2-0dea63bde9bc",
+  "git": {
+    "commit": "8de5ae5786f11535300a38760357ca2a89ebb78d",
+    "branch": "main"
+  },
+  "hardware": {
+    "platform": "darwin",
+    "release": "25.3.0",
+    "arch": "arm64",
+    "cpu_model": "Apple M1",
+    "cpu_count": 8,
+    "total_memory_gb": 8,
+    "node": "v24.14.0",
+    "hostname": "zhengbenyideMacBook-Air.local"
+  },
+  "preflight": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "checked_at": "2026-12-19T03:32:28.201Z",
+    "base_url": "http://localhost:3002",
+    "env": {
+      "LLM_PROVIDER": "generic-openai",
+      "GENERIC_OPEN_AI_MODEL_PREF": "glm-5.3-flash",
+      "GENERIC_OPEN_AI_MAX_TOKENS": "8192",
+      "GENERIC_OPEN_AI_BASE_PATH": "https://open.bigmodel.cn/api/paas/v4",
+      "EMBEDDING_MODEL_PREF": "Xenova/bge-small-zh-v1.5"
+    },
+    "workspace": {
+      "workspace_id": 8,
+      "workspace_slug": "rag-eval-corpus-full-v2",
+      "chunks": 5378,
+      "expected_chunks": 5378,
+      "chunks_match": true,
+      "config": {
+        "topN": 4,
+        "similarityThreshold": 0.25,
+        "vectorSearchMode": "default"
+      },
+      "original_config": {
+        "chatMode": "query",
+        "openAiTemp": null,
+        "topN": 4,
+        "similarityThreshold": 0.25,
+        "vectorSearchMode": "default",
+        "openAiHistory": 20,
+        "chatModel": null
+      }
+    },
+    "variant": {
+      "variant_name": "baseline",
+      "variant_version": "baseline-v1",
+      "variant_description": "冻结基线：默认 System Prompt，topN=4、similarityThreshold=0.25、vectorSearchMode=default",
+      "variant_definition_file": "evals/harness/variants.json",
+      "system_prompt_mode": "unchanged",
+      "system_prompt_file": null,
+      "system_prompt_file_sha256": null,
+      "original_prompt_sha256": "214d8fc8e485812f9d0e7e7d0a05564e60328118b6ac87eafdd0af4c11d62ce2",
+      "final_prompt_sha256": "214d8fc8e485812f9d0e7e7d0a05564e60328118b6ac87eafdd0af4c11d62ce2",
+      "workspace_overrides": {},
+      "server_env": {},
+      "notes": null,
+      "effective_config": {
+        "topN": 4,
+        "similarityThreshold": 0.25,
+        "vectorSearchMode": "default"
+      }
+    },
+    "dataset_version": "formal-v3.0",
+    "judge_model": null,
+    "judge_model_differs_from_generation": null,
+    "gold_chunks_checked": 35,
+    "gold_chunks_missing": [],
+    "phoenix": {
+      "url": "http://localhost:6006",
+      "project": "anythingllm-rag-eval"
+    },
+    "gold_remap": {
+      "applied": false,
+      "reason": "frozen_chunk_ids_present_in_workspace",
+      "stats": {
+        "frozen_chunks": 5378,
+        "workspace_vectors": 5378,
+        "mapped": 5378,
+        "unmapped": 0,
+        "extra_new_chunks": 0
+      }
+    },
+    "questions_in_run": 20,
+    "git": {
+      "commit": "8de5ae5786f11535300a38760357ca2a89ebb78d",
+      "branch": "main"
+    },
+    "hardware": {
+      "platform": "darwin",
+      "release": "25.3.0",
+      "arch": "arm64",
+      "cpu_model": "Apple M1",
+      "cpu_count": 8,
+      "total_memory_gb": 8,
+      "node": "v24.14.0",
+      "hostname": "zhengbenyideMacBook-Air.local"
+    }
+  },
+  "gold_remap": {
+    "applied": false,
+    "reason": "frozen_chunk_ids_present_in_workspace",
+    "stats": {
+      "frozen_chunks": 5378,
+      "workspace_vectors": 5378,
+      "mapped": 5378,
+      "unmapped": 0,
+      "extra_new_chunks": 0
+    }
+  },
+  "warmup": [
+    {
+      "index": 1,
+      "status": "ok",
+      "error": null,
+      "latency_ms": 2815,
+      "ttft_ms": 787,
+      "answer_chars": 38,
+      "started_at": "2026-12-19T03:32:28.232Z"
+    }
+  ],
+  "server_rss_mb": {
+    "after_warmup": 211.3,
+    "after_run": 84.8
+  },
+  "judge": null,
+  "evaluator_versions": {
+    "retrieval": "retrieval-v1",
+    "refusal": "refusal-v2",
+    "answer_metrics": "answer-metrics-v1",
+    "performance": "performance-v1",
+    "stats": "stats-v1",
+    "judge_semantic": "judge-semantic-v1",
+    "judge_prompt": "judge-rag.v1",
+    "judge_rubric": "rag-semantic-v1",
+    "success_weights": "success-v1"
+  },
+  "question_ids": [
+    "v3-t1-d1-0002",
+    "v3-t1-d2-0007",
+    "v3-t1-d6-0024",
+    "v3-t2-d1-0004",
+    "v3-t2-d2-0006",
+    "v3-t2-d3-0009",
+    "v3-t3-d1-0004",
+    "v3-t3-d4-0016",
+    "v3-t4-d4-0010",
+    "v3-t4-d6-0012",
+    "v3-t5-d2-0003",
+    "v3-t5-d5-0012",
+    "v3-t6-d5-0011",
+    "v3-t6-d8-0017",
+    "v3-t7-d3-0006",
+    "v3-t7-d7-0014",
+    "v3-t8-d7-0013",
+    "v3-t8-d8-0014",
+    "v3-t9-d4-0006",
+    "v3-t9-d8-0010"
+  ],
+  "phoenix_sync": null,
+  "artifacts": {
+    "runs": "runs.jsonl",
+    "results": "results.json",
+    "aggregate": "aggregate.json",
+    "failure_samples": "failure-samples.json",
+    "preflight": "preflight-report.json",
+    "traces": "traces/",
+    "report_markdown": "report.md",
+    "snapshot": null
+  }
+}

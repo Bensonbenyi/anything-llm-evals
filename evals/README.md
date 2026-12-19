@@ -1,7 +1,7 @@
 # AnythingLLM RAG 评测资产索引
 
 > 评测对象：AnythingLLM RAG 检索 / 生成 / 拒答 / 版本链路 ｜ 平台：Arize Phoenix + OpenTelemetry（OpenInference）
-> 当前状态（2026-12-19）：阶段 03/04/05 已完成；阶段 06 已实现：T1 评分器/埋点契约单测（`server/__tests__/evals/`）、`quick`/`full` 门禁套件、gold chunk 重映射（`evals/harness/lib/goldmap.js`）、`gate.js`（容差+配对显著性双判据，性能类仅 WARN）、`bootstrap-workspace.js`（全量 400 篇灌库 + 缓存复用）、本地发版全量回归 `release.js`、云端 PR quick 门禁 workflow `.github/workflows/rag-eval.yaml` 与缓存种子 `.github/workflows/seed-eval-workspace.yaml`。冻结语料/数据集已提交进仓库；quick/full 门禁基线 [baseline-quick.json](baselines/baseline-quick.json)/[baseline-full.json](baselines/baseline-full.json) 与逐题基线 `per-question-*.json` 已生成。
+> 当前状态（2026-12-19）：阶段 03/04/05 已完成；阶段 06 已实现（并完成本地人为退化拦截/恢复放行验证，见 [reports/gate-validation/README.md](reports/gate-validation/README.md)）：T1 评分器/埋点契约单测（`server/__tests__/evals/`）、`quick`/`full` 门禁套件、gold chunk 重映射（`evals/harness/lib/goldmap.js`）、`gate.js`（容差+配对显著性双判据，性能类仅 WARN）、`bootstrap-workspace.js`（全量 400 篇灌库 + 缓存复用）、本地发版全量回归 `release.js`、云端 PR quick 门禁 workflow `.github/workflows/rag-eval.yaml` 与缓存种子 `.github/workflows/seed-eval-workspace.yaml`。冻结语料/数据集已提交进仓库；quick/full 门禁基线 [baseline-quick.json](baselines/baseline-quick.json)/[baseline-full.json](baselines/baseline-full.json) 与逐题基线 `per-question-*.json` 已生成。
 
 ## 核心文档
 

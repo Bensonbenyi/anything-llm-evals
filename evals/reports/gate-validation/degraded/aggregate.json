@@ -1,0 +1,4846 @@
+{
+  "suite": "quick",
+  "total_questions": 20,
+  "ok_count": 20,
+  "error_count": 0,
+  "error_rate": 0,
+  "judge_error_count": 0,
+  "judge_error_rate": 0,
+  "quality_denominator": 20,
+  "metrics": {
+    "retrieval_hit_at_k": {
+      "n": 18,
+      "mean": 0.2222222222222222,
+      "ci95": [
+        0.05555555555555555,
+        0.4444444444444444
+      ],
+      "p50": 0,
+      "p95": 1,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "retrieval_recall_at_k": {
+      "n": 18,
+      "mean": 0.1111111111111111,
+      "ci95": [
+        0.018518518518518517,
+        0.21296296296296294
+      ],
+      "p50": 0,
+      "p95": 0.5249999999999998,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "retrieval_precision_at_k": {
+      "n": 18,
+      "mean": 0.1388888888888889,
+      "ci95": [
+        0.027777777777777776,
+        0.2777777777777778
+      ],
+      "p50": 0,
+      "p95": 0.5749999999999993,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "retrieval_mrr": {
+      "n": 18,
+      "mean": 0.16666666666666666,
+      "ci95": [
+        0.027777777777777776,
+        0.3333333333333333
+      ],
+      "p50": 0,
+      "p95": 1,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "retrieval_ndcg_at_k": {
+      "n": 18,
+      "mean": 0.11157472097113673,
+      "ci95": [
+        0.0214918226241412,
+        0.2185702242318171
+      ],
+      "p50": 0,
+      "p95": 0.5136910126676358,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "retrieval_map_at_k": {
+      "n": 18,
+      "mean": 0.08333333333333333,
+      "ci95": [
+        0.013888888888888888,
+        0.17129629629629628
+      ],
+      "p50": 0,
+      "p95": 0.3833333333333328,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "retrieval_candidate_recall_at_limit": {
+      "n": 18,
+      "mean": 0.33333333333333337,
+      "ci95": [
+        0.14814814814814814,
+        0.537037037037037
+      ],
+      "p50": 0,
+      "p95": 1,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "retrieval_empty_recall_rate": {
+      "n": 18,
+      "mean": 0.7777777777777778,
+      "ci95": [
+        0.5555555555555556,
+        0.9444444444444444
+      ],
+      "p50": 1,
+      "p95": 1,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "context_hit": {
+      "n": 18,
+      "mean": 0.2222222222222222,
+      "ci95": [
+        0.05555555555555555,
+        0.4444444444444444
+      ],
+      "p50": 0,
+      "p95": 1,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "context_recall": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "context_precision": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "backfill_pollution_rate": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "faithfulness": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "answer_relevance": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "correctness": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "key_fact_coverage": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "citation_precision": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "citation_recall": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "exact_match": {
+      "n": 20,
+      "mean": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "p50": 0,
+      "p95": 0,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "token_f1": {
+      "n": 20,
+      "mean": 0.32674745882517103,
+      "ci95": [
+        0.2618591925322821,
+        0.3967863715545228
+      ],
+      "p50": 0.31273239600278874,
+      "p95": 0.5012644605864948,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "citation_in_context_rate": {
+      "n": 20,
+      "mean": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "p50": 1,
+      "p95": 1,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "citation_gold_precision": {
+      "n": 18,
+      "mean": 0.1388888888888889,
+      "ci95": [
+        0.027777777777777776,
+        0.2777777777777778
+      ],
+      "p50": 0,
+      "p95": 0.5749999999999993,
+      "small_sample": true,
+      "note": "样本量不足30，仅供参考"
+    },
+    "success_rate": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    },
+    "success_score": {
+      "n": 0,
+      "mean": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "small_sample": false,
+      "note": null
+    }
+  },
+  "refusal": {
+    "refusal_accuracy": 1,
+    "false_answer_rate": 0,
+    "over_refusal_rate": 0.3333333333333333,
+    "counts": {
+      "should_refuse": 2,
+      "correct_refusal": 2,
+      "false_answer": 0,
+      "answerable": 18,
+      "over_refusal": 6,
+      "needs_judge_review": 0
+    },
+    "decided_by": {
+      "rule": 20,
+      "judge": 0
+    },
+    "evaluator_version": "refusal-v2"
+  },
+  "performance": {
+    "latencies": {
+      "e2e_ms": {
+        "n": 20,
+        "mean": 12327.35,
+        "p50": 9151.5,
+        "p95": 26501.300000000014,
+        "p99": 39897.059999999976
+      },
+      "root_span_ms": {
+        "n": 20,
+        "mean": 12308.7,
+        "p50": 9128.5,
+        "p95": 26483.300000000014,
+        "p99": 39879.059999999976
+      },
+      "embedding_query_ms": {
+        "n": 20,
+        "mean": 25,
+        "p50": 25,
+        "p95": 46.400000000000006,
+        "p99": 52.47999999999999
+      },
+      "vector_search_ms": {
+        "n": 20,
+        "mean": 32.65,
+        "p50": 33,
+        "p95": 41.050000000000004,
+        "p99": 41.81
+      },
+      "rerank_ms": {
+        "n": 0,
+        "mean": null,
+        "p50": null,
+        "p95": null,
+        "p99": null
+      },
+      "similarity_search_ms": {
+        "n": 20,
+        "mean": 59.95,
+        "p50": 59.5,
+        "p95": 84.70000000000002,
+        "p99": 95.33999999999999
+      },
+      "backfill_ms": {
+        "n": 20,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "assemble_ms": {
+        "n": 20,
+        "mean": 17.9,
+        "p50": 17.5,
+        "p95": 27.75000000000001,
+        "p99": 39.14999999999998
+      },
+      "llm_generate_ms": {
+        "n": 20,
+        "mean": 12207.15,
+        "p50": 9023.5,
+        "p95": 26348.150000000012,
+        "p99": 39756.82999999997
+      },
+      "ttft_ms": {
+        "n": 20,
+        "mean": 16.15,
+        "p50": 19,
+        "p95": 24.05,
+        "p99": 24.81
+      },
+      "wall_ttft_ms": {
+        "n": 20,
+        "mean": 877.4,
+        "p50": 854.5,
+        "p95": 1203.75,
+        "p99": 1245.55
+      }
+    },
+    "tokens": {
+      "prompt_total": 14630,
+      "completion_total": 16812,
+      "total_tokens": 31442,
+      "mean_prompt_tokens": 731.5,
+      "mean_completion_tokens": 840.6,
+      "mean_total_tokens": 1572.1
+    },
+    "cost": {
+      "pricing_configured": false,
+      "mean_cost_per_query": null,
+      "total_cost": null,
+      "note": "未配置 EVAL_PRICE_INPUT_PER_1M / EVAL_PRICE_OUTPUT_PER_1M；仅统计 token 成本口径"
+    }
+  },
+  "slices": {
+    "by_task": {
+      "slice_by": "primary_task",
+      "groups": {
+        "T1": {
+          "n": 3,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 3,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 3,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T2": {
+          "n": 3,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 3,
+              "mean": 0.2222222222222222,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 3,
+              "mean": 0.2551202123295406,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T3": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0.16666666666666666,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0.23463936301137822,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T4": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T5": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0.25,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0.19342640361727081,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T6": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0.25,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0.19342640361727081,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T7": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T8": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T9": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        }
+      }
+    },
+    "by_domain": {
+      "slice_by": "domain",
+      "groups": {
+        "D1": {
+          "n": 3,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 3,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 3,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "D2": {
+          "n": 3,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 3,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 3,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "D3": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0.6666666666666666,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0.7653606369886217,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "D4": {
+          "n": 3,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 3,
+              "mean": 0.1111111111111111,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 3,
+              "mean": 0.15642624200758548,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "D5": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0.25,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0.19342640361727081,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "D6": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "D7": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "D8": {
+          "n": 3,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 3,
+              "mean": 0.16666666666666666,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 3,
+              "mean": 0.1289509357448472,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        }
+      }
+    },
+    "by_difficulty": {
+      "slice_by": "difficulty",
+      "groups": {
+        "easy": {
+          "n": 5,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 4,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 4,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "hard": {
+          "n": 6,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 6,
+              "mean": 0.19444444444444442,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 6,
+              "mean": 0.19203557403719387,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "medium": {
+          "n": 9,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 8,
+              "mean": 0.10416666666666666,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 8,
+              "mean": 0.10701644165716226,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        }
+      }
+    },
+    "by_chat_mode": {
+      "slice_by": "chat_mode",
+      "groups": {
+        "chat": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0.25,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0.19342640361727081,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "query": {
+          "n": 18,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 16,
+              "mean": 0.09375,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 16,
+              "mean": 0.10134326064036998,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        }
+      }
+    },
+    "by_format": {
+      "slice_by": "format",
+      "groups": {
+        "docx": {
+          "n": 4,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 3,
+              "mean": 0.2579018714896944,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            }
+          }
+        },
+        "md": {
+          "n": 4,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 4,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            }
+          }
+        },
+        "pdf": {
+          "n": 8,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 8,
+              "mean": 0.15432992037642226,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            }
+          }
+        },
+        "xlsx": {
+          "n": 4,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 3,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            }
+          }
+        }
+      }
+    },
+    "by_task_difficulty_chat_mode": {
+      "slice_by": "primary_task|difficulty|chat_mode",
+      "groups": {
+        "T1|easy|query": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T1|medium|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T2|easy|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T2|hard|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0.6666666666666666,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0.7653606369886217,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T2|medium|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T3|hard|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T3|medium|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0.3333333333333333,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0.46927872602275644,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T4|easy|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T4|hard|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T5|hard|query": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0.25,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0.19342640361727081,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T6|medium|chat": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0.25,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0.19342640361727081,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T7|easy|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T7|medium|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T8|medium|query": {
+          "n": 2,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 2,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T9|hard|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        },
+        "T9|medium|query": {
+          "n": 1,
+          "small_sample": true,
+          "note": "样本量不足30，仅供参考",
+          "metrics": {
+            "success_rate": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "correctness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "faithfulness": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "answer_relevance": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "key_fact_coverage": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "context_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "retrieval_recall_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "retrieval_ndcg_at_k": {
+              "n": 1,
+              "mean": 0,
+              "ci95": null,
+              "small_sample": true,
+              "note": "样本量不足30，仅供参考"
+            },
+            "citation_precision": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            },
+            "citation_recall": {
+              "n": 0,
+              "mean": null,
+              "ci95": [
+                null,
+                null
+              ],
+              "small_sample": false,
+              "note": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "success_definition": {
+    "version": "success-v1",
+    "threshold": 0.7,
+    "weights": {
+      "correctness": 0.4,
+      "faithfulness": 0.3,
+      "citation_precision": 0.2,
+      "answer_relevance": 0.1
+    }
+  },
+  "errors": []
+}

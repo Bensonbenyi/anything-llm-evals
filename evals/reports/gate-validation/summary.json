@@ -1,0 +1,176 @@
+{
+  "validated_at": "2026-12-19",
+  "suite": "quick",
+  "question_count": 20,
+  "baseline_snapshot_id": "baseline-20261218-refusal-v2-quick",
+  "degradation": {
+    "run_id": "gate-validation-degraded",
+    "pass": false,
+    "failed_count": 6,
+    "warning_count": 35,
+    "hard_error_new": [],
+    "failed": [
+      {
+        "key": "retrieval_hit_at_k",
+        "label": "Hit@k",
+        "scope": "overall",
+        "baseline_mean": 0.4444444444444444,
+        "current_mean": 0.2222222222222222,
+        "delta": -0.2222222222222222,
+        "paired_ci95": [
+          -0.4444444444444444,
+          -0.05555555555555555
+        ],
+        "epsilon": 0.03,
+        "note": "变差超过容差且统计显著"
+      },
+      {
+        "key": "retrieval_recall_at_k",
+        "label": "Recall@k",
+        "scope": "overall",
+        "baseline_mean": 0.33333333333333337,
+        "current_mean": 0.1111111111111111,
+        "delta": -0.22222222222222227,
+        "paired_ci95": [
+          -0.3888888888888889,
+          -0.07407407407407407
+        ],
+        "epsilon": 0.03,
+        "note": "变差超过容差且统计显著"
+      },
+      {
+        "key": "retrieval_ndcg_at_k",
+        "label": "nDCG@k",
+        "scope": "overall",
+        "baseline_mean": 0.3018978711488814,
+        "current_mean": 0.11157472097113673,
+        "delta": -0.19032315017774465,
+        "paired_ci95": [
+          -0.3752461461486722,
+          -0.021385539400450588
+        ],
+        "epsilon": 0.03,
+        "note": "变差超过容差且统计显著"
+      },
+      {
+        "key": "retrieval_map_at_k",
+        "label": "MAP@k",
+        "scope": "overall",
+        "baseline_mean": 0.2577160493827161,
+        "current_mean": 0.08333333333333333,
+        "delta": -0.17438271604938277,
+        "paired_ci95": [
+          -0.3580246913580247,
+          -0.00925925925925926
+        ],
+        "epsilon": 0.03,
+        "note": "变差超过容差且统计显著"
+      },
+      {
+        "key": "retrieval_empty_recall_rate",
+        "label": "空召回率",
+        "scope": "overall",
+        "baseline_mean": 0.5555555555555556,
+        "current_mean": 0.7777777777777778,
+        "delta": 0.2222222222222222,
+        "paired_ci95": [
+          0.05555555555555555,
+          0.4444444444444444
+        ],
+        "epsilon": 0.03,
+        "note": "变差超过容差且统计显著"
+      },
+      {
+        "key": "context_hit",
+        "label": "Context Hit",
+        "scope": "overall",
+        "baseline_mean": 0.4444444444444444,
+        "current_mean": 0.2222222222222222,
+        "delta": -0.2222222222222222,
+        "paired_ci95": [
+          -0.4444444444444444,
+          -0.05555555555555555
+        ],
+        "epsilon": 0.03,
+        "note": "变差超过容差且统计显著"
+      }
+    ],
+    "warnings": [
+      {
+        "key": "perf.e2e_ms.p95",
+        "scope": "overall",
+        "note": "P95 变慢超过 15%，仅记录 WARN"
+      },
+      {
+        "key": "perf.llm_generate_ms.p95",
+        "scope": "overall",
+        "note": "P95 变慢超过 15%，仅记录 WARN"
+      },
+      {
+        "key": "retrieval_hit_at_k",
+        "scope": "slice:T1",
+        "note": "超出容差但配对样本 n=3 < 30，仅提示"
+      },
+      {
+        "key": "retrieval_recall_at_k",
+        "scope": "slice:T1",
+        "note": "超出容差但配对样本 n=3 < 30，仅提示"
+      },
+      {
+        "key": "retrieval_precision_at_k",
+        "scope": "slice:T1",
+        "note": "超出容差但配对样本 n=3 < 30，仅提示"
+      },
+      {
+        "key": "retrieval_mrr",
+        "scope": "slice:T1",
+        "note": "超出容差但配对样本 n=3 < 30，仅提示"
+      },
+      {
+        "key": "retrieval_ndcg_at_k",
+        "scope": "slice:T1",
+        "note": "超出容差但配对样本 n=3 < 30，仅提示"
+      },
+      {
+        "key": "retrieval_map_at_k",
+        "scope": "slice:T1",
+        "note": "超出容差但配对样本 n=3 < 30，仅提示"
+      },
+      {
+        "key": "retrieval_empty_recall_rate",
+        "scope": "slice:T1",
+        "note": "超出容差但配对样本 n=3 < 30，仅提示"
+      },
+      {
+        "key": "context_hit",
+        "scope": "slice:T1",
+        "note": "超出容差但配对样本 n=3 < 30，仅提示"
+      }
+    ]
+  },
+  "recovery": {
+    "run_id": "gate-validation-recovered",
+    "pass": true,
+    "failed_count": 0,
+    "warning_count": 3,
+    "hard_error_new": [],
+    "failed": [],
+    "warnings": [
+      {
+        "key": "perf.e2e_ms.p95",
+        "scope": "overall",
+        "note": "P95 变慢超过 15%，仅记录 WARN"
+      },
+      {
+        "key": "perf.ttft_ms.p95",
+        "scope": "overall",
+        "note": "P95 变慢超过 15%，仅记录 WARN"
+      },
+      {
+        "key": "perf.llm_generate_ms.p95",
+        "scope": "overall",
+        "note": "P95 变慢超过 15%，仅记录 WARN"
+      }
+    ]
+  }
+}

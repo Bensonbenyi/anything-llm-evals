@@ -1,0 +1,15 @@
+diff --git a/server/utils/vectorDbProviders/lance/index.js b/server/utils/vectorDbProviders/lance/index.js
+index ca068753b..a6b8e09d7 100644
+--- a/server/utils/vectorDbProviders/lance/index.js
++++ b/server/utils/vectorDbProviders/lance/index.js
+@@ -291,7 +291,9 @@ class LanceDb extends VectorDatabase {
+       }
+     );
+ 
+-    response.forEach((item) => {
++    response.forEach((item, idx) => {
++      // [GATE-VALIDATION TEMP PATCH] 人为退化：丢弃排序最高的前 2 个检索结果（只保留后 2 个）
++      if (idx < 2) return;
+       if (this.distanceToSimilarity(item._distance) < similarityThreshold)
+         return;
+       const { vector: _, ...rest } = item;
