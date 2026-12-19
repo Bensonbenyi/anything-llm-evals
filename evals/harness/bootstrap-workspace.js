@@ -193,8 +193,12 @@ async function main() {
       stdio: "inherit",
     }
   );
-  await ensureBaselineConfig(args);
-  const after = readDbState(dbPath, args.workspace, args.expectedChunks);
+  let after = readDbState(dbPath, args.workspace, args.expectedChunks);
+  if (!after.ready && !after.configOk) {
+    // 灌库不会改 workspace 配置；仅当配置确实不对时才再走一次 API 修正
+    await ensureBaselineConfig(args);
+    after = readDbState(dbPath, args.workspace, args.expectedChunks);
+  }
   if (!after.ready) {
     throw new Error(
       `[bootstrap] 灌库后校验失败: chunks=${after.chunks}/${args.expectedChunks} docs=${after.docs} configOk=${after.configOk}`

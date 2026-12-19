@@ -145,6 +145,27 @@ jobs:
         if: steps.ws-cache.outputs.cache-hit != 'true'
         run: node evals/harness/bootstrap-workspace.js --base-url http://localhost:3002 --workspace rag-eval-corpus-full-v2
 
+      - name: Ensure server online after bootstrap
+        if: steps.ws-cache.outputs.cache-hit != 'true'
+        run: |
+          if curl -sf http://127.0.0.1:3002/api/ping | grep -q '"online":true'; then
+            echo "server still online"
+            exit 0
+          fi
+          echo "server offline after ingest, restarting..."
+          pkill -f "node index.js" || true
+          sleep 2
+          (cd collector && NODE_ENV=development nohup node index.js > ../collector.log 2>&1 &)
+          (cd server && NODE_ENV=development SERVER_PORT=3002 EVAL_TRACING_ENABLED=true \
+            PHOENIX_PROJECT_NAME=anythingllm-rag-eval \
+            PHOENIX_COLLECTOR_ENDPOINT=http://127.0.0.1:4317 \
+            nohup node index.js > ../server.log 2>&1 &)
+          for i in $(seq 1 60); do
+            if curl -sf http://127.0.0.1:3002/api/ping | grep -q '"online":true'; then echo "server restarted"; exit 0; fi
+            sleep 2
+          done
+          tail -100 server.log; exit 1
+
       - name: Run quick eval
         env:
           EVAL_TRACING_ENABLED: "true"
@@ -216,6 +237,14 @@ jobs:
             evals/artifacts/ci/quick/
             server.log
             collector.log
+
+      - name: Show service logs on failure
+        if: failure()
+        run: |
+          echo "=== server.log (tail) ==="
+          tail -120 server.log || true
+          echo "=== collector.log (tail) ==="
+          tail -60 collector.log || true
 
       - name: Stop services
         if: always()
