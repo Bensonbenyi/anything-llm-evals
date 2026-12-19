@@ -1,330 +1,121 @@
-<a name="readme-top"></a>
+# RAG / Agent 质量评测体系（基于 AnythingLLM）
 
-<p align="center">
-  <a href="https://anythingllm.com"><img src="https://github.com/Mintplex-Labs/anything-llm/blob/master/images/wordmark.png?raw=true" alt="AnythingLLM logo"></a>
-</p>
+> 为 AnythingLLM 的 RAG 链路搭建的一套**可复现、可追溯、可自动挡回归**的评测与优化实验体系：覆盖自建评测语料/题库、五层指标体系、确定性评分器 + 校准 LLM-judge、OpenTelemetry/Arize Phoenix 全链路 Trace、单变量配对显著性实验、以及 GitHub Actions PR 门禁与本地发版全量回归。
 
-<div align='center'>
-<a href="https://trendshift.io/repositories/2415?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-2415" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/2415/yearly?language=JavaScript" alt="Mintplex-Labs%2Fanything-llm | Trendshift" width="250" height="55"/></a>
-</div>
+[评测资产总览](evals/README.md) ｜ [完整评测方案](RAG_EVAL_PLAN.md) ｜ [分阶段实施计划](evals/plan/00-README.md) ｜ [基线报告](evals/reports/baseline-formal-200.md) ｜ [实验总结](evals/reports/p5-summary.md) ｜ [门禁有效性验证](evals/reports/gate-validation/README.md)
 
-<p align="center">
-    <b>AnythingLLM:</b> The all-in-one AI app you were looking for.<br />
-    Chat with your docs, use AI Agents, hyper-configurable, multi-user, & no frustrating setup required.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mintplex-Labs/anything-llm/discussions" target="_blank">
-      <img src="https://img.shields.io/github/discussions/Mintplex-Labs/anything-llm?style=flat&logo=github&label=discussions" alt="GitHub Discussions">
-  </a> |
-  <a href="https://www.reddit.com/r/anythingllm/" target="_blank">
-      <img src="https://img.shields.io/badge/reddit-r%2Fanythingllm-FF4500?style=flat&logo=reddit&logoColor=white" alt="r/anythingllm">
-  </a> |
-  <a href="https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE" target="_blank">
-      <img src="https://img.shields.io/static/v1?label=license&message=MIT&color=white" alt="License">
-  </a> |
-  <a href="https://docs.anythingllm.com" target="_blank">
-    Docs
-  </a> |
-   <a href="https://my.mintplexlabs.com/aio-checkout?product=anythingllm" target="_blank">
-    Hosted Instance
-  </a>
-</p>
-
-<p align="center">
-  <b>English</b> · <a href='./locales/README.zh-CN.md'>简体中文</a> · <a href='./locales/README.ja-JP.md'>日本語</a> · <a href='./locales/README.tr-TR.md'>Türkçe</a>
-</p>
-
-<p align="center">
-👉 AnythingLLM for desktop (Mac, Windows, & Linux)! <a href="https://anythingllm.com/download" target="_blank"> Download Now</a>
-</p>
-
-<p align="center">
-📱 AnythingLLM Mobile (Android) is open source! <a href="https://github.com/Mintplex-Labs/anythingllm-mobile" target="_blank">View the repo</a>
-</p>
-
-Chat with your docs. Automate complex workflows with AI Agents. Hyper-configurable, multi-user ready, battle-tested—and runs locally by default with zero setup friction.
-
-![Chatting](https://github.com/Mintplex-Labs/anything-llm/releases/download/v1.11.2/AnythingLLM720p.gif)
-
-<details>
-<summary><kbd>Watch the demo!</kbd></summary>
-
-[![Watch the video](/images/youtube.png)](https://youtu.be/f95rGD9trL0)
-
-</details>
-
-### Product Overview
-
-AnythingLLM is the all-in-one AI application that lets you build a private, fully-featured ChatGPT—without compromises. Connect your favorite local or cloud LLM, ingest your documents, and start chatting in minutes. Out of the box you get built-in agents, multi-user support, vector databases, and document pipelines — no extra configuration required.
-
-AnythingLLM supports multiple users as well where you can control the access and experience per user without compromising the security or privacy of the instance or your intellectual property.
-
-## Cool Features of AnythingLLM
-
-- [Built-in local LLM engine](/docker/HOW_TO_USE_DOCKER.md#built-in-llm-engine-optional) - Run local models on your CPU or GPU (NVIDIA via CUDA, AMD and Intel via Vulkan) with no extra setup, powered by [Lemonade](https://lemonade-server.ai) and [llama.cpp](https://github.com/ggml-org/llama.cpp).
-- [Dynamic Model Routing](https://docs.anythingllm.com/model-router/overview) - Automatically route chats to the best provider & model for the conversation based on rules you define.
-- [Automatic & User Managed Memories](https://docs.anythingllm.com/features/memories) - Have your LLM remember important information about you or your workspace.
-- [Scheduled Tasks](https://docs.anythingllm.com/scheduled-jobs/overview) - Run recurring tasks or prompts on a cron schedule with full agent capabilities.
-- [Intelligent Skill Selection](https://docs.anythingllm.com/agent/intelligent-tool-selection) Enable **unlimited** tools for your models while reducing token usage by up to 80% per query
-- [No-code AI Agent builder](https://docs.anythingllm.com/agent-flows/overview)
-- [MCP-compatibility](https://docs.anythingllm.com/mcp-compatibility/overview)
-- [Multi-modal support (both closed and open-source LLMs!)](https://docs.anythingllm.com/features/language-models)
-- [Custom AI Agents](https://docs.anythingllm.com/agent/custom/introduction)
-- 👤 Multi-user instance support and permissioning _Docker version only_
-- 🎨 [Custom color themes & white-labeling](https://docs.anythingllm.com/features/branding) - Pick a built-in palette like True Dark or create your own from your brand colors, and set it for everyone on your instance. _Docker version only_
-- 🦾 Agents inside your workspace (browse the web, etc)
-- 💬 [Custom Embeddable Chat widget for your website](https://github.com/Mintplex-Labs/anythingllm-embed/blob/main/README.md) _Docker version only_
-- 📖 Multiple document type support (PDF, TXT, DOCX, etc)
-- Intuitive chat UI with drag-and-drop uploads and source citations.
-- Production-ready for any cloud deployment.
-- Works with all popular [closed and open-source LLM providers](#supported-llms-embedder-models-speech-models-and-vector-databases).
-- Built-in optimizations for large document sets—lower costs and faster responses than other chat UIs.
-- Full Developer API for custom integrations!
-- ...and much more—install in minutes and see for yourself.
-
-### Supported LLMs, Embedder Models, Speech models, and Vector Databases
-
-**Large Language Models (LLMs):**
-
-- [Any open-source llama.cpp compatible model](/server/storage/models/README.md#text-generation-llm-selection)
-- [OpenAI](https://openai.com)
-- [OpenAI (Generic)](https://openai.com)
-- [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service)
-- [AWS Bedrock](https://aws.amazon.com/bedrock/)
-- [Anthropic](https://www.anthropic.com/)
-- [NVIDIA NIM (chat models)](https://build.nvidia.com/explore/discover)
-- [Google Gemini Pro](https://ai.google.dev/)
-- [Ollama (chat models)](https://ollama.ai/)
-- [LM Studio (all models)](https://lmstudio.ai)
-- [LocalAI (all models)](https://localai.io/)
-- [Together AI (chat models)](https://www.together.ai/)
-- [Fireworks AI (chat models)](https://fireworks.ai/)
-- [Perplexity (chat models)](https://www.perplexity.ai/)
-- [OpenRouter (chat models)](https://openrouter.ai/)
-- [DeepSeek (chat models)](https://deepseek.com/)
-- [Mistral](https://mistral.ai/)
-- [Groq](https://groq.com/)
-- [Cohere](https://cohere.com/)
-- [KoboldCPP](https://github.com/LostRuins/koboldcpp)
-- [LiteLLM](https://github.com/BerriAI/litellm)
-- [Text Generation Web UI](https://github.com/oobabooga/text-generation-webui)
-- [Apipie](https://apipie.ai/)
-- [xAI](https://x.ai/)
-- [Z.AI (chat models)](https://z.ai/model-api)
-- [Novita AI (chat models)](https://novita.ai/model-api/product/llm-api?utm_source=github_anything-llm&utm_medium=github_readme&utm_campaign=link)
-- [PPIO](https://ppinfra.com?utm_source=github_anything-llm)
-- [Gitee AI](https://ai.gitee.com/)
-- [Moonshot AI](https://www.moonshot.ai/)
-- [Microsoft Foundry Local](https://github.com/microsoft/Foundry-Local)
-- [CometAPI (chat models)](https://www.cometapi.com/)
-- [llmman](https://github.com/llmmanorg/llmman)
-- [PrivateModeAI (chat models)](https://privatemode.ai/)
-- [SambaNova Cloud (chat models)](https://cloud.sambanova.ai/)
-- [Lemonade by AMD](https://lemonade-server.ai)
-- [Minimax](https://platform.minimax.io)
-- [Cerebras (chat models)](https://www.cerebras.ai/)
-- [oMLX](https://github.com/jundot/omlx)
-
-**Embedder models:**
-
-- [AnythingLLM Native Embedder](/server/storage/models/README.md) (default)
-- [OpenAI](https://openai.com)
-- [Azure OpenAI](https://azure.microsoft.com/en-us/products/ai-services/openai-service)
-- [Gemini](https://ai.google.dev/)
-- [LocalAI (all)](https://localai.io/)
-- [Ollama (all)](https://ollama.ai/)
-- [LM Studio (all)](https://lmstudio.ai)
-- [Lemonade](https://lemonade-server.ai)
-- [OpenRouter](https://openrouter.ai/)
-- [LiteLLM](https://github.com/BerriAI/litellm)
-- [Cohere](https://cohere.com/)
-- [Voyage AI](https://www.voyageai.com/)
-- [Mistral](https://mistral.ai/)
-- Generic OpenAI-compatible embedding APIs
-
-**Audio Transcription models:**
-
-- [AnythingLLM Built-in](https://github.com/Mintplex-Labs/anything-llm/tree/master/server/storage/models#audiovideo-transcription) (default)
-- [OpenAI](https://openai.com/)
-
-**TTS (text-to-speech) support:**
-
-- Native Browser Built-in (default)
-- [PiperTTSLocal - runs in browser](https://github.com/rhasspy/piper)
-- [OpenAI TTS](https://platform.openai.com/docs/guides/text-to-speech#voice-options)
-- [ElevenLabs](https://elevenlabs.io/)
-- Any OpenAI Compatible TTS service.
-
-**STT (speech-to-text) support:**
-
-- Native Browser Built-in (default)
-
-**Vector Databases:**
-
-- [LanceDB](https://github.com/lancedb/lancedb) (default)
-- [PGVector](https://github.com/pgvector/pgvector)
-- [Astra DB](https://www.datastax.com/products/datastax-astra)
-- [Pinecone](https://pinecone.io)
-- [Chroma & ChromaCloud](https://trychroma.com)
-- [Weaviate](https://weaviate.io)
-- [Qdrant](https://qdrant.tech)
-- [Milvus](https://milvus.io)
-- [Zilliz](https://zilliz.com)
-
-### Technical Overview
-
-This monorepo consists of six main sections:
-
-- `frontend`: A viteJS + React frontend that you can run to easily create and manage all your content the LLM can use.
-- `server`: A NodeJS express server to handle all the interactions and do all the vectorDB management and LLM interactions.
-- `collector`: NodeJS express server that processes and parses documents from the UI.
-- `docker`: Docker instructions and build process + information for building from source.
-- `embed`: Submodule for generation & creation of the [web embed widget](https://github.com/Mintplex-Labs/anythingllm-embed).
-- `browser-extension`: Submodule for the [chrome browser extension](https://github.com/Mintplex-Labs/anythingllm-extension).
-
-## 🛳 Self-Hosting
-
-Mintplex Labs & the community maintain a number of deployment methods, scripts, and templates that you can use to run AnythingLLM locally. Refer to the table below to read how to deploy on your preferred environment or to automatically deploy.
-| Docker | AWS | GCP | Digital Ocean | Render.com |
-|----------------------------------------|----|-----|---------------|------------|
-| [![Deploy on Docker][docker-btn]][docker-deploy] | [![Deploy on AWS][aws-btn]][aws-deploy] | [![Deploy on GCP][gcp-btn]][gcp-deploy] | [![Deploy on DigitalOcean][do-btn]][do-deploy] | [![Deploy on Render.com][render-btn]][render-deploy] |
-
-| Railway                                             | RepoCloud                                                 | Elestio                                             | Northflank                                                   | Sealos                                           |
-| --------------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------ |
-| [![Deploy on Railway][railway-btn]][railway-deploy] | [![Deploy on RepoCloud][repocloud-btn]][repocloud-deploy] | [![Deploy on Elestio][elestio-btn]][elestio-deploy] | [![Deploy on Northflank][northflank-btn]][northflank-deploy] | [![Deploy on Sealos][sealos-btn]][sealos-deploy] |
-
-| Easypanel                                                 |
-| --------------------------------------------------------- |
-| [![Deploy on Easypanel][easypanel-btn]][easypanel-deploy] |
-
-[or set up a production AnythingLLM instance without Docker →](./BARE_METAL.md)
-
-## How to setup for development
-
-- `yarn setup` To fill in the required `.env` files you'll need in each of the application sections (from root of repo).
-  - Go fill those out before proceeding. Ensure `server/.env.development` is filled or else things won't work right.
-- `yarn dev:server` To boot the server locally (from root of repo).
-- `yarn dev:frontend` To boot the frontend locally (from root of repo).
-- `yarn dev:collector` To then run the document collector (from root of repo).
-
-[Learn about documents](./server/storage/documents/DOCUMENTS.md)
-
-## Telemetry & Privacy
-
-AnythingLLM by Mintplex Labs Inc contains a telemetry feature that collects anonymous usage information.
-
-<details>
-<summary><kbd>More about Telemetry & Privacy for AnythingLLM</kbd></summary>
-
-### Why?
-
-We use this information to help us understand how AnythingLLM is used, to help us prioritize work on new features and bug fixes, and to help us improve AnythingLLM's performance and stability.
-
-### Opting out
-
-Set `DISABLE_TELEMETRY` in your server or docker .env settings to "true" to opt out of telemetry. You can also do this in-app by going to the sidebar > `Privacy` and disabling telemetry.
-
-### What do you explicitly track?
-
-We will only track usage details that help us make product and roadmap decisions, specifically:
-
-- Type of your installation (Docker or Desktop)
-
-- When a document is added or removed. No information _about_ the document. Just that the event occurred. This gives us an idea of use.
-
-- Type of vector database in use. This helps us prioritize changes when updates arrive for that provider.
-
-- Type of LLM provider & model tag in use. This helps us prioritize changes when updates arrive for that provider or model, or combination thereof. eg: reasoning vs regular, multi-modal models, etc.
-
-- When a chat is sent. This is the most regular "event" and gives us an idea of the daily-activity of this project across all installations. Again, only the **event** is sent - we have no information on the nature or content of the chat itself.
-
-You can verify these claims by finding all locations `Telemetry.sendTelemetry` is called. Additionally these events are written to the output log so you can also see the specific data which was sent - if enabled. **No IP or other identifying information is collected**. The Telemetry provider is [PostHog](https://posthog.com/) - an open-source telemetry collection service.
-
-We take privacy very seriously, and we hope you understand that we want to learn how our tool is used, without using annoying popup surveys, so we can build something worth using. The anonymous data is _never_ shared with third parties, ever.
-
-[View all telemetry events in source code](https://github.com/search?q=repo%3AMintplex-Labs%2Fanything-llm%20.sendTelemetry(&type=code)
-
-### Other outbound connections
-
-If you disable telemetry, you would still see outbound connections to the following services:
-
-- If using an external tool, LLM, Embedding models, or Vector databases, you will still see outbound connections to the respective service provider.
-- `cdn.anythingllm.com` for pulling models from our mirror CDN. This is not tracked by telemetry and is actually useful for those in VPN restricted regions.
-- `github/githubusercontent.com` There are some various flat files that are downloaded from these domains for context window caching.
-
-Basically, if telemetry is disabled we don't collect anything. However, depending on your setup you may still see outbound connections and would be subject to the terms of service of the respective service provider.
-
-</details>
-
-## 👋 Contributing
-
-- [Contributing to AnythingLLM](./CONTRIBUTING.md) - How to contribute to AnythingLLM.
-
-## 💖 Sponsors
-
-<!--
-### Premium Sponsors
-premium-sponsors (reserved for $100/mth sponsors who request to be called out here and/or are non-private sponsors) -->
-<!-- premium-sponsors -->
-
-### All Sponsors
-
-<!-- all-sponsors --><a href="https://github.com/jaschadub"><img src="https:&#x2F;&#x2F;github.com&#x2F;jaschadub.png" width="60px" alt="User avatar: Jascha" /></a><a href="https://github.com/KickingAss2024"><img src="https:&#x2F;&#x2F;github.com&#x2F;KickingAss2024.png" width="60px" alt="User avatar: KickAss" /></a><a href="https://github.com/ShadowArcanist"><img src="https:&#x2F;&#x2F;github.com&#x2F;ShadowArcanist.png" width="60px" alt="User avatar: ShadowArcanist" /></a><a href="https://github.com/AtlasVIA"><img src="https:&#x2F;&#x2F;github.com&#x2F;AtlasVIA.png" width="60px" alt="User avatar: Atlas" /></a><a href="https://github.com/cope"><img src="https:&#x2F;&#x2F;github.com&#x2F;cope.png" width="60px" alt="User avatar: Predrag Stojadinović" /></a><a href="https://github.com/DiegoSpinola"><img src="https:&#x2F;&#x2F;github.com&#x2F;DiegoSpinola.png" width="60px" alt="User avatar: Diego Spinola" /></a><a href="https://github.com/PortlandKyGuy"><img src="https:&#x2F;&#x2F;github.com&#x2F;PortlandKyGuy.png" width="60px" alt="User avatar: Kyle" /></a><a href="https://github.com/peperunas"><img src="https:&#x2F;&#x2F;github.com&#x2F;peperunas.png" width="60px" alt="User avatar: Giulio De Pasquale" /></a><a href="https://github.com/jasoncdavis0"><img src="https:&#x2F;&#x2F;github.com&#x2F;jasoncdavis0.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/macstadium"><img src="https:&#x2F;&#x2F;github.com&#x2F;macstadium.png" width="60px" alt="User avatar: MacStadium" /></a><a href="https://github.com/armlynobinguar"><img src="https:&#x2F;&#x2F;github.com&#x2F;armlynobinguar.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/MikeHago"><img src="https:&#x2F;&#x2F;github.com&#x2F;MikeHago.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/maaisde"><img src="https:&#x2F;&#x2F;github.com&#x2F;maaisde.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/mhollier117"><img src="https:&#x2F;&#x2F;github.com&#x2F;mhollier117.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/pleabargain"><img src="https:&#x2F;&#x2F;github.com&#x2F;pleabargain.png" width="60px" alt="User avatar: Dennis" /></a><a href="https://github.com/broichan"><img src="https:&#x2F;&#x2F;github.com&#x2F;broichan.png" width="60px" alt="User avatar: Michael Hamilton, Ph.D." /></a><a href="https://github.com/azim-charaniya"><img src="https:&#x2F;&#x2F;github.com&#x2F;azim-charaniya.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/gabriellemon"><img src="https:&#x2F;&#x2F;github.com&#x2F;gabriellemon.png" width="60px" alt="User avatar: TernaryLabs" /></a><a href="https://github.com/CelaDaniel"><img src="https:&#x2F;&#x2F;github.com&#x2F;CelaDaniel.png" width="60px" alt="User avatar: Daniel Cela" /></a><a href="https://github.com/altrsadmin"><img src="https:&#x2F;&#x2F;github.com&#x2F;altrsadmin.png" width="60px" alt="User avatar: Alesso" /></a><a href="https://github.com/bitjungle"><img src="https:&#x2F;&#x2F;github.com&#x2F;bitjungle.png" width="60px" alt="User avatar: Rune Mathisen" /></a><a href="https://github.com/pcrossleyAC"><img src="https:&#x2F;&#x2F;github.com&#x2F;pcrossleyAC.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/saroj-pattnaik"><img src="https:&#x2F;&#x2F;github.com&#x2F;saroj-pattnaik.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/techmedic5"><img src="https:&#x2F;&#x2F;github.com&#x2F;techmedic5.png" width="60px" alt="User avatar: Alan" /></a><a href="https://github.com/ddocta"><img src="https:&#x2F;&#x2F;github.com&#x2F;ddocta.png" width="60px" alt="User avatar: Damien Peters" /></a><a href="https://github.com/dcsdigital"><img src="https:&#x2F;&#x2F;github.com&#x2F;dcsdigital.png" width="60px" alt="User avatar: DCS Digital" /></a><a href="https://github.com/pm7y"><img src="https:&#x2F;&#x2F;github.com&#x2F;pm7y.png" width="60px" alt="User avatar: Paul Mcilreavy" /></a><a href="https://github.com/tilwolf"><img src="https:&#x2F;&#x2F;github.com&#x2F;tilwolf.png" width="60px" alt="User avatar: Til Wolf" /></a><a href="https://github.com/ozzyoss77"><img src="https:&#x2F;&#x2F;github.com&#x2F;ozzyoss77.png" width="60px" alt="User avatar: Leopoldo Crhistian Riverin Gomez" /></a><a href="https://github.com/AlphaEcho11"><img src="https:&#x2F;&#x2F;github.com&#x2F;AlphaEcho11.png" width="60px" alt="User avatar: AJEsau" /></a><a href="https://github.com/svanomm"><img src="https:&#x2F;&#x2F;github.com&#x2F;svanomm.png" width="60px" alt="User avatar: Steven VanOmmeren" /></a><a href="https://github.com/socketbox"><img src="https:&#x2F;&#x2F;github.com&#x2F;socketbox.png" width="60px" alt="User avatar: Casey Boettcher" /></a><a href="https://github.com/zebbern"><img src="https:&#x2F;&#x2F;github.com&#x2F;zebbern.png" width="60px" alt="User avatar: zebbern" /></a><a href="https://github.com/avineetbespin"><img src="https:&#x2F;&#x2F;github.com&#x2F;avineetbespin.png" width="60px" alt="User avatar: Avineet" /></a><a href="https://github.com/invictus-1"><img src="https:&#x2F;&#x2F;github.com&#x2F;invictus-1.png" width="60px" alt="User avatar: Chris" /></a><a href="https://github.com/mirbyte"><img src="https:&#x2F;&#x2F;github.com&#x2F;mirbyte.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/bisonbet"><img src="https:&#x2F;&#x2F;github.com&#x2F;bisonbet.png" width="60px" alt="User avatar: Tim Champ" /></a><a href="https://github.com/Sinkingdev"><img src="https:&#x2F;&#x2F;github.com&#x2F;Sinkingdev.png" width="60px" alt="User avatar: Peter Mathisen" /></a><a href="https://github.com/Ed-STEM"><img src="https:&#x2F;&#x2F;github.com&#x2F;Ed-STEM.png" width="60px" alt="User avatar: Ed di Girolamo" /></a><a href="https://github.com/milkowski"><img src="https:&#x2F;&#x2F;github.com&#x2F;milkowski.png" width="60px" alt="User avatar: Wojciech Miłkowski" /></a><a href="https://github.com/ADS-Fund"><img src="https:&#x2F;&#x2F;github.com&#x2F;ADS-Fund.png" width="60px" alt="User avatar: ADS Fund" /></a><a href="https://github.com/arc46-io"><img src="https:&#x2F;&#x2F;github.com&#x2F;arc46-io.png" width="60px" alt="User avatar: arc46 GmbH" /></a><a href="https://github.com/liyin2015"><img src="https:&#x2F;&#x2F;github.com&#x2F;liyin2015.png" width="60px" alt="User avatar: Li Yin" /></a><a href="https://github.com/SylphAI-Inc"><img src="https:&#x2F;&#x2F;github.com&#x2F;SylphAI-Inc.png" width="60px" alt="User avatar: AdaL" /></a><a href="https://github.com/breesait"><img src="https:&#x2F;&#x2F;github.com&#x2F;breesait.png" width="60px" alt="User avatar: " /></a><a href="https://github.com/mgMsquared"><img src="https:&#x2F;&#x2F;github.com&#x2F;mgMsquared.png" width="60px" alt="User avatar: Mik" /></a><a href="https://github.com/sswkor"><img src="https:&#x2F;&#x2F;github.com&#x2F;sswkor.png" width="60px" alt="User avatar: " /></a><!-- all-sponsors -->
-
-## 🌟 Contributors
-
-[![anythingllm contributors](https://contrib.rocks/image?repo=mintplex-labs/anything-llm)](https://github.com/mintplex-labs/anything-llm/graphs/contributors)
-
-[![Star History Chart](https://api.star-history.com/svg?repos=mintplex-labs/anything-llm&type=Timeline)](https://star-history.com/#mintplex-labs/anything-llm&Date)
-
-## 🔗 More Products
-
-- **[AnythingLLM Mobile (Open-Source Licensed)][anythingllm-mobile]:** The same AnythingLLM on-device expierence, but on your phone.
-- **[AnythingLLM Browser Extension][anythingllm-extension]:** A browser extension that allows you to use AnythingLLM in your browser.
-- **[AnythingLLM Embed][anythingllm-embed]:** A widget that allows you to embed AnythingLLM in your website.
-- **[Open Computer][open-computer]:** A full computer environment for AI agents to use.
-
-<div align="right">
-
-[![][back-to-top]](#readme-top)
-
-</div>
+> 仓库中的 `server/`、`frontend/`、`collector/` 为被测系统 AnythingLLM 的快照（MIT），本项目的核心产出在 `evals/`、`server/utils/eval/`、`server/__tests__/evals/` 与 `.github/workflows/rag-eval.yaml`。
 
 ---
 
-Copyright © 2026 [Mintplex Labs][profile-link]. <br />
-This project is [MIT](./LICENSE) licensed.
+## 项目速览
 
-<!-- LINK GROUP -->
+| 维度 | 内容 |
+|---|---|
+| 评测对象 | AnythingLLM RAG 检索 / 上下文组装 / 生成 / 拒答链路（`glm-5.3-flash` 生成，`bge-small-zh-v1.5` 向量，本地 ONNX embedding） |
+| 语料 | 自建虚构中文语料 **400 篇**（8 领域 × 50 篇，PDF/DOCX/XLSX/MD 四格式），**5,378 chunks**（500/20），账本驱动生成 + 程序校验 + 独立 AI 审计 + 抽检 |
+| 题库 | **200 正式题**（T1–T9 九类任务：事实检索/语义理解/多跳/表格数值/摘要/多轮/T7 无答案/抗干扰/版本冲突）+ **40 鲁棒性题**（6 场景）；Dev 40 / Regression 120 / Hidden 40 文档隔离 |
+| 指标体系 | 五层：L1 检索 → L2 上下文 → L3 生成/拒答 → L4 性能与成本 → L5 端到端；确定性评分优先，LLM-judge 只做语义判定并单独校准冻结 |
+| 可观测性 | OpenTelemetry → Arize Phoenix：每题一条 Trace，8 个 span（routing / embedding / vector_search / rerank / backfill / assemble / llm.generate 等） |
+| 实验平台 | 单变量配对实验：bootstrap 95% CI、置换检验、McNemar；所有数字可追溯到 Phoenix Experiment + traceId |
+| 自动化 | PR 20 题 quick 门禁（确定性指标硬门槛 + 自动 PR 评论）+ 本地发版 160 题 full 回归 + 40 个评分器/埋点单测（<1s） |
 
-[back-to-top]: https://img.shields.io/badge/-BACK_TO_TOP-222628?style=flat-square
-[profile-link]: https://github.com/mintplex-labs
-[anythingllm-mobile]: https://github.com/Mintplex-Labs/anythingllm-mobile
-[anythingllm-extension]: https://github.com/Mintplex-Labs/anythingllm-extension
-[anythingllm-embed]: https://github.com/Mintplex-Labs/anythingllm-embed
-[open-computer]: https://github.com/Mintplex-Labs/open-computer
-[docker-btn]: ./images/deployBtns/docker.png
-[docker-deploy]: ./docker/HOW_TO_USE_DOCKER.md
-[aws-btn]: ./images/deployBtns/aws.png
-[aws-deploy]: ./cloud-deployments/aws/cloudformation/DEPLOY.md
-[gcp-btn]: https://deploy.cloud.run/button.svg
-[gcp-deploy]: ./cloud-deployments/gcp/deployment/DEPLOY.md
-[do-btn]: https://www.deploytodo.com/do-btn-blue.svg
-[do-deploy]: ./cloud-deployments/digitalocean/terraform/DEPLOY.md
-[render-btn]: https://render.com/images/deploy-to-render-button.svg
-[render-deploy]: https://render.com/deploy?repo=https://github.com/Mintplex-Labs/anything-llm&branch=render
-[render-btn]: https://render.com/images/deploy-to-render-button.svg
-[render-deploy]: https://render.com/deploy?repo=https://github.com/Mintplex-Labs/anything-llm&branch=render
-[railway-btn]: https://railway.app/button.svg
-[railway-deploy]: https://railway.app/template/HNSCS1?referralCode=WFgJkn
-[repocloud-btn]: https://d16t0pc4846x52.cloudfront.net/deploylobe.svg
-[repocloud-deploy]: https://repocloud.io/details/?app_id=276
-[elestio-btn]: https://elest.io/images/logos/deploy-to-elestio-btn.png
-[elestio-deploy]: https://elest.io/open-source/anythingllm
-[northflank-btn]: https://assets.northflank.com/deploy_to_northflank_smm_36700fb050.svg
-[northflank-deploy]: https://northflank.com/stacks/deploy-anythingllm
-[sealos-btn]: https://sealos.io/Deploy-on-Sealos.svg
-[sealos-deploy]: https://sealos.io/products/app-store/anything-llm
-[easypanel-btn]: https://easypanel.io/img/deploy-on-easypanel-40.svg
-[easypanel-deploy]: https://easypanel.io/templates/anythingllm
+---
+
+## 核心亮点（面试官关注点）
+
+1. **先建"可信的尺子"，再测系统**
+   - 确定性评分器优先：检索 Hit/Recall/nDCG/MRR/MAP、Context Hit、EM/F1、拒答规则、时延/token 全部零成本、零随机性；
+   - LLM-judge（`judge-rag.v1` / `glm-4-flash`，temperature=0，不与被测模型相同）在 20 题金标校准集上：verdict **κ=1.0**、key_fact **κ=0.9305**、整体连续分 **Spearman=0.849**；prompt/模型/rubric 版本冻结，变更必须升版重校准；
+   - 错误（error）与答错（wrong）严格分开统计，error 率本身纳入门禁，避免"报错逃避评分"。
+
+2. **真实可复现的工程验证**
+   - 独立重跑验证：20 题检索/上下文确定性指标 **20/20 逐题完全一致**，judge 152 对分数平均绝对差 0.0076；
+   - 门禁有效性做了"人为退化"实验：临时丢弃检索 top2 结果 → **6 项硬门槛 FAIL（exit=1，0 error）**；恢复后重跑 **PASS（Δ=0）**；
+   - 门禁不是简单比均值：采用"最小容差 ε + 配对 bootstrap 显著性"双判据，小样本切片降级 WARN，性能类只 WARN 不阻断。
+
+3. **严谨的对比实验设计（正负结果都保留）**
+   - 每个实验只改一个变量、同题配对、Dev 40 选点 / Hidden 40 确认、先预热、judge 版本冻结；
+   - 发现并保留了一个**负面结果**：英文 reranker 在中文语料上反而让 Recall@4 从 0.3654 掉到 0.1966、首字时延增加约 3.7s，因此如实判定"不建议默认开启"，并进一步设计中文 reranker 诊断计划。
+
+4. **CI / 发版闭环**
+   - GitHub Actions PR quick 门禁：corpus 已入库，Actions 缓存灌好的 workspace 与本地模型；临时 Phoenix 只采 trace，报告作为 artifact 上传并自动评论 PR 指标 diff；
+   - 本地发版 full 回归：`release.js` 绑定干净 commit，跑 160 题全量 judge → gate → 通过后留档到 `evals/reports/releases/<version>/` 形成趋势；
+   - 评分器/埋点契约单测并入既有 `yarn test`：4 个套件 40 个用例，0.8s 全绿。
+
+---
+
+## 基线与实验数据
+
+### 基线（formal-v3.0，200 题，199 ok / 1 error）
+
+| 层 | 指标 | 基线值 |
+|---|---|---:|
+| L1 检索 | Hit@4 / Recall@4 / nDCG@4 / MRR | 0.4153 / 0.3176 / 0.2731 / 0.3060 |
+| L1 检索 | 空召回率 | 58.47% |
+| L2 上下文 | Context Precision / Context Recall（judge） | 0.7336 / 0.6964 |
+| L3 生成 | Faithfulness / Correctness / Key Fact Coverage | 0.7496 / 0.6945 / 0.7375 |
+| L5 端到端 | Success Rate / Success Score | 0.6734 / 0.7167 |
+| 拒答（refusal-v2） | 拒答正确率 / 误答率 / 过度拒答率 | 0.9375 / 0.0625 / 0.2787 |
+| L4 性能 | E2E P50 / P95；均值总 token | 12,204 / 45,703 ms；2,370.8 tokens/题 |
+
+> 鲁棒性 40 题：success_rate 0.525，correctness 0.545，faithfulness 0.6875（失败样例与切片见 [baseline-robustness.md](evals/reports/baseline-robustness.md)）。
+
+### 四组单变量对比实验（同题配对，Hidden 40，见 [实验总结](evals/reports/p5-summary.md)）
+
+| 实验 | 变量 | 结果摘要 |
+|---|---|---|
+| 1 | rerank on/off | **负面结果**：Recall@4 0.3654→0.1966（p=0.041），nDCG@4 0.3087→0.1569（p=0.041），TTFT 1.07s→4.80s；判定不建议默认开启 |
+| 2 | topN 扫描 2/4/6/8/10 | Dev 推荐 topN=6；Hidden 确认 correctness 0.665→0.76（Δ=+0.095，**p=0.0316 显著**），success 0.675→0.75，过度拒答 0.3077→0.2308 |
+| 3 | 代码优化：rerank 候选上限 50→20 | rerank 耗时均值 3.67s→1.59s（**-57%**，p=0.0002），TTFT 4.80s→2.65s；质量无显著下降（correctness p=0.475） |
+| 4 | 提示词优化 concise-prompt | 质量持平（success 0.675→0.675），回答字数 **-45.2%**、completion tokens **-42.1%**、E2E **-39.7%**（均 p=0.0002）；过度拒答变化不显著 |
+
+### 首次发版全量回归（v0.2.0，2026-12-19）
+
+- **160 题**（Hidden 40 + Regression-full 120，全量 LLM-judge）：ok 160 / error 0 / judge_error 0
+- 门禁结果：**PASS**（0 项硬门槛失败，17 条 WARN 均为小样本切片或性能/token 记录）
+- 指标：success_rate **0.675** / correctness **0.6675** / faithfulness **0.7416** / recall@4 0.2821 / nDCG@4 0.2505
+- Phoenix Experiment：`baseline__formal-v3-full__release-v0.2.0-8397739`（160 runs / 4,160 evaluations）
+- 留档：[report.md](evals/reports/releases/v0.2.0/report.md) ｜ [gate.md](evals/reports/releases/v0.2.0/gate.md) ｜ [趋势索引](evals/reports/releases/index.md)
+
+---
+
+## 仓库结构与关键入口
+
+```
+evals/
+├── plan/             # 分阶段实施计划 01–07 + 后续规划 08–10（reranker/BM25/在线评测）
+├── schema/           # V3 题集 Schema + 校验器（--self-test）
+├── corpus-full/      # 400 篇语料源/成品/账本/知识卡/生成与审计规则
+├── corpus-robustness/# 鲁棒性 overlay 语料（51 篇）
+├── datasets/         # 冻结数据集：chunks / 题集 / 指纹 / dataset-version
+├── evaluators/       # 确定性评分器 + LLM-judge prompt/版本/校准记录
+├── harness/          # 执行器 run.js / gate.js / release.js / compare-variants.js / bootstrap-workspace.js
+├── baselines/        # 冻结基线快照（formal-200 / quick / full / 逐题）
+└── reports/          # 基线、四份对比实验、校准、复现性、门禁验证与发版留档
+server/utils/eval/    # OTEL tracing 埋点（默认关闭，EVAL_TRACING_ENABLED 开启）
+server/__tests__/evals/ # 评分器与埋点契约单测
+.github/workflows/rag-eval.yaml          # PR quick 门禁 + 自动评论
+.github/workflows/seed-eval-workspace.yaml # workspace/模型缓存种子
+```
+
+**快速自检（无需 LLM 调用）：**
+
+```bash
+node evals/evaluators/self-test.js                 # 评分器自测
+node evals/schema/validate_questions_v3.py --self-test
+yarn test server/__tests__/evals                   # 4 套件 40 用例
+```
+
+完整运行需要本地 AnythingLLM + Phoenix + 模型 API Key（配置在 `server/.env.development`，不入库）；步骤见 [evals/README.md](evals/README.md)、[evals/ENVIRONMENT.md](evals/ENVIRONMENT.md) 与 [evals/harness/README.md](evals/harness/README.md)。
+
+---
+
+## 诚实声明与后续
+
+- 离线评测 ≠ 线上体验：当前题库/语料为合成的中文单语料域，真实流量分布、线上 A/B 与在线漂移监控尚未实施（见后续规划 [阶段 10](evals/plan/10-online-evaluation.md)）；
+- judge 为代理审核（非人类双人标注），单维 faithfulness Spearman=0.61 已如实记录；n=40 实验统计功效有限；生成 temperature=1 存在随机波动；性能数据依赖本机 M1/8GB 环境，单轮测量；
+- 归档的负面结果与失败样例（如 rerank-on、D6 英文文档弱项、基线 1 条 error）均未隐藏；
+- 后续规划已落盘：[阶段 08 reranker 诊断与中文重排](evals/plan/08-reranker-diagnosis-and-optimization.md)、[阶段 09 BM25 混合检索](evals/plan/09-hybrid-retrieval-bm25.md)、[阶段 10 在线评测设计](evals/plan/10-online-evaluation.md)。
+
+**致谢与许可**：被测系统基于 [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) 快照（MIT License，见 [LICENSE](LICENSE)）；评测语料均为虚构合成，无真实企业数据与个人隐私；评测 Trace 与报告中不含 API Key 或密钥。
