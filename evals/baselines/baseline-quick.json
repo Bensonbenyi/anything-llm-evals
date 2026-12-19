@@ -117,7 +117,7 @@
     "cpu_count": 8,
     "total_memory_gb": 8,
     "node": "v24.14.0",
-    "hostname": "zhengbenyideMacBook-Air.local"
+    "hostname": "eval-workstation.local"
   },
   "run_id": "p4-baseline-200-20261218",
   "phoenix": {
