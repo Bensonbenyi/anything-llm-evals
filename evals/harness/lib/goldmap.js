@@ -59,6 +59,16 @@ function readJsonl(file) {
     .map((l) => JSON.parse(l));
 }
 
+/**
+ * 灌库时 TextSplitter 会把 collection 阶段的 <document_metadata> 头（含上传/解析时间戳等）
+ * 拼进每个 chunk；冻结 chunks.jsonl 与重灌后的文本只有这个头可能不同。匹配时剥离它。
+ */
+function normalizeChunkTextForMatch(text) {
+  return String(text ?? "")
+    .replace(/<document_metadata>[\s\S]*?<\/document_metadata>/g, "")
+    .trim();
+}
+
 function readManifestDocs(manifestPath) {
   const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
   if (!Array.isArray(manifest.docs)) throw new Error(`manifest 缺少 docs: ${manifestPath}`);
@@ -209,12 +219,13 @@ function buildGoldRemap({
     const newList = byCorpus.get(corpusDocId) || [];
     const buckets = new Map();
     for (const item of newList) {
-      if (!buckets.has(item.text)) buckets.set(item.text, []);
-      buckets.get(item.text).push(item.vectorId);
+      const key = normalizeChunkTextForMatch(item.text);
+      if (!buckets.has(key)) buckets.set(key, []);
+      buckets.get(key).push(item.vectorId);
     }
     const consumed = new Set();
     for (const oldRec of oldList) {
-      const queue = buckets.get(oldRec.text);
+      const queue = buckets.get(normalizeChunkTextForMatch(oldRec.text));
       let newId = null;
       while (queue && queue.length > 0) {
         const candidate = queue.shift();
@@ -291,6 +302,7 @@ function augmentChunkMapWithRemap(chunkMap, remap) {
 module.exports = {
   UUID_NAMESPACE_URL,
   uuidv5Url,
+  normalizeChunkTextForMatch,
   deriveCorpusDocId,
   collectWorkspaceChunks,
   workspaceVectorIdSet,
