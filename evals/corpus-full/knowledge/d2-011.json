@@ -1,0 +1,1134 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d2-011",
+    "title": "《智能仓储设备采购与供货合同（2023版）》（合同编号LC-JC-2023-041）",
+    "domain": "D2",
+    "sub_domain": "D2.2 采购与租赁合同",
+    "format": "pdf",
+    "doc_version": "2023",
+    "summary": "本合同为澜仓智运装备有限公司（需方）与峻储重工科技有限公司（供方）签订的智能仓储设备采购与供货合同，编号LC-JC-2023-041。内容涵盖售后响应与备件供应、违约责任（逾期交付与逾期付款违约金）、保密义务、争议解决（提交苏州仲裁委员会仲裁）及合同生效、份数与附件效力等附则条款。双方于2023-09-15签署。",
+    "topics": [
+      "智能仓储设备采购",
+      "巷道式堆垛机",
+      "供货与安装调试",
+      "合同编号与签署",
+      "当事人信息",
+      "设备采购",
+      "智能堆垛机",
+      "技术标准",
+      "设备清单",
+      "技术文件",
+      "采购合同",
+      "支付方式",
+      "交付与验收",
+      "质保期",
+      "售后响应",
+      "违约责任",
+      "售后与备件",
+      "争议解决",
+      "合同生效与附件"
+    ],
+    "entities": [
+      {
+        "name": "澜仓智运装备有限公司",
+        "type": "organization",
+        "aliases": [
+          "需方",
+          "采购方",
+          "Lancang Intelligent Logistics Equipment Co., Ltd."
+        ]
+      },
+      {
+        "name": "峻储重工科技有限公司",
+        "type": "organization",
+        "aliases": [
+          "供方",
+          "供货方",
+          "Junchu Heavy Technology Co., Ltd."
+        ]
+      },
+      {
+        "name": "TC-800型智能堆垛机",
+        "type": "product",
+        "aliases": [
+          "TC-800"
+        ]
+      },
+      {
+        "name": "澜仓华东一号智能仓",
+        "type": "location",
+        "aliases": [
+          "项目现场"
+        ]
+      },
+      {
+        "name": "周慕杭",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "林叙苏",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "顾一帆",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "陆亦舟",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "浙江省嘉兴市南湖区智慧物流园",
+        "type": "location",
+        "aliases": [
+          "项目现场"
+        ]
+      },
+      {
+        "name": "苏州仲裁委员会",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "LC-JC-2023-041",
+        "type": "term",
+        "aliases": [
+          "合同编号"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2023-09-15",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2023"
+    },
+    "sections": [
+      {
+        "heading": "一、鉴于条款与当事人信息",
+        "chunk_ids": [
+          "5d7144c3-64a4-4be9-8ea6-f6b83a7c9d78",
+          "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+          "e6d17cd3-d029-4a4d-b635-0ad534e5f66e"
+        ]
+      },
+      {
+        "heading": "1.1 签约背景",
+        "chunk_ids": [
+          "5d7144c3-64a4-4be9-8ea6-f6b83a7c9d78"
+        ]
+      },
+      {
+        "heading": "1.2 当事人信息",
+        "chunk_ids": [
+          "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+          "e6d17cd3-d029-4a4d-b635-0ad534e5f66e"
+        ]
+      },
+      {
+        "heading": "二、设备清单与技术标准（TC-800型）",
+        "chunk_ids": [
+          "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+          "bfc04956-51ca-4fa4-a02a-2c7a67a238d0"
+        ]
+      },
+      {
+        "heading": "2.1 设备清单",
+        "chunk_ids": [
+          "f2bb94af-2ec9-46e4-b32a-dfe12b604659"
+        ]
+      },
+      {
+        "heading": "2.2 核心组成",
+        "chunk_ids": [
+          "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+          "bfc04956-51ca-4fa4-a02a-2c7a67a238d0"
+        ]
+      },
+      {
+        "heading": "2.3 技术标准",
+        "chunk_ids": [
+          "bfc04956-51ca-4fa4-a02a-2c7a67a238d0"
+        ]
+      },
+      {
+        "heading": "2.4 技术文件与附件",
+        "chunk_ids": [
+          "dbbb5676-ce40-4a86-b6e9-b09b1d772185"
+        ]
+      },
+      {
+        "heading": "三、价款、支付方式与预付款条款",
+        "chunk_ids": [
+          "78e2bbd3-d336-4cd8-ad15-89bb3cfc89f4"
+        ]
+      },
+      {
+        "heading": "四、交付进度与到货验收程序",
+        "chunk_ids": [
+          "a0be2088-cc5b-4f11-add0-80ba3fc24deb",
+          "cc36e6b0-1aaa-4065-a7d0-6835825ca010"
+        ]
+      },
+      {
+        "heading": "五、质保期与售后响应条款",
+        "chunk_ids": [
+          "cc36e6b0-1aaa-4065-a7d0-6835825ca010"
+        ]
+      },
+      {
+        "heading": "5.3 售后响应与备件",
+        "chunk_ids": [
+          "65a70027-c08b-4d6a-8651-53e8429a07ab"
+        ]
+      },
+      {
+        "heading": "六、违约责任：逾期交付违约金",
+        "chunk_ids": [
+          "65a70027-c08b-4d6a-8651-53e8429a07ab"
+        ]
+      },
+      {
+        "heading": "七、争议解决与附则",
+        "chunk_ids": [
+          "0c2e96d0-4aca-4bb0-bec1-085e3cf5cbdd",
+          "71542ab4-2984-495f-b0d7-7297acd787bc"
+        ]
+      },
+      {
+        "heading": "签署栏",
+        "chunk_ids": [
+          "71542ab4-2984-495f-b0d7-7297acd787bc"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d2-011-c001",
+      "doc_id": "d2-011",
+      "chunk_id": "5d7144c3-64a4-4be9-8ea6-f6b83a7c9d78",
+      "claim_type": "fact",
+      "section": "一、鉴于条款与当事人信息",
+      "subject": "合同LC-JC-2023-041",
+      "predicate": "签署日期",
+      "object": "2023-09-15",
+      "normalized": {
+        "value": "2023-09-15",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c002",
+      "doc_id": "d2-011",
+      "chunk_id": "5d7144c3-64a4-4be9-8ea6-f6b83a7c9d78",
+      "claim_type": "relation",
+      "section": "一、鉴于条款与当事人信息",
+      "subject": "澜仓华东一号智能仓（项目现场）",
+      "predicate": "建设地点",
+      "object": "浙江省嘉兴市南湖区智慧物流园",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c003",
+      "doc_id": "d2-011",
+      "chunk_id": "5d7144c3-64a4-4be9-8ea6-f6b83a7c9d78",
+      "claim_type": "numeric",
+      "section": "一、鉴于条款与当事人信息",
+      "subject": "澜仓华东一号智能仓",
+      "predicate": "仓库规划巷道数量",
+      "object": "12条",
+      "normalized": {
+        "value": "12",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c004",
+      "doc_id": "d2-011",
+      "chunk_id": "5d7144c3-64a4-4be9-8ea6-f6b83a7c9d78",
+      "claim_type": "numeric",
+      "section": "一、鉴于条款与当事人信息",
+      "subject": "澜仓华东一号智能仓",
+      "predicate": "高位货架货位规模",
+      "object": "约24000个货位",
+      "normalized": {
+        "value": "约24000",
+        "unit": "个货位"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c005",
+      "doc_id": "d2-011",
+      "chunk_id": "5d7144c3-64a4-4be9-8ea6-f6b83a7c9d78",
+      "claim_type": "numeric",
+      "section": "一、鉴于条款与当事人信息",
+      "subject": "澜仓华东一号智能仓",
+      "predicate": "需配置巷道式堆垛机数量",
+      "object": "8台",
+      "normalized": {
+        "value": "8",
+        "unit": "台"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c006",
+      "doc_id": "d2-011",
+      "chunk_id": "5d7144c3-64a4-4be9-8ea6-f6b83a7c9d78",
+      "claim_type": "relation",
+      "section": "一、鉴于条款与当事人信息",
+      "subject": "澜仓华东一号智能仓项目",
+      "predicate": "承担设备供货与安装调试工作的供方",
+      "object": "峻储重工科技有限公司",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c007",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "一、鉴于条款与当事人信息",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "采用的技术方案",
+      "object": "巷道式高层货架存取、双深位货叉、变频行走、断电自锁制动等技术方案",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c008",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "relation",
+      "section": "一、鉴于条款与当事人信息",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "可协同运行的系统",
+      "object": "高位货架及仓储调度系统",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c009",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "澜仓智运装备有限公司（需方）",
+      "predicate": "统一社会信用代码",
+      "object": "91330106MACQ-LC01X9",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c010",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "澜仓智运装备有限公司（需方）",
+      "predicate": "住所",
+      "object": "浙江省杭州市滨江区澜仓路18号",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c011",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "澜仓智运装备有限公司（需方）",
+      "predicate": "法定代表人",
+      "object": "周慕杭",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c012",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "澜仓智运装备有限公司（需方）",
+      "predicate": "项目联系人",
+      "object": "采购部总监 顾一帆",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c013",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "澜仓智运装备有限公司（需方）",
+      "predicate": "英文名称",
+      "object": "Lancang Intelligent Logistics Equipment Co., Ltd.",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c014",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "峻储重工科技有限公司（供方）",
+      "predicate": "统一社会信用代码",
+      "object": "91320594MACJ-JC02X7",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c015",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "峻储重工科技有限公司（供方）",
+      "predicate": "住所",
+      "object": "江苏省苏州市相城区峻储产业园9号",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c016",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "峻储重工科技有限公司（供方）",
+      "predicate": "法定代表人",
+      "object": "林叙苏",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "e6d17cd3-d029-4a4d-b635-0ad534e5f66e"
+      ]
+    },
+    {
+      "claim_id": "d2-011-c017",
+      "doc_id": "d2-011",
+      "chunk_id": "04db04e4-8fad-43d2-97ee-369a0388e9e3",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "峻储重工科技有限公司（供方）",
+      "predicate": "业务定位",
+      "object": "智能仓储设备研发制造企业，主营堆垛机、输送线与仓储调度系统",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "e6d17cd3-d029-4a4d-b635-0ad534e5f66e"
+      ]
+    },
+    {
+      "claim_id": "d2-011-c018",
+      "doc_id": "d2-011",
+      "chunk_id": "e6d17cd3-d029-4a4d-b635-0ad534e5f66e",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "峻储重工科技有限公司（供方）",
+      "predicate": "英文名称",
+      "object": "Junchu Heavy Technology Co., Ltd.",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c019",
+      "doc_id": "d2-011",
+      "chunk_id": "e6d17cd3-d029-4a4d-b635-0ad534e5f66e",
+      "claim_type": "fact",
+      "section": "1.2 当事人信息",
+      "subject": "峻储重工科技有限公司（供方）",
+      "predicate": "项目联系人兼技术负责人",
+      "object": "项目交付部总工程师 陆亦舟",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c020",
+      "doc_id": "d2-011",
+      "chunk_id": "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+      "claim_type": "fact",
+      "section": "二、设备清单与技术标准（TC-800型）",
+      "subject": "当事人信息变更通知义务",
+      "predicate": "通知时限与形式",
+      "object": "任何一方的名称、住所、法定代表人或联系人信息发生变更的，应在变更发生后五个工作日内以书面形式通知对方",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c021",
+      "doc_id": "d2-011",
+      "chunk_id": "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+      "claim_type": "fact",
+      "section": "二、设备清单与技术标准（TC-800型）",
+      "subject": "未及时通知变更方",
+      "predicate": "责任承担",
+      "object": "未及时通知造成通知无法送达或延误的，由变更方承担相应后果",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c022",
+      "doc_id": "d2-011",
+      "chunk_id": "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+      "claim_type": "numeric",
+      "section": "2.1 设备清单",
+      "subject": "TC-800型智能堆垛机（英文名：TC-800 Smart Stacker Crane）采购数量",
+      "predicate": "采购台数",
+      "object": "8台",
+      "normalized": {
+        "value": "8",
+        "unit": "台"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c023",
+      "doc_id": "d2-011",
+      "chunk_id": "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+      "claim_type": "fact",
+      "section": "2.1 设备清单",
+      "subject": "TC-800型智能堆垛机安装地点",
+      "predicate": "安装位置",
+      "object": "澜仓华东一号智能仓",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c024",
+      "doc_id": "d2-011",
+      "chunk_id": "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+      "claim_type": "numeric",
+      "section": "2.1 设备清单",
+      "subject": "TC-800型智能堆垛机对应巷道",
+      "predicate": "对应巷道数量",
+      "object": "12条巷道中的8条主作业巷道",
+      "normalized": {
+        "value": "8",
+        "unit": "条主作业巷道（共12条巷道）"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c025",
+      "doc_id": "d2-011",
+      "chunk_id": "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+      "claim_type": "numeric",
+      "section": "2.1 设备清单",
+      "subject": "TC-800型智能堆垛机配套高位货架",
+      "predicate": "货位数量",
+      "object": "约24000个货位",
+      "normalized": {
+        "value": "24000",
+        "unit": "个货位（约）"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c026",
+      "doc_id": "d2-011",
+      "chunk_id": "f2bb94af-2ec9-46e4-b32a-dfe12b604659",
+      "claim_type": "fact",
+      "section": "2.2 核心组成",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "核心组成部件",
+      "object": "立柱总成、行走机构、货叉机构、电控柜、安全光幕（共五个部件）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c027",
+      "doc_id": "d2-011",
+      "chunk_id": "bfc04956-51ca-4fa4-a02a-2c7a67a238d0",
+      "claim_type": "fact",
+      "section": "2.2 核心组成",
+      "subject": "TC-800型堆垛机部件品牌或规格变更",
+      "predicate": "变更限制",
+      "object": "上述部件均属供方原厂配置，供方不得在未经需方书面同意的情况下变更部件品牌或规格，否则需方有权要求恢复原配置或按质量条款处理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c028",
+      "doc_id": "d2-011",
+      "chunk_id": "bfc04956-51ca-4fa4-a02a-2c7a67a238d0",
+      "claim_type": "numeric",
+      "section": "2.3 技术标准",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "额定载荷",
+      "object": "800千克",
+      "normalized": {
+        "value": "800",
+        "unit": "千克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c029",
+      "doc_id": "d2-011",
+      "chunk_id": "bfc04956-51ca-4fa4-a02a-2c7a67a238d0",
+      "claim_type": "numeric",
+      "section": "2.3 技术标准",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "额定起升高度",
+      "object": "13.5米",
+      "normalized": {
+        "value": "13.5",
+        "unit": "米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c030",
+      "doc_id": "d2-011",
+      "chunk_id": "bfc04956-51ca-4fa4-a02a-2c7a67a238d0",
+      "claim_type": "fact",
+      "section": "2.3 技术标准",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "作业方式与货叉形式",
+      "object": "作业方式为巷道式高层货架存取，货叉形式为双深位货叉",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c031",
+      "doc_id": "d2-011",
+      "chunk_id": "bfc04956-51ca-4fa4-a02a-2c7a67a238d0",
+      "claim_type": "fact",
+      "section": "2.3 技术标准",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "行走驱动与制动要求",
+      "object": "行走驱动为变频行走，制动要求为断电自锁制动",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c032",
+      "doc_id": "d2-011",
+      "chunk_id": "bfc04956-51ca-4fa4-a02a-2c7a67a238d0",
+      "claim_type": "fact",
+      "section": "2.3 技术标准",
+      "subject": "断电自锁制动条款",
+      "predicate": "条款性质与功能",
+      "object": "属于安全强制性条款，要求设备在供电中断时制动机构自动锁止，防止载荷坠落或设备溜车",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c033",
+      "doc_id": "d2-011",
+      "chunk_id": "bfc04956-51ca-4fa4-a02a-2c7a67a238d0",
+      "claim_type": "fact",
+      "section": "2.3 技术标准",
+      "subject": "不符合技术标准的部件",
+      "predicate": "处理方式",
+      "object": "任一部件不符合技术标准的，需方有权拒收，供方应无条件更换，由此产生的费用与工期延误责任均由供方承担",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c034",
+      "doc_id": "d2-011",
+      "chunk_id": "dbbb5676-ce40-4a86-b6e9-b09b1d772185",
+      "claim_type": "fact",
+      "section": "2.4 技术文件与附件",
+      "subject": "供方随设备提供的文件",
+      "predicate": "文件内容与语言要求",
+      "object": "安装图纸、电气原理图、操作手册与维护手册，文件应与到货设备实物一致，并以中文编写",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c035",
+      "doc_id": "d2-011",
+      "chunk_id": "dbbb5676-ce40-4a86-b6e9-b09b1d772185",
+      "claim_type": "fact",
+      "section": "2.4 技术文件与附件",
+      "subject": "本合同技术附件（验收标准、质保清单）",
+      "predicate": "起草人",
+      "object": "供方项目交付部总工程师陆亦舟组织起草",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c036",
+      "doc_id": "d2-011",
+      "chunk_id": "78e2bbd3-d336-4cd8-ad15-89bb3cfc89f4",
+      "claim_type": "numeric",
+      "section": "三、价款、支付方式与预付款条款",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "单价",
+      "object": "460000元/台",
+      "normalized": {
+        "value": "460000",
+        "unit": "元/台"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c037",
+      "doc_id": "d2-011",
+      "chunk_id": "78e2bbd3-d336-4cd8-ad15-89bb3cfc89f4",
+      "claim_type": "numeric",
+      "section": "三、价款、支付方式与预付款条款",
+      "subject": "TC-800型智能堆垛机采购数量",
+      "predicate": "采购数量",
+      "object": "8台",
+      "normalized": {
+        "value": "8",
+        "unit": "台"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c038",
+      "doc_id": "d2-011",
+      "chunk_id": "78e2bbd3-d336-4cd8-ad15-89bb3cfc89f4",
+      "claim_type": "numeric",
+      "section": "三、价款、支付方式与预付款条款",
+      "subject": "合同设备总价",
+      "predicate": "合同设备总价",
+      "object": "3680000元",
+      "normalized": {
+        "value": "3680000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "总价包含设备价款、包装费、运输费、安装调试费及首次操作培训费用，为含税价"
+    },
+    {
+      "claim_id": "d2-011-c039",
+      "doc_id": "d2-011",
+      "chunk_id": "78e2bbd3-d336-4cd8-ad15-89bb3cfc89f4",
+      "claim_type": "numeric",
+      "section": "三、价款、支付方式与预付款条款",
+      "subject": "预付款",
+      "predicate": "支付比例与金额",
+      "object": "30%，1104000元",
+      "normalized": {
+        "value": "30%;1104000",
+        "unit": "%;元"
+      },
+      "confidence": "high",
+      "notes": "支付条件：合同生效后10个工作日内支付"
+    },
+    {
+      "claim_id": "d2-011-c040",
+      "doc_id": "d2-011",
+      "chunk_id": "78e2bbd3-d336-4cd8-ad15-89bb3cfc89f4",
+      "claim_type": "numeric",
+      "section": "三、价款、支付方式与预付款条款",
+      "subject": "到货款",
+      "predicate": "支付比例与金额",
+      "object": "40%，1472000元",
+      "normalized": {
+        "value": "40%;1472000",
+        "unit": "%;元"
+      },
+      "confidence": "high",
+      "notes": "支付条件：全部设备到达项目现场并经开箱核验合格后支付"
+    },
+    {
+      "claim_id": "d2-011-c041",
+      "doc_id": "d2-011",
+      "chunk_id": "78e2bbd3-d336-4cd8-ad15-89bb3cfc89f4",
+      "claim_type": "numeric",
+      "section": "三、价款、支付方式与预付款条款",
+      "subject": "验收款",
+      "predicate": "支付比例与金额",
+      "object": "25%，920000元",
+      "normalized": {
+        "value": "25%;920000",
+        "unit": "%;元"
+      },
+      "confidence": "high",
+      "notes": "支付条件：设备验收合格并签署验收单后支付"
+    },
+    {
+      "claim_id": "d2-011-c042",
+      "doc_id": "d2-011",
+      "chunk_id": "78e2bbd3-d336-4cd8-ad15-89bb3cfc89f4",
+      "claim_type": "numeric",
+      "section": "三、价款、支付方式与预付款条款",
+      "subject": "质保金",
+      "predicate": "支付比例与金额",
+      "object": "5%，184000元",
+      "normalized": {
+        "value": "5%;184000",
+        "unit": "%;元"
+      },
+      "confidence": "high",
+      "notes": "支付条件：整机质保期届满且无未决质量问题后支付"
+    },
+    {
+      "claim_id": "d2-011-c043",
+      "doc_id": "d2-011",
+      "chunk_id": "a0be2088-cc5b-4f11-add0-80ba3fc24deb",
+      "claim_type": "fact",
+      "section": "四、交付进度与到货验收程序",
+      "subject": "设备交付安排",
+      "predicate": "交付批次与期限",
+      "object": "分两批交付，首批4台于2024-01-31前交付，其余4台于2024-03-31前交付",
+      "normalized": {
+        "value": "首批4台:2024-01-31;其余4台:2024-03-31",
+        "unit": "台;日期"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c044",
+      "doc_id": "d2-011",
+      "chunk_id": "a0be2088-cc5b-4f11-add0-80ba3fc24deb",
+      "claim_type": "fact",
+      "section": "四、交付进度与到货验收程序",
+      "subject": "交付地点",
+      "predicate": "项目现场位置",
+      "object": "浙江省嘉兴市南湖区智慧物流园内",
+      "normalized": {
+        "value": "浙江省嘉兴市南湖区智慧物流园内",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c045",
+      "doc_id": "d2-011",
+      "chunk_id": "a0be2088-cc5b-4f11-add0-80ba3fc24deb",
+      "claim_type": "procedure",
+      "section": "四、交付进度与到货验收程序",
+      "subject": "到货验收程序",
+      "predicate": "验收步骤",
+      "object": "到货开箱核验、安装调试、空载试运行、载荷验收、连续作业节拍考核、签署验收单",
+      "normalized": {
+        "value": "六个步骤依次进行",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "载荷验收、节拍考核与签署验收单的细化内容在chunk cc36e6b0"
+    },
+    {
+      "claim_id": "d2-011-c046",
+      "doc_id": "d2-011",
+      "chunk_id": "cc36e6b0-1aaa-4065-a7d0-6835825ca010",
+      "claim_type": "numeric",
+      "section": "四、交付进度与到货验收程序",
+      "subject": "载荷验收",
+      "predicate": "额定载荷与额定起升高度",
+      "object": "800千克额定载荷，额定起升高度13.5米",
+      "normalized": {
+        "value": "800;13.5",
+        "unit": "千克;米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c047",
+      "doc_id": "d2-011",
+      "chunk_id": "cc36e6b0-1aaa-4065-a7d0-6835825ca010",
+      "claim_type": "numeric",
+      "section": "四、交付进度与到货验收程序",
+      "subject": "连续作业节拍考核",
+      "predicate": "单台设备连续作业节拍要求",
+      "object": "不低于55托盘/小时",
+      "normalized": {
+        "value": "55",
+        "unit": "托盘/小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c048",
+      "doc_id": "d2-011",
+      "chunk_id": "cc36e6b0-1aaa-4065-a7d0-6835825ca010",
+      "claim_type": "fact",
+      "section": "四、交付进度与到货验收程序",
+      "subject": "验收单签署",
+      "predicate": "签署人",
+      "object": "由需方与供方技术负责人陆亦舟共同签署",
+      "normalized": {
+        "value": "需方与供方技术负责人陆亦舟",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c049",
+      "doc_id": "d2-011",
+      "chunk_id": "cc36e6b0-1aaa-4065-a7d0-6835825ca010",
+      "claim_type": "temporal",
+      "section": "五、质保期与售后响应条款",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "整机质保期",
+      "object": "自验收合格起12个月",
+      "normalized": {
+        "value": "12",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c050",
+      "doc_id": "d2-011",
+      "chunk_id": "cc36e6b0-1aaa-4065-a7d0-6835825ca010",
+      "claim_type": "fact",
+      "section": "五、质保期与售后响应条款",
+      "subject": "核心部件（电控柜、伺服电机等）",
+      "predicate": "质保方式",
+      "object": "实行分级质保管理，在质保清单中专项列示质保要求与响应方式",
+      "normalized": {
+        "value": "分级质保管理",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "质保期内经维修或更换的部件，其质保期自修复或更换完成之日起重新计算"
+    },
+    {
+      "claim_id": "d2-011-c051",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "fact",
+      "section": "5.3 售后响应与备件",
+      "subject": "供方",
+      "predicate": "质保期内备件价格上限",
+      "object": "不得高于同期市场价格",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c052",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "fact",
+      "section": "5.3 售后响应与备件",
+      "subject": "供方",
+      "predicate": "质保期内应提供的服务",
+      "object": "远程技术支持与现场维修服务，并保证常用备件的稳定供应",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c053",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "fact",
+      "section": "5.3 售后响应与备件",
+      "subject": "供方",
+      "predicate": "应建立的项目管理台账",
+      "object": "本项目备件台账，确保质保期届满后一定期间内仍可供应同规格备件",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c054",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "numeric",
+      "section": "六、违约责任：逾期交付违约金",
+      "subject": "供方逾期交付违约金",
+      "predicate": "每日违约金比例",
+      "object": "0.05%/日",
+      "normalized": {
+        "value": "0.05",
+        "unit": "%/日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c055",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "numeric",
+      "section": "六、违约责任：逾期交付违约金",
+      "subject": "供方逾期交付违约金计算基数",
+      "predicate": "合同设备总价",
+      "object": "3680000元",
+      "normalized": {
+        "value": "3680000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c056",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "numeric",
+      "section": "六、违约责任：逾期交付违约金",
+      "subject": "需方逾期付款违约金",
+      "predicate": "每日违约金比例",
+      "object": "应付未付金额的0.05%/日",
+      "normalized": {
+        "value": "0.05",
+        "unit": "%/日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c057",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "fact",
+      "section": "六、违约责任：逾期交付违约金",
+      "subject": "质保期内同一故障重复发生",
+      "predicate": "构成供方违约的条件",
+      "object": "同一故障重复发生三次以上，需方有权要求更换整机或追偿直接损失",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c058",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "numeric",
+      "section": "六、违约责任：逾期交付违约金",
+      "subject": "供方逾期交付",
+      "predicate": "构成根本违约的逾期天数",
+      "object": "超过30日",
+      "normalized": {
+        "value": "30",
+        "unit": "日"
+      },
+      "confidence": "high",
+      "notes": "验收整改逾期超过30日亦视为根本违约，需方有权解除合同"
+    },
+    {
+      "claim_id": "d2-011-c059",
+      "doc_id": "d2-011",
+      "chunk_id": "65a70027-c08b-4d6a-8651-53e8429a07ab",
+      "claim_type": "fact",
+      "section": "六、违约责任：逾期交付违约金",
+      "subject": "双方",
+      "predicate": "保密义务",
+      "object": "对合作过程中知悉的对方商业信息与技术资料负有保密义务，违反造成损失的应承担赔偿责任",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c060",
+      "doc_id": "d2-011",
+      "chunk_id": "0c2e96d0-4aca-4bb0-bec1-085e3cf5cbdd",
+      "claim_type": "fact",
+      "section": "七、争议解决与附则",
+      "subject": "本合同争议",
+      "predicate": "争议解决方式",
+      "object": "协商不成的提交苏州仲裁委员会按其现行有效的仲裁规则进行仲裁，仲裁裁决为终局裁决",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c061",
+      "doc_id": "d2-011",
+      "chunk_id": "71542ab4-2984-495f-b0d7-7297acd787bc",
+      "claim_type": "fact",
+      "section": "七、争议解决与附则",
+      "subject": "本合同",
+      "predicate": "生效条件",
+      "object": "自双方签字盖章之日起生效",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c062",
+      "doc_id": "d2-011",
+      "chunk_id": "71542ab4-2984-495f-b0d7-7297acd787bc",
+      "claim_type": "numeric",
+      "section": "七、争议解决与附则",
+      "subject": "本合同",
+      "predicate": "合同份数与分配",
+      "object": "一式肆份，双方各执贰份，具有同等法律效力",
+      "normalized": {
+        "value": "4",
+        "unit": "份"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c063",
+      "doc_id": "d2-011",
+      "chunk_id": "71542ab4-2984-495f-b0d7-7297acd787bc",
+      "claim_type": "fact",
+      "section": "七、争议解决与附则",
+      "subject": "本合同附件（设备清单、验收标准、质保清单）",
+      "predicate": "效力",
+      "object": "为本合同不可分割的组成部分，与合同正文具有同等效力",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c064",
+      "doc_id": "d2-011",
+      "chunk_id": "71542ab4-2984-495f-b0d7-7297acd787bc",
+      "claim_type": "fact",
+      "section": "七、争议解决与附则",
+      "subject": "补充协议",
+      "predicate": "与本合同不一致时的效力",
+      "object": "以补充协议为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-011-c065",
+      "doc_id": "d2-011",
+      "chunk_id": "71542ab4-2984-495f-b0d7-7297acd787bc",
+      "claim_type": "temporal",
+      "section": "签署栏",
+      "subject": "本合同双方签署日期",
+      "predicate": "签署日期",
+      "object": "2023-09-15",
+      "normalized": {
+        "value": "2023-09-15",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": "需方签署人周慕杭，供方签署人林叙苏"
+    }
+  ]
+}

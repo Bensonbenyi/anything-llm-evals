@@ -1,0 +1,537 @@
+{
+  "cluster_id": "D3-c4",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "沧屿制药有限公司",
+      "short_name": "沧屿制药",
+      "english_name": "Cangyu Pharmaceutical Co., Ltd.",
+      "legal_name": "沧屿制药有限公司",
+      "aliases": [
+        "沧屿药业"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "公司概况": "位于清原市溪桥医药产业园的口服固体制剂企业，专注慢性病口服药研发与生产",
+        "质量体系要点": [
+          "通过GMP符合性检查",
+          "设有药物警戒部门负责不良反应收集与说明书修订提案",
+          "每年度发布药品安全性更新汇总"
+        ],
+        "本簇产品": "瑞宁格汀片（唯一降糖产品线）",
+        "联系方式": "pv@cangyupharma.example"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "drug",
+      "canonical_name": "瑞宁格汀片",
+      "short_name": "瑞宁格汀",
+      "english_name": "Ruiningetin Tablets",
+      "legal_name": "",
+      "aliases": [
+        "Ruiningetin",
+        "瑞宁格汀薄膜衣片",
+        "国药准字H20190367"
+      ],
+      "version": "v2.2",
+      "attributes": {
+        "汉语拼音": "Ruiningetin Pian",
+        "性状与规格": "白色至类白色薄膜衣片，每片含瑞宁格汀25mg",
+        "适应症要点": [
+          "适用于改善2型糖尿病成人患者的血糖控制",
+          "可单药使用，亦可与二甲双胍联合使用",
+          "不适用于1型糖尿病及糖尿病酮症酸中毒"
+        ],
+        "用法用量要点": [
+          "成人常规剂量每日一次100mg，晨间口服，餐前餐后均可",
+          "肾功能不全（eGFR 30–59 ml/min/1.73m²）患者自v2.2起减量至每日一次50mg",
+          "65岁及以上老年患者自v2.2起建议起始25mg，逐步滴定",
+          "终末期肾病患者禁用（v2.2新增禁忌）",
+          "eGFR低于30 ml/min/1.73m²者不得使用"
+        ],
+        "不良反应要点": [
+          "常见：鼻咽炎、上呼吸道感染",
+          "单药治疗低血糖发生率较低",
+          "与二甲双胍联用时低血糖发生率0.8%（v2.2新增单列）",
+          "皮疹、肝酶升高偶见",
+          "v2.2补充老年人群跌倒风险的观察性描述"
+        ],
+        "禁忌要点": [
+          "对瑞宁格汀或任何辅料过敏者禁用",
+          "1型糖尿病、糖尿病酮症酸中毒患者禁用",
+          "终末期肾病或透析患者禁用"
+        ],
+        "相互作用要点": [
+          "与磺脲类或胰岛素联用需评估减量以降低低血糖风险",
+          "强CYP3A4诱导剂可能降低暴露量，建议监测血糖",
+          "与二甲双胍联用无需调整瑞宁格汀剂量"
+        ],
+        "储存条件": "密封，30℃以下保存，避光防潮",
+        "有效期": "36个月"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "place",
+      "canonical_name": "清原市溪桥医药产业园",
+      "short_name": "溪桥园区",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "溪桥生物医药产业园"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "园区定位": "口服固体制剂与药物警戒服务集聚区",
+        "与本簇关联": "沧屿制药生产基地与药物警戒中心所在地",
+        "配套设施": [
+          "制剂车间（片剂/薄膜衣）",
+          "中心检验室",
+          "上市后安全性数据仓库"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "何嘉树",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "何医生"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "内分泌临床研究统筹负责人，III期研究CY-RN-201的设计与汇报负责人",
+        "小传": "从业二十余年，主持多项口服降糖药的注册临床研究，主张老年与肾功能不全人群的个体化剂量滴定",
+        "在本簇文档中的角色": "解读v2.1至v2.2修订依据、阐述肾功能与老年剂量调整的临床理由"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "瑞宁格汀片单药及联合二甲双胍治疗2型糖尿病的随机双盲III期临床研究",
+      "short_name": "CY-RN-201研究",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "研究编号CY-RN-201",
+        "CY-RN-201"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "研究设计": "多中心、随机、双盲、阳性对照，52周治疗期",
+        "分组要点": [
+          "单药组（瑞宁格汀100mg）",
+          "联合组（瑞宁格汀100mg+二甲双胍）",
+          "对照组（阳性对照药）"
+        ],
+        "人群要点": [
+          "18–75岁成人2型糖尿病患者",
+          "排除eGFR低于30 ml/min/1.73m²者",
+          "老年亚组预设安全性分析"
+        ],
+        "结论要点": [
+          "HbA1c较基线显著下降",
+          "联合用药低血糖数据支撑v2.2说明书修订"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "瑞宁格汀片",
+      "predicate": "单片活性成分含量",
+      "value": 25,
+      "unit": "mg",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "瑞宁格汀片",
+      "predicate": "成人常规每日剂量",
+      "value": 100,
+      "unit": "mg",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "瑞宁格汀片",
+      "predicate": "每日服用次数",
+      "value": 1,
+      "unit": "次",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "瑞宁格汀片",
+      "predicate": "每盒包装片数",
+      "value": 24,
+      "unit": "片",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "瑞宁格汀片",
+      "predicate": "有效期",
+      "value": 36,
+      "unit": "个月",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "瑞宁格汀片",
+      "predicate": "肾功能不全患者每日剂量（v2.2）",
+      "value": 50,
+      "unit": "mg",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "瑞宁格汀片",
+      "predicate": "65岁及以上患者建议起始剂量（v2.2）",
+      "value": 25,
+      "unit": "mg",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "瑞宁格汀片",
+      "predicate": "肾功能减量eGFR阈值下限",
+      "value": 30,
+      "unit": "ml/min/1.73m²",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "瑞宁格汀片",
+      "predicate": "肾功能减量eGFR阈值上限（不含）",
+      "value": 60,
+      "unit": "ml/min/1.73m²",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "瑞宁格汀片",
+      "predicate": "与二甲双胍联用低血糖发生率",
+      "value": 0.8,
+      "unit": "%",
+      "source_doc": "d3-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "瑞宁格汀片",
+      "predicate": "单药治疗低血糖发生率",
+      "value": 0.6,
+      "unit": "%",
+      "source_doc": "d3-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "瑞宁格汀片",
+      "predicate": "与磺脲类联用低血糖发生率",
+      "value": 2.9,
+      "unit": "%",
+      "source_doc": "d3-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "瑞宁格汀片",
+      "predicate": "与磺脲类联用相对单药的低血糖发生率差值",
+      "value": 2.3,
+      "unit": "%",
+      "source_doc": "d3-018",
+      "derived_from": "(2.9 - 0.6) = 2.3"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "瑞宁格汀片",
+      "predicate": "皮疹发生率",
+      "value": 1.2,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "瑞宁格汀片",
+      "predicate": "肝酶升高（大于3倍正常上限）发生率",
+      "value": 0.5,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "瑞宁格汀片",
+      "predicate": "总体因不良事件停药率",
+      "value": 4.3,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "CY-RN-201研究",
+      "predicate": "受试者总例数",
+      "value": 486,
+      "unit": "例",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "CY-RN-201研究",
+      "predicate": "治疗周期",
+      "value": 52,
+      "unit": "周",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "CY-RN-201研究",
+      "predicate": "18–64岁受试者例数",
+      "value": 346,
+      "unit": "例",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "CY-RN-201研究",
+      "predicate": "18–64岁受试者占比",
+      "value": 71.2,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": "(346 / 486) * 100 = 71.2"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "CY-RN-201研究",
+      "predicate": "65岁及以上受试者例数",
+      "value": 140,
+      "unit": "例",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "CY-RN-201研究",
+      "predicate": "受试者中位年龄",
+      "value": 58,
+      "unit": "岁",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "CY-RN-201研究",
+      "predicate": "瑞宁格汀组HbA1c较基线平均下降",
+      "value": 0.85,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "CY-RN-201研究",
+      "predicate": "对照组HbA1c较基线平均下降",
+      "value": 0.32,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "CY-RN-201研究",
+      "predicate": "HbA1c下降组间差值",
+      "value": 0.53,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": "(0.85 - 0.32) = 0.53"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "CY-RN-201研究",
+      "predicate": "瑞宁格汀组HbA1c达标率（低于7%）",
+      "value": 62.4,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "CY-RN-201研究",
+      "predicate": "对照组HbA1c达标率（低于7%）",
+      "value": 41.6,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "CY-RN-201研究",
+      "predicate": "达标率组间差值",
+      "value": 20.8,
+      "unit": "%",
+      "source_doc": "d3-020",
+      "derived_from": "(62.4 - 41.6) = 20.8"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "CY-RN-201研究",
+      "predicate": "体重较基线平均变化",
+      "value": -1.1,
+      "unit": "kg",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "瑞宁格汀片",
+      "predicate": "半衰期",
+      "value": 12.5,
+      "unit": "小时",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "瑞宁格汀片",
+      "predicate": "绝对生物利用度",
+      "value": 78,
+      "unit": "%",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "瑞宁格汀片",
+      "predicate": "首次获得上市许可日期",
+      "value": "2019-06-20",
+      "unit": "",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "瑞宁格汀片",
+      "predicate": "说明书v2.1生效日期",
+      "value": "2022-04-18",
+      "unit": "",
+      "source_doc": "d3-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "瑞宁格汀片",
+      "predicate": "说明书v2.2生效日期",
+      "value": "2024-09-01",
+      "unit": "",
+      "source_doc": "d3-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "CY-RN-201研究",
+      "predicate": "研究启动日期",
+      "value": "2020-05-11",
+      "unit": "",
+      "source_doc": "d3-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "CY-RN-201研究",
+      "predicate": "研究完成日期",
+      "value": "2022-06-30",
+      "unit": "",
+      "source_doc": "d3-020",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v2.1",
+      "new_version": "v2.2",
+      "field": "用法用量—肾功能不全患者",
+      "old_value": "eGFR 30–59 ml/min/1.73m²患者无需调整剂量，每日一次100mg",
+      "new_value": "eGFR 30–59 ml/min/1.73m²患者减量至每日一次50mg；eGFR低于30 ml/min/1.73m²者禁用"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v2.1",
+      "new_version": "v2.2",
+      "field": "老年用药",
+      "old_value": "65岁及以上老年患者无需调整起始剂量",
+      "new_value": "65岁及以上老年患者建议起始25mg并逐步滴定至100mg"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v2.1",
+      "new_version": "v2.2",
+      "field": "不良反应—低血糖",
+      "old_value": "未单列联合用药低血糖发生率",
+      "new_value": "新增单列：与二甲双胍联用低血糖发生率0.8%，与磺脲类联用2.9%"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v2.1",
+      "new_version": "v2.2",
+      "field": "禁忌",
+      "old_value": "未列入终末期肾病相关禁忌",
+      "new_value": "新增禁忌：终末期肾病及透析患者禁用"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d3-016",
+      "format": "pdf",
+      "version": "v2.2",
+      "role": "prescription_label"
+    },
+    {
+      "doc_id": "d3-017",
+      "format": "pdf",
+      "version": "v2.1",
+      "role": "previous_prescription_label"
+    },
+    {
+      "doc_id": "d3-018",
+      "format": "docx",
+      "version": "v2.2",
+      "role": "combination_therapy_guide"
+    },
+    {
+      "doc_id": "d3-019",
+      "format": "md",
+      "version": "v2.2",
+      "role": "patient_education_handbook"
+    },
+    {
+      "doc_id": "d3-020",
+      "format": "xlsx",
+      "version": "v2.1",
+      "role": "ae_data_workbook"
+    }
+  ]
+}

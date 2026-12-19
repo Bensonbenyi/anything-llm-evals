@@ -1,0 +1,544 @@
+{
+  "cluster_id": "D4-c3",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "product",
+      "canonical_name": "衍证方法",
+      "short_name": "衍证",
+      "english_name": "Yanzheng",
+      "legal_name": "",
+      "aliases": [
+        "衍证证据图框架",
+        "Yanzheng evidence-graph framework"
+      ],
+      "version": "v1.0 / v2.0",
+      "attributes": {
+        "方法定位": "面向多跳问答的证据图构建方法：抽取候选证据句并链接为带实体—关系边的有向证据图，再由图推理模块产出答案与支撑路径",
+        "核心模块": [
+          "句级证据抽取器",
+          "实体链对齐模块",
+          "证据图排序器",
+          "图剪枝模块（v2.0 新增）",
+          "图推理与答案聚合模块"
+        ],
+        "v1.0 与 v2.0 差异": "v2.0 新增图剪枝模块并重训全部参数；排序器由双层改为三层打分；训练数据扩充并加入跨文档跳数标注",
+        "部署形态": "端到端流水线，输入为问题与文档库，输出为答案、证据图与引用编号",
+        "论文表述要点": [
+          "证据图规模与推理延迟呈近线性关系",
+          "剪枝模块在保召回的同时压缩候选边集",
+          "消融覆盖五个模块的组合",
+          "与桥接链基线在同一评测划分上对比"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "work",
+      "canonical_name": "《衍证：多跳问答证据图构建方法》",
+      "short_name": "衍证论文",
+      "english_name": "Yanzheng: Evidence Graph Construction for Multi-Hop Question Answering",
+      "legal_name": "",
+      "aliases": [
+        "衍证论文"
+      ],
+      "version": "v1.0 预印本 / v2.0 正式版",
+      "attributes": {
+        "论文结构": "摘要、引言、相关工作、方法、实验、消融与讨论、结论、附录（复算与复现）",
+        "v1.0 投稿信息": "预印本于 2025-03-12 提交，含主实验表、初步消融与延迟测量",
+        "v2.0 终稿信息": "2025-08-20 定稿，新增图剪枝模块、扩充训练数据、更新全部结果表与附录复算公式",
+        "引用约定": "正文引用表 1 主实验、表 2 消融、表 3 延迟；附录 A 给出全部增益的复算算式",
+        "一致性要求": "摘要、结果表、结论与附录的 EM/F1/Recall@2/延迟/参数量数值完全一致"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "company",
+      "canonical_name": "潮信大学智能问答实验室",
+      "short_name": "潮信问答实验室",
+      "english_name": "Chaoxin Laboratory for Intelligent Question Answering",
+      "legal_name": "潮信大学智能问答实验室",
+      "aliases": [
+        "潮信实验室"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "机构性质": "虚构高校内的问答与推理研究团队",
+        "研究分工": [
+          "贺澄川负责方法设计与主实验",
+          "毕叙衡负责数据构建与标注协议",
+          "毛亦洲负责消融与延迟测量"
+        ],
+        "成果产出": [
+          "衍证方法 v1.0 预印本",
+          "衍证方法 v2.0 正式版",
+          "消融补充材料",
+          "复现协议",
+          "实验日志摘编"
+        ],
+        "对外声明": "全部实验在自有集群完成，代码与配置随论文附录公开"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "贺澄川",
+      "short_name": "贺澄川",
+      "english_name": "He Chengchuan",
+      "legal_name": "",
+      "aliases": [
+        "第一作者",
+        "H. He"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "潮信大学智能问答实验室第一作者，方法设计负责人",
+        "小传": "长期研究多跳推理与证据归因，主张先构图后推理的证据中心路线",
+        "承担章节": [
+          "方法",
+          "实验",
+          "结论"
+        ],
+        "公开观点": [
+          "证据图比证据句列表更适合可核查的问答",
+          "剪枝是召回与延迟之间最有效的调节旋钮"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "product",
+      "canonical_name": "环桥多跳问答评测集",
+      "short_name": "环桥评测集",
+      "english_name": "Huanqiao Multi-Hop QA Benchmark",
+      "legal_name": "",
+      "aliases": [
+        "环桥数据集",
+        "环桥"
+      ],
+      "version": "v1.0 / v2.0",
+      "attributes": {
+        "构成": [
+          "问题—证据路径—答案三元组",
+          "文档库 480,000 篇",
+          "评测集 1,920 题",
+          "训练集 v1.0 为 12,800 题、v2.0 为 21,400 题"
+        ],
+        "标注协议": "跨文档跳数标注、支撑句边界标注、答案类型标签",
+        "划分规则": "评测集固定不随版本变化，训练集 v2.0 仅扩充并保持评测集无泄漏",
+        "使用要点": [
+          "所有基线与方法使用同一划分与同一文档库",
+          "报告 EM、F1、Recall@2 与端到端延迟"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "product",
+      "canonical_name": "桥接链基线",
+      "short_name": "桥接链",
+      "english_name": "BridgeChain Baseline",
+      "legal_name": "",
+      "aliases": [
+        "桥接链检索—链式推理基线"
+      ],
+      "version": "v1.3",
+      "attributes": {
+        "方法定位": "先检索支撑句、再逐跳链式拼接的外部基线方法，参数量 290M",
+        "对比协议": [
+          "同一环桥评测划分",
+          "同一检索索引与文档库",
+          "相同硬件与批大小"
+        ],
+        "论文表述要点": [
+          "所有对比指标均低于衍证方法 v2.0",
+          "延迟更低但证据归因质量弱",
+          "在跨文档跳数大于 3 的题目上差距最大"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "衍证方法",
+      "predicate": "v1.0 环桥评测集精确匹配 EM",
+      "value": 41.2,
+      "unit": "%",
+      "source_doc": "d4-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "衍证方法",
+      "predicate": "v1.0 环桥评测集 F1",
+      "value": 56.8,
+      "unit": "%",
+      "source_doc": "d4-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "衍证方法",
+      "predicate": "v1.0 证据召回 Recall@2",
+      "value": 78.5,
+      "unit": "%",
+      "source_doc": "d4-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "衍证方法",
+      "predicate": "v1.0 端到端平均延迟",
+      "value": 512,
+      "unit": "ms",
+      "source_doc": "d4-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "衍证方法",
+      "predicate": "v1.0 模型参数量",
+      "value": 340,
+      "unit": "M",
+      "source_doc": "d4-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "衍证方法",
+      "predicate": "v2.0 环桥评测集精确匹配 EM",
+      "value": 45.0,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "衍证方法",
+      "predicate": "v2.0 环桥评测集 F1",
+      "value": 60.4,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "衍证方法",
+      "predicate": "v2.0 证据召回 Recall@2",
+      "value": 83.7,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "衍证方法",
+      "predicate": "v2.0 端到端平均延迟",
+      "value": 546,
+      "unit": "ms",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "衍证方法",
+      "predicate": "v2.0 模型参数量",
+      "value": 386,
+      "unit": "M",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "衍证方法",
+      "predicate": "EM 提升（百分点）",
+      "value": 3.8,
+      "unit": "个百分点",
+      "source_doc": "d4-012",
+      "derived_from": "(45.0 - 41.2) = 3.8 个百分点"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "衍证方法",
+      "predicate": "F1 提升（百分点）",
+      "value": 3.6,
+      "unit": "个百分点",
+      "source_doc": "d4-012",
+      "derived_from": "(60.4 - 56.8) = 3.6 个百分点"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "衍证方法",
+      "predicate": "Recall@2 提升（百分点）",
+      "value": 5.2,
+      "unit": "个百分点",
+      "source_doc": "d4-012",
+      "derived_from": "(83.7 - 78.5) = 5.2 个百分点"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "衍证方法",
+      "predicate": "参数量相对增幅",
+      "value": 13.5,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": "(386 - 340) / 340 * 100 = 13.5%"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "衍证方法",
+      "predicate": "延迟相对增幅",
+      "value": 6.6,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": "(546 - 512) / 512 * 100 = 6.6%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "衍证方法",
+      "predicate": "EM 相对提升",
+      "value": 9.2,
+      "unit": "%",
+      "source_doc": "d4-013",
+      "derived_from": "(45.0 - 41.2) / 41.2 * 100 = 9.2%"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "桥接链基线",
+      "predicate": "环桥评测集精确匹配 EM",
+      "value": 38.9,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "桥接链基线",
+      "predicate": "环桥评测集 F1",
+      "value": 53.1,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "桥接链基线",
+      "predicate": "证据召回 Recall@2",
+      "value": 74.0,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "桥接链基线",
+      "predicate": "端到端平均延迟",
+      "value": 388,
+      "unit": "ms",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "桥接链基线",
+      "predicate": "模型参数量",
+      "value": 290,
+      "unit": "M",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "衍证方法",
+      "predicate": "v2.0 消融：去除图剪枝模块后 EM",
+      "value": 43.1,
+      "unit": "%",
+      "source_doc": "d4-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "衍证方法",
+      "predicate": "v2.0 消融：去除证据图排序器后 EM",
+      "value": 42.8,
+      "unit": "%",
+      "source_doc": "d4-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "衍证方法",
+      "predicate": "v2.0 消融：去除实体链对齐模块后 EM",
+      "value": 44.2,
+      "unit": "%",
+      "source_doc": "d4-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "衍证方法",
+      "predicate": "v2.0 消融：去除图剪枝模块后延迟",
+      "value": 502,
+      "unit": "ms",
+      "source_doc": "d4-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "衍证方法",
+      "predicate": "v2.0 消融：去除图剪枝模块后 EM 下降幅度",
+      "value": 1.9,
+      "unit": "个百分点",
+      "source_doc": "d4-013",
+      "derived_from": "(45.0 - 43.1) = 1.9 个百分点"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "环桥多跳问答评测集",
+      "predicate": "v1.0 训练集规模",
+      "value": 12800,
+      "unit": "题",
+      "source_doc": "d4-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "环桥多跳问答评测集",
+      "predicate": "v2.0 训练集规模",
+      "value": 21400,
+      "unit": "题",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "环桥多跳问答评测集",
+      "predicate": "训练集扩充相对增幅",
+      "value": 67.2,
+      "unit": "%",
+      "source_doc": "d4-012",
+      "derived_from": "(21400 - 12800) / 12800 * 100 = 67.2%"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "环桥多跳问答评测集",
+      "predicate": "评测集规模",
+      "value": 1920,
+      "unit": "题",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "环桥多跳问答评测集",
+      "predicate": "文档库规模",
+      "value": 480000,
+      "unit": "篇",
+      "source_doc": "d4-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "《衍证：多跳问答证据图构建方法》",
+      "predicate": "v1.0 预印本提交日期",
+      "value": "2025-03-12",
+      "unit": "",
+      "source_doc": "d4-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "《衍证：多跳问答证据图构建方法》",
+      "predicate": "v2.0 正式版定稿日期",
+      "value": "2025-08-20",
+      "unit": "",
+      "source_doc": "d4-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "衍证方法",
+      "predicate": "v2.0 实验随机种子数",
+      "value": 5,
+      "unit": "个",
+      "source_doc": "d4-014",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "图剪枝模块",
+      "old_value": "无图剪枝模块，候选边集全量送入图推理",
+      "new_value": "新增图剪枝模块，按排序分数截断候选边集后再送入图推理"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "训练集规模",
+      "old_value": "12,800 题",
+      "new_value": "21,400 题（评测集 1,920 题不变）"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "环桥评测集 EM / F1 / Recall@2",
+      "old_value": "41.2% / 56.8% / 78.5%",
+      "new_value": "45.0% / 60.4% / 83.7%"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "模型参数量",
+      "old_value": "340M",
+      "new_value": "386M（新增剪枝打分头所致）"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "端到端平均延迟",
+      "old_value": "512 ms",
+      "new_value": "546 ms"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d4-011",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "preprint"
+    },
+    {
+      "doc_id": "d4-012",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "camera_ready_paper"
+    },
+    {
+      "doc_id": "d4-013",
+      "format": "md",
+      "version": "v2.0",
+      "role": "ablation_supplement"
+    },
+    {
+      "doc_id": "d4-014",
+      "format": "md",
+      "version": "v2.0",
+      "role": "reproduction_protocol"
+    },
+    {
+      "doc_id": "d4-015",
+      "format": "md",
+      "version": "v1.0",
+      "role": "experimental_log"
+    }
+  ]
+}

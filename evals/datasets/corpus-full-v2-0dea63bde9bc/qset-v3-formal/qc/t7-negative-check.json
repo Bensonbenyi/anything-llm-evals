@@ -1,0 +1,265 @@
+{
+  "corpus_id": "corpus-full-v2-0dea63bde9bc",
+  "source": "evals/datasets/corpus-full-v2-0dea63bde9bc/chunks.jsonl",
+  "checked_at": "2026-12-18",
+  "method": "keyword_grep_all_chunks",
+  "total_chunks": 5378,
+  "checks": [
+    {
+      "id": "v3-t7-d1-0001",
+      "query_terms": [
+        "新风模块",
+        "换气模式",
+        "CO2浓度"
+      ],
+      "per_term_hits": {
+        "新风模块": 0,
+        "换气模式": 0,
+        "CO2浓度": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d1-0002",
+      "query_terms": [
+        "风扇电机保修",
+        "室外机电机",
+        "贯流风扇"
+      ],
+      "per_term_hits": {
+        "风扇电机保修": 0,
+        "室外机电机": 0,
+        "贯流风扇": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d2-0003",
+      "query_terms": [
+        "著作权登记",
+        "登记国家"
+      ],
+      "per_term_hits": {
+        "著作权登记": 0,
+        "登记国家": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d2-0004",
+      "query_terms": [
+        "2026 版主协议",
+        "StarDB 2026",
+        "2026版赔付阶梯"
+      ],
+      "per_term_hits": {
+        "2026 版主协议": 0,
+        "StarDB 2026": 0,
+        "2026版赔付阶梯": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d3-0005",
+      "query_terms": [
+        "N-乙酰半胱氨酸",
+        "成人退热最大日剂量",
+        "过量解毒"
+      ],
+      "per_term_hits": {
+        "N-乙酰半胱氨酸": 0,
+        "成人退热最大日剂量": 0,
+        "过量解毒": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d3-0006",
+      "query_terms": [
+        "舒贝宁",
+        "退热栓",
+        "直肠给药"
+      ],
+      "per_term_hits": {
+        "舒贝宁": 0,
+        "退热栓": 0,
+        "直肠给药": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d4-0007",
+      "query_terms": [
+        "澈澜 v3.0",
+        "跨语言混合检索模块",
+        "澈澜跨语言",
+        "v3.0 正式发表版"
+      ],
+      "per_term_hits": {
+        "澈澜 v3.0": 0,
+        "跨语言混合检索模块": 0,
+        "澈澜跨语言": 0,
+        "v3.0 正式发表版": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d4-0008",
+      "query_terms": [
+        "澄屿评测集",
+        "SIGIR 2025",
+        "被引次数"
+      ],
+      "per_term_hits": {
+        "澄屿评测集": 0,
+        "SIGIR 2025": 0,
+        "被引次数": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d5-0009",
+      "query_terms": [
+        "广播剧",
+        "有声书",
+        "衍生改编"
+      ],
+      "per_term_hits": {
+        "广播剧": 0,
+        "有声书": 0,
+        "衍生改编": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d5-0010",
+      "query_terms": [
+        "雾铃",
+        "雾铃的遗物",
+        "旧物雾铃"
+      ],
+      "per_term_hits": {
+        "雾铃": 0,
+        "雾铃的遗物": 0,
+        "旧物雾铃": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d6-0011",
+      "query_terms": [
+        "NimbusLedger v3.0",
+        "gRPC",
+        "WebSocket 流式回调"
+      ],
+      "per_term_hits": {
+        "NimbusLedger v3.0": 0,
+        "gRPC": 0,
+        "WebSocket 流式回调": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d6-0012",
+      "query_terms": [
+        "每千次调用",
+        "免费调用额度",
+        "API 计费价格",
+        "按调用量计费"
+      ],
+      "per_term_hits": {
+        "每千次调用": 0,
+        "免费调用额度": 0,
+        "API 计费价格": 0,
+        "按调用量计费": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d7-0013",
+      "query_terms": [
+        "岚庭数控"
+      ],
+      "per_term_hits": {
+        "岚庭数控": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d7-0014",
+      "query_terms": [
+        "套期保值",
+        "远期结售汇",
+        "汇率敞口",
+        "外汇衍生品"
+      ],
+      "per_term_hits": {
+        "套期保值": 0,
+        "远期结售汇": 0,
+        "汇率敞口": 0,
+        "外汇衍生品": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d8-0015",
+      "query_terms": [
+        "海绵城市改造",
+        "光伏车棚",
+        "绿化率"
+      ],
+      "per_term_hits": {
+        "海绵城市改造": 0,
+        "光伏车棚": 0,
+        "绿化率": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    },
+    {
+      "id": "v3-t7-d8-0016",
+      "query_terms": [
+        "子女入学",
+        "学位配套",
+        "积分入学"
+      ],
+      "per_term_hits": {
+        "子女入学": 0,
+        "学位配套": 0,
+        "积分入学": 0
+      },
+      "scope": "all_chunks",
+      "hits": 0,
+      "conclusion": "全语料 0 命中，可判定为无答案负样本"
+    }
+  ]
+}

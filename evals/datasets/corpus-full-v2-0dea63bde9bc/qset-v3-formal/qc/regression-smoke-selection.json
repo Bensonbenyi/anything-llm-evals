@@ -1,0 +1,75 @@
+{
+  "dataset_version": "formal-v3.0",
+  "source_corpus_id": "corpus-full-v2-0dea63bde9bc",
+  "split_source": "regression",
+  "split_source_count": 120,
+  "smoke_count": 20,
+  "selection_rule": "仅从 regression 120 题抽取；阶段 1 按题型稀有度给 T1–T9 各选 1 题；阶段 2 补齐缺失领域；阶段 3 按领域计数均衡补至 20 题（每领域 2–3 题，优先新题型/新难度/新格式）。全部 tie-break 使用题目 id 升序，保证确定性可复现。",
+  "ids": [
+    "v3-t1-d1-0002",
+    "v3-t1-d2-0007",
+    "v3-t1-d6-0024",
+    "v3-t2-d1-0004",
+    "v3-t2-d2-0006",
+    "v3-t2-d3-0009",
+    "v3-t3-d1-0004",
+    "v3-t3-d4-0016",
+    "v3-t4-d4-0010",
+    "v3-t4-d6-0012",
+    "v3-t5-d2-0003",
+    "v3-t5-d5-0012",
+    "v3-t6-d5-0011",
+    "v3-t6-d8-0017",
+    "v3-t7-d3-0006",
+    "v3-t7-d7-0014",
+    "v3-t8-d7-0013",
+    "v3-t8-d8-0014",
+    "v3-t9-d4-0006",
+    "v3-t9-d8-0010"
+  ],
+  "coverage": {
+    "by_task": {
+      "T1": 3,
+      "T2": 3,
+      "T3": 2,
+      "T4": 2,
+      "T5": 2,
+      "T6": 2,
+      "T7": 2,
+      "T8": 2,
+      "T9": 2
+    },
+    "by_domain": {
+      "D1": 3,
+      "D2": 3,
+      "D3": 2,
+      "D4": 3,
+      "D5": 2,
+      "D6": 2,
+      "D7": 2,
+      "D8": 3
+    },
+    "by_difficulty": {
+      "easy": 5,
+      "hard": 6,
+      "medium": 9
+    },
+    "by_format": {
+      "docx": 4,
+      "md": 4,
+      "pdf": 8,
+      "xlsx": 4
+    }
+  },
+  "checks": {
+    "count_is_20": true,
+    "all_from_regression": true,
+    "covers_all_tasks": true,
+    "covers_all_domains": true,
+    "covers_all_difficulties": true,
+    "covers_all_formats": true,
+    "domain_min_2": true,
+    "domain_max_3": true
+  },
+  "ok": true
+}

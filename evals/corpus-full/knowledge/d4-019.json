@@ -1,0 +1,1115 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d4-019",
+    "title": "格算问答评测数据集附录（v1.0 论文配套版本）",
+    "domain": "D4",
+    "sub_domain": "D4.3 评测方法与基准",
+    "format": "md",
+    "doc_version": "v1.0",
+    "summary": "本文档是数枢：表格问答数值推理方法 v1.0 预印本的配套数据集附录，完整公开格算问答评测数据集（GridCalcQA）的构建流程、统计口径、划分协议、答案复核机制与已知局限。文档明确了数据形态、构建环节与虚构化改写规则，并公开评测脚本 LT-EVAL-09 支持第三方按表复算。文档所涉机构、人物、数据集与方法均为虚构。",
+    "topics": [
+      "格算问答评测数据集",
+      "数据集构建流程",
+      "虚构化改写",
+      "答案复核机制",
+      "可复现承诺",
+      "问题生成",
+      "答案复核",
+      "数据集规模统计",
+      "三段划分协议",
+      "划分种子",
+      "数据集划分规则",
+      "划分种子与复现",
+      "问题类型分布",
+      "比率计算类占比",
+      "跨行比较子集",
+      "答案复核与评测口径",
+      "评测脚本",
+      "数值精度约定",
+      "延迟测量口径",
+      "参考成绩基线",
+      "数据集使用说明",
+      "已知局限",
+      "引用规范",
+      "关联文档",
+      "复现反馈",
+      "评测数据集附录"
+    ],
+    "entities": [
+      {
+        "name": "格算问答评测数据集",
+        "type": "publication",
+        "aliases": [
+          "GridCalcQA",
+          "格算问答",
+          "格算数据集",
+          "格算基准"
+        ]
+      },
+      {
+        "name": "澜庭数据智能实验室",
+        "type": "organization",
+        "aliases": [
+          "澜庭实验室"
+        ]
+      },
+      {
+        "name": "数枢",
+        "type": "publication",
+        "aliases": [
+          "NumPivot"
+        ]
+      },
+      {
+        "name": "柯睿铭",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "秦朗曦",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "LT-EVAL-09",
+        "type": "term",
+        "aliases": [
+          "评测脚本"
+        ]
+      },
+      {
+        "name": "LT-GRIDCALCQA-APPENDIX-V1",
+        "type": "term",
+        "aliases": [
+          "文档编号"
+        ]
+      },
+      {
+        "name": "数枢方法 v1.0 论文",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "数枢方法",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "TabChain",
+        "type": "product",
+        "aliases": [
+          "表链推理基线",
+          "表链基线"
+        ]
+      },
+      {
+        "name": "数枢：表格问答数值推理方法",
+        "type": "publication",
+        "aliases": [
+          "数枢方法",
+          "消融报告",
+          "可复现性卡片"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.0"
+    },
+    "sections": [
+      {
+        "heading": "# 格算问答评测数据集附录（v1.0 论文配套版本）",
+        "chunk_ids": [
+          "15c73942-1db0-4e03-84e3-f9cd77b55fa0"
+        ]
+      },
+      {
+        "heading": "## 1. 附录定位与阅读说明",
+        "chunk_ids": [
+          "15c73942-1db0-4e03-84e3-f9cd77b55fa0",
+          "de57a8f1-2169-47dd-8a5c-45614641f9e3"
+        ]
+      },
+      {
+        "heading": "## 2. 数据集构建来源与虚构化改写说明",
+        "chunk_ids": [
+          "de57a8f1-2169-47dd-8a5c-45614641f9e3",
+          "76b292a8-4068-40c4-9269-a6c635583bcc"
+        ]
+      },
+      {
+        "heading": "环节二：问题生成",
+        "chunk_ids": [
+          "f20d3f36-e108-44f6-971f-9809b9aafae1"
+        ]
+      },
+      {
+        "heading": "环节三：答案复核",
+        "chunk_ids": [
+          "f20d3f36-e108-44f6-971f-9809b9aafae1"
+        ]
+      },
+      {
+        "heading": "3. 数据统计：表格总数与规模指标",
+        "chunk_ids": [
+          "f20d3f36-e108-44f6-971f-9809b9aafae1",
+          "1696b7d3-0562-427f-9f3a-1de29c6d4e36"
+        ]
+      },
+      {
+        "heading": "4. 三段划分协议与种子公开",
+        "chunk_ids": [
+          "265c6888-fe77-4795-bc1a-60f43bb5f05d"
+        ]
+      },
+      {
+        "heading": "数据划分规则与复现建议",
+        "chunk_ids": [
+          "ff4be7b7-18a0-40ba-8eea-85eeb1f434e3"
+        ]
+      },
+      {
+        "heading": "5. 问题类型分布与比率计算类占比",
+        "chunk_ids": [
+          "74764473-43ca-4fed-a104-e1f6158f9ede"
+        ]
+      },
+      {
+        "heading": "跨行比较子集",
+        "chunk_ids": [
+          "c30ff70e-20e5-4d32-bc8e-5e43296def58"
+        ]
+      },
+      {
+        "heading": "数据集使用说明与参考成绩",
+        "chunk_ids": [
+          "3ae0e1f2-3c4f-4d72-b71c-8fdc068d150d",
+          "f894c2a0-801d-407f-9e62-4ac034d48986"
+        ]
+      },
+      {
+        "heading": "v1.0 版本下的数据集已知局限",
+        "chunk_ids": [
+          "f894c2a0-801d-407f-9e62-4ac034d48986",
+          "e05dc249-fade-4b98-bc3f-4abbfe5d03c2"
+        ]
+      },
+      {
+        "heading": "引用与关联文档",
+        "chunk_ids": [
+          "e05dc249-fade-4b98-bc3f-4abbfe5d03c2"
+        ]
+      },
+      {
+        "heading": "9. 引用与关联文档",
+        "chunk_ids": [
+          "7821a36b-f3c0-43cf-8ef6-48113c92b872"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d4-019-c001",
+      "doc_id": "d4-019",
+      "chunk_id": "15c73942-1db0-4e03-84e3-f9cd77b55fa0",
+      "claim_type": "fact",
+      "section": "# 格算问答评测数据集附录（v1.0 论文配套版本）",
+      "subject": "格算问答评测数据集附录",
+      "predicate": "文档编号",
+      "object": "LT-GRIDCALCQA-APPENDIX-V1",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c002",
+      "doc_id": "d4-019",
+      "chunk_id": "15c73942-1db0-4e03-84e3-f9cd77b55fa0",
+      "claim_type": "relation",
+      "section": "# 格算问答评测数据集附录（v1.0 论文配套版本）",
+      "subject": "格算问答评测数据集附录",
+      "predicate": "配套论文",
+      "object": "数枢：表格问答数值推理方法（v1.0 预印本，2025-03-18）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c003",
+      "doc_id": "d4-019",
+      "chunk_id": "15c73942-1db0-4e03-84e3-f9cd77b55fa0",
+      "claim_type": "fact",
+      "section": "# 格算问答评测数据集附录（v1.0 论文配套版本）",
+      "subject": "格算问答评测数据集附录",
+      "predicate": "发布机构",
+      "object": "澜庭数据智能实验室",
+      "confidence": "high",
+      "notes": "文档注明该机构为虚构"
+    },
+    {
+      "claim_id": "d4-019-c004",
+      "doc_id": "d4-019",
+      "chunk_id": "15c73942-1db0-4e03-84e3-f9cd77b55fa0",
+      "claim_type": "fact",
+      "section": "# 格算问答评测数据集附录（v1.0 论文配套版本）",
+      "subject": "格算问答评测数据集附录",
+      "predicate": "角色",
+      "object": "数据集附录（dataset_appendix）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c005",
+      "doc_id": "d4-019",
+      "chunk_id": "15c73942-1db0-4e03-84e3-f9cd77b55fa0",
+      "claim_type": "fact",
+      "section": "# 格算问答评测数据集附录（v1.0 论文配套版本）",
+      "subject": "格算问答评测数据集附录",
+      "predicate": "虚构声明所涉的数据集与方法",
+      "object": "格算问答评测数据集（GridCalcQA）与数枢（NumPivot）",
+      "confidence": "high",
+      "notes": "文档声明机构、人物、数据集与方法均为虚构"
+    },
+    {
+      "claim_id": "d4-019-c006",
+      "doc_id": "d4-019",
+      "chunk_id": "de57a8f1-2169-47dd-8a5c-45614641f9e3",
+      "claim_type": "relation",
+      "section": "## 1. 附录定位与阅读说明",
+      "subject": "格算问答评测数据集附录",
+      "predicate": "配套的方法文档（文档编号）",
+      "object": "数枢：表格问答数值推理方法 v1.0 预印本（文档编号 d4-016）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c007",
+      "doc_id": "d4-019",
+      "chunk_id": "de57a8f1-2169-47dd-8a5c-45614641f9e3",
+      "claim_type": "fact",
+      "section": "## 1. 附录定位与阅读说明",
+      "subject": "格算问答评测数据集（GridCalcQA）",
+      "predicate": "别名",
+      "object": "格算问答、格算数据集、格算基准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c008",
+      "doc_id": "d4-019",
+      "chunk_id": "de57a8f1-2169-47dd-8a5c-45614641f9e3",
+      "claim_type": "fact",
+      "section": "## 1. 附录定位与阅读说明",
+      "subject": "柯睿铭（澜庭数据智能实验室资深研究员）",
+      "predicate": "在附录中负责的内容",
+      "object": "划分协议、延迟测量口径与答案复核脚本说明",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c009",
+      "doc_id": "d4-019",
+      "chunk_id": "de57a8f1-2169-47dd-8a5c-45614641f9e3",
+      "claim_type": "fact",
+      "section": "## 1. 附录定位与阅读说明",
+      "subject": "秦朗曦（澜庭实验室研究员）",
+      "predicate": "在附录中负责的内容",
+      "object": "问题生成流程与四类问题设计的说明与审校",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c010",
+      "doc_id": "d4-019",
+      "chunk_id": "de57a8f1-2169-47dd-8a5c-45614641f9e3",
+      "claim_type": "fact",
+      "section": "## 1. 附录定位与阅读说明",
+      "subject": "澜庭数据智能实验室",
+      "predicate": "公开的评测脚本编号",
+      "object": "LT-EVAL-09",
+      "confidence": "high",
+      "notes": "允许第三方按表复算全部准确率与延迟指标"
+    },
+    {
+      "claim_id": "d4-019-c011",
+      "doc_id": "d4-019",
+      "chunk_id": "76b292a8-4068-40c4-9269-a6c635583bcc",
+      "claim_type": "definition",
+      "section": "## 2. 数据集构建来源与虚构化改写说明",
+      "subject": "格算问答评测数据集",
+      "predicate": "数据形态",
+      "object": "半结构化表格配自然语言问题与数值答案",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c012",
+      "doc_id": "d4-019",
+      "chunk_id": "76b292a8-4068-40c4-9269-a6c635583bcc",
+      "claim_type": "definition",
+      "section": "## 2. 数据集构建来源与虚构化改写说明",
+      "subject": "格算问答评测数据集每条样本",
+      "predicate": "组成部分",
+      "object": "一张带表头的二维表格、一个针对该表格的自然语言提问、以及一个可通过独立脚本复核的数值型答案",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c013",
+      "doc_id": "d4-019",
+      "chunk_id": "76b292a8-4068-40c4-9269-a6c635583bcc",
+      "claim_type": "fact",
+      "section": "## 2. 数据集构建来源与虚构化改写说明",
+      "subject": "格算问答评测数据集的答案",
+      "predicate": "答案形式",
+      "object": "数值或可等价转换为数值的字符串",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c014",
+      "doc_id": "d4-019",
+      "chunk_id": "76b292a8-4068-40c4-9269-a6c635583bcc",
+      "claim_type": "fact",
+      "section": "## 2. 数据集构建来源与虚构化改写说明",
+      "subject": "格算问答评测数据集的表格",
+      "predicate": "表格来源",
+      "object": "虚构公开年报与统计摘要的改写版本",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c015",
+      "doc_id": "d4-019",
+      "chunk_id": "76b292a8-4068-40c4-9269-a6c635583bcc",
+      "claim_type": "fact",
+      "section": "## 2. 数据集构建来源与虚构化改写说明",
+      "subject": "格算问答评测数据集的虚构化改写",
+      "predicate": "数值扰动后的要求",
+      "object": "扰动后的数值在行内与列内保持内部一致性，例如分项之和仍等于合计项",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c016",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "fact",
+      "section": "环节二：问题生成",
+      "subject": "格算问答评测数据集的问题",
+      "predicate": "生成方式",
+      "object": "由规则模板加人工改写生成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c017",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "fact",
+      "section": "环节二：问题生成",
+      "subject": "人工改写环节",
+      "predicate": "主持人",
+      "object": "秦朗曦",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c018",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "definition",
+      "section": "环节二：问题生成",
+      "subject": "问题改写",
+      "predicate": "允许范围",
+      "object": "只允许改变问法，不允许改变需要读取的单元格或需要执行的运算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c019",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "procedure",
+      "section": "环节三：答案复核",
+      "subject": "每条答案",
+      "predicate": "入库条件",
+      "object": "必须通过独立脚本复核后方可入库",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c020",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "fact",
+      "section": "环节三：答案复核",
+      "subject": "复核脚本与问题生成脚本",
+      "predicate": "维护关系",
+      "object": "相互独立、由不同人员维护",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c021",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "procedure",
+      "section": "环节三：答案复核",
+      "subject": "复核不通过的问题",
+      "predicate": "处理方式",
+      "object": "一律退回重写或直接剔除，不允许人工手动修正答案数值",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c022",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "numeric",
+      "section": "3. 数据统计：表格总数与规模指标",
+      "subject": "格算问答评测数据集",
+      "predicate": "问题总数",
+      "object": "16500 个",
+      "normalized": {
+        "value": "16500",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c023",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "numeric",
+      "section": "3. 数据统计：表格总数与规模指标",
+      "subject": "格算问答评测数据集",
+      "predicate": "表格总数",
+      "object": "1650 张",
+      "normalized": {
+        "value": "1650",
+        "unit": "张"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c024",
+      "doc_id": "d4-019",
+      "chunk_id": "f20d3f36-e108-44f6-971f-9809b9aafae1",
+      "claim_type": "numeric",
+      "section": "3. 数据统计：表格总数与规模指标",
+      "subject": "格算问答评测数据集",
+      "predicate": "平均每张表格承载问题数",
+      "object": "10 个",
+      "normalized": {
+        "value": "10",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c025",
+      "doc_id": "d4-019",
+      "chunk_id": "1696b7d3-0562-427f-9f3a-1de29c6d4e36",
+      "claim_type": "numeric",
+      "section": "3. 数据统计：表格总数与规模指标",
+      "subject": "表格平均行数",
+      "predicate": "数值",
+      "object": "26 行",
+      "normalized": {
+        "value": "26",
+        "unit": "行"
+      },
+      "confidence": "high",
+      "notes": "口径为不含表头行"
+    },
+    {
+      "claim_id": "d4-019-c026",
+      "doc_id": "d4-019",
+      "chunk_id": "1696b7d3-0562-427f-9f3a-1de29c6d4e36",
+      "claim_type": "numeric",
+      "section": "3. 数据统计：表格总数与规模指标",
+      "subject": "表格平均列数",
+      "predicate": "数值",
+      "object": "9 列",
+      "normalized": {
+        "value": "9",
+        "unit": "列"
+      },
+      "confidence": "high",
+      "notes": "口径为含标识列与数值列"
+    },
+    {
+      "claim_id": "d4-019-c027",
+      "doc_id": "d4-019",
+      "chunk_id": "1696b7d3-0562-427f-9f3a-1de29c6d4e36",
+      "claim_type": "fact",
+      "section": "3. 数据统计：表格总数与规模指标",
+      "subject": "跨行数值比较类问题",
+      "predicate": "地位",
+      "object": "数枢方法 v1.0 论文的核心难点，也是 v2.0 版本引入针对性模块的直接动机",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c028",
+      "doc_id": "d4-019",
+      "chunk_id": "1696b7d3-0562-427f-9f3a-1de29c6d4e36",
+      "claim_type": "fact",
+      "section": "3. 数据统计：表格总数与规模指标",
+      "subject": "表格规模",
+      "predicate": "采样方式",
+      "object": "分层采样，既包含小规模摘要表，也包含接近统计年报附录规模的长表",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c029",
+      "doc_id": "d4-019",
+      "chunk_id": "265c6888-fe77-4795-bc1a-60f43bb5f05d",
+      "claim_type": "fact",
+      "section": "4. 三段划分协议与种子公开",
+      "subject": "格算问答评测数据集",
+      "predicate": "划分方式",
+      "object": "训练、开发、测试三段固定划分，划分种子公开，以表格为切分单元",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c030",
+      "doc_id": "d4-019",
+      "chunk_id": "265c6888-fe77-4795-bc1a-60f43bb5f05d",
+      "claim_type": "numeric",
+      "section": "4. 三段划分协议与种子公开",
+      "subject": "训练集",
+      "predicate": "问题数",
+      "object": "10500 个",
+      "normalized": {
+        "value": "10500",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c031",
+      "doc_id": "d4-019",
+      "chunk_id": "265c6888-fe77-4795-bc1a-60f43bb5f05d",
+      "claim_type": "numeric",
+      "section": "4. 三段划分协议与种子公开",
+      "subject": "开发集",
+      "predicate": "问题数",
+      "object": "1200 个",
+      "normalized": {
+        "value": "1200",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c032",
+      "doc_id": "d4-019",
+      "chunk_id": "265c6888-fe77-4795-bc1a-60f43bb5f05d",
+      "claim_type": "numeric",
+      "section": "4. 三段划分协议与种子公开",
+      "subject": "测试集",
+      "predicate": "问题数",
+      "object": "4800 个",
+      "normalized": {
+        "value": "4800",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c033",
+      "doc_id": "d4-019",
+      "chunk_id": "265c6888-fe77-4795-bc1a-60f43bb5f05d",
+      "claim_type": "fact",
+      "section": "3. 数据统计：表格总数与规模指标",
+      "subject": "三段表格",
+      "predicate": "是否重叠",
+      "object": "三段之间表格不重叠，同一张表格上的所有问题落在同一段内",
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "1696b7d3-0562-427f-9f3a-1de29c6d4e36"
+      ]
+    },
+    {
+      "claim_id": "d4-019-c034",
+      "doc_id": "d4-019",
+      "chunk_id": "ff4be7b7-18a0-40ba-8eea-85eeb1f434e3",
+      "claim_type": "fact",
+      "section": "数据划分规则与复现建议",
+      "subject": "格算问答评测数据集划分",
+      "predicate": "切分单元",
+      "object": "以表格为切分单元，同一张表格不跨段，表格上的问题随表格归属同一段",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c035",
+      "doc_id": "d4-019",
+      "chunk_id": "ff4be7b7-18a0-40ba-8eea-85eeb1f434e3",
+      "claim_type": "fact",
+      "section": "数据划分规则与复现建议",
+      "subject": "划分种子",
+      "predicate": "发布方式与复现规则",
+      "object": "划分种子随数据集一并发布，任何第三方使用同一划分脚本与同一种子可逐样本复现划分结果；复现结果与官方划分存在任何一条样本差异视为脚本版本不一致，应以官方发布版本为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c036",
+      "doc_id": "d4-019",
+      "chunk_id": "ff4be7b7-18a0-40ba-8eea-85eeb1f434e3",
+      "claim_type": "relation",
+      "section": "数据划分规则与复现建议",
+      "subject": "封闭工具链",
+      "predicate": "构成",
+      "object": "划分脚本、答案复核脚本与评测脚本（LT-EVAL-09）构成一组封闭工具链",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c037",
+      "doc_id": "d4-019",
+      "chunk_id": "ff4be7b7-18a0-40ba-8eea-85eeb1f434e3",
+      "claim_type": "fact",
+      "section": "数据划分规则与复现建议",
+      "subject": "柯睿铭",
+      "predicate": "一贯立场",
+      "object": "固定评测脚本优于口头声明",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c038",
+      "doc_id": "d4-019",
+      "chunk_id": "ff4be7b7-18a0-40ba-8eea-85eeb1f434e3",
+      "claim_type": "fact",
+      "section": "数据划分规则与复现建议",
+      "subject": "v1.0 配套论文报告的全部结果",
+      "predicate": "依据",
+      "object": "基于上述划分；后续修订版数据集将使用新的版本编号与新的划分清单，而不是在原划分上就地覆盖",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c039",
+      "doc_id": "d4-019",
+      "chunk_id": "ff4be7b7-18a0-40ba-8eea-85eeb1f434e3",
+      "claim_type": "procedure",
+      "section": "数据划分规则与复现建议",
+      "subject": "复现者",
+      "predicate": "建议操作顺序",
+      "object": "先核对划分种子与划分脚本版本，再确认 LT-EVAL-09 的版本号，最后才运行评测；任何一步版本不符，复算结果都可能与论文报告值出现不可解释的偏差",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c040",
+      "doc_id": "d4-019",
+      "chunk_id": "74764473-43ca-4fed-a104-e1f6158f9ede",
+      "claim_type": "fact",
+      "section": "5. 问题类型分布与比率计算类占比",
+      "subject": "格算问答评测数据集的问题",
+      "predicate": "分类",
+      "object": "四类：单元格取值、跨行数值比较、列内求和与均值、比率计算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c041",
+      "doc_id": "d4-019",
+      "chunk_id": "74764473-43ca-4fed-a104-e1f6158f9ede",
+      "claim_type": "numeric",
+      "section": "5. 问题类型分布与比率计算类占比",
+      "subject": "比率计算类问题",
+      "predicate": "数量",
+      "object": "3597 个",
+      "normalized": {
+        "value": "3597",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c042",
+      "doc_id": "d4-019",
+      "chunk_id": "74764473-43ca-4fed-a104-e1f6158f9ede",
+      "claim_type": "numeric",
+      "section": "5. 问题类型分布与比率计算类占比",
+      "subject": "比率计算类问题",
+      "predicate": "占比",
+      "object": "21.8%",
+      "normalized": {
+        "value": "21.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "占比可直接复算：3597 / 16500 = 21.8%"
+    },
+    {
+      "claim_id": "d4-019-c043",
+      "doc_id": "d4-019",
+      "chunk_id": "74764473-43ca-4fed-a104-e1f6158f9ede",
+      "claim_type": "fact",
+      "section": "5. 问题类型分布与比率计算类占比",
+      "subject": "比率计算类",
+      "predicate": "考察目标与典型运算",
+      "object": "符号数值推理；两单元格相除，给出比率",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c044",
+      "doc_id": "d4-019",
+      "chunk_id": "74764473-43ca-4fed-a104-e1f6158f9ede",
+      "claim_type": "fact",
+      "section": "5. 问题类型分布与比率计算类占比",
+      "subject": "比率计算类",
+      "predicate": "难度定位",
+      "object": "四类中对符号推理要求最高的一类，需判断分子与分母，顺序颠倒即判错，答案需保留约定精度，对输出格式也有要求",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c045",
+      "doc_id": "d4-019",
+      "chunk_id": "c30ff70e-20e5-4d32-bc8e-5e43296def58",
+      "claim_type": "numeric",
+      "section": "跨行比较子集",
+      "subject": "跨行数值比较类问题",
+      "predicate": "测试集中数量",
+      "object": "960 个",
+      "normalized": {
+        "value": "960",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c046",
+      "doc_id": "d4-019",
+      "chunk_id": "c30ff70e-20e5-4d32-bc8e-5e43296def58",
+      "claim_type": "fact",
+      "section": "跨行比较子集",
+      "subject": "跨行数值比较类",
+      "predicate": "用途与单独报告",
+      "object": "构成专门的跨行比较子集，用于集中评估长表条件下的行列对齐能力，数枢方法 v1.0 论文的结果分析对此子集单独报告成绩",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c047",
+      "doc_id": "d4-019",
+      "chunk_id": "c30ff70e-20e5-4d32-bc8e-5e43296def58",
+      "claim_type": "fact",
+      "section": "跨行比较子集",
+      "subject": "跨行比较子集单独切出的原因",
+      "predicate": "原因",
+      "object": "整体准确率会被占比最大的单元格取值类稀释，无法反映方法在难点上的真实差距",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c048",
+      "doc_id": "d4-019",
+      "chunk_id": "c30ff70e-20e5-4d32-bc8e-5e43296def58",
+      "claim_type": "fact",
+      "section": "跨行比较子集",
+      "subject": "问题生成模板在四类之间的配比",
+      "predicate": "配比特点",
+      "object": "刻意不均衡：单元格取值类占比最高，比率计算类与跨行比较类占比相对较低但难度梯度更大；配比在划分时保持稳定，三段之内四类问题的分布比例基本一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c049",
+      "doc_id": "d4-019",
+      "chunk_id": "3ae0e1f2-3c4f-4d72-b71c-8fdc068d150d",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "答案复核",
+      "predicate": "复核要求",
+      "object": "答案需通过独立脚本复核后方可进入数据集；复核脚本与出题脚本分离，维护人员分离",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c050",
+      "doc_id": "d4-019",
+      "chunk_id": "3ae0e1f2-3c4f-4d72-b71c-8fdc068d150d",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "比率计算类答案",
+      "predicate": "数值精度约定",
+      "object": "保留两位小数",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c051",
+      "doc_id": "d4-019",
+      "chunk_id": "3ae0e1f2-3c4f-4d72-b71c-8fdc068d150d",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "列内求和与均值类答案",
+      "predicate": "数值精度约定",
+      "object": "按表格列的原始精度保留，不额外进位",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c052",
+      "doc_id": "d4-019",
+      "chunk_id": "3ae0e1f2-3c4f-4d72-b71c-8fdc068d150d",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "单元格取值类答案",
+      "predicate": "数值精度约定",
+      "object": "直接使用表中数值，不做任何单位换算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c053",
+      "doc_id": "d4-019",
+      "chunk_id": "3ae0e1f2-3c4f-4d72-b71c-8fdc068d150d",
+      "claim_type": "relation",
+      "section": "n/a",
+      "subject": "评测脚本 LT-EVAL-09",
+      "predicate": "发布方",
+      "object": "澜庭数据智能实验室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c054",
+      "doc_id": "d4-019",
+      "chunk_id": "3ae0e1f2-3c4f-4d72-b71c-8fdc068d150d",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "数枢方法 v1.0",
+      "predicate": "测试集上的平均推理延迟",
+      "object": "340 ms",
+      "normalized": {
+        "value": "340",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": "按单问题端到端计时口径测得"
+    },
+    {
+      "claim_id": "d4-019-c055",
+      "doc_id": "d4-019",
+      "chunk_id": "3ae0e1f2-3c4f-4d72-b71c-8fdc068d150d",
+      "claim_type": "definition",
+      "section": "n/a",
+      "subject": "平均推理延迟",
+      "predicate": "延迟测量口径",
+      "object": "按单问题端到端计时，从表格与问题输入进入模型起，至答案输出为止，不含数据下载与预处理脚本时间",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c056",
+      "doc_id": "d4-019",
+      "chunk_id": "f894c2a0-801d-407f-9e62-4ac034d48986",
+      "claim_type": "fact",
+      "section": "数据集使用说明与参考成绩",
+      "subject": "格算问答评测数据集",
+      "predicate": "数据划分使用规则",
+      "object": "训练集仅供模型训练，开发集用于调参与早停，测试集仅允许最终一次性评测；禁止在测试集上迭代调参或以任何形式将测试集信息反馈进训练流程",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c057",
+      "doc_id": "d4-019",
+      "chunk_id": "f894c2a0-801d-407f-9e62-4ac034d48986",
+      "claim_type": "numeric",
+      "section": "数据集使用说明与参考成绩",
+      "subject": "数枢（表格问答数值推理方法 v1.0）",
+      "predicate": "核心模块数量",
+      "object": "3 个",
+      "normalized": {
+        "value": "3",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "即符号对齐、数值分桶与推理头"
+    },
+    {
+      "claim_id": "d4-019-c058",
+      "doc_id": "d4-019",
+      "chunk_id": "f894c2a0-801d-407f-9e62-4ac034d48986",
+      "claim_type": "numeric",
+      "section": "数据集使用说明与参考成绩",
+      "subject": "数枢（v1.0）",
+      "predicate": "模型参数量",
+      "object": "1100000000 个",
+      "normalized": {
+        "value": "1100000000",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c059",
+      "doc_id": "d4-019",
+      "chunk_id": "f894c2a0-801d-407f-9e62-4ac034d48986",
+      "claim_type": "numeric",
+      "section": "数据集使用说明与参考成绩",
+      "subject": "数枢（v1.0）",
+      "predicate": "测试集上的准确率",
+      "object": "62.4%",
+      "normalized": {
+        "value": "62.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "可作为复现参考基线"
+    },
+    {
+      "claim_id": "d4-019-c060",
+      "doc_id": "d4-019",
+      "chunk_id": "f894c2a0-801d-407f-9e62-4ac034d48986",
+      "claim_type": "numeric",
+      "section": "数据集使用说明与参考成绩",
+      "subject": "规则模板基线",
+      "predicate": "测试集上的准确率",
+      "object": "48.7%",
+      "normalized": {
+        "value": "48.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "无需训练，可作为最低参考线"
+    },
+    {
+      "claim_id": "d4-019-c061",
+      "doc_id": "d4-019",
+      "chunk_id": "f894c2a0-801d-407f-9e62-4ac034d48986",
+      "claim_type": "fact",
+      "section": "数据集使用说明与参考成绩",
+      "subject": "表链推理基线方法（TabChain，表链基线）",
+      "predicate": "基线特点与弱点",
+      "object": "结构化逐步推理基线，是数枢论文使用中的代表性对比方法；弱点在于长表跨行比较易错位、聚合类问题缺少显式数值模块",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c062",
+      "doc_id": "d4-019",
+      "chunk_id": "f894c2a0-801d-407f-9e62-4ac034d48986",
+      "claim_type": "procedure",
+      "section": "数据集使用说明与参考成绩",
+      "subject": "第三方复现偏差排查顺序",
+      "predicate": "排查步骤",
+      "object": "先核对划分种子、LT-EVAL-09 版本与延迟口径三者是否一致，再排查模型侧差异",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c063",
+      "doc_id": "d4-019",
+      "chunk_id": "e05dc249-fade-4b98-bc3f-4abbfe5d03c2",
+      "claim_type": "fact",
+      "section": "v1.0 版本下的数据集已知局限",
+      "subject": "v1.0 配套版本的格算问答评测数据集",
+      "predicate": "已知局限",
+      "object": "表格来源单一（虚构年报与统计摘要改写）、问题改写程度有限、跨行比较子集规模有限、比率计算类依赖精度约定",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c064",
+      "doc_id": "d4-019",
+      "chunk_id": "e05dc249-fade-4b98-bc3f-4abbfe5d03c2",
+      "claim_type": "numeric",
+      "section": "v1.0 版本下的数据集已知局限",
+      "subject": "跨行比较子集",
+      "predicate": "测试问题数量",
+      "object": "960 个",
+      "normalized": {
+        "value": "960",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "子集准确率波动幅度较大，相关结论需谨慎解读"
+    },
+    {
+      "claim_id": "d4-019-c065",
+      "doc_id": "d4-019",
+      "chunk_id": "e05dc249-fade-4b98-bc3f-4abbfe5d03c2",
+      "claim_type": "fact",
+      "section": "v1.0 版本下的数据集已知局限",
+      "subject": "上述已知局限",
+      "predicate": "后续处理计划",
+      "object": "将在后续修订版本中逐步处理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c066",
+      "doc_id": "d4-019",
+      "chunk_id": "7821a36b-f3c0-43cf-8ef6-48113c92b872",
+      "claim_type": "procedure",
+      "section": "9. 引用与关联文档",
+      "subject": "格算问答评测数据集的引用",
+      "predicate": "要求注明的内容",
+      "object": "划分种子与评测脚本编号 LT-EVAL-09，并注明所用版本为 v1.0 配套版本（2025-03）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c067",
+      "doc_id": "d4-019",
+      "chunk_id": "7821a36b-f3c0-43cf-8ef6-48113c92b872",
+      "claim_type": "relation",
+      "section": "9. 引用与关联文档",
+      "subject": "本附录（d4-019）",
+      "predicate": "同簇关联文档",
+      "object": "数枢：表格问答数值推理方法 v1.0 预印本（d4-016）、数枢方法 v2.0 正式版（d4-017）、消融报告（d4-018）、可复现性卡片（d4-020）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c068",
+      "doc_id": "d4-019",
+      "chunk_id": "7821a36b-f3c0-43cf-8ef6-48113c92b872",
+      "claim_type": "procedure",
+      "section": "9. 引用与关联文档",
+      "subject": "对本附录统计口径的疑问与复算偏差报告",
+      "predicate": "提交渠道",
+      "object": "澜庭数据智能实验室的复现反馈渠道",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-019-c069",
+      "doc_id": "d4-019",
+      "chunk_id": "7821a36b-f3c0-43cf-8ef6-48113c92b872",
+      "claim_type": "fact",
+      "section": "9. 引用与关联文档",
+      "subject": "澜庭数据智能实验室",
+      "predicate": "对复现反馈的处理方式",
+      "object": "按可复现承诺逐条核对并答复",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

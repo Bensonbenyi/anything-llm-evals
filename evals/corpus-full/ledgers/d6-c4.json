@@ -1,0 +1,473 @@
+{
+  "cluster_id": "D6-c4",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "TerraSync Labs",
+      "short_name": "TerraSync",
+      "english_name": "TerraSync Labs",
+      "legal_name": "TerraSync Labs Inc.",
+      "aliases": [
+        "TerraSync Labs Inc."
+      ],
+      "version": "n/a",
+      "attributes": {
+        "profile": "Vendor of cloud data synchronization infrastructure",
+        "support_email": "api-support@terrasync-labs.example",
+        "headquarters": "Fictional city of Corvale",
+        "platform": "TerraSync Data Platform"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "api",
+      "canonical_name": "TerraSync Sync API v2.0",
+      "short_name": "Sync API v2",
+      "english_name": "TerraSync Sync API v2.0",
+      "legal_name": "",
+      "aliases": [
+        "Sync API",
+        "sync-api/2024-06"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "base_url": "https://api.terrasync-labs.example/v2",
+        "auth": "Bearer token via OAuth 2.0 client credentials",
+        "endpoints": {
+          "POST /v2/sync/jobs": "Create a sync job; 202 Accepted returns job_id",
+          "GET /v2/sync/jobs/{job_id}": "Poll job status; 200 with state field (queued/running/completed/failed)",
+          "GET /v2/datasets": "List datasets with cursor pagination",
+          "GET /v2/datasets/{dataset_id}/records": "Fetch records; page_size up to 200",
+          "POST /v2/sync/jobs/{job_id}/cancel": "Cancel a running job; 204 No Content"
+        },
+        "sync_modes": [
+          "full_snapshot",
+          "incremental_cursor",
+          "incremental_timestamp"
+        ],
+        "default_page_size": 50,
+        "page_size_limit": 200,
+        "error_semantics": {
+          "401": "invalid_token",
+          "403": "insufficient_scope",
+          "404": "resource_not_found",
+          "429": "rate_limit_exceeded with Retry-After header",
+          "500": "internal_error",
+          "503": "service_unavailable"
+        },
+        "rate_limit": "600 requests per minute per API key"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "api",
+      "canonical_name": "TerraSync Sync API v1.1",
+      "short_name": "Sync API v1.1",
+      "english_name": "TerraSync Sync API v1.1",
+      "legal_name": "",
+      "aliases": [
+        "Legacy Sync API",
+        "sync-api/v1"
+      ],
+      "version": "v1.1",
+      "attributes": {
+        "base_url": "https://api.terrasync-labs.example/v1",
+        "auth": "Static API key in X-Api-Key header",
+        "endpoints": {
+          "POST /v1/sync": "Blocking create-sync call",
+          "GET /v1/records": "Fetch records; page_size up to 500",
+          "GET /v1/status/{job_id}": "Poll job status"
+        },
+        "sync_modes": [
+          "full",
+          "delta"
+        ],
+        "default_page_size": 100,
+        "page_size_limit": 500,
+        "deprecation_date": "2025-03-01",
+        "shutdown_date": "2025-09-01"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "Priya Andelman",
+      "short_name": "",
+      "english_name": "Priya Andelman",
+      "legal_name": "",
+      "aliases": [
+        "Principal Developer Advocate"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Lead author of the migration guide and release notes",
+        "bio": "Developer advocate at TerraSync Labs focusing on API lifecycle management",
+        "contact": "priya.andelman@terrasync-labs.example"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "Corvale",
+      "short_name": "",
+      "english_name": "Corvale",
+      "legal_name": "",
+      "aliases": [
+        "Corvale (fictional HQ city)"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "description": "Fictional headquarters city of TerraSync Labs",
+        "used_in": "Company boilerplate and support-contact sections"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "page_size_limit",
+      "value": 500,
+      "unit": "records",
+      "source_doc": "d6-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "default_page_size",
+      "value": 100,
+      "unit": "records",
+      "source_doc": "d6-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "page_size_limit",
+      "value": 200,
+      "unit": "records",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "default_page_size",
+      "value": 50,
+      "unit": "records",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "rate_limit",
+      "value": 600,
+      "unit": "requests per minute",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "deprecation_date",
+      "value": "2025-03-01",
+      "unit": "",
+      "source_doc": "d6-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "shutdown_date",
+      "value": "2025-09-01",
+      "unit": "",
+      "source_doc": "d6-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "general_availability_date",
+      "value": "2024-11-15",
+      "unit": "",
+      "source_doc": "d6-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "v1.1_release_date",
+      "value": "2023-06-10",
+      "unit": "",
+      "source_doc": "d6-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "TerraSync Sync API v1.1 to v2.0 migration window",
+      "predicate": "migration_window_days",
+      "value": 184,
+      "unit": "days",
+      "source_doc": "d6-018",
+      "derived_from": "(2025-09-01 - 2024-03-01) = 184 days"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "job_poll_max_interval",
+      "value": 30,
+      "unit": "seconds",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "job_poll_initial_interval",
+      "value": 2,
+      "unit": "seconds",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "sync_mode_count",
+      "value": 3,
+      "unit": "modes",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "sync_mode_count",
+      "value": 2,
+      "unit": "modes",
+      "source_doc": "d6-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "page_size_reduction_from_legacy_limit",
+      "value": 300,
+      "unit": "records",
+      "source_doc": "d6-018",
+      "derived_from": "(500 - 200) = 300 records"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "page_size_limit_reduction_percent",
+      "value": 60,
+      "unit": "%",
+      "source_doc": "d6-018",
+      "derived_from": "(500 - 200) / 500 * 100 = 60.0%"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "rate_limit_reduction_from_legacy",
+      "value": 150,
+      "unit": "requests per minute",
+      "source_doc": "d6-018",
+      "derived_from": "(750 - 600) = 150 requests per minute"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "rate_limit",
+      "value": 750,
+      "unit": "requests per minute",
+      "source_doc": "d6-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "TerraSync Sync API v1.1 to v2.0 migration",
+      "predicate": "v1_usage_share_before_migration",
+      "value": 38,
+      "unit": "%",
+      "source_doc": "d6-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "TerraSync Sync API v1.1 to v2.0 migration",
+      "predicate": "v1_usage_share_after_90_days",
+      "value": 9,
+      "unit": "%",
+      "source_doc": "d6-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "TerraSync Sync API v1.1 to v2.0 migration",
+      "predicate": "usage_share_drop_percentage_points",
+      "value": 29,
+      "unit": "percentage points",
+      "source_doc": "d6-020",
+      "derived_from": "(38 - 9) = 29 percentage points"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "TerraSync Sync API v1.1 to v2.0 migration",
+      "predicate": "usage_share_relative_drop_percent",
+      "value": 76.3,
+      "unit": "%",
+      "source_doc": "d6-020",
+      "derived_from": "(38 - 9) / 38 * 100 = 76.3%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "breaking_changes_count",
+      "value": 4,
+      "unit": "changes",
+      "source_doc": "d6-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "endpoint_count",
+      "value": 5,
+      "unit": "endpoints",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "endpoint_count",
+      "value": 3,
+      "unit": "endpoints",
+      "source_doc": "d6-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "added_endpoints",
+      "value": 2,
+      "unit": "endpoints",
+      "source_doc": "d6-018",
+      "derived_from": "(5 - 3) = 2 new endpoints"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "sandbox_rate_limit",
+      "value": 60,
+      "unit": "requests per minute",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "job_retention_period",
+      "value": 14,
+      "unit": "days",
+      "source_doc": "d6-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "job_retention_period",
+      "value": 7,
+      "unit": "days",
+      "source_doc": "d6-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "job_retention_increase",
+      "value": 7,
+      "unit": "days",
+      "source_doc": "d6-018",
+      "derived_from": "(14 - 7) = 7 days"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.1",
+      "new_version": "v2.0",
+      "field": "sync_modes",
+      "old_value": "full, delta",
+      "new_value": "full_snapshot, incremental_cursor, incremental_timestamp"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.1",
+      "new_version": "v2.0",
+      "field": "page_size_limit",
+      "old_value": "500 records (default 100)",
+      "new_value": "200 records (default 50)"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.1",
+      "new_version": "v2.0",
+      "field": "field_renaming",
+      "old_value": "record_id, last_modified",
+      "new_value": "record_key, updated_at"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.1",
+      "new_version": "v2.0",
+      "field": "authentication",
+      "old_value": "Static API key in X-Api-Key header",
+      "new_value": "OAuth 2.0 client credentials bearer token"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.1",
+      "new_version": "v2.0",
+      "field": "deprecation_schedule",
+      "old_value": "v1.1 supported with no fixed shutdown date",
+      "new_value": "v1.1 deprecated on 2025-03-01, shutdown on 2025-09-01"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d6-016",
+      "format": "pdf",
+      "version": "v1.1",
+      "role": "legacy_api_reference"
+    },
+    {
+      "doc_id": "d6-017",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "api_reference"
+    },
+    {
+      "doc_id": "d6-018",
+      "format": "md",
+      "version": "v2.0",
+      "role": "migration_guide"
+    },
+    {
+      "doc_id": "d6-019",
+      "format": "md",
+      "version": "v2.0",
+      "role": "faq"
+    },
+    {
+      "doc_id": "d6-020",
+      "format": "md",
+      "version": "v2.0",
+      "role": "release_notes"
+    }
+  ]
+}

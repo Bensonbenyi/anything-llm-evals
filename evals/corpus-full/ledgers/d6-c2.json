@@ -1,0 +1,506 @@
+{
+  "cluster_id": "D6-c2",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "Nexafrost Systems Ltd.",
+      "short_name": "Nexafrost",
+      "english_name": "Nexafrost Systems Ltd.",
+      "legal_name": "Nexafrost Systems Ltd.",
+      "aliases": [
+        "Nexafrost Systems"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "profile": "Fictional infrastructure software vendor that develops and operates the QuartzQueue message queue service.",
+        "business_lines": [
+          "Managed message queue service",
+          "Developer platform and SDKs",
+          "Enterprise support and SLA plans"
+        ],
+        "api_portal": "https://api.quartzqueue.example",
+        "support_email": "support@quartzqueue.example",
+        "headquarters": "Nexafrost HQ campus in the fictional city of Verlhaven"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "QuartzQueue",
+      "short_name": "QQ",
+      "english_name": "QuartzQueue",
+      "legal_name": "",
+      "aliases": [
+        "QuartzQueue Message Queue",
+        "QQ Service"
+      ],
+      "version": "v3.0",
+      "attributes": {
+        "description": "Cloud-hosted message queue with REST API, topic-based routing, at-least-once delivery and configurable retries.",
+        "core_endpoints_v2": [
+          "POST /v2/topics — create a topic",
+          "GET /v2/topics/{topic_id} — topic details",
+          "POST /v2/topics/{topic_id}/messages — publish a message",
+          "GET /v2/topics/{topic_id}/messages — poll/consume messages",
+          "DELETE /v2/messages/{message_id} — acknowledge a message"
+        ],
+        "core_endpoints_v3": [
+          "POST /v3/topics — create a topic",
+          "GET /v3/topics/{topic_id} — topic details",
+          "POST /v3/topics/{topic_id}/messages — publish a message",
+          "POST /v3/subscriptions/{subscription_id}/receive — pull-based receive",
+          "POST /v3/messages/{message_id}/ack — acknowledge a message"
+        ],
+        "auth": "Bearer token via Authorization header; v3.0 adds scoped tokens (publish/receive/admin scopes)",
+        "delivery_guarantees": [
+          "At-least-once delivery",
+          "Ordering per partition key",
+          "Idempotency keys on publish"
+        ],
+        "deprecation_policy": "Old major versions remain reachable for 180 days after a new major release, then return HTTP 410"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "api",
+      "canonical_name": "QuartzQueue REST API v2.0",
+      "short_name": "QQ API v2",
+      "english_name": "QuartzQueue REST API v2.0",
+      "legal_name": "",
+      "aliases": [
+        "API v2",
+        "v2.0 API"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "base_url": "https://api.quartzqueue.example/v2",
+        "auth": "Static API key sent as X-Api-Key header",
+        "pagination": "offset/limit query parameters, default limit 50, max limit 200",
+        "default_retry_count": 3,
+        "rate_limit": "600 requests per minute per API key",
+        "error_semantics": {
+          "401": "Missing or invalid static API key",
+          "403": "Key valid but lacks permission for the resource",
+          "404": "Topic or message not found",
+          "429": "Rate limit exceeded",
+          "5xx": "Internal service error, client should retry with backoff"
+        },
+        "field_names": [
+          "msg_body",
+          "retry_max",
+          "topic_name"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "api",
+      "canonical_name": "QuartzQueue REST API v3.0",
+      "short_name": "QQ API v3",
+      "english_name": "QuartzQueue REST API v3.0",
+      "legal_name": "",
+      "aliases": [
+        "API v3",
+        "v3.0 API"
+      ],
+      "version": "v3.0",
+      "attributes": {
+        "base_url": "https://api.quartzqueue.example/v3",
+        "auth": "Bearer token with optional scoped tokens",
+        "pagination": "cursor-based pagination via page_token, default page size 100, max page size 500",
+        "default_retry_count": 5,
+        "rate_limit": "1200 requests per minute per token",
+        "error_semantics": {
+          "401": "Missing, expired or malformed bearer token",
+          "403": "Token valid but scope does not cover the operation",
+          "404": "Topic, subscription or message not found",
+          "429": "Rate limit exceeded, includes Retry-After header",
+          "5xx": "Internal service error, client should retry with backoff"
+        },
+        "field_names": [
+          "body",
+          "retry_limit",
+          "topic_id"
+        ],
+        "new_features": [
+          "Scoped tokens",
+          "Cursor pagination",
+          "Dead-letter subscriptions",
+          "Retry-After header on 429"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "Marla Devane",
+      "short_name": "",
+      "english_name": "Marla Devane",
+      "legal_name": "",
+      "aliases": [
+        "M. Devane"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Principal Developer Advocate at Nexafrost Systems",
+        "contributions": [
+          "Authored the v3.0 migration guide and FAQ",
+          "Maintains the curated error-code reference table",
+          "Runs the quarterly developer webinar on QuartzQueue best practices"
+        ],
+        "quote_themes": [
+          "Why cursor pagination replaced offset pagination",
+          "How scoped tokens reduce credential blast radius"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "QuartzQueue REST API v2.0",
+      "predicate": "Default retry count",
+      "value": 3,
+      "unit": "retries",
+      "source_doc": "d6-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "Default retry count",
+      "value": 5,
+      "unit": "retries",
+      "source_doc": "d6-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "QuartzQueue REST API v2.0",
+      "predicate": "Rate limit per API key",
+      "value": 600,
+      "unit": "requests/minute",
+      "source_doc": "d6-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "Rate limit per token",
+      "value": 1200,
+      "unit": "requests/minute",
+      "source_doc": "d6-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "QuartzQueue REST API v2.0",
+      "predicate": "Default pagination limit",
+      "value": 50,
+      "unit": "items",
+      "source_doc": "d6-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "QuartzQueue REST API v2.0",
+      "predicate": "Maximum pagination limit",
+      "value": 200,
+      "unit": "items",
+      "source_doc": "d6-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "Default page size",
+      "value": 100,
+      "unit": "items",
+      "source_doc": "d6-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "Maximum page size",
+      "value": 500,
+      "unit": "items",
+      "source_doc": "d6-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "Rate limit increase over v2.0",
+      "value": 100.0,
+      "unit": "%",
+      "source_doc": "d6-007",
+      "derived_from": "(1200 - 600) / 600 * 100 = 100.0%"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "Default retry count increase over v2.0",
+      "value": 2,
+      "unit": "retries",
+      "source_doc": "d6-008",
+      "derived_from": "5 - 3 = 2"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "QuartzQueue",
+      "predicate": "v2.0 deprecation date",
+      "value": "2026-03-31",
+      "unit": "",
+      "source_doc": "d6-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "QuartzQueue",
+      "predicate": "v2.0 shutdown date (returns HTTP 410)",
+      "value": "2026-09-28",
+      "unit": "",
+      "source_doc": "d6-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "General availability date",
+      "value": "2025-10-01",
+      "unit": "",
+      "source_doc": "d6-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "QuartzQueue",
+      "predicate": "v2.0 support window after v3.0 GA",
+      "value": 180,
+      "unit": "days",
+      "source_doc": "d6-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "Token expiry for scoped publish tokens (default)",
+      "value": 3600,
+      "unit": "seconds",
+      "source_doc": "d6-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "Maximum scoped token lifetime",
+      "value": 86400,
+      "unit": "seconds",
+      "source_doc": "d6-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "QuartzQueue",
+      "predicate": "Maximum message body size",
+      "value": 256,
+      "unit": "KiB",
+      "source_doc": "d6-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "QuartzQueue",
+      "predicate": "Maximum message retention period",
+      "value": 7,
+      "unit": "days",
+      "source_doc": "d6-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "QuartzQueue",
+      "predicate": "Dead-letter subscription redelivery delay in v3.0",
+      "value": 60,
+      "unit": "seconds",
+      "source_doc": "d6-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "QuartzQueue",
+      "predicate": "Sample migration project endpoint count to update",
+      "value": 14,
+      "unit": "endpoints",
+      "source_doc": "d6-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "QuartzQueue",
+      "predicate": "Sample migration project endpoints using pagination",
+      "value": 5,
+      "unit": "endpoints",
+      "source_doc": "d6-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "QuartzQueue",
+      "predicate": "Share of sample migration endpoints needing pagination rewrite",
+      "value": 35.7,
+      "unit": "%",
+      "source_doc": "d6-009",
+      "derived_from": "5 / 14 * 100 = 35.7%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "QuartzQueue",
+      "predicate": "Estimated migration effort for sample project",
+      "value": 6,
+      "unit": "person-hours",
+      "source_doc": "d6-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "QuartzQueue",
+      "predicate": "Documented error codes in v3.0 reference",
+      "value": 12,
+      "unit": "codes",
+      "source_doc": "d6-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "QuartzQueue",
+      "predicate": "Documented error codes in v2.0 reference",
+      "value": 9,
+      "unit": "codes",
+      "source_doc": "d6-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "QuartzQueue",
+      "predicate": "New error codes added in v3.0",
+      "value": 3,
+      "unit": "codes",
+      "source_doc": "d6-008",
+      "derived_from": "12 - 9 = 3"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "QuartzQueue",
+      "predicate": "Rate limit compliance target in operations runbook",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d6-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "QuartzQueue",
+      "predicate": "Conformance-test cases in release checklist",
+      "value": 48,
+      "unit": "cases",
+      "source_doc": "d6-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "QuartzQueue",
+      "predicate": "Conformance-test cases passing at v3.0 GA",
+      "value": 47,
+      "unit": "cases",
+      "source_doc": "d6-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "QuartzQueue",
+      "predicate": "Conformance-test pass rate at v3.0 GA",
+      "value": 97.9,
+      "unit": "%",
+      "source_doc": "d6-010",
+      "derived_from": "47 / 48 * 100 = 97.9%"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "Authentication method",
+      "old_value": "Static API key via X-Api-Key header",
+      "new_value": "Bearer token with optional scoped tokens (publish/receive/admin)"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "Pagination scheme and defaults",
+      "old_value": "offset/limit parameters, default limit 50, max 200",
+      "new_value": "cursor-based page_token, default page size 100, max 500"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "Default retry count",
+      "old_value": "3 retries",
+      "new_value": "5 retries"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "Rate limit",
+      "old_value": "600 requests per minute per API key",
+      "new_value": "1200 requests per minute per token"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "Field renames and endpoint shape",
+      "old_value": "msg_body / retry_max / topic_name; acknowledge via DELETE /v2/messages/{message_id}",
+      "new_value": "body / retry_limit / topic_id; acknowledge via POST /v3/messages/{message_id}/ack"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d6-006",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "api_reference_manual"
+    },
+    {
+      "doc_id": "d6-007",
+      "format": "pdf",
+      "version": "v3.0",
+      "role": "api_reference_manual"
+    },
+    {
+      "doc_id": "d6-008",
+      "format": "docx",
+      "version": "v3.0",
+      "role": "migration_guide"
+    },
+    {
+      "doc_id": "d6-009",
+      "format": "md",
+      "version": "v3.0",
+      "role": "developer_faq"
+    },
+    {
+      "doc_id": "d6-010",
+      "format": "xlsx",
+      "version": "v2.0",
+      "role": "operations_runbook"
+    }
+  ]
+}

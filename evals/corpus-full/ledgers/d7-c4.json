@@ -1,0 +1,557 @@
+{
+  "cluster_id": "D7-c4",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "麦岭餐饮连锁集团股份有限公司",
+      "short_name": "麦岭餐饮",
+      "english_name": "Mailin Catering Chain Group Co., Ltd.",
+      "legal_name": "麦岭餐饮连锁集团股份有限公司",
+      "aliases": [
+        "麦岭集团",
+        "MLDG"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "业务板块": [
+          "直营餐饮门店",
+          "加盟业务",
+          "中央厨房与供应链",
+          "外卖及新零售"
+        ],
+        "报告编号": "麦岭预算〔2025〕014号",
+        "报告期": "2025-01-01 至 2025-12-31",
+        "总部": "麦岭市云洲区临江大道 88 号",
+        "管理层": "董事长兼总经理 周慕衡；财务总监 沈黎；营运副总裁 顾晚舟",
+        "预算编制流程要点": [
+          "2024-11-15 启动初版编制",
+          "2024-12-20 董事会审议初版",
+          "2025-02-18 根据新签约门店与原料价格变化出具调整版",
+          "调整版经审计委员会复核后发布"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "麦岭 2025 年度全面预算报告（初版）",
+      "short_name": "预算初版",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "v1.0",
+        "预算初版 v1.0"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "编制基准": "基于 2024 年 1—9 月实际经营数据外推，覆盖 128 家直营门店",
+        "主要假设": [
+          "同店收入增长 4.0%",
+          "食材成本率 34%",
+          "新开直营门店 12 家",
+          "人均人工成本月均 5,600 元"
+        ],
+        "结构": [
+          "收入预算表",
+          "成本费用预算表",
+          "门店开业资本性支出表",
+          "利润与现金流预算表",
+          "预算假设说明"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "麦岭 2025 年度全面预算报告（调整版）",
+      "short_name": "预算调整版",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "v2.0",
+        "预算调整版 v2.0"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "调整依据": [
+          "2024-12 至 2025-01 新签约直营门店由 12 家增至 18 家",
+          "牛肉与食用油采购价格上调",
+          "外卖平台佣金率调整",
+          "加大会员数字化投入"
+        ],
+        "主要假设变更": [
+          "同店收入增长上调至 6.0%",
+          "食材成本率上调至 35.5%",
+          "新开直营门店增至 18 家",
+          "新增数字化营销专项预算"
+        ],
+        "审批记录": "2025-02-28 董事会审议通过调整版"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "麦岭市云洲中央厨房园区",
+      "short_name": "云洲中央厨房",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "云洲园区"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "功能": [
+          "预制半成品生产",
+          "冷链配送",
+          "品控实验室"
+        ],
+        "覆盖门店": "面向麦岭市及周边 3 市共 146 家门店配送",
+        "扩建计划": "2025 年新建 3,200 平方米冷链库"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "沈黎",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "财务总监"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": [
+          "注册会计师，负责预算编制与差异分析",
+          "主导初版与调整版的口径统一",
+          "在预算说明书中负责'预算调整原因与影响'章节"
+        ],
+        "引语主题": [
+          "口径一致性",
+          "调整版测算的谨慎性",
+          "成本率上限控制目标"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "api",
+      "canonical_name": "麦岭预算数据接口 ML-BUDGET-API",
+      "short_name": "ML-BUDGET-API",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "ML-BUDGET-API v1.2"
+      ],
+      "version": "v1.2",
+      "attributes": {
+        "端点": [
+          "/budget/v2/income-plan 收入预算查询",
+          "/budget/v2/cost-plan 成本预算查询",
+          "/budget/v2/store-plan 门店开业计划查询",
+          "/budget/v2/profit-plan 利润预算查询"
+        ],
+        "错误语义": [
+          "400 参数缺失或格式错误",
+          "401 鉴权失败",
+          "404 预算版本不存在",
+          "429 查询频率超限"
+        ],
+        "备注": "xlsx 预算表与接口口径一致，调整版发布后接口同步切换"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "直营门店预算数",
+      "value": 128,
+      "unit": "家",
+      "source_doc": "d7-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "营业收入预算总额",
+      "value": 96000,
+      "unit": "万元",
+      "source_doc": "d7-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "食材成本预算总额",
+      "value": 32640,
+      "unit": "万元",
+      "source_doc": "d7-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "食材成本率",
+      "value": 34,
+      "unit": "%",
+      "source_doc": "d7-016",
+      "derived_from": "32640 / 96000 * 100 = 34.0%"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "人工成本预算总额",
+      "value": 21888,
+      "unit": "万元",
+      "source_doc": "d7-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "营业利润预算总额",
+      "value": 13440,
+      "unit": "万元",
+      "source_doc": "d7-016",
+      "derived_from": "96000 - 32640 - 21888 - 其他费用 28032 = 13440"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "新开直营门店计划数",
+      "value": 12,
+      "unit": "家",
+      "source_doc": "d7-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "同店收入增长率假设",
+      "value": 4,
+      "unit": "%",
+      "source_doc": "d7-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "直营门店预算数",
+      "value": 146,
+      "unit": "家",
+      "source_doc": "d7-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "营业收入预算总额",
+      "value": 108000,
+      "unit": "万元",
+      "source_doc": "d7-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "食材成本预算总额",
+      "value": 38340,
+      "unit": "万元",
+      "source_doc": "d7-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "食材成本率",
+      "value": 35.5,
+      "unit": "%",
+      "source_doc": "d7-017",
+      "derived_from": "38340 / 108000 * 100 = 35.5%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "人工成本预算总额",
+      "value": 23760,
+      "unit": "万元",
+      "source_doc": "d7-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "营业利润预算总额",
+      "value": 15900,
+      "unit": "万元",
+      "source_doc": "d7-017",
+      "derived_from": "108000 - 38340 - 23760 - 其他费用 30000 = 15900"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "新开直营门店计划数",
+      "value": 18,
+      "unit": "家",
+      "source_doc": "d7-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "同店收入增长率假设",
+      "value": 6,
+      "unit": "%",
+      "source_doc": "d7-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "收入预算较初版增幅",
+      "value": 12.5,
+      "unit": "%",
+      "source_doc": "d7-019",
+      "derived_from": "(108000 - 96000) / 96000 * 100 = 12.5%"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "利润预算较初版增幅",
+      "value": 18.3,
+      "unit": "%",
+      "source_doc": "d7-019",
+      "derived_from": "(15900 - 13440) / 13440 * 100 = 18.3%"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "门店预算数较初版增加",
+      "value": 18,
+      "unit": "家",
+      "source_doc": "d7-019",
+      "derived_from": "146 - 128 = 18"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "麦岭市云洲中央厨房园区",
+      "predicate": "新建冷链库面积",
+      "value": 3200,
+      "unit": "平方米",
+      "source_doc": "d7-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "麦岭市云洲中央厨房园区",
+      "predicate": "冷链配送覆盖门店数",
+      "value": 146,
+      "unit": "家",
+      "source_doc": "d7-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "单店平均开业资本性支出预算",
+      "value": 180,
+      "unit": "万元",
+      "source_doc": "d7-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "新店开业资本性支出合计",
+      "value": 3240,
+      "unit": "万元",
+      "source_doc": "d7-018",
+      "derived_from": "18 * 180 = 3240"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "新店开业资本性支出合计",
+      "value": 2160,
+      "unit": "万元",
+      "source_doc": "d7-016",
+      "derived_from": "12 * 180 = 2160"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "数字化营销专项预算",
+      "value": 3600,
+      "unit": "万元",
+      "source_doc": "d7-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "营业利润率",
+      "value": 14.7,
+      "unit": "%",
+      "source_doc": "d7-019",
+      "derived_from": "15900 / 108000 * 100 = 14.7%"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "营业利润率",
+      "value": 14,
+      "unit": "%",
+      "source_doc": "d7-019",
+      "derived_from": "13440 / 96000 * 100 = 14.0%"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "麦岭餐饮连锁集团股份有限公司",
+      "predicate": "初版董事会审议日期",
+      "value": "2024-12-20",
+      "unit": "",
+      "source_doc": "d7-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "麦岭餐饮连锁集团股份有限公司",
+      "predicate": "调整版董事会通过日期",
+      "value": "2025-02-28",
+      "unit": "",
+      "source_doc": "d7-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "麦岭餐饮连锁集团股份有限公司",
+      "predicate": "预算编制启动日期",
+      "value": "2024-11-15",
+      "unit": "",
+      "source_doc": "d7-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "麦岭 2025 年度全面预算报告（初版）",
+      "predicate": "人均人工成本月均预算",
+      "value": 5600,
+      "unit": "元",
+      "source_doc": "d7-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "人均人工成本月均预算",
+      "value": 5750,
+      "unit": "元",
+      "source_doc": "d7-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "人均人工成本月均预算较初版增幅",
+      "value": 2.7,
+      "unit": "%",
+      "source_doc": "d7-019",
+      "derived_from": "(5750 - 5600) / 5600 * 100 = 2.7%"
+    },
+    {
+      "fact_id": "F34",
+      "subject": "麦岭餐饮连锁集团股份有限公司",
+      "predicate": "外卖业务收入占收入预算比重",
+      "value": 22,
+      "unit": "%",
+      "source_doc": "d7-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "麦岭 2025 年度全面预算报告（调整版）",
+      "predicate": "食材成本预算较初版增幅",
+      "value": 17.5,
+      "unit": "%",
+      "source_doc": "d7-019",
+      "derived_from": "(38340 - 32640) / 32640 * 100 = 17.5%"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "直营门店预算数",
+      "old_value": "128 家（新开 12 家）",
+      "new_value": "146 家（新开 18 家）"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "营业收入预算总额",
+      "old_value": "96,000 万元",
+      "new_value": "108,000 万元"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "食材成本率",
+      "old_value": "34.0%",
+      "new_value": "35.5%"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "营业利润预算总额",
+      "old_value": "13,440 万元",
+      "new_value": "15,900 万元"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "同店收入增长率假设",
+      "old_value": "4.0%",
+      "new_value": "6.0%"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d7-016",
+      "format": "xlsx",
+      "version": "v1.0",
+      "role": "initial_budget_workbook"
+    },
+    {
+      "doc_id": "d7-017",
+      "format": "xlsx",
+      "version": "v2.0",
+      "role": "revised_budget_workbook"
+    },
+    {
+      "doc_id": "d7-018",
+      "format": "xlsx",
+      "version": "v2.0",
+      "role": "capex_schedule_appendix"
+    },
+    {
+      "doc_id": "d7-019",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "budget_revision_report"
+    },
+    {
+      "doc_id": "d7-020",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "budget_assumptions_memo"
+    }
+  ]
+}

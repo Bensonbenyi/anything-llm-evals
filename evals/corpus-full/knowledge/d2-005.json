@@ -1,0 +1,1692 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d2-005",
+    "title": "2024 版至 2025 版主协议变更说明与谈判纪要（恒泰数科—云驰智算）",
+    "domain": "D2",
+    "sub_domain": "D2.3 合作与合规协议",
+    "format": "md",
+    "doc_version": "2025",
+    "summary": "本文档记录恒泰数科与云驰智算之间 2024 版至 2025 版主协议的变更说明与谈判纪要，包括服务方沈砚青与客户方顾岚的立场要点及双方达成的折中方案。核心变更共五项：可用性承诺阈值由 99.9% 上调至 99.95%，SLA 赔付阶梯由两档细化为三档，单月赔付上限由月服务费 15%（12960 元）上调至 25%（21600 元），P1 致命故障响应时限由 30 分钟缩短至 15 分钟，重大故障 RCA 报告交付时限由 72 小时缩短至 48 小时。",
+    "topics": [
+      "主协议续签",
+      "SLA 条款",
+      "赔付机制",
+      "停机事件复盘",
+      "云数据库托管服务",
+      "SLA 赔付条款变更",
+      "可用性承诺阈值",
+      "赔付阶梯",
+      "赔付上限",
+      "故障响应时限",
+      "RCA 报告交付时限",
+      "谈判纪要",
+      "SLA 赔付阶梯",
+      "可用性算例",
+      "商务折让",
+      "主协议变更",
+      "过渡期与旧版废止",
+      "合规审查",
+      "等保备案",
+      "SLA 赔付",
+      "可用性承诺",
+      "签署纪要"
+    ],
+    "entities": [
+      {
+        "name": "恒泰数科（北京）有限公司",
+        "type": "organization",
+        "aliases": [
+          "甲方",
+          "客户方"
+        ]
+      },
+      {
+        "name": "云驰智算云计算有限公司",
+        "type": "organization",
+        "aliases": [
+          "乙方",
+          "服务方"
+        ]
+      },
+      {
+        "name": "驰云数据库 StarDB 托管版",
+        "type": "product",
+        "aliases": [
+          "StarDB"
+        ]
+      },
+      {
+        "name": "沈砚青",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "顾岚",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "云驰华东数据中心",
+        "type": "location",
+        "aliases": [
+          "DC-SZ-02"
+        ]
+      },
+      {
+        "name": "《云数据库服务主协议（2024 版）》",
+        "type": "publication",
+        "aliases": [
+          "2024 版主协议"
+        ]
+      },
+      {
+        "name": "恒泰数科",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "云驰智算",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "SLA 赔付阶梯",
+        "type": "term",
+        "aliases": [
+          "赔付阶梯"
+        ]
+      },
+      {
+        "name": "RCA 报告",
+        "type": "term",
+        "aliases": [
+          "故障根因分析报告"
+        ]
+      },
+      {
+        "name": "服务信用额度",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "云驰华东数据中心（苏州园区）",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "P1 级工单流程",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "云数据库服务主协议（2024 版）",
+        "type": "publication",
+        "aliases": [
+          "旧版主协议"
+        ]
+      },
+      {
+        "name": "苏州云仲裁中心",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "d2-002 主协议",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "d2-004 补充条款",
+        "type": "publication",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-03",
+      "effective_date": "2025-04-01",
+      "supersedes": "not-stated",
+      "time_scope": "2025"
+    },
+    "sections": [
+      {
+        "heading": "文档说明与关联文档",
+        "chunk_ids": [
+          "72866798-0ffe-4569-9448-ae9c3f763c40"
+        ]
+      },
+      {
+        "heading": "一、续签背景与谈判双方立场",
+        "chunk_ids": [
+          "ce9f85d0-a53a-45a6-88dc-6f4ea1da1061",
+          "b2d8c7ad-2a01-4110-899c-d045dc17f66e"
+        ]
+      },
+      {
+        "heading": "谈判纪要（一）",
+        "chunk_ids": [
+          "2bd6eaba-af6f-427c-accc-6d4335bbc72b"
+        ]
+      },
+      {
+        "heading": "二、五项核心变更逐条对照",
+        "chunk_ids": [
+          "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+          "c51e5e26-55a4-4799-9379-8510725eba15",
+          "4a487a5f-1ab2-48f2-bd8c-fc6bf20766a5"
+        ]
+      },
+      {
+        "heading": "2.1 变更一：可用性承诺阈值（C1）",
+        "chunk_ids": [
+          "2bd6eaba-af6f-427c-accc-6d4335bbc72b"
+        ]
+      },
+      {
+        "heading": "2.2 变更二：SLA 赔付阶梯（C2）",
+        "chunk_ids": [
+          "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+          "c51e5e26-55a4-4799-9379-8510725eba15"
+        ]
+      },
+      {
+        "heading": "2.3 变更三：单月赔付上限（C3）",
+        "chunk_ids": [
+          "c51e5e26-55a4-4799-9379-8510725eba15"
+        ]
+      },
+      {
+        "heading": "2.4 变更四：P1 致命故障响应时限（C4）",
+        "chunk_ids": [
+          "c51e5e26-55a4-4799-9379-8510725eba15",
+          "4a487a5f-1ab2-48f2-bd8c-fc6bf20766a5"
+        ]
+      },
+      {
+        "heading": "2.5 变更五：重大故障 RCA 报告交付时限（C5）",
+        "chunk_ids": [
+          "4a487a5f-1ab2-48f2-bd8c-fc6bf20766a5"
+        ]
+      },
+      {
+        "heading": "三、赔付上限增幅测算与商务折让安排",
+        "chunk_ids": [
+          "4a487a5f-1ab2-48f2-bd8c-fc6bf20766a5"
+        ]
+      },
+      {
+        "heading": "商务折让安排",
+        "chunk_ids": [
+          "b963b60b-1c9d-4da1-83d7-8fe4836aea2e"
+        ]
+      },
+      {
+        "heading": "四、苏州园区两次停机事件复盘与条款修订动因",
+        "chunk_ids": [
+          "b963b60b-1c9d-4da1-83d7-8fe4836aea2e"
+        ]
+      },
+      {
+        "heading": "两次停机事件与条款修订动因",
+        "chunk_ids": [
+          "6ff7f120-a435-41a0-bb6a-4b323440de1f"
+        ]
+      },
+      {
+        "heading": "五、变更通知、过渡期安排与旧版废止条款",
+        "chunk_ids": [
+          "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+          "ee9daa11-fcfa-4dc5-b94c-d88154a896e3"
+        ]
+      },
+      {
+        "heading": "六、合规审查要点与等保备案一致性确认",
+        "chunk_ids": [
+          "cf9ad3cf-4b0c-460d-92be-4545cec715d8"
+        ]
+      },
+      {
+        "heading": "七、双方确认清单与签署页",
+        "chunk_ids": [
+          "cf9ad3cf-4b0c-460d-92be-4545cec715d8"
+        ]
+      },
+      {
+        "heading": "变更确认清单与签署页",
+        "chunk_ids": [
+          "964af645-e736-4326-87e9-8268657b4860"
+        ]
+      },
+      {
+        "heading": "全文完",
+        "chunk_ids": [
+          "857872bb-7dc9-4dd8-b635-ea0eba921d8d"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d2-005-c001",
+      "doc_id": "d2-005",
+      "chunk_id": "72866798-0ffe-4569-9448-ae9c3f763c40",
+      "claim_type": "fact",
+      "section": "文档说明与关联文档",
+      "subject": "2024 版至 2025 版主协议变更说明与谈判纪要（恒泰数科—云驰智算）",
+      "predicate": "文档编号",
+      "object": "d2-005",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c002",
+      "doc_id": "d2-005",
+      "chunk_id": "72866798-0ffe-4569-9448-ae9c3f763c40",
+      "claim_type": "fact",
+      "section": "文档说明与关联文档",
+      "subject": "2024 版至 2025 版主协议变更说明与谈判纪要（恒泰数科—云驰智算）",
+      "predicate": "编制参与方",
+      "object": "恒泰数科（北京）有限公司采购部、云驰智算云计算有限公司客户成功部",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c003",
+      "doc_id": "d2-005",
+      "chunk_id": "72866798-0ffe-4569-9448-ae9c3f763c40",
+      "claim_type": "temporal",
+      "section": "文档说明与关联文档",
+      "subject": "2024 版至 2025 版主协议变更说明与谈判纪要（恒泰数科—云驰智算）",
+      "predicate": "编制时间",
+      "object": "2025-03",
+      "normalized": {
+        "value": "2025-03"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c004",
+      "doc_id": "d2-005",
+      "chunk_id": "ce9f85d0-a53a-45a6-88dc-6f4ea1da1061",
+      "claim_type": "fact",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "恒泰数科（北京）有限公司",
+      "predicate": "统一社会信用代码",
+      "object": "91110108MA01HT666K",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c005",
+      "doc_id": "d2-005",
+      "chunk_id": "ce9f85d0-a53a-45a6-88dc-6f4ea1da1061",
+      "claim_type": "relation",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "恒泰数科（北京）有限公司",
+      "predicate": "商务对接人",
+      "object": "顾岚（采购总监）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c006",
+      "doc_id": "d2-005",
+      "chunk_id": "ce9f85d0-a53a-45a6-88dc-6f4ea1da1061",
+      "claim_type": "fact",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "云驰智算云计算有限公司",
+      "predicate": "统一社会信用代码",
+      "object": "91320505MA1YCX888X",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c007",
+      "doc_id": "d2-005",
+      "chunk_id": "ce9f85d0-a53a-45a6-88dc-6f4ea1da1061",
+      "claim_type": "relation",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "云驰智算云计算有限公司",
+      "predicate": "法定代表人",
+      "object": "沈砚青",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c008",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "temporal",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "原《云数据库服务主协议（2024 版）》",
+      "predicate": "生效日期",
+      "object": "2024-04-01",
+      "normalized": {
+        "value": "2024-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c009",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "numeric",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "原《云数据库服务主协议（2024 版）》",
+      "predicate": "协议期",
+      "object": "24 个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c010",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "fact",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "驰云数据库 StarDB 托管版",
+      "predicate": "产品编号与版本",
+      "object": "P-DB-2025，版本 v5.2",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c011",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "fact",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "驰云数据库 StarDB 托管版托管服务",
+      "predicate": "主服务机房",
+      "object": "云驰华东数据中心（苏州园区，机房编号 DC-SZ-02）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c012",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "numeric",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "原《云数据库服务主协议（2024 版）》托管服务",
+      "predicate": "存储资源配额",
+      "object": "500 TB",
+      "normalized": {
+        "value": "500",
+        "unit": "TB"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c013",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "numeric",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "原《云数据库服务主协议（2024 版）》托管服务",
+      "predicate": "峰值查询吞吐承诺",
+      "object": "120000 QPS",
+      "normalized": {
+        "value": "120000",
+        "unit": "QPS"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c014",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "numeric",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "原《云数据库服务主协议（2024 版）》托管服务",
+      "predicate": "月服务费",
+      "object": "86400 元",
+      "normalized": {
+        "value": "86400",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c015",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "numeric",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "原《云数据库服务主协议（2024 版）》托管服务",
+      "predicate": "年度服务费合计",
+      "object": "1036800 元",
+      "normalized": {
+        "value": "1036800",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c016",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "temporal",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "2025 年续签协议",
+      "predicate": "生效日期与续签期",
+      "object": "自 2025-04-01 起生效，续签期仍为 24 个月",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c017",
+      "doc_id": "d2-005",
+      "chunk_id": "b2d8c7ad-2a01-4110-899c-d045dc17f66e",
+      "claim_type": "fact",
+      "section": "一、续签背景与谈判双方立场",
+      "subject": "2025 年上半年",
+      "predicate": "停机事件次数",
+      "object": "两次（详见第四章）",
+      "confidence": "high",
+      "notes": "触发 2025 年初续签谈判的背景事实"
+    },
+    {
+      "claim_id": "d2-005-c018",
+      "doc_id": "d2-005",
+      "chunk_id": "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+      "claim_type": "fact",
+      "section": "谈判纪要（一）",
+      "subject": "服务方代表沈砚青",
+      "predicate": "谈判立场要点之一",
+      "object": "主张以服务信用额度代替现金赔付，以降低现金流压力并绑定长期合作",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c019",
+      "doc_id": "d2-005",
+      "chunk_id": "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+      "claim_type": "fact",
+      "section": "谈判纪要（一）",
+      "subject": "服务方代表沈砚青",
+      "predicate": "谈判立场要点之二",
+      "object": "同意上调赔付上限，以换取三年期框架协议的合作意向",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c020",
+      "doc_id": "d2-005",
+      "chunk_id": "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+      "claim_type": "fact",
+      "section": "谈判纪要（一）",
+      "subject": "服务方代表沈砚青",
+      "predicate": "谈判立场要点之三",
+      "object": "承诺每季度向客户开放可用性明细账单，提高计量透明度",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c021",
+      "doc_id": "d2-005",
+      "chunk_id": "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+      "claim_type": "fact",
+      "section": "谈判纪要（一）",
+      "subject": "客户方对接人顾岚",
+      "predicate": "提出的验收要求要点",
+      "object": "月度可用性须出具第三方探测报告；赔付金额按月自动抵扣下期账单；重大故障须在 48 小时内出具 RCA 报告",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c022",
+      "doc_id": "d2-005",
+      "chunk_id": "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+      "claim_type": "fact",
+      "section": "谈判纪要（一）",
+      "subject": "恒泰数科—云驰智算双方",
+      "predicate": "赔付形式上的折中方案",
+      "object": "不采用纯服务信用额度模式，赔付金额按月核算后自动抵扣下期账单；三年期框架作为意向保留，本轮先签署 24 个月续签协议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c023",
+      "doc_id": "d2-005",
+      "chunk_id": "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+      "claim_type": "numeric",
+      "section": "2.1 变更一：可用性承诺阈值（C1）",
+      "subject": "2024 版主协议",
+      "predicate": "可用性承诺阈值",
+      "object": "99.9%",
+      "normalized": {
+        "value": "99.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c024",
+      "doc_id": "d2-005",
+      "chunk_id": "2bd6eaba-af6f-427c-accc-6d4335bbc72b",
+      "claim_type": "numeric",
+      "section": "2.1 变更一：可用性承诺阈值（C1）",
+      "subject": "2025 版主协议",
+      "predicate": "可用性承诺阈值",
+      "object": "99.95%",
+      "normalized": {
+        "value": "99.95",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c025",
+      "doc_id": "d2-005",
+      "chunk_id": "c51e5e26-55a4-4799-9379-8510725eba15",
+      "claim_type": "fact",
+      "section": "2.2 变更二：SLA 赔付阶梯（C2）",
+      "subject": "2024 版 SLA 赔付阶梯",
+      "predicate": "赔付阶梯结构",
+      "object": "两档结构：可用性 <99.0% 赔付月服务费的 20%；99.0%（含）至 99.9%（不含）赔付月服务费的 10%；可用性 ≥99.9% 不赔付",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c026",
+      "doc_id": "d2-005",
+      "chunk_id": "c51e5e26-55a4-4799-9379-8510725eba15",
+      "claim_type": "fact",
+      "section": "2.2 变更二：SLA 赔付阶梯（C2）",
+      "subject": "2025 版 SLA 赔付阶梯",
+      "predicate": "赔付阶梯结构",
+      "object": "三档结构：可用性 <99.0% 赔付月服务费的 30%；99.0%（含）至 99.5%（不含）赔付月服务费的 15%；99.5%（含）至 99.95%（不含）赔付月服务费的 8%；可用性 ≥99.95% 不赔付",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c027",
+      "doc_id": "d2-005",
+      "chunk_id": "c51e5e26-55a4-4799-9379-8510725eba15",
+      "claim_type": "numeric",
+      "section": "2.3 变更三：单月赔付上限（C3）",
+      "subject": "2024 版主协议",
+      "predicate": "单月赔付上限",
+      "object": "月服务费的 15%，即 12960 元",
+      "normalized": {
+        "value": "12960",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c028",
+      "doc_id": "d2-005",
+      "chunk_id": "c51e5e26-55a4-4799-9379-8510725eba15",
+      "claim_type": "numeric",
+      "section": "2.3 变更三：单月赔付上限（C3）",
+      "subject": "2025 版主协议",
+      "predicate": "单月赔付上限",
+      "object": "月服务费的 25%，即 21600 元",
+      "normalized": {
+        "value": "21600",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c029",
+      "doc_id": "d2-005",
+      "chunk_id": "4a487a5f-1ab2-48f2-bd8c-fc6bf20766a5",
+      "claim_type": "temporal",
+      "section": "2.4 变更四：P1 致命故障响应时限（C4）",
+      "subject": "2024 版主协议",
+      "predicate": "P1 致命故障响应时限",
+      "object": "30 分钟",
+      "normalized": {
+        "value": "30",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c030",
+      "doc_id": "d2-005",
+      "chunk_id": "4a487a5f-1ab2-48f2-bd8c-fc6bf20766a5",
+      "claim_type": "temporal",
+      "section": "2.4 变更四：P1 致命故障响应时限（C4）",
+      "subject": "2025 版主协议",
+      "predicate": "P1 致命故障响应时限",
+      "object": "15 分钟",
+      "normalized": {
+        "value": "15",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c031",
+      "doc_id": "d2-005",
+      "chunk_id": "4a487a5f-1ab2-48f2-bd8c-fc6bf20766a5",
+      "claim_type": "fact",
+      "section": "2.4 变更四：P1 致命故障响应时限（C4）",
+      "subject": "P2 严重故障与 P3 一般故障响应时限",
+      "predicate": "两版主协议中的变化情况",
+      "object": "P2 严重故障响应时限维持 30 分钟内，P3 一般故障响应时限维持 4 小时内，两版保持一致，三级工单响应分级机制不变",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c032",
+      "doc_id": "d2-005",
+      "chunk_id": "4a487a5f-1ab2-48f2-bd8c-fc6bf20766a5",
+      "claim_type": "numeric",
+      "section": "三、赔付上限增幅测算与商务折让安排",
+      "subject": "赔付上限（按月服务费 86400 元计算）",
+      "predicate": "2025 版相对 2024 版的增幅",
+      "object": "66.7%",
+      "normalized": {
+        "value": "66.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "计算式：（21600 − 12960）÷ 12960 × 100 = 66.7%"
+    },
+    {
+      "claim_id": "d2-005-c033",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "30 天自然月的月度可用性计量总时长",
+      "predicate": "总时长",
+      "object": "43200 分钟",
+      "normalized": {
+        "value": "43200",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c034",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 年 5 月不可用时长",
+      "predicate": "时长",
+      "object": "432 分钟",
+      "normalized": {
+        "value": "432",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c035",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 年 5 月月度可用性",
+      "predicate": "可用性",
+      "object": "99.0%",
+      "normalized": {
+        "value": "99.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "计算方式：（43200 − 432）÷ 43200 × 100"
+    },
+    {
+      "claim_id": "d2-005-c036",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 年 5 月按 2025 版阶梯的赔付比例",
+      "predicate": "赔付档比例",
+      "object": "15%",
+      "normalized": {
+        "value": "15",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c037",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 年 5 月赔付金额",
+      "predicate": "金额",
+      "object": "12960 元",
+      "normalized": {
+        "value": "12960",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "计算方式：86400 × 0.15"
+    },
+    {
+      "claim_id": "d2-005-c038",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 年 6 月不可用时长",
+      "predicate": "时长",
+      "object": "216 分钟",
+      "normalized": {
+        "value": "216",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c039",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 年 6 月月度可用性",
+      "predicate": "可用性",
+      "object": "99.5%",
+      "normalized": {
+        "value": "99.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c040",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 年 6 月按 2025 版阶梯的赔付比例",
+      "predicate": "赔付档比例",
+      "object": "8%",
+      "normalized": {
+        "value": "8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c041",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 年 6 月赔付金额",
+      "predicate": "金额",
+      "object": "6912 元",
+      "normalized": {
+        "value": "6912",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "计算方式：86400 × 0.08"
+    },
+    {
+      "claim_id": "d2-005-c042",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "2025 版单月赔付上限",
+      "predicate": "金额上限",
+      "object": "21600 元",
+      "normalized": {
+        "value": "21600",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c043",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "2025 年 5 月与 6 月两笔赔付",
+      "predicate": "处理方式",
+      "object": "均未超过 2025 版单月赔付上限 21600 元，按约按月自动抵扣下期账单",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c044",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "按 2024 版阶梯复算时 5 月与 6 月（可用性 99.0% 与 99.5%）的赔付档比例",
+      "predicate": "赔付档比例",
+      "object": "10%",
+      "normalized": {
+        "value": "10",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "落入旧版 99.0%（含）至 99.9%（不含）区间，各应赔付 86400 × 10% = 8640 元"
+    },
+    {
+      "claim_id": "d2-005-c045",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "2025 年 5 月与 6 月按旧版免赔线（≥99.9%）的赔付结论",
+      "predicate": "赔付结论",
+      "object": "两月可用性均低于旧版免赔线 ≥99.9%，故在旧版口径下亦须赔付",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c046",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "relation",
+      "section": "n/a",
+      "subject": "2025 版阶梯相对 2024 版对 99.0% 至 99.5% 区间的赔付比例调整",
+      "predicate": "调整方向",
+      "object": "5 月区间赔付比例由 10% 上调至 15%（12960 元），6 月区间赔付比例由 10% 调整为 8%（6912 元）",
+      "confidence": "high",
+      "notes": "跨 chunk，support_chunk_ids 含 chunk_index 7"
+    },
+    {
+      "claim_id": "d2-005-c047",
+      "doc_id": "d2-005",
+      "chunk_id": "14148f82-9c02-4527-8811-615c91be523a",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "甲方坚持细化赔付阶梯的目的",
+      "predicate": "目的",
+      "object": "使 99.0% 至 99.5% 区间内较低可用性月份获得更高赔付，同时使接近新免赔线的月份计入较低档，实现赔付与实际服务质量的精确匹配",
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "2bee085d-2352-4965-979e-9c5b40683530"
+      ]
+    },
+    {
+      "claim_id": "d2-005-c048",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "fact",
+      "section": "商务折让安排",
+      "subject": "服务方提供的实质折让内容",
+      "predicate": "构成",
+      "object": "赔付上限上调（增幅 66.7%）、阶梯细化及最低档比例提升",
+      "confidence": "high",
+      "notes": "背景为甲方接受 24 个月续签期"
+    },
+    {
+      "claim_id": "d2-005-c049",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "numeric",
+      "section": "商务折让安排",
+      "subject": "月服务费",
+      "predicate": "金额",
+      "object": "86400 元",
+      "normalized": {
+        "value": "86400",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "维持不变"
+    },
+    {
+      "claim_id": "d2-005-c050",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "numeric",
+      "section": "商务折让安排",
+      "subject": "年度服务费合计",
+      "predicate": "金额",
+      "object": "1036800 元",
+      "normalized": {
+        "value": "1036800",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "维持不变"
+    },
+    {
+      "claim_id": "d2-005-c051",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "fact",
+      "section": "商务折让安排",
+      "subject": "三年期框架",
+      "predicate": "安排",
+      "object": "作为后续合作意向，届时将另行签署补充协议，不在本轮续签范围内",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c052",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "fact",
+      "section": "商务折让安排",
+      "subject": "季度可用性明细账单",
+      "predicate": "开放时间",
+      "object": "自新版生效当月起向甲方开放",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c053",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "temporal",
+      "section": "四、苏州园区两次停机事件复盘与条款修订动因",
+      "subject": "云驰华东数据中心（苏州园区）上游专线抖动事件",
+      "predicate": "发生日期",
+      "object": "2025 年 5 月 2 日",
+      "normalized": {
+        "value": "2025-05-02",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c054",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "fact",
+      "section": "四、苏州园区两次停机事件复盘与条款修订动因",
+      "subject": "2025 年 5 月 2 日停机事件",
+      "predicate": "原因与结果",
+      "object": "上游专线抖动引发主备切换，构成 5 月停机事件，当月累计不可用 432 分钟，月度可用性降至 99.0%",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c055",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "fact",
+      "section": "四、苏州园区两次停机事件复盘与条款修订动因",
+      "subject": "5 月事件后的服务方处置",
+      "predicate": "处置",
+      "object": "启动 P1 级工单流程，主备副本按设计完成切换，业务在恢复时间目标内恢复，但专线抖动的根因定位与线路加固耗时较长",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c056",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "temporal",
+      "section": "四、苏州园区两次停机事件复盘与条款修订动因",
+      "subject": "机房空调管路渗水导致部分机柜降载事件",
+      "predicate": "发生日期",
+      "object": "2025 年 6 月 14 日",
+      "normalized": {
+        "value": "2025-06-14",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c057",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "fact",
+      "section": "四、苏州园区两次停机事件复盘与条款修订动因",
+      "subject": "2025 年 6 月 14 日停机事件",
+      "predicate": "原因与结果",
+      "object": "机房空调管路渗水导致部分机柜降载，构成 6 月停机事件，持续时长 216 分钟，当月可用性为 99.5%",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c058",
+      "doc_id": "d2-005",
+      "chunk_id": "b963b60b-1c9d-4da1-83d7-8fe4836aea2e",
+      "claim_type": "fact",
+      "section": "四、苏州园区两次停机事件复盘与条款修订动因",
+      "subject": "两次停机事件的 SLA 处理",
+      "predicate": "处理",
+      "object": "均触发 SLA 赔付流程，服务方按约定出具了 RCA 报告，赔付金额按月自动抵扣下期账单",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c059",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "fact",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "两次停机事件",
+      "predicate": "作为条款修订的直接动因",
+      "object": "两次停机事件是本次条款修订的直接动因",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c060",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "fact",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "甲方复盘结论",
+      "predicate": "对原两档阶梯在 99.0% 至 99.9% 区间内设置的档位评价",
+      "object": "仅设单一 10% 档，无法区分 99.0% 与 99.5% 等不同服务质量的赔付差异，故主张按区间细化阶梯",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c061",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "numeric",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "P1 响应时限（服务方提出的对价方案）",
+      "predicate": "由旧值缩短至的新值",
+      "object": "15 分钟",
+      "normalized": {
+        "value": "15",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": "原文：以 P1 响应时限由 30 分钟缩短至 15 分钟"
+    },
+    {
+      "claim_id": "d2-005-c062",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "numeric",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "P1 响应时限（服务方提出的对价方案）",
+      "predicate": "缩短前的旧值",
+      "object": "30 分钟",
+      "normalized": {
+        "value": "30",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c063",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "numeric",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "RCA 交付时限（服务方提出的对价方案）",
+      "predicate": "由旧值缩短至的新值",
+      "object": "48 小时",
+      "normalized": {
+        "value": "48",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "原文：RCA 交付时限由 72 小时缩短至 48 小时"
+    },
+    {
+      "claim_id": "d2-005-c064",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "numeric",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "RCA 交付时限（服务方提出的对价方案）",
+      "predicate": "缩短前的旧值",
+      "object": "72 小时",
+      "normalized": {
+        "value": "72",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c065",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "fact",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "服务方提出的对价内容",
+      "predicate": "换取甲方接受的新承诺阈值",
+      "object": "99.95%",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c066",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "fact",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "苏州园区的供电冗余配置",
+      "predicate": "配置内容",
+      "object": "2N UPS + 双路市电 + 柴油发电机",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c067",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "fact",
+      "section": "两次停机事件与条款修订动因",
+      "subject": "基础设施整改方案与空调管路巡检机制",
+      "predicate": "跟踪方式",
+      "object": "纳入季度服务健康报告跟踪范围",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c068",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "procedure",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "变更通知（主协议、SLA 补充条款或其附件）",
+      "predicate": "通知要求",
+      "object": "任一方变更须提前 30 天以书面形式通知对方，经双方书面确认后方可生效；未按期通知的变更不产生约束力",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c069",
+      "doc_id": "d2-005",
+      "chunk_id": "6ff7f120-a435-41a0-bb6a-4b323440de1f",
+      "claim_type": "fact",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "商务对接渠道",
+      "predicate": "指定对接人/部门",
+      "object": "甲方采购总监顾岚与乙方客户成功部",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c070",
+      "doc_id": "d2-005",
+      "chunk_id": "ee9daa11-fcfa-4dc5-b94c-d88154a896e3",
+      "claim_type": "temporal",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "过渡期安排",
+      "predicate": "新版生效日期",
+      "object": "2025-04-01",
+      "normalized": {
+        "value": "2025-04-01",
+        "unit": "日期"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c071",
+      "doc_id": "d2-005",
+      "chunk_id": "ee9daa11-fcfa-4dc5-b94c-d88154a896e3",
+      "claim_type": "procedure",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "过渡期安排（2025-04-01 新版生效之前）",
+      "predicate": "执行口径",
+      "object": "双方继续按《云数据库服务主协议（2024 版）》条款执行，可用性计量、赔付核算与响应时限均沿用旧版口径",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c072",
+      "doc_id": "d2-005",
+      "chunk_id": "ee9daa11-fcfa-4dc5-b94c-d88154a896e3",
+      "claim_type": "procedure",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "新版生效当月的切换范围",
+      "predicate": "全面切换至 2025 版的项目",
+      "object": "可用性计量口径、赔付阶梯、赔付上限、P1 响应时限及 RCA 交付时限，切换当月账单即按新版核算，第三方探测报告同步切换至新阈值口径",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c073",
+      "doc_id": "d2-005",
+      "chunk_id": "ee9daa11-fcfa-4dc5-b94c-d88154a896e3",
+      "claim_type": "temporal",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "《云数据库服务主协议（2024 版）》",
+      "predicate": "旧版废止日期",
+      "object": "自 2025-04-01 起正式废止并存档为 d2-003，不再作为赔付与考核依据",
+      "normalized": {
+        "value": "2025-04-01",
+        "unit": "日期"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c074",
+      "doc_id": "d2-005",
+      "chunk_id": "ee9daa11-fcfa-4dc5-b94c-d88154a896e3",
+      "claim_type": "fact",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "《云数据库服务主协议（2024 版）》",
+      "predicate": "签署与生效日期",
+      "object": "2024-03-15 签署、2024-04-01 生效",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c075",
+      "doc_id": "d2-005",
+      "chunk_id": "ee9daa11-fcfa-4dc5-b94c-d88154a896e3",
+      "claim_type": "fact",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "《云数据库服务主协议（2024 版）》旧版参数",
+      "predicate": "可用性承诺与赔付阶梯及上限",
+      "object": "可用性承诺 99.9%、最低档赔付 20%、中间档 10%、单月赔付上限 15%（12960 元）",
+      "confidence": "high",
+      "notes": "旧参数仅作历史对照与审计追溯之用"
+    },
+    {
+      "claim_id": "d2-005-c076",
+      "doc_id": "d2-005",
+      "chunk_id": "ee9daa11-fcfa-4dc5-b94c-d88154a896e3",
+      "claim_type": "fact",
+      "section": "五、变更通知、过渡期安排与旧版废止条款",
+      "subject": "《云数据库服务主协议（2024 版）》旧版参数",
+      "predicate": "P1 响应与 RCA 交付时限",
+      "object": "P1 响应 30 分钟、RCA 交付 72 小时",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c077",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "fact",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "云驰华东数据中心（苏州园区）",
+      "predicate": "网络安全等级保护备案",
+      "object": "已完成网络安全等级保护第三级备案，备案号为苏等保 3205050220441（虚构备案号）",
+      "confidence": "high",
+      "notes": "满足甲方保险核心业务系统的托管合规要求，与新版协议数据保护条款保持一致"
+    },
+    {
+      "claim_id": "d2-005-c078",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "numeric",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "数据保护参数（维持不变）",
+      "predicate": "恢复点目标 RPO",
+      "object": "≤ 15 秒",
+      "normalized": {
+        "value": "15",
+        "unit": "秒"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c079",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "numeric",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "数据保护参数（维持不变）",
+      "predicate": "恢复时间目标 RTO",
+      "object": "≤ 600 秒",
+      "normalized": {
+        "value": "600",
+        "unit": "秒"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c080",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "numeric",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "数据保护参数（维持不变）",
+      "predicate": "备份保留时长",
+      "object": "7 天",
+      "normalized": {
+        "value": "7",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c081",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "fact",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "数据保护参数（维持不变）",
+      "predicate": "复制方式",
+      "object": "采用跨机房异步复制",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c082",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "fact",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "甲方（恒泰数科）",
+      "predicate": "统一社会信用代码",
+      "object": "91110108MA01HT666K",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c083",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "fact",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "乙方（云驰智算）",
+      "predicate": "统一社会信用代码",
+      "object": "91320505MA1YCX888X",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c084",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "fact",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "争议解决条款（维持不变）",
+      "predicate": "争议解决方式",
+      "object": "因协议产生的争议提交虚构的苏州云仲裁中心仲裁，适用中国法律",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c085",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "fact",
+      "section": "六、合规审查要点与等保备案一致性确认",
+      "subject": "乙方服务承诺",
+      "predicate": "服务承诺内容",
+      "object": "7×24 小时故障受理、三级工单响应分级、每季度出具服务健康报告，以及季度可用性明细账单开放，均已写入新版协议附件作为服务考核依据",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c086",
+      "doc_id": "d2-005",
+      "chunk_id": "cf9ad3cf-4b0c-460d-92be-4545cec715d8",
+      "claim_type": "fact",
+      "section": "七、双方确认清单与签署页",
+      "subject": "双方确认的变更事项",
+      "predicate": "与正文及补充条款的一致性",
+      "object": "与正文及 d2-004 补充条款完全一致",
+      "confidence": "medium",
+      "notes": "chunk 仅含该节开头，逐项确认清单内容未在本批提供"
+    },
+    {
+      "claim_id": "d2-005-c087",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "可用性承诺阈值（2025 版）",
+      "predicate": "取值",
+      "object": "99.95%",
+      "normalized": {
+        "value": "99.95",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "2024 版为 99.9%"
+    },
+    {
+      "claim_id": "d2-005-c088",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "可用性承诺阈值（2024 版）",
+      "predicate": "取值",
+      "object": "99.9%",
+      "normalized": {
+        "value": "99.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c089",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "fact",
+      "section": "变更确认清单与签署页",
+      "subject": "SLA 赔付阶梯（2025 版）",
+      "predicate": "档位结构",
+      "object": "30%/15%/8% 三档",
+      "normalized": {
+        "value": "30%/15%/8% 三档"
+      },
+      "confidence": "high",
+      "notes": "2024 版为 20%/10% 两档"
+    },
+    {
+      "claim_id": "d2-005-c090",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "fact",
+      "section": "变更确认清单与签署页",
+      "subject": "SLA 赔付阶梯（2024 版）",
+      "predicate": "档位结构",
+      "object": "20%/10% 两档",
+      "normalized": {
+        "value": "20%/10% 两档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c091",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "单月赔付上限（2025 版）",
+      "predicate": "取值",
+      "object": "25%（21600 元）",
+      "normalized": {
+        "value": "25",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "2024 版为 15%（12960 元）"
+    },
+    {
+      "claim_id": "d2-005-c092",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "单月赔付上限（2024 版）",
+      "predicate": "取值",
+      "object": "15%（12960 元）",
+      "normalized": {
+        "value": "15",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c093",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "P1 致命故障响应时限（2025 版）",
+      "predicate": "时限",
+      "object": "15 分钟",
+      "normalized": {
+        "value": "15",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": "2024 版为 30 分钟"
+    },
+    {
+      "claim_id": "d2-005-c094",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "P1 致命故障响应时限（2024 版）",
+      "predicate": "时限",
+      "object": "30 分钟",
+      "normalized": {
+        "value": "30",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c095",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "RCA 报告交付时限（2025 版）",
+      "predicate": "时限",
+      "object": "48 小时",
+      "normalized": {
+        "value": "48",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "2024 版为 72 小时"
+    },
+    {
+      "claim_id": "d2-005-c096",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "RCA 报告交付时限（2024 版）",
+      "predicate": "时限",
+      "object": "72 小时",
+      "normalized": {
+        "value": "72",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c097",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "numeric",
+      "section": "变更确认清单与签署页",
+      "subject": "协议期限（2025 版）",
+      "predicate": "期限",
+      "object": "24 个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": "与 2024 版相同，均为 24 个月"
+    },
+    {
+      "claim_id": "d2-005-c098",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "fact",
+      "section": "变更确认清单与签署页",
+      "subject": "本变更清单",
+      "predicate": "未变更事项",
+      "object": "月服务费、存储配额、吞吐承诺、数据保护参数、争议解决方式及服务承诺要点均未变更",
+      "normalized": {
+        "value": "除表格所列六项外均未变更"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c099",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "relation",
+      "section": "变更确认清单与签署页",
+      "subject": "本纪要未列入清单的差异表述",
+      "predicate": "效力归属",
+      "object": "以 d2-002 主协议正文与 d2-004 补充条款为准",
+      "normalized": {
+        "value": "以 d2-002 与 d2-004 为准"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-005-c100",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "fact",
+      "section": "变更确认清单与签署页",
+      "subject": "恒泰数科（北京）有限公司（甲方）",
+      "predicate": "签署日期",
+      "object": "2025-03-01",
+      "normalized": {
+        "value": "2025-03-01"
+      },
+      "confidence": "high",
+      "notes": "甲方为客户方"
+    },
+    {
+      "claim_id": "d2-005-c101",
+      "doc_id": "d2-005",
+      "chunk_id": "964af645-e736-4326-87e9-8268657b4860",
+      "claim_type": "fact",
+      "section": "变更确认清单与签署页",
+      "subject": "云驰智算云计算有限公司（乙方）签约代表沈砚青",
+      "predicate": "身份与签署日期",
+      "object": "法定代表人、总经理，签署日期 2025-03-01",
+      "normalized": {
+        "value": "2025-03-01"
+      },
+      "confidence": "high",
+      "notes": "乙方为服务方；本纪要一式两份，双方各执一份，与主协议同等留存备查"
+    }
+  ]
+}

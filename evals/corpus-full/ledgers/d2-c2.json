@@ -1,0 +1,614 @@
+{
+  "cluster_id": "D2-c2",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "云衡数创软件有限公司",
+      "short_name": "云衡数创",
+      "english_name": "Yunheng Digital Innovation Software Co., Ltd.",
+      "legal_name": "云衡数创软件有限公司",
+      "aliases": [
+        "许可方",
+        "软件服务商"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "主体信息": "注册地：杭州市滨江区云衡软件园A座；统一社会信用代码（虚构）：91330108YHSC202102X；法定代表人：温以宁",
+        "业务板块": [
+          "企业协同软件订阅服务",
+          "私有化部署与运维支持",
+          "SLA服务保障与赔付管理"
+        ],
+        "谈判立场要点": [
+          "坚持超限费率按阶梯计价",
+          "愿意提高SLA赔付上限换取更长期限",
+          "接受续约提前通知期由30天延长至60天"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "星桥智造集团有限公司",
+      "short_name": "星桥智造",
+      "english_name": "Starbridge Intelligent Manufacturing Group Co., Ltd.",
+      "legal_name": "星桥智造集团有限公司",
+      "aliases": [
+        "被许可方",
+        "订阅采购方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "主体信息": "注册地：苏州市高新区星桥科创大道9号；统一社会信用代码（虚构）：91320505XQZZ201803K；法定代表人：穆清扬",
+        "采购诉求要点": [
+          "扩编后需要1200个授权用户席位",
+          "要求超限用户按月度短时计费而非年费",
+          "要求SLA月度可用性不低于99.9%并按月赔付",
+          "要求续约锁定同折扣率"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "澜枢协同平台",
+      "short_name": "澜枢平台",
+      "english_name": "LumisCollab Platform",
+      "legal_name": "",
+      "aliases": [
+        "LumisCollab",
+        "协同订阅软件",
+        "订阅标的软件"
+      ],
+      "version": "v3.0 / v4.0",
+      "attributes": {
+        "产品定位": "面向制造企业的云端协同办公与流程审批一体化SaaS平台",
+        "核心模块": [
+          "组织与权限中心",
+          "流程审批引擎",
+          "文档协作空间",
+          "数据看板"
+        ],
+        "v3.0能力": "单租户最大800授权用户，超限用户按固定年费补购",
+        "v4.0能力": "单租户最大1200授权用户，支持月度弹性超限席位与阶梯费率",
+        "API要点": "提供/license/quota、/license/overage、/sla/report三个管理端点"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "温以宁",
+      "short_name": "温总",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "云衡数创法定代表人",
+        "许可方签约代表"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "云衡数创软件有限公司法定代表人兼大客户事业部负责人，主导澜枢平台企业订阅合同的版本迭代谈判",
+        "谈判章节梗概": [
+          "开场确认双方扩编需求",
+          "就超限费率提出三档阶梯方案",
+          "最终同意提高SLA赔付月度上限"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "穆清扬",
+      "short_name": "穆总",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "星桥智造法定代表人",
+        "被许可方签约代表"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "星桥智造集团有限公司法定代表人，分管信息化与采购，主导v3.0至v4.0的续约与扩编谈判",
+        "谈判章节梗概": [
+          "提出扩编至1200席位的预算约束",
+          "要求超限席位按月弹性计费",
+          "接受年费上涨但锁定三年折扣率"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "《澜枢协同平台企业软件订阅许可协议》",
+      "short_name": "订阅许可协议",
+      "english_name": "LumisCollab Enterprise Software Subscription License Agreement",
+      "legal_name": "",
+      "aliases": [
+        "v3.0版协议",
+        "v4.0版协议",
+        "协议编号YH-RG-2023-061",
+        "协议编号YH-RG-2025-088"
+      ],
+      "version": "v3.0 / v4.0",
+      "attributes": {
+        "v3.0结构": [
+          "定义与授权范围",
+          "许可费与支付",
+          "超限使用条款",
+          "服务等级承诺（SLA）",
+          "续约与终止",
+          "违约责任"
+        ],
+        "v4.0结构": [
+          "定义与授权范围（扩编）",
+          "许可费与支付（新价格表）",
+          "弹性超限席位条款",
+          "服务等级承诺（SLA，提高赔付上限）",
+          "续约优先权与折扣锁定",
+          "违约责任与赔付计算"
+        ],
+        "争议解决要点": "提交杭州仲裁委员会（虚构表述），适用中华人民共和国法律"
+      }
+    },
+    {
+      "entity_id": "E7",
+      "kind": "api",
+      "canonical_name": "澜枢平台许可管理API",
+      "short_name": "许可API",
+      "english_name": "LumisCollab License Management API",
+      "legal_name": "",
+      "aliases": [
+        "/license/quota",
+        "/license/overage",
+        "/sla/report"
+      ],
+      "version": "v4.0",
+      "attributes": {
+        "端点语义": {
+          "/license/quota": "GET查询当前授权用户数与剩余席位，返回200/401/403",
+          "/license/overage": "POST为超出授权数的临时用户开通月度弹性席位，返回201/402/429",
+          "/sla/report": "GET拉取月度可用性与故障分钟数报告，返回200/404/503"
+        },
+        "错误语义": "402表示超限额度未付清，429表示当月弹性席位申请超过上限3次，503表示SLA统计服务不可用"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "澜枢协同平台",
+      "predicate": "v3.0版协议授权用户数上限",
+      "value": 800,
+      "unit": "个",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版协议授权用户数上限",
+      "value": 1200,
+      "unit": "个",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "澜枢协同平台",
+      "predicate": "v3.0版年度许可费",
+      "value": 960000,
+      "unit": "元",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版年度许可费",
+      "value": 1440000,
+      "unit": "元",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "澜枢协同平台",
+      "predicate": "v3.0至v4.0年度许可费增幅",
+      "value": 50.0,
+      "unit": "%",
+      "source_doc": "d2-008",
+      "derived_from": "(1440000 - 960000) / 960000 * 100 = 50.0%"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "澜枢协同平台",
+      "predicate": "v3.0至v4.0授权用户数增幅",
+      "value": 50.0,
+      "unit": "%",
+      "source_doc": "d2-008",
+      "derived_from": "(1200 - 800) / 800 * 100 = 50.0%"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "澜枢协同平台",
+      "predicate": "v3.0版单席位年单价",
+      "value": 1200,
+      "unit": "元/席位",
+      "source_doc": "d2-007",
+      "derived_from": "960000 / 800 = 1200"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版单席位年单价",
+      "value": 1200,
+      "unit": "元/席位",
+      "source_doc": "d2-008",
+      "derived_from": "1440000 / 1200 = 1200"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "澜枢协同平台",
+      "predicate": "v3.0版超限用户补购固定年费",
+      "value": 1500,
+      "unit": "元/席位/年",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版超限弹性席位第一档月费（1-50席）",
+      "value": 150,
+      "unit": "元/席位/月",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版超限弹性席位第二档月费（51-100席）",
+      "value": 130,
+      "unit": "元/席位/月",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版超限弹性席位第三档月费（101席及以上）",
+      "value": 110,
+      "unit": "元/席位/月",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "澜枢协同平台",
+      "predicate": "弹性席位超限示例月费（40席）",
+      "value": 6000,
+      "unit": "元",
+      "source_doc": "d2-006",
+      "derived_from": "40 * 150 = 6000"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "澜枢协同平台",
+      "predicate": "弹性席位超限示例月费（120席，全部落入第三档整档计价）",
+      "value": 13200,
+      "unit": "元",
+      "source_doc": "d2-006",
+      "derived_from": "120 * 110 = 13200"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "澜枢协同平台",
+      "predicate": "月度自然分钟数（按30天计）",
+      "value": 43200,
+      "unit": "分钟",
+      "source_doc": "d2-006",
+      "derived_from": "30 * 24 * 60 = 43200"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "澜枢协同平台",
+      "predicate": "示例月度服务中断时长",
+      "value": 43.2,
+      "unit": "分钟",
+      "source_doc": "d2-006",
+      "derived_from": "43200 * (1 - 99.9%) = 43.2"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "澜枢协同平台",
+      "predicate": "示例月度可用性",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d2-006",
+      "derived_from": "(43200 - 43.2) / 43200 * 100 = 99.9%"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "澜枢协同平台",
+      "predicate": "SLA月度可用性承诺阈值（第一档）",
+      "value": 99.5,
+      "unit": "%",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "澜枢协同平台",
+      "predicate": "SLA月度可用性承诺阈值（第二档）",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "澜枢协同平台",
+      "predicate": "SLA月度可用性承诺阈值（第三档）",
+      "value": 99.95,
+      "unit": "%",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "澜枢协同平台",
+      "predicate": "可用性99.5%-99.9%档赔付比例（v3.0与v4.0一致）",
+      "value": 10,
+      "unit": "%",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "澜枢协同平台",
+      "predicate": "可用性低于99.5%档赔付比例",
+      "value": 25,
+      "unit": "%",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版月度SLA赔付上限",
+      "value": 30,
+      "unit": "%",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "澜枢协同平台",
+      "predicate": "v3.0版月度SLA赔付上限",
+      "value": 20,
+      "unit": "%",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "澜枢协同平台",
+      "predicate": "示例月度SLA赔付金额（v4.0，可用性99.5%-99.9%档）",
+      "value": 12000,
+      "unit": "元",
+      "source_doc": "d2-006",
+      "derived_from": "120000 * 10% = 12000"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版单月许可费（年费折算）",
+      "value": 120000,
+      "unit": "元",
+      "source_doc": "d2-006",
+      "derived_from": "1440000 / 12 = 120000"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "澜枢协同平台",
+      "predicate": "v3.0版单月许可费（年费折算）",
+      "value": 80000,
+      "unit": "元",
+      "source_doc": "d2-006",
+      "derived_from": "960000 / 12 = 80000"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v3.0版协议签署日",
+      "value": "2023-06-15",
+      "unit": "",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v3.0版协议生效日",
+      "value": "2023-07-01",
+      "unit": "",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v3.0版协议服务期届满日",
+      "value": "2025-06-30",
+      "unit": "",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v4.0版协议签署日",
+      "value": "2025-05-20",
+      "unit": "",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v4.0版协议生效日",
+      "value": "2025-07-01",
+      "unit": "",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v4.0版协议服务期届满日",
+      "value": "2027-06-30",
+      "unit": "",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v4.0版服务期总月数",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v3.0版服务期总月数",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v4.0版续约提前通知期",
+      "value": 60,
+      "unit": "天",
+      "source_doc": "d2-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》",
+      "predicate": "v3.0版续约提前通知期",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d2-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "澜枢协同平台",
+      "predicate": "v4.0版当月弹性席位申请次数上限",
+      "value": 3,
+      "unit": "次",
+      "source_doc": "d2-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F39",
+      "subject": "星桥智造集团有限公司",
+      "predicate": "v4.0版两年总许可费",
+      "value": 2880000,
+      "unit": "元",
+      "source_doc": "d2-006",
+      "derived_from": "1440000 * 2 = 2880000"
+    },
+    {
+      "fact_id": "F40",
+      "subject": "星桥智造集团有限公司",
+      "predicate": "逾期付款违约金日费率",
+      "value": 0.05,
+      "unit": "%/日",
+      "source_doc": "d2-008",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v3.0",
+      "new_version": "v4.0",
+      "field": "授权用户数上限",
+      "old_value": "800个",
+      "new_value": "1200个"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v3.0",
+      "new_version": "v4.0",
+      "field": "年度许可费",
+      "old_value": "960000元（单价1200元/席位/年）",
+      "new_value": "1440000元（单价1200元/席位/年）"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v3.0",
+      "new_version": "v4.0",
+      "field": "超限使用条款",
+      "old_value": "超限用户须补购固定年费席位，1500元/席位/年",
+      "new_value": "月度弹性席位，三档阶梯费率：150/130/110元每席位每月"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v3.0",
+      "new_version": "v4.0",
+      "field": "SLA月度赔付上限",
+      "old_value": "当月许可费的20%",
+      "new_value": "当月许可费的30%"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v3.0",
+      "new_version": "v4.0",
+      "field": "续约提前通知期与折扣锁定",
+      "old_value": "提前30天书面通知，无折扣锁定条款",
+      "new_value": "提前60天书面通知，续约锁定单价1200元/席位/年"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d2-006",
+      "format": "xlsx",
+      "version": "v4.0",
+      "role": "sla_and_fee_calculation_worksheet"
+    },
+    {
+      "doc_id": "d2-007",
+      "format": "pdf",
+      "version": "v3.0",
+      "role": "old_signed_master_agreement"
+    },
+    {
+      "doc_id": "d2-008",
+      "format": "docx",
+      "version": "v4.0",
+      "role": "revised_signed_master_agreement"
+    },
+    {
+      "doc_id": "d2-009",
+      "format": "docx",
+      "version": "v4.0",
+      "role": "negotiation_minutes_and_change_log"
+    },
+    {
+      "doc_id": "d2-010",
+      "format": "md",
+      "version": "v4.0",
+      "role": "license_api_and_overage_user_guide"
+    }
+  ]
+}

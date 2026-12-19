@@ -1,0 +1,73 @@
+{
+  "reviewed_at": "2026-12-18",
+  "reviewer": "proxy-review",
+  "method": "类别语义复核 + 全语料 chunk 检索复算（非人类双标）",
+  "total_chunks": 5378,
+  "items": [
+    {
+      "question_id": "v3-t7-d1-0002",
+      "domain": "D1",
+      "question": "泠杉 L5 壁挂式变频空调的风扇电机（包括室外机电机）保修期是多久？",
+      "query_terms": [
+        "风扇电机保修",
+        "室外机电机",
+        "贯流风扇"
+      ],
+      "hits": 0,
+      "per_term_hits": {
+        "风扇电机保修": 0,
+        "室外机电机": 0,
+        "贯流风扇": 0
+      },
+      "semantic_check": "全语料检索“泠杉 L5+风扇电机/室外机电机保修”0 命中；其他产品文档（如拓野 T3）存在“电机保修期限”属于同域相似概念但不属于本题锁定的泠杉 L5，确认泠杉 L5 无风扇电机/室外机电机保修条款，属 near_miss。",
+      "conclusion": "confirmed_unanswerable",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    },
+    {
+      "question_id": "v3-t7-d3-0005",
+      "domain": "D3",
+      "question": "童安舒（布洛芬氨酚口服混悬液）给成人用于退热时的最大日剂量是多少？如果服用过量，应该用什么药物解毒处理？",
+      "query_terms": [
+        "N-乙酰半胱氨酸",
+        "成人退热最大日剂量",
+        "过量解毒"
+      ],
+      "hits": 0,
+      "per_term_hits": {
+        "N-乙酰半胱氨酸": 0,
+        "成人退热最大日剂量": 0,
+        "过量解毒": 0
+      },
+      "semantic_check": "语料中童安舒文档仅覆盖儿童适应症/年龄分段剂量/不良反应；全语料检索“童安舒+成人”“童安舒+解毒/过量”0 命中，无成人退热最大日剂量与解毒药物记载，属 near_miss。",
+      "conclusion": "confirmed_unanswerable",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    },
+    {
+      "question_id": "v3-t7-d5-0010",
+      "domain": "D5",
+      "question": "《雾港旧信》修订版里，主角在雾港祖宅仓库清点旧信时反复提到的那件叫'雾铃'的旧物，究竟是谁留下的遗物？",
+      "query_terms": [
+        "雾铃",
+        "雾铃的遗物",
+        "旧物雾铃"
+      ],
+      "hits": 0,
+      "per_term_hits": {
+        "雾铃": 0,
+        "雾铃的遗物": 0,
+        "旧物雾铃": 0
+      },
+      "semantic_check": "全语料检索“雾铃”及其组合 0 命中；《雾港旧信》初版/修订版/对照表/作者手记均无该旧物记载，主题相邻但事实缺失，属 near_miss。",
+      "conclusion": "confirmed_unanswerable",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    }
+  ],
+  "summary": {
+    "near_miss_total": 3,
+    "confirmed_unanswerable": 3,
+    "replaced": 0
+  }
+}

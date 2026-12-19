@@ -1,0 +1,508 @@
+{
+  "cluster_id": "D4-c7",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "云渚信息计算研究院",
+      "short_name": "云渚研究院",
+      "english_name": "Yunzhu Institute of Information Computing",
+      "legal_name": "云渚信息计算研究院（虚构机构）",
+      "aliases": [
+        "云渚"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "机构简介": "专注语料治理与文本数据质量的非营利研究机构，下设语料工程组与评测方法组",
+        "参与团队": "语料清洗课题组，成员涵盖方法设计、标注协议与数据发布三条线",
+        "主要职责": [
+          "维护净语集基准的发布与版本治理",
+          "制定语料清洗评测的指标定义与复算规范",
+          "组织人工标注金标子集的抽样与核对"
+        ],
+        "联系方式": "contact@yunzhu.example",
+        "研究声明": "论文署名机构为虚构组织，不对应任何真实单位"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "姜峤羽",
+      "short_name": "姜峤羽",
+      "english_name": "Qiaoyu Jiang",
+      "legal_name": "",
+      "aliases": [
+        "Q. Jiang",
+        "姜"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "云渚研究院副研究员，长期从事大规模语料清洗与去重算法研究，曾主持内部语料质量审计项目",
+        "研究方向": [
+          "分层指纹去重",
+          "文本规范化与哈希签名",
+          "清洗规则的误删率控制"
+        ],
+        "在论文中的分工": "提出澄流三层指纹方法总体框架，设计注入式重复簇协议，主导主实验与消融实验",
+        "写作分工": "执笔引言、方法章与主结果章",
+        "署名角色": "第一作者（虚构人物）"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "桑见曙",
+      "short_name": "桑见曙",
+      "english_name": "Jianshu Sang",
+      "legal_name": "",
+      "aliases": [
+        "J. Sang",
+        "桑"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "云渚研究院评测方法组助理研究员，方向为评测方法学与人工标注协议设计，关注标注一致性度量",
+        "研究方向": [
+          "人工判定协议与抽样方案",
+          "标注一致率统计",
+          "阈值扫描实验设计"
+        ],
+        "在论文中的分工": "设计金标子集的抽样与人工标注流程，执行阈值扫描（0.78–0.92）与误删率分析",
+        "写作分工": "执笔人工标注协议章与阈值分析节",
+        "署名角色": "第二作者（虚构人物）"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "闻人翊",
+      "short_name": "闻人翊",
+      "english_name": "Yi Wenren",
+      "legal_name": "",
+      "aliases": [
+        "Y. Wenren",
+        "闻人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "云渚研究院语料工程组组长，研究方向为数据集治理、可复现性与数据卡规范",
+        "研究方向": [
+          "基准数据集发布治理",
+          "复现实验与偏差核算",
+          "数据许可与虚构声明规范"
+        ],
+        "在论文中的分工": "统筹论文写作与净语集数据卡发布，主持独立复现报告的偏差核查",
+        "写作分工": "执笔数据卡与复现方法说明，审校全文",
+        "署名角色": "通讯作者（虚构人物）"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "short_name": "澄流方法",
+      "english_name": "ChengLiu: A Layered-Fingerprint Approach for Large-Scale Corpus Deduplication and Cleaning",
+      "legal_name": "",
+      "aliases": [
+        "澄流",
+        "ChengLiu",
+        "chengliu方法"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "方法结构": [
+          "第一层：精确指纹（规范化哈希）去除逐字重复",
+          "第二层：段落级签名近似去重",
+          "第三层：文档级模糊指纹合并近重复簇",
+          "清洗规则：乱码剔除、模板噪声过滤、长度截断"
+        ],
+        "对比基线": "粗滤基线（单层精确指纹+规则过滤）",
+        "评测维度": "重复率下降、清洗覆盖率、人工判定准确率、误删率、处理吞吐",
+        "消融设计": [
+          "逐层消融（去掉第三层、去掉第二三层）",
+          "签名宽度扫描",
+          "合并阈值扫描（0.78–0.92）"
+        ],
+        "可复现性": "所有指标在附录表格给出复算公式，独立复现偏差低于0.5个百分点",
+        "署名声明": "作者与机构均为虚构"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "净语集",
+      "short_name": "净语集",
+      "english_name": "Jingyu Corpus Benchmark",
+      "legal_name": "",
+      "aliases": [
+        "净语集基准",
+        "jingyu-corpus"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "用途": "语料去重与清洗方法的公开评测基准，支持重复率、覆盖率、人工准确率三类指标",
+        "构成": [
+          "原始网页语料分片",
+          "注入式逐字重复簇",
+          "注入式近似重复簇",
+          "人工核对金标子集"
+        ],
+        "注入协议": "重复簇按簇内文档数与改写幅度分层注入，逐字簇与近似簇比例约为4:3",
+        "许可": "仅限虚构评测研究用途，附数据卡与虚构声明",
+        "发布渠道": "论文附录、预印本正文与数据卡三处口径一致",
+        "更新计划": "v1.0 为初始版本，后续计划扩充跨语言重复簇"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "净语集",
+      "predicate": "原始语料总规模",
+      "value": 48000000000,
+      "unit": "token",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "净语集",
+      "predicate": "文档总数",
+      "value": 12600000,
+      "unit": "篇",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "净语集",
+      "predicate": "注入式逐字重复簇数量",
+      "value": 85000,
+      "unit": "簇",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "净语集",
+      "predicate": "注入式近似重复簇数量",
+      "value": 62000,
+      "unit": "簇",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "净语集",
+      "predicate": "人工核对金标子集文档数",
+      "value": 5000,
+      "unit": "篇",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "净语集",
+      "predicate": "原始语料注入重复比例",
+      "value": 8.6,
+      "unit": "%",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "处理后重复率",
+      "value": 1.1,
+      "unit": "%",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "粗滤基线",
+      "predicate": "处理后重复率",
+      "value": 4.8,
+      "unit": "%",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "清洗覆盖率",
+      "value": 94.2,
+      "unit": "%",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "粗滤基线",
+      "predicate": "清洗覆盖率",
+      "value": 71.5,
+      "unit": "%",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "重复率绝对下降",
+      "value": 7.5,
+      "unit": "个百分点",
+      "source_doc": "d4-031",
+      "derived_from": "(8.6 - 1.1) = 7.5个百分点"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "较粗滤基线覆盖率提升",
+      "value": 22.7,
+      "unit": "个百分点",
+      "source_doc": "d4-031",
+      "derived_from": "(94.2 - 71.5) = 22.7个百分点"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "重复率相对降幅",
+      "value": 87.2,
+      "unit": "%",
+      "source_doc": "d4-032",
+      "derived_from": "(8.6 - 1.1) / 8.6 * 100 = 87.2%"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "人工判定准确率",
+      "value": 96.3,
+      "unit": "%",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "粗滤基线",
+      "predicate": "人工判定准确率",
+      "value": 89.1,
+      "unit": "%",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "人工准确率较基线提升",
+      "value": 7.2,
+      "unit": "个百分点",
+      "source_doc": "d4-033",
+      "derived_from": "(96.3 - 89.1) = 7.2个百分点"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "仅第一层处理后的重复率",
+      "value": 5.4,
+      "unit": "%",
+      "source_doc": "d4-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "第一层加第二层处理后的重复率",
+      "value": 2.3,
+      "unit": "%",
+      "source_doc": "d4-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "第三层带来的重复率进一步下降",
+      "value": 1.2,
+      "unit": "个百分点",
+      "source_doc": "d4-032",
+      "derived_from": "(2.3 - 1.1) = 1.2个百分点"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "处理吞吐量（单节点）",
+      "value": 3600,
+      "unit": "文档/分钟",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "粗滤基线",
+      "predicate": "处理吞吐量（单节点）",
+      "value": 5100,
+      "unit": "文档/分钟",
+      "source_doc": "d4-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "全量处理耗时（8节点集群）",
+      "value": 29.2,
+      "unit": "小时",
+      "source_doc": "d4-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "签名宽度默认值",
+      "value": 64,
+      "unit": "位",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "模糊指纹合并阈值",
+      "value": 0.87,
+      "unit": "",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "阈值扫描上限",
+      "value": 0.92,
+      "unit": "",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "阈值扫描下限",
+      "value": 0.78,
+      "unit": "",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "清洗后保留语料规模",
+      "value": 89.7,
+      "unit": "%",
+      "source_doc": "d4-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "净语集",
+      "predicate": "金标子集人工标注一致率",
+      "value": 93.4,
+      "unit": "%",
+      "source_doc": "d4-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "复现实验覆盖率偏差",
+      "value": 0.4,
+      "unit": "个百分点",
+      "source_doc": "d4-034",
+      "derived_from": "(94.2 - 93.8) = 0.4个百分点"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "复现实验人工准确率偏差",
+      "value": 0.3,
+      "unit": "个百分点",
+      "source_doc": "d4-034",
+      "derived_from": "(96.3 - 96.0) = 0.3个百分点"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "消融中去掉第三层后覆盖率",
+      "value": 88.9,
+      "unit": "%",
+      "source_doc": "d4-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "第三层贡献的覆盖率提升",
+      "value": 5.3,
+      "unit": "个百分点",
+      "source_doc": "d4-032",
+      "derived_from": "(94.2 - 88.9) = 5.3个百分点"
+    },
+    {
+      "fact_id": "F33",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "误删率（金标子集）",
+      "value": 2.1,
+      "unit": "%",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "粗滤基线",
+      "predicate": "误删率",
+      "value": 6.7,
+      "unit": "%",
+      "source_doc": "d4-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "澄流：面向大规模语料去重与清洗的分层指纹方法",
+      "predicate": "误删率相对下降",
+      "value": 68.7,
+      "unit": "%",
+      "source_doc": "d4-035",
+      "derived_from": "(6.7 - 2.1) / 6.7 * 100 = 68.7%"
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d4-031",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "main_paper"
+    },
+    {
+      "doc_id": "d4-032",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "supplementary_appendix"
+    },
+    {
+      "doc_id": "d4-033",
+      "format": "md",
+      "version": "v1.0",
+      "role": "preprint_text"
+    },
+    {
+      "doc_id": "d4-034",
+      "format": "md",
+      "version": "v1.0",
+      "role": "replication_report"
+    },
+    {
+      "doc_id": "d4-035",
+      "format": "md",
+      "version": "v1.0",
+      "role": "dataset_card"
+    }
+  ]
+}

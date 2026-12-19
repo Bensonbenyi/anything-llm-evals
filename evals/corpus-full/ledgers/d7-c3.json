@@ -1,0 +1,485 @@
+{
+  "cluster_id": "D7-c3",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "栖梧医疗器械股份有限公司",
+      "short_name": "栖梧医械",
+      "english_name": "Qiwu Medical Devices Co., Ltd.",
+      "legal_name": "栖梧医疗器械股份有限公司",
+      "aliases": [
+        "栖梧医械",
+        "证券代码688952",
+        "QWMD"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "注册地": "云港市滨江区医疗产业园梧桐路18号",
+        "上市板块": "科创板",
+        "行业分类": "医疗器械制造业",
+        "主营业务板块": [
+          "介入心血管器械",
+          "微创内窥镜影像设备",
+          "生物再生修复材料"
+        ],
+        "报告期": "2024-01-01至2024-12-31",
+        "年报审议节点": "2025-04-18董事会审议v1.0年报；2025-05-12披露v1.1修订年报并公告会计差错更正说明",
+        "修订原因要点": [
+          "对控股子公司的收入确认时点由发货确认调整为安装验收确认",
+          "年末应收账款坏账准备的组合计提比例重新测算",
+          "部分销售退回的跨期调整"
+        ],
+        "治理结构要点": [
+          "董事会7名董事",
+          "下设审计委员会、薪酬与考核委员会、战略委员会",
+          "内控评价结论为有效"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "梧桡-720可降解冠脉支架",
+      "short_name": "梧桡720",
+      "english_name": "Wurao-720 Biodegradable Coronary Stent",
+      "legal_name": "",
+      "aliases": [
+        "WURAO-720",
+        "梧桡720支架"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "产品定位": "第一代聚合物基可降解冠脉支架，为公司收入占比最高的核心产品",
+        "产品线要点": [
+          "覆盖支架系统与输送导管两部分",
+          "国家集采中标品规3个",
+          "2024年新增进入12个省级挂网目录"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "栖影-30D高清内窥镜",
+      "short_name": "栖影30D",
+      "english_name": "Xiying-30D HD Endoscope",
+      "legal_name": "",
+      "aliases": [
+        "XIYING-30D",
+        "栖影30D镜体"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "产品定位": "微创内窥镜影像板块主力机型，以装机带动耗材收入",
+        "产品线要点": [
+          "主机+镜体+图像工作站构成整机方案",
+          "2024年装机医院数同比新增86家",
+          "镜体耗材采取随整机放量的销售策略"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "product",
+      "canonical_name": "梧骨-90生物骨修复膜",
+      "short_name": "梧骨90",
+      "english_name": "Wugu-90 Bio Bone Repair Membrane",
+      "legal_name": "",
+      "aliases": [
+        "WUGU-90",
+        "梧骨90修复膜"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "产品定位": "生物再生修复材料板块核心产品，主要面向骨科与口腔科",
+        "产品线要点": [
+          "胶原蛋白复合结构",
+          "以经销为主、直销为辅",
+          "2024年在部分区域执行新价格政策影响单价与销量结构"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "祝临溪",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "财务负责人（代）"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "栖梧医疗器械股份有限公司董事长，2024年报签署期内兼任财务负责人（代）",
+        "小传要点": [
+          "理工科出身，先后主管研发与营销体系",
+          "2019年起任董事长",
+          "主导可降解支架产品线的商业化落地"
+        ],
+        "签字事项": [
+          "v1.0年报董事会审议发言",
+          "v1.1修订公告中关于会计差错更正原因的说明引语"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度营业收入（v1.0初版）",
+      "value": 1856000000,
+      "unit": "元",
+      "source_doc": "d7-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度营业收入（v1.1修订版）",
+      "value": 1902000000,
+      "unit": "元",
+      "source_doc": "d7-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度归属于母公司股东的净利润（v1.0初版）",
+      "value": 312000000,
+      "unit": "元",
+      "source_doc": "d7-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度归属于母公司股东的净利润（v1.1修订版）",
+      "value": 328000000,
+      "unit": "元",
+      "source_doc": "d7-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度经营活动产生的现金流量净额（v1.0初版）",
+      "value": 405000000,
+      "unit": "元",
+      "source_doc": "d7-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度经营活动产生的现金流量净额（v1.1修订版）",
+      "value": 437000000,
+      "unit": "元",
+      "source_doc": "d7-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "营业收入修订调整额",
+      "value": 46000000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": "(1902000000 - 1856000000) = 46000000"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "归母净利润修订调整额",
+      "value": 16000000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": "(328000000 - 312000000) = 16000000"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "经营活动现金流量净额修订调整额",
+      "value": 32000000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": "(437000000 - 405000000) = 32000000"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "营业收入同比增长率（v1.1口径）",
+      "value": 2.5,
+      "unit": "%",
+      "source_doc": "d7-013",
+      "derived_from": "(1902000000 - 1856000000) / 1856000000 * 100 = 2.48% ≈ 2.5%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "归母净利润同比增长率（v1.1口径）",
+      "value": 5.1,
+      "unit": "%",
+      "source_doc": "d7-013",
+      "derived_from": "(328000000 - 312000000) / 312000000 * 100 = 5.13% ≈ 5.1%"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "经营活动现金流量净额同比增长率（v1.1口径）",
+      "value": 7.9,
+      "unit": "%",
+      "source_doc": "d7-013",
+      "derived_from": "(437000000 - 405000000) / 405000000 * 100 = 7.90%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "净利率（v1.1口径）",
+      "value": 17.2,
+      "unit": "%",
+      "source_doc": "d7-014",
+      "derived_from": "328000000 / 1902000000 * 100 = 17.24% ≈ 17.2%"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度研发投入",
+      "value": 246000000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "研发投入占营业收入比例（v1.1口径）",
+      "value": 12.9,
+      "unit": "%",
+      "source_doc": "d7-014",
+      "derived_from": "246000000 / 1902000000 * 100 = 12.93% ≈ 12.9%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度营业成本（v1.1口径）",
+      "value": 1178000000,
+      "unit": "元",
+      "source_doc": "d7-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "毛利率（v1.1口径）",
+      "value": 38.1,
+      "unit": "%",
+      "source_doc": "d7-013",
+      "derived_from": "(1902000000 - 1178000000) / 1902000000 * 100 = 38.06% ≈ 38.1%"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年第一季度营业收入",
+      "value": 402000000,
+      "unit": "元",
+      "source_doc": "d7-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年第二季度营业收入",
+      "value": 458000000,
+      "unit": "元",
+      "source_doc": "d7-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年第三季度营业收入",
+      "value": 505000000,
+      "unit": "元",
+      "source_doc": "d7-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年第四季度营业收入",
+      "value": 537000000,
+      "unit": "元",
+      "source_doc": "d7-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "全年四季度营业收入合计校验（v1.1口径）",
+      "value": 1902000000,
+      "unit": "元",
+      "source_doc": "d7-012",
+      "derived_from": "402000000 + 458000000 + 505000000 + 537000000 = 1902000000"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "梧桡-720可降解冠脉支架",
+      "predicate": "2024年度产品线营业收入（v1.1口径）",
+      "value": 986000000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "栖影-30D高清内窥镜",
+      "predicate": "2024年度产品线营业收入（v1.1口径）",
+      "value": 614000000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "梧骨-90生物骨修复膜",
+      "predicate": "2024年度产品线营业收入（v1.1口径）",
+      "value": 302000000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "产品线收入合计校验（v1.1口径）",
+      "value": 1902000000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": "986000000 + 614000000 + 302000000 = 1902000000"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年末资产总额（v1.1口径）",
+      "value": 3580000000,
+      "unit": "元",
+      "source_doc": "d7-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年末负债总额（v1.1口径）",
+      "value": 1240000000,
+      "unit": "元",
+      "source_doc": "d7-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "资产负债率（2024年末，v1.1口径）",
+      "value": 34.6,
+      "unit": "%",
+      "source_doc": "d7-013",
+      "derived_from": "1240000000 / 3580000000 * 100 = 34.64% ≈ 34.6%"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年末总股本",
+      "value": 170000000,
+      "unit": "股",
+      "source_doc": "d7-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "2024年度利润分配预案每10股派现",
+      "value": 5.8,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "栖梧医疗器械股份有限公司",
+      "predicate": "现金分红总额",
+      "value": 98600000,
+      "unit": "元",
+      "source_doc": "d7-014",
+      "derived_from": "170000000 * 5.8 / 10 = 98600000"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "营业收入",
+      "old_value": "1856000000元",
+      "new_value": "1902000000元"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "归属于母公司股东的净利润",
+      "old_value": "312000000元",
+      "new_value": "328000000元"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "经营活动产生的现金流量净额",
+      "old_value": "405000000元",
+      "new_value": "437000000元"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "净利率（披露值）",
+      "old_value": "16.8%",
+      "new_value": "17.2%"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d7-011",
+      "format": "xlsx",
+      "version": "v1.0",
+      "role": "old_annual_financial_statements"
+    },
+    {
+      "doc_id": "d7-012",
+      "format": "xlsx",
+      "version": "v1.1",
+      "role": "revised_quarterly_breakdown"
+    },
+    {
+      "doc_id": "d7-013",
+      "format": "xlsx",
+      "version": "v1.1",
+      "role": "revised_annual_financial_statements"
+    },
+    {
+      "doc_id": "d7-014",
+      "format": "pdf",
+      "version": "v1.1",
+      "role": "revised_annual_report"
+    },
+    {
+      "doc_id": "d7-015",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "board_analysis_working_draft"
+    }
+  ]
+}

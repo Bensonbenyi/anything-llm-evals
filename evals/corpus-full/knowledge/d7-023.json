@@ -1,0 +1,1195 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d7-023",
+    "title": "岚桥软件商业计划书（v1.0 初版，岚计〔2025〕第018号，2025-06-20）",
+    "domain": "D7",
+    "sub_domain": "D7.2 预算与商业计划",
+    "format": "docx",
+    "doc_version": "v1.0",
+    "summary": "本文件为岚桥软件商业计划书 v1.0 初版（岚计〔2025〕第018号，2025-06-20），内容涵盖主要风险（市场竞争、客户流失、交付能力、合规安全、宏观政策）与应对措施、风险跟踪机制等章节。文件与三年财务预测模型及商业计划书 v2.0 等关联文档配套使用，文中数据均为虚构评测语料。",
+    "topics": [
+      "商业计划书",
+      "A轮融资",
+      "低代码平台",
+      "营收预测",
+      "商业模式",
+      "低代码开发平台",
+      "竞争格局",
+      "产品技术路线",
+      "研发规划",
+      "三年财务预测",
+      "A轮融资方案",
+      "资金用途规划",
+      "客户与毛利假设",
+      "收入结构演进",
+      "组织与人才规划",
+      "风险因素",
+      "主要风险",
+      "应对措施",
+      "风险跟踪机制",
+      "配套关联文档"
+    ],
+    "entities": [
+      {
+        "name": "岚桥软件股份有限公司",
+        "type": "organization",
+        "aliases": [
+          "岚桥软件",
+          "LQSW",
+          "Lanqiao Software Co., Ltd."
+        ]
+      },
+      {
+        "name": "岚帆低代码开发平台",
+        "type": "product",
+        "aliases": [
+          "LanFan Low-Code Platform",
+          "LanFan-500",
+          "岚帆500"
+        ]
+      },
+      {
+        "name": "闻嘉树",
+        "type": "person",
+        "aliases": [
+          "闻总"
+        ]
+      },
+      {
+        "name": "鹭洲软件园",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "岚帆低代码开发平台（LanFan-500）",
+        "type": "product",
+        "aliases": [
+          "岚帆平台"
+        ]
+      },
+      {
+        "name": "岚桥软件",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "低代码行业联合实验室",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "三年财务预测模型 financial_model_v1",
+        "type": "publication",
+        "aliases": [
+          "d7-021"
+        ]
+      },
+      {
+        "name": "三年财务预测模型 financial_model_v2",
+        "type": "publication",
+        "aliases": [
+          "d7-022"
+        ]
+      },
+      {
+        "name": "商业计划书 v2.0",
+        "type": "publication",
+        "aliases": [
+          "d7-024"
+        ]
+      },
+      {
+        "name": "投资人 FAQ",
+        "type": "publication",
+        "aliases": [
+          "d7-025"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-06-20",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.0"
+    },
+    "sections": [
+      {
+        "heading": "一、执行摘要",
+        "chunk_ids": [
+          "bf078123-c235-4155-b4dc-d48aa5f9178b"
+        ]
+      },
+      {
+        "heading": "二、行业与市场规模分析",
+        "chunk_ids": [
+          "12f7426b-2a34-4813-92a0-8201021798da",
+          "d33cadb8-af80-4daf-b3ef-43ec83c354c1"
+        ]
+      },
+      {
+        "heading": "2.2 市场规模测算（v1.0 口径）",
+        "chunk_ids": [
+          "d33cadb8-af80-4daf-b3ef-43ec83c354c1"
+        ]
+      },
+      {
+        "heading": "2.3 岚桥软件的切入策略",
+        "chunk_ids": [
+          "d33cadb8-af80-4daf-b3ef-43ec83c354c1"
+        ]
+      },
+      {
+        "heading": "2.4 商业模式",
+        "chunk_ids": [
+          "d33cadb8-af80-4daf-b3ef-43ec83c354c1"
+        ]
+      },
+      {
+        "heading": "2.5 竞争格局小结",
+        "chunk_ids": [
+          "de6d3e26-c481-48e6-837f-520515590962"
+        ]
+      },
+      {
+        "heading": "三、产品与技术路线：岚帆低代码开发平台",
+        "chunk_ids": [
+          "de6d3e26-c481-48e6-837f-520515590962"
+        ]
+      },
+      {
+        "heading": "3.1 产品定位",
+        "chunk_ids": [
+          "de6d3e26-c481-48e6-837f-520515590962"
+        ]
+      },
+      {
+        "heading": "3.2 核心模块与技术亮点",
+        "chunk_ids": [
+          "de6d3e26-c481-48e6-837f-520515590962",
+          "1421042f-51f7-481a-9e74-b1620fa4a428"
+        ]
+      },
+      {
+        "heading": "3.3 技术路线与研发规划",
+        "chunk_ids": [
+          "1421042f-51f7-481a-9e74-b1620fa4a428"
+        ]
+      },
+      {
+        "heading": "3.4 产品演进节奏",
+        "chunk_ids": [
+          "51bdef5c-602f-46bb-990a-a753ece8d182"
+        ]
+      },
+      {
+        "heading": "四、三年财务预测（v1.0 口径）",
+        "chunk_ids": [
+          "51bdef5c-602f-46bb-990a-a753ece8d182"
+        ]
+      },
+      {
+        "heading": "4.1 收入预测总表",
+        "chunk_ids": [
+          "51bdef5c-602f-46bb-990a-a753ece8d182"
+        ]
+      },
+      {
+        "heading": "4.2 客户与毛利假设",
+        "chunk_ids": [
+          "9fb1e82e-b54c-40f3-8144-4b4baad755b4"
+        ]
+      },
+      {
+        "heading": "4.3 收入结构演进",
+        "chunk_ids": [
+          "9fb1e82e-b54c-40f3-8144-4b4baad755b4"
+        ]
+      },
+      {
+        "heading": "4.4 敏感性分析",
+        "chunk_ids": [
+          "9fb1e82e-b54c-40f3-8144-4b4baad755b4"
+        ]
+      },
+      {
+        "heading": "五、A轮融资方案（8000万元）与资金用途",
+        "chunk_ids": [
+          "9fb1e82e-b54c-40f3-8144-4b4baad755b4",
+          "a989910c-5c6e-4437-ba2c-9feb89e7d3a0"
+        ]
+      },
+      {
+        "heading": "5.1 融资方案",
+        "chunk_ids": [
+          "a989910c-5c6e-4437-ba2c-9feb89e7d3a0"
+        ]
+      },
+      {
+        "heading": "5.2 资金用途规划",
+        "chunk_ids": [
+          "a989910c-5c6e-4437-ba2c-9feb89e7d3a0"
+        ]
+      },
+      {
+        "heading": "5.3 里程碑对应",
+        "chunk_ids": [
+          "a989910c-5c6e-4437-ba2c-9feb89e7d3a0"
+        ]
+      },
+      {
+        "heading": "六、团队介绍与组织规划",
+        "chunk_ids": [
+          "a989910c-5c6e-4437-ba2c-9feb89e7d3a0",
+          "c7da1849-9160-4fdd-b1ed-49f0ce72d67a"
+        ]
+      },
+      {
+        "heading": "6.1 创始团队",
+        "chunk_ids": [
+          "c7da1849-9160-4fdd-b1ed-49f0ce72d67a"
+        ]
+      },
+      {
+        "heading": "6.2 组织与人才规划",
+        "chunk_ids": [
+          "c7da1849-9160-4fdd-b1ed-49f0ce72d67a"
+        ]
+      },
+      {
+        "heading": "6.3 经营稳定性",
+        "chunk_ids": [
+          "c7da1849-9160-4fdd-b1ed-49f0ce72d67a"
+        ]
+      },
+      {
+        "heading": "七、风险因素与应对措施",
+        "chunk_ids": [
+          "c7da1849-9160-4fdd-b1ed-49f0ce72d67a"
+        ]
+      },
+      {
+        "heading": "7.1 主要风险",
+        "chunk_ids": [
+          "deb5ad3c-4367-4a35-8e59-75ff301dc9c9"
+        ]
+      },
+      {
+        "heading": "7.2 应对措施",
+        "chunk_ids": [
+          "deb5ad3c-4367-4a35-8e59-75ff301dc9c9"
+        ]
+      },
+      {
+        "heading": "7.3 风险跟踪机制",
+        "chunk_ids": [
+          "deb5ad3c-4367-4a35-8e59-75ff301dc9c9",
+          "a3b5e0f1-bf3b-4f64-afcb-6673dd8f3228"
+        ]
+      },
+      {
+        "heading": "附注",
+        "chunk_ids": [
+          "a3b5e0f1-bf3b-4f64-afcb-6673dd8f3228"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d7-023-c001",
+      "doc_id": "d7-023",
+      "chunk_id": "bf078123-c235-4155-b4dc-d48aa5f9178b",
+      "claim_type": "fact",
+      "section": "一、执行摘要",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "成立日期",
+      "object": "2018-05-14",
+      "normalized": {
+        "value": "2018-05-14",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c002",
+      "doc_id": "d7-023",
+      "chunk_id": "bf078123-c235-4155-b4dc-d48aa5f9178b",
+      "claim_type": "fact",
+      "section": "一、执行摘要",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "注册及总部办公地点",
+      "object": "鹭洲软件园",
+      "normalized": {
+        "value": "鹭洲软件园"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c003",
+      "doc_id": "d7-023",
+      "chunk_id": "bf078123-c235-4155-b4dc-d48aa5f9178b",
+      "claim_type": "fact",
+      "section": "一、执行摘要",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "主营业务",
+      "object": "企业级低代码开发平台与行业应用订阅服务",
+      "normalized": {
+        "value": "企业级低代码开发平台与行业应用订阅服务"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c004",
+      "doc_id": "d7-023",
+      "chunk_id": "bf078123-c235-4155-b4dc-d48aa5f9178b",
+      "claim_type": "fact",
+      "section": "一、执行摘要",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "创始人兼总经理",
+      "object": "闻嘉树",
+      "normalized": {
+        "value": "闻嘉树"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c005",
+      "doc_id": "d7-023",
+      "chunk_id": "bf078123-c235-4155-b4dc-d48aa5f9178b",
+      "claim_type": "fact",
+      "section": "一、执行摘要",
+      "subject": "岚帆低代码开发平台",
+      "predicate": "当前版本",
+      "object": "v3.2",
+      "normalized": {
+        "value": "v3.2"
+      },
+      "confidence": "high",
+      "notes": "产品别名 LanFan-500 / 岚帆500"
+    },
+    {
+      "claim_id": "d7-023-c006",
+      "doc_id": "d7-023",
+      "chunk_id": "bf078123-c235-4155-b4dc-d48aa5f9178b",
+      "claim_type": "fact",
+      "section": "一、执行摘要",
+      "subject": "岚帆低代码开发平台",
+      "predicate": "核心模块",
+      "object": "表单建模、流程引擎、集成网关、权限中心",
+      "normalized": {
+        "value": "表单建模、流程引擎、集成网关、权限中心"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c007",
+      "doc_id": "d7-023",
+      "chunk_id": "bf078123-c235-4155-b4dc-d48aa5f9178b",
+      "claim_type": "numeric",
+      "section": "一、执行摘要",
+      "subject": "岚帆低代码开发平台订阅席位",
+      "predicate": "席位单价",
+      "object": "2.4 万元/席/年",
+      "normalized": {
+        "value": "2.4",
+        "unit": "万元/席/年"
+      },
+      "confidence": "high",
+      "notes": "support_chunk_ids 覆盖 2.4 商业模式中的重复表述"
+    },
+    {
+      "claim_id": "d7-023-c008",
+      "doc_id": "d7-023",
+      "chunk_id": "12f7426b-2a34-4813-92a0-8201021798da",
+      "claim_type": "numeric",
+      "section": "2.2 市场规模测算（v1.0 口径）",
+      "subject": "2026 年中国低代码平台市场规模（v1.0 预测）",
+      "predicate": "市场规模",
+      "object": "182亿元",
+      "normalized": {
+        "value": "182",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": "chunk_index 1 与 chunk_index 2 均有该数值"
+    },
+    {
+      "claim_id": "d7-023-c009",
+      "doc_id": "d7-023",
+      "chunk_id": "12f7426b-2a34-4813-92a0-8201021798da",
+      "claim_type": "numeric",
+      "section": "一、执行摘要",
+      "subject": "公司 2026 年营业收入预测（v1.0）",
+      "predicate": "营业收入",
+      "object": "6000万元",
+      "normalized": {
+        "value": "6000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c010",
+      "doc_id": "d7-023",
+      "chunk_id": "12f7426b-2a34-4813-92a0-8201021798da",
+      "claim_type": "numeric",
+      "section": "一、执行摘要",
+      "subject": "公司 2027 年营业收入预测（v1.0）",
+      "predicate": "营业收入",
+      "object": "13500万元",
+      "normalized": {
+        "value": "13500",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c011",
+      "doc_id": "d7-023",
+      "chunk_id": "12f7426b-2a34-4813-92a0-8201021798da",
+      "claim_type": "numeric",
+      "section": "一、执行摘要",
+      "subject": "公司 2028 年营业收入预测（v1.0）",
+      "predicate": "营业收入",
+      "object": "26000万元",
+      "normalized": {
+        "value": "26000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c012",
+      "doc_id": "d7-023",
+      "chunk_id": "12f7426b-2a34-4813-92a0-8201021798da",
+      "claim_type": "numeric",
+      "section": "一、执行摘要",
+      "subject": "公司 2026→2027 收入增长率预测（v1.0）",
+      "predicate": "收入增长率",
+      "object": "125%",
+      "normalized": {
+        "value": "125",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c013",
+      "doc_id": "d7-023",
+      "chunk_id": "12f7426b-2a34-4813-92a0-8201021798da",
+      "claim_type": "numeric",
+      "section": "一、执行摘要",
+      "subject": "公司 2027→2028 收入增长率预测（v1.0）",
+      "predicate": "收入增长率",
+      "object": "92.6%",
+      "normalized": {
+        "value": "92.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c014",
+      "doc_id": "d7-023",
+      "chunk_id": "12f7426b-2a34-4813-92a0-8201021798da",
+      "claim_type": "numeric",
+      "section": "一、执行摘要",
+      "subject": "本轮 A 轮融资（v1.0）",
+      "predicate": "计划募资金额",
+      "object": "8000万元",
+      "normalized": {
+        "value": "8000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c015",
+      "doc_id": "d7-023",
+      "chunk_id": "12f7426b-2a34-4813-92a0-8201021798da",
+      "claim_type": "numeric",
+      "section": "一、执行摘要",
+      "subject": "公司 2026 年付费客户数目标（v1.0）",
+      "predicate": "付费客户数目标",
+      "object": "120家",
+      "normalized": {
+        "value": "120",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c016",
+      "doc_id": "d7-023",
+      "chunk_id": "de6d3e26-c481-48e6-837f-520515590962",
+      "claim_type": "temporal",
+      "section": "2.5 竞争格局小结",
+      "subject": "2027-2028 年收入结构",
+      "predicate": "订阅收入占比变化趋势",
+      "object": "随存量客户续约持续提升，订阅占比将明显提升",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c017",
+      "doc_id": "d7-023",
+      "chunk_id": "de6d3e26-c481-48e6-837f-520515590962",
+      "claim_type": "numeric",
+      "section": "2.5 竞争格局小结",
+      "subject": "市场盘子（v1.0 口径）",
+      "predicate": "规模",
+      "object": "182亿元",
+      "normalized": {
+        "value": "182",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c018",
+      "doc_id": "d7-023",
+      "chunk_id": "de6d3e26-c481-48e6-837f-520515590962",
+      "claim_type": "fact",
+      "section": "2.5 竞争格局小结",
+      "subject": "高复杂度交付细分",
+      "predicate": "竞品状况",
+      "object": "尚缺乏与岚帆平台同等强调流程编排与合规能力的竞品",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c019",
+      "doc_id": "d7-023",
+      "chunk_id": "de6d3e26-c481-48e6-837f-520515590962",
+      "claim_type": "fact",
+      "section": "3.1 产品定位",
+      "subject": "岚帆低代码开发平台（LanFan-500）",
+      "predicate": "产品定位",
+      "object": "面向中大型客户的高复杂度业务系统快速交付，强调流程编排与合规能力，与通用轻量级工具差异化竞争",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c020",
+      "doc_id": "d7-023",
+      "chunk_id": "de6d3e26-c481-48e6-837f-520515590962",
+      "claim_type": "fact",
+      "section": "3.1 产品定位",
+      "subject": "岚帆低代码开发平台（LanFan-500）",
+      "predicate": "部署形态",
+      "object": "专有云与私有化部署并重",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c021",
+      "doc_id": "d7-023",
+      "chunk_id": "de6d3e26-c481-48e6-837f-520515590962",
+      "claim_type": "fact",
+      "section": "3.1 产品定位",
+      "subject": "岚帆低代码开发平台（LanFan-500）",
+      "predicate": "适配对象",
+      "object": "金融与制造企业对数据安全的要求",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c022",
+      "doc_id": "d7-023",
+      "chunk_id": "1421042f-51f7-481a-9e74-b1620fa4a428",
+      "claim_type": "fact",
+      "section": "3.2 核心模块与技术亮点",
+      "subject": "岚帆平台核心模块",
+      "predicate": "构成",
+      "object": "表单建模、流程引擎、集成网关、权限中心四部分",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c023",
+      "doc_id": "d7-023",
+      "chunk_id": "1421042f-51f7-481a-9e74-b1620fa4a428",
+      "claim_type": "numeric",
+      "section": "3.2 核心模块与技术亮点",
+      "subject": "岚帆平台单集群",
+      "predicate": "支撑并发建模用户数",
+      "object": "8000 人",
+      "normalized": {
+        "value": "8000",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c024",
+      "doc_id": "d7-023",
+      "chunk_id": "1421042f-51f7-481a-9e74-b1620fa4a428",
+      "claim_type": "numeric",
+      "section": "3.3 技术路线与研发规划",
+      "subject": "研发投入占营收比例（v1.0 规划）",
+      "predicate": "比例",
+      "object": "38%",
+      "normalized": {
+        "value": "38",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c025",
+      "doc_id": "d7-023",
+      "chunk_id": "1421042f-51f7-481a-9e74-b1620fa4a428",
+      "claim_type": "fact",
+      "section": "3.3 技术路线与研发规划",
+      "subject": "可视化建模引擎",
+      "predicate": "来源",
+      "object": "自研成果，是公司最核心的技术壁垒",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c026",
+      "doc_id": "d7-023",
+      "chunk_id": "1421042f-51f7-481a-9e74-b1620fa4a428",
+      "claim_type": "temporal",
+      "section": "3.3 技术路线与研发规划",
+      "subject": "岚帆平台首个商用版本",
+      "predicate": "发布年份",
+      "object": "2020 年",
+      "normalized": {
+        "value": "2020",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c027",
+      "doc_id": "d7-023",
+      "chunk_id": "1421042f-51f7-481a-9e74-b1620fa4a428",
+      "claim_type": "temporal",
+      "section": "3.3 技术路线与研发规划",
+      "subject": "首批金融行业标杆客户",
+      "predicate": "签约时间",
+      "object": "2023 年",
+      "normalized": {
+        "value": "2023",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c028",
+      "doc_id": "d7-023",
+      "chunk_id": "51bdef5c-602f-46bb-990a-a753ece8d182",
+      "claim_type": "fact",
+      "section": "3.4 产品演进节奏",
+      "subject": "岚帆平台",
+      "predicate": "当前版本",
+      "object": "v3.2",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c029",
+      "doc_id": "d7-023",
+      "chunk_id": "51bdef5c-602f-46bb-990a-a753ece8d182",
+      "claim_type": "fact",
+      "section": "3.4 产品演进节奏",
+      "subject": "岚帆平台",
+      "predicate": "迭代节奏",
+      "object": "自 2020 年首个商用版本以来保持年度迭代节奏",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c030",
+      "doc_id": "d7-023",
+      "chunk_id": "51bdef5c-602f-46bb-990a-a753ece8d182",
+      "claim_type": "numeric",
+      "section": "4.1 收入预测总表",
+      "subject": "2026 年营业收入预测",
+      "predicate": "金额",
+      "object": "6000万元",
+      "normalized": {
+        "value": "6000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c031",
+      "doc_id": "d7-023",
+      "chunk_id": "51bdef5c-602f-46bb-990a-a753ece8d182",
+      "claim_type": "numeric",
+      "section": "4.1 收入预测总表",
+      "subject": "2027 年营业收入预测",
+      "predicate": "金额",
+      "object": "13500万元",
+      "normalized": {
+        "value": "13500",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c032",
+      "doc_id": "d7-023",
+      "chunk_id": "51bdef5c-602f-46bb-990a-a753ece8d182",
+      "claim_type": "numeric",
+      "section": "4.1 收入预测总表",
+      "subject": "2027 年营业收入",
+      "predicate": "同比增长率",
+      "object": "125%",
+      "normalized": {
+        "value": "125",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c033",
+      "doc_id": "d7-023",
+      "chunk_id": "51bdef5c-602f-46bb-990a-a753ece8d182",
+      "claim_type": "numeric",
+      "section": "4.1 收入预测总表",
+      "subject": "2028 年营业收入预测",
+      "predicate": "金额",
+      "object": "26000万元",
+      "normalized": {
+        "value": "26000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c034",
+      "doc_id": "d7-023",
+      "chunk_id": "51bdef5c-602f-46bb-990a-a753ece8d182",
+      "claim_type": "numeric",
+      "section": "4.1 收入预测总表",
+      "subject": "2028 年营业收入",
+      "predicate": "同比增长率",
+      "object": "92.6%",
+      "normalized": {
+        "value": "92.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c035",
+      "doc_id": "d7-023",
+      "chunk_id": "51bdef5c-602f-46bb-990a-a753ece8d182",
+      "claim_type": "relation",
+      "section": "4.1 收入预测总表",
+      "subject": "三年财务预测增长率",
+      "predicate": "与关联文档关系",
+      "object": "与三年财务预测模型（同簇关联文档 d7-021，financial_model_v1）保持一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c036",
+      "doc_id": "d7-023",
+      "chunk_id": "9fb1e82e-b54c-40f3-8144-4b4baad755b4",
+      "claim_type": "numeric",
+      "section": "4.2 客户与毛利假设",
+      "subject": "2026年付费客户数目标",
+      "predicate": "目标值",
+      "object": "120家",
+      "normalized": {
+        "value": "120",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c037",
+      "doc_id": "d7-023",
+      "chunk_id": "9fb1e82e-b54c-40f3-8144-4b4baad755b4",
+      "claim_type": "numeric",
+      "section": "4.2 客户与毛利假设",
+      "subject": "客户年流失率上限假设",
+      "predicate": "上限值",
+      "object": "8%",
+      "normalized": {
+        "value": "8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c038",
+      "doc_id": "d7-023",
+      "chunk_id": "9fb1e82e-b54c-40f3-8144-4b4baad755b4",
+      "claim_type": "numeric",
+      "section": "4.2 客户与毛利假设",
+      "subject": "综合毛利率预测",
+      "predicate": "预测值",
+      "object": "72%",
+      "normalized": {
+        "value": "72",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c039",
+      "doc_id": "d7-023",
+      "chunk_id": "9fb1e82e-b54c-40f3-8144-4b4baad755b4",
+      "claim_type": "fact",
+      "section": "4.3 收入结构演进",
+      "subject": "平台订阅板块",
+      "predicate": "在三大业务板块中的地位",
+      "object": "贡献经常性收入的主体",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c040",
+      "doc_id": "d7-023",
+      "chunk_id": "9fb1e82e-b54c-40f3-8144-4b4baad755b4",
+      "claim_type": "fact",
+      "section": "4.4 敏感性分析",
+      "subject": "财务模型",
+      "predicate": "双变量敏感性分析的变量",
+      "object": "客单价与流失率",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c041",
+      "doc_id": "d7-023",
+      "chunk_id": "a989910c-5c6e-4437-ba2c-9feb89e7d3a0",
+      "claim_type": "numeric",
+      "section": "5.1 融资方案",
+      "subject": "A轮融资计划募资额",
+      "predicate": "金额",
+      "object": "8000万元",
+      "normalized": {
+        "value": "8000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c042",
+      "doc_id": "d7-023",
+      "chunk_id": "a989910c-5c6e-4437-ba2c-9feb89e7d3a0",
+      "claim_type": "relation",
+      "section": "5.1 融资方案",
+      "subject": "A轮融资对外路演主讲人与融资谈判负责人",
+      "predicate": "担任人",
+      "object": "闻嘉树",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c043",
+      "doc_id": "d7-023",
+      "chunk_id": "a989910c-5c6e-4437-ba2c-9feb89e7d3a0",
+      "claim_type": "numeric",
+      "section": "5.2 资金用途规划",
+      "subject": "研发投入占营收比例口径",
+      "predicate": "比例",
+      "object": "38%",
+      "normalized": {
+        "value": "38",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c044",
+      "doc_id": "d7-023",
+      "chunk_id": "a989910c-5c6e-4437-ba2c-9feb89e7d3a0",
+      "claim_type": "numeric",
+      "section": "5.3 里程碑对应",
+      "subject": "2028年末员工总数规划",
+      "predicate": "目标人数",
+      "object": "180人",
+      "normalized": {
+        "value": "180",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c045",
+      "doc_id": "d7-023",
+      "chunk_id": "c7da1849-9160-4fdd-b1ed-49f0ce72d67a",
+      "claim_type": "fact",
+      "section": "6.1 创始团队",
+      "subject": "闻嘉树",
+      "predicate": "年龄",
+      "object": "40岁",
+      "normalized": {
+        "value": "40",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c046",
+      "doc_id": "d7-023",
+      "chunk_id": "c7da1849-9160-4fdd-b1ed-49f0ce72d67a",
+      "claim_type": "definition",
+      "section": "6.2 组织与人才规划",
+      "subject": "鹭洲软件园",
+      "predicate": "别名与英文名",
+      "object": "别名鹭洲数字产业园，英文名 Luzhou Software Park",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c047",
+      "doc_id": "d7-023",
+      "chunk_id": "c7da1849-9160-4fdd-b1ed-49f0ce72d67a",
+      "claim_type": "fact",
+      "section": "6.2 组织与人才规划",
+      "subject": "鹭洲软件园",
+      "predicate": "产业定位",
+      "object": "企业软件、云计算与人工智能应用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c048",
+      "doc_id": "d7-023",
+      "chunk_id": "c7da1849-9160-4fdd-b1ed-49f0ce72d67a",
+      "claim_type": "temporal",
+      "section": "6.3 经营稳定性",
+      "subject": "公司",
+      "predicate": "成立日期",
+      "object": "2018-05-14",
+      "normalized": {
+        "value": "2018-05-14",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c049",
+      "doc_id": "d7-023",
+      "chunk_id": "c7da1849-9160-4fdd-b1ed-49f0ce72d67a",
+      "claim_type": "fact",
+      "section": "6.3 经营稳定性",
+      "subject": "公司",
+      "predicate": "自成立以来扎根地点",
+      "object": "鹭洲软件园",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c050",
+      "doc_id": "d7-023",
+      "chunk_id": "c7da1849-9160-4fdd-b1ed-49f0ce72d67a",
+      "claim_type": "fact",
+      "section": "6.2 组织与人才规划",
+      "subject": "公司总部与研发中心",
+      "predicate": "所在园区提供的政策",
+      "object": "云基础设施对接、人才引进与租金补贴政策",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c051",
+      "doc_id": "d7-023",
+      "chunk_id": "deb5ad3c-4367-4a35-8e59-75ff301dc9c9",
+      "claim_type": "numeric",
+      "section": "7.1 主要风险",
+      "subject": "客户年流失率上限假设",
+      "predicate": "取值",
+      "object": "8%",
+      "normalized": {
+        "value": "8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c052",
+      "doc_id": "d7-023",
+      "chunk_id": "deb5ad3c-4367-4a35-8e59-75ff301dc9c9",
+      "claim_type": "numeric",
+      "section": "7.2 应对措施",
+      "subject": "融资额",
+      "predicate": "金额",
+      "object": "8000万元",
+      "normalized": {
+        "value": "8000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c053",
+      "doc_id": "d7-023",
+      "chunk_id": "deb5ad3c-4367-4a35-8e59-75ff301dc9c9",
+      "claim_type": "numeric",
+      "section": "7.2 应对措施",
+      "subject": "收入增长路径",
+      "predicate": "阶段收入目标",
+      "object": "6000万元→13500万元→26000万元",
+      "normalized": {
+        "value": "6000→13500→26000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c054",
+      "doc_id": "d7-023",
+      "chunk_id": "deb5ad3c-4367-4a35-8e59-75ff301dc9c9",
+      "claim_type": "fact",
+      "section": "7.1 主要风险",
+      "subject": "低代码赛道",
+      "predicate": "竞争状况",
+      "object": "参与者众多，通用轻量级工具可能以低价向上渗透，挤压中端市场空间",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c055",
+      "doc_id": "d7-023",
+      "chunk_id": "deb5ad3c-4367-4a35-8e59-75ff301dc9c9",
+      "claim_type": "fact",
+      "section": "7.2 应对措施",
+      "subject": "岚桥软件",
+      "predicate": "差异化壁垒构筑方式",
+      "object": "持续加码自研可视化建模引擎，以复杂流程编排与合规审计日志能力构筑差异化壁垒，避免与轻量级工具正面价格竞争",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c056",
+      "doc_id": "d7-023",
+      "chunk_id": "deb5ad3c-4367-4a35-8e59-75ff301dc9c9",
+      "claim_type": "fact",
+      "section": "7.2 应对措施",
+      "subject": "岚桥软件",
+      "predicate": "研发与交付人才管道建立依托",
+      "object": "鹭洲软件园人才引进政策与低代码行业联合实验室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c057",
+      "doc_id": "d7-023",
+      "chunk_id": "a3b5e0f1-bf3b-4f64-afcb-6673dd8f3228",
+      "claim_type": "fact",
+      "section": "7.3 风险跟踪机制",
+      "subject": "公司",
+      "predicate": "风险清单复盘频率",
+      "object": "按季度",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c058",
+      "doc_id": "d7-023",
+      "chunk_id": "a3b5e0f1-bf3b-4f64-afcb-6673dd8f3228",
+      "claim_type": "numeric",
+      "section": "7.3 风险跟踪机制",
+      "subject": "毛利率预测",
+      "predicate": "对照值",
+      "object": "72%",
+      "normalized": {
+        "value": "72",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c059",
+      "doc_id": "d7-023",
+      "chunk_id": "a3b5e0f1-bf3b-4f64-afcb-6673dd8f3228",
+      "claim_type": "numeric",
+      "section": "7.3 风险跟踪机制",
+      "subject": "付费客户数年度目标",
+      "predicate": "目标值",
+      "object": "120家",
+      "normalized": {
+        "value": "120",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c060",
+      "doc_id": "d7-023",
+      "chunk_id": "a3b5e0f1-bf3b-4f64-afcb-6673dd8f3228",
+      "claim_type": "numeric",
+      "section": "7.3 风险跟踪机制",
+      "subject": "员工规模规划",
+      "predicate": "规划值",
+      "object": "180人",
+      "normalized": {
+        "value": "180",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c061",
+      "doc_id": "d7-023",
+      "chunk_id": "a3b5e0f1-bf3b-4f64-afcb-6673dd8f3228",
+      "claim_type": "fact",
+      "section": "附注",
+      "subject": "本文件（岚计〔2025〕第018号，v1.0，2025-06-20）",
+      "predicate": "配套使用文档",
+      "object": "三年财务预测模型 financial_model_v1（d7-021）、financial_model_v2（d7-022）、商业计划书 v2.0（d7-024）、投资人 FAQ（d7-025）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-023-c062",
+      "doc_id": "d7-023",
+      "chunk_id": "a3b5e0f1-bf3b-4f64-afcb-6673dd8f3228",
+      "claim_type": "fact",
+      "section": "附注",
+      "subject": "本文件",
+      "predicate": "数据性质说明",
+      "object": "本文所有数据均为虚构评测语料",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

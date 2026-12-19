@@ -1,0 +1,457 @@
+{
+  "cluster_id": "D2-c6",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "辰宇日化股份有限公司",
+      "short_name": "辰宇日化",
+      "english_name": "Chenyu Daily Chemical Co., Ltd.",
+      "legal_name": "辰宇日化股份有限公司",
+      "aliases": [
+        "托运方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "住所": "杭州市滨江区澄波路128号辰宇大厦",
+        "统一社会信用代码": "91330108MA2CQ7XK4A",
+        "法定代表人": "周明澈",
+        "业务板块": [
+          "家用清洁化学品",
+          "个人护理用品",
+          "工业清洗剂"
+        ],
+        "发货基地": "杭州双流日用品产业园",
+        "月均发运需求": "约3600吨日化产品经上海—武汉干线中转分拨"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "骏达通物流有限公司",
+      "short_name": "骏达通",
+      "english_name": "Jundatong Logistics Co., Ltd.",
+      "legal_name": "骏达通物流有限公司",
+      "aliases": [
+        "承运方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "住所": "上海市青浦区汇金路56号骏达通枢纽中心",
+        "统一社会信用代码": "91310118MA1K9W2T8B",
+        "法定代表人": "顾之行",
+        "运输网络": [
+          "华东—华中干线",
+          "干线甩挂车队",
+          "武汉分拨中心"
+        ],
+        "资质要点": [
+          "道路运输经营许可证（普货）",
+          "危险品第8类附属资质（限工业清洗剂）"
+        ],
+        "平台能力": "自营运输管理系统提供下单、轨迹与电子回单"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "work",
+      "canonical_name": "《物流运输服务框架协议（2025版）》",
+      "short_name": "框架协议",
+      "english_name": "Logistics Transportation Service Framework Agreement (2025 Edition)",
+      "legal_name": "",
+      "aliases": [
+        "合同编号JD-WL-2025-018",
+        "主协议"
+      ],
+      "version": "2025",
+      "attributes": {
+        "核心条款要点": [
+          "有效期两年：2025-03-01至2027-02-28",
+          "月度计划运量3600吨、年度上限45000吨",
+          "运价按吨公里计价并设燃油联动机制",
+          "结算周期为对账后30个自然月内付款的月结模式",
+          "货损按申报货值赔偿、丢失按公斤定额赔付",
+          "平台可用性承诺与阶梯补偿"
+        ],
+        "附件体系": [
+          "附件一：干线运价表",
+          "附件二：结算与平台服务条款",
+          "附件三：货损理赔操作规程"
+        ],
+        "争议解决": "提交上海仲裁委员会仲裁"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "周明澈",
+      "short_name": "周总",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "托运方签约代表",
+        "辰宇日化供应链总监"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "辰宇日化供应链总监",
+        "职责": [
+          "年度运力采购决策",
+          "框架协议签署与履约考核",
+          "季度运输服务评审会主持"
+        ],
+        "立场要点": "关注时效达标率与理赔响应速度"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "顾之行",
+      "short_name": "顾总",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "承运方签约代表",
+        "骏达通大客户事业部总经理"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "骏达通物流大客户事业部总经理",
+        "职责": [
+          "干线运价报价与燃油联动测算",
+          "运力保障与应急预案",
+          "月度对账签认"
+        ],
+        "立场要点": "关注回款周期与运量兑现率"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "place",
+      "canonical_name": "上海—武汉干线运输通道",
+      "short_name": "沪汉干线",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "沪汉线",
+        "G50沪渝高速通道"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "线路长度": "810公里",
+        "节点": [
+          "上海青浦分拨中心",
+          "武汉东西湖分拨中心"
+        ],
+        "运营模式": "双人驾驶、甩挂接驳、全程温控货运车辆",
+        "时效安排": "计划发运后26小时内到达"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "干线基础运价",
+      "value": 0.42,
+      "unit": "元/吨公里",
+      "source_doc": "d2-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "月度计划运量",
+      "value": 3600,
+      "unit": "吨",
+      "source_doc": "d2-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "上海—武汉干线运输通道",
+      "predicate": "线路长度",
+      "value": 810,
+      "unit": "公里",
+      "source_doc": "d2-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "月度运费理论值",
+      "value": 1224720,
+      "unit": "元",
+      "source_doc": "d2-027",
+      "derived_from": "(3600 * 810 * 0.42) = 1224720"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "年度框架折扣率",
+      "value": 3,
+      "unit": "%",
+      "source_doc": "d2-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "月度结算运费（含折扣）",
+      "value": 1187978.4,
+      "unit": "元",
+      "source_doc": "d2-028",
+      "derived_from": "(1224720 * (1 - 0.03)) = 1187978.4"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "时效达标率承诺下限",
+      "value": 98,
+      "unit": "%",
+      "source_doc": "d2-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "季度实际时效达标率",
+      "value": 98.7,
+      "unit": "%",
+      "source_doc": "d2-030",
+      "derived_from": "(1184 / 1200) * 100 = 98.7%"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "货损率承诺上限",
+      "value": 0.3,
+      "unit": "%",
+      "source_doc": "d2-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "季度实际货损率",
+      "value": 0.2,
+      "unit": "%",
+      "source_doc": "d2-030",
+      "derived_from": "(7.2 / 3600) * 100 = 0.2%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "丢失货物公斤定额赔偿标准",
+      "value": 12,
+      "unit": "元/公斤",
+      "source_doc": "d2-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "单票货损赔偿上限",
+      "value": 500000,
+      "unit": "元",
+      "source_doc": "d2-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "结算周期",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d2-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "对账单开具时限",
+      "value": 5,
+      "unit": "个工作日",
+      "source_doc": "d2-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "逾期付款违约金日利率",
+      "value": 0.05,
+      "unit": "%",
+      "source_doc": "d2-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "违约金累计上限（占逾期金额比例）",
+      "value": 5,
+      "unit": "%",
+      "source_doc": "d2-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "运输管理平台月度可用性承诺",
+      "value": 99.2,
+      "unit": "%",
+      "source_doc": "d2-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "月度允许停机时长（按30天计）",
+      "value": 345.6,
+      "unit": "分钟",
+      "source_doc": "d2-028",
+      "derived_from": "(30 * 24 * 60) * (1 - 0.992) = 345.6"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "当月实际平台停机时长",
+      "value": 173,
+      "unit": "分钟",
+      "source_doc": "d2-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "当月平台实际可用性",
+      "value": 99.6,
+      "unit": "%",
+      "source_doc": "d2-030",
+      "derived_from": "((43200 - 173) / 43200) * 100 = 99.6%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "燃油附加费触发偏离阈值",
+      "value": 10,
+      "unit": "%",
+      "source_doc": "d2-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "柴油基准价格",
+      "value": 7.2,
+      "unit": "元/升",
+      "source_doc": "d2-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "履约保证金金额",
+      "value": 150000,
+      "unit": "元",
+      "source_doc": "d2-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "单辆车货物保险保额",
+      "value": 1000000,
+      "unit": "元",
+      "source_doc": "d2-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "上海—武汉干线运输通道",
+      "predicate": "计划运输时效",
+      "value": 26,
+      "unit": "小时",
+      "source_doc": "d2-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "年度运量上限",
+      "value": 45000,
+      "unit": "吨",
+      "source_doc": "d2-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "延迟送达违约金标准",
+      "value": 200,
+      "unit": "元/小时",
+      "source_doc": "d2-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "季度理赔结案率",
+      "value": 100,
+      "unit": "%",
+      "source_doc": "d2-030",
+      "derived_from": "(6 / 6) * 100 = 100%"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "平均理赔处理时长",
+      "value": 9,
+      "unit": "天",
+      "source_doc": "d2-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《物流运输服务框架协议（2025版）》",
+      "predicate": "季度运输服务考核得分",
+      "value": 92.5,
+      "unit": "分",
+      "source_doc": "d2-030",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d2-026",
+      "format": "pdf",
+      "version": "2025",
+      "role": "framework_agreement"
+    },
+    {
+      "doc_id": "d2-027",
+      "format": "pdf",
+      "version": "2025",
+      "role": "rate_annex"
+    },
+    {
+      "doc_id": "d2-028",
+      "format": "docx",
+      "version": "2025",
+      "role": "settlement_sla_annex"
+    },
+    {
+      "doc_id": "d2-029",
+      "format": "docx",
+      "version": "2025",
+      "role": "claims_procedure"
+    },
+    {
+      "doc_id": "d2-030",
+      "format": "md",
+      "version": "2025",
+      "role": "operations_review"
+    }
+  ]
+}

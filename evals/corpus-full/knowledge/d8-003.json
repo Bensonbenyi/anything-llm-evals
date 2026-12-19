@@ -1,0 +1,1219 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-003",
+    "title": "云栖智造园 2025 年度发展综述：产值 28.3 亿元、入驻企业 87 家、就业 6400 人",
+    "domain": "D8",
+    "sub_domain": "D8.1 地方与产业新闻",
+    "format": "docx",
+    "doc_version": "2025",
+    "summary": "本报告是临江区经济发展与政策研究室编制的云栖智造园 2025 年度发展综述，数据由云栖园区运营上报并经区经研室复核。内容涵盖核心数据总览、产值与产业结构、入驻企业与就业、满意率调查、政策实施效果评估与下一年展望等部分。2025 年园区产值为 28.3 亿元，沈亦然区长提出三年产值目标 60 亿元。",
+    "topics": [
+      "云栖智造园",
+      "年度发展综述",
+      "产值增长",
+      "产业结构",
+      "招商运营",
+      "配套设施与功能区",
+      "入驻企业数量",
+      "智能制造企业占比",
+      "招商与服务机制",
+      "就业吸纳",
+      "企业政策满意率调查",
+      "入驻企业扶持办法",
+      "2025 修订版政策",
+      "租金补贴",
+      "研发投入补贴",
+      "申报窗口",
+      "云栖智造园年度综述",
+      "产值目标",
+      "园区建设与用地",
+      "精准招商",
+      "人才公寓与就业保障"
+    ],
+    "entities": [
+      {
+        "name": "云栖智造园",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "临江区经济发展与政策研究室",
+        "type": "organization",
+        "aliases": [
+          "区经研室"
+        ]
+      },
+      {
+        "name": "云栖园区运营",
+        "type": "organization",
+        "aliases": [
+          "云栖智造园区运营有限公司"
+        ]
+      },
+      {
+        "name": "云栖会展中心",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "临江区人民政府",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "沈亦然",
+        "type": "person",
+        "aliases": [
+          "沈亦然区长"
+        ]
+      },
+      {
+        "name": "溪云机器人科技有限公司",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "顾清芜",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "云栖智造园入驻企业扶持办法",
+        "type": "publication",
+        "aliases": [
+          "扶持办法"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2025 年度"
+    },
+    "sections": [
+      {
+        "heading": "一、年度核心数据总览",
+        "chunk_ids": [
+          "cf3898b3-2839-4e14-94f3-e0d1de8d05ef"
+        ]
+      },
+      {
+        "heading": "二、产值增长与产业结构分析",
+        "chunk_ids": [
+          "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+          "aa4d2261-3479-4311-ae56-6fb4dd14639a"
+        ]
+      },
+      {
+        "heading": "（三）配套设施与功能区的作用",
+        "chunk_ids": [
+          "2e383c4c-196d-4c60-b729-068c27cb17e0"
+        ]
+      },
+      {
+        "heading": "三、入驻企业数量变化与智能制造企业占比",
+        "chunk_ids": [
+          "2e383c4c-196d-4c60-b729-068c27cb17e0",
+          "2d5bcaeb-b2fa-4d54-82e3-75a48a520c69"
+        ]
+      },
+      {
+        "heading": "四、就业吸纳与企业政策满意率调查",
+        "chunk_ids": [
+          "9e18e432-d1a1-4c29-956c-372f2ff992d6"
+        ]
+      },
+      {
+        "heading": "五、2025 修订版政策实施效果评估",
+        "chunk_ids": [
+          "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+          "9f5320c7-3cb7-4b37-b4d3-56ca508512d0",
+          "28488378-d77c-4acd-be1e-49762d86c207"
+        ]
+      },
+      {
+        "heading": "六、临江区经研室年度报告要点与下一年展望",
+        "chunk_ids": [
+          "28488378-d77c-4acd-be1e-49762d86c207"
+        ]
+      },
+      {
+        "heading": "（一）报告要点",
+        "chunk_ids": [
+          "60dde2c1-76d0-4d3c-9627-029960fa4b9d"
+        ]
+      },
+      {
+        "heading": "（二）下一年展望",
+        "chunk_ids": [
+          "60dde2c1-76d0-4d3c-9627-029960fa4b9d"
+        ]
+      },
+      {
+        "heading": "（三）结语",
+        "chunk_ids": [
+          "8fb964ca-4c24-40d9-bbfc-35910da1f845"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-003-c001",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2025 年园区总产值",
+      "predicate": "数值",
+      "object": "28.3 亿元",
+      "normalized": {
+        "value": "28.3",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c002",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2024 年园区总产值",
+      "predicate": "数值",
+      "object": "21.5 亿元",
+      "normalized": {
+        "value": "21.5",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c003",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2025 年园区总产值同比增速",
+      "predicate": "同比增长",
+      "object": "31.6%",
+      "normalized": {
+        "value": "31.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c004",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2025 年入驻企业总数",
+      "predicate": "数量",
+      "object": "87 家",
+      "normalized": {
+        "value": "87",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c005",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2024 年入驻企业总数",
+      "predicate": "数量",
+      "object": "58 家",
+      "normalized": {
+        "value": "58",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c006",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2025 年园区就业人数",
+      "predicate": "数量",
+      "object": "6400 人",
+      "normalized": {
+        "value": "6400",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c007",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2024 年园区就业人数",
+      "predicate": "数量",
+      "object": "4100 人",
+      "normalized": {
+        "value": "4100",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c008",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2025 年企业政策满意率",
+      "predicate": "数值",
+      "object": "91.2%",
+      "normalized": {
+        "value": "91.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "表格数据跨 chunk，后续数值在下一 chunk 开头（84.5%→91.2%，提升 6.7%）"
+    },
+    {
+      "claim_id": "d8-003-c009",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "relation",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园",
+      "predicate": "三大产业定位",
+      "object": "智能制造、工业互联网、机器人集成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c010",
+      "doc_id": "d8-003",
+      "chunk_id": "cf3898b3-2839-4e14-94f3-e0d1de8d05ef",
+      "claim_type": "fact",
+      "section": "一、年度核心数据总览",
+      "subject": "报告编号 LJ-JYS-2025-007",
+      "predicate": "发布单位",
+      "object": "临江区经济发展与政策研究室（区经研室）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c011",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "numeric",
+      "section": "二、产值增长与产业结构分析",
+      "subject": "云栖智造园 2024 年企业政策满意率",
+      "predicate": "数值",
+      "object": "84.5%",
+      "normalized": {
+        "value": "84.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "表格跨 chunk 延续，2024 年列 84.5%，2025 年列 91.2%"
+    },
+    {
+      "claim_id": "d8-003-c012",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园 2025 年企业政策满意率较 2024 年",
+      "predicate": "提升幅度",
+      "object": "6.7%",
+      "normalized": {
+        "value": "6.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c013",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园智能制造企业占比（截至 2025 年底）",
+      "predicate": "占比",
+      "object": "69.0%",
+      "normalized": {
+        "value": "69.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c014",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园规划总面积",
+      "predicate": "面积",
+      "object": "2800 亩",
+      "normalized": {
+        "value": "2800",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c015",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园一期建成面积",
+      "predicate": "面积",
+      "object": "1200 亩",
+      "normalized": {
+        "value": "1200",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c016",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "temporal",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园",
+      "predicate": "奠基时间",
+      "object": "2022-05",
+      "normalized": {
+        "value": "2022-05"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c017",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "temporal",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园一期",
+      "predicate": "竣工时间",
+      "object": "2024-06",
+      "normalized": {
+        "value": "2024-06"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c018",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "temporal",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园",
+      "predicate": "正式开园时间",
+      "object": "2024-09-26",
+      "normalized": {
+        "value": "2024-09-26"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c019",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园开园当日入驻企业",
+      "predicate": "数量",
+      "object": "42 家",
+      "normalized": {
+        "value": "42",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c020",
+      "doc_id": "d8-003",
+      "chunk_id": "8bcc375a-afb8-4f6a-8142-3f0ed9428cf8",
+      "claim_type": "numeric",
+      "section": "一、年度核心数据总览",
+      "subject": "云栖智造园开园当日签约投资总额",
+      "predicate": "金额",
+      "object": "68 亿元",
+      "normalized": {
+        "value": "68",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c021",
+      "doc_id": "d8-003",
+      "chunk_id": "aa4d2261-3479-4311-ae56-6fb4dd14639a",
+      "claim_type": "numeric",
+      "section": "二、产值增长与产业结构分析",
+      "subject": "云栖智造园 2025 年总产值较 2024 年",
+      "predicate": "增加额",
+      "object": "6.8 亿元",
+      "normalized": {
+        "value": "6.8",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c022",
+      "doc_id": "d8-003",
+      "chunk_id": "aa4d2261-3479-4311-ae56-6fb4dd14639a",
+      "claim_type": "numeric",
+      "section": "二、产值增长与产业结构分析",
+      "subject": "云栖智造园 2025 年新增企业数量",
+      "predicate": "数量",
+      "object": "29 家",
+      "normalized": {
+        "value": "29",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c023",
+      "doc_id": "d8-003",
+      "chunk_id": "aa4d2261-3479-4311-ae56-6fb4dd14639a",
+      "claim_type": "numeric",
+      "section": "二、产值增长与产业结构分析",
+      "subject": "云栖智造园智能制造方向企业（截至 2025 年底，87 家入驻企业中）",
+      "predicate": "数量",
+      "object": "60 家",
+      "normalized": {
+        "value": "60",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c024",
+      "doc_id": "d8-003",
+      "chunk_id": "2e383c4c-196d-4c60-b729-068c27cb17e0",
+      "claim_type": "fact",
+      "section": "（三）配套设施与功能区的作用",
+      "subject": "云栖智造园",
+      "predicate": "地理位置",
+      "object": "云溪市临江区云智路与栖凤大道交汇处",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c025",
+      "doc_id": "d8-003",
+      "chunk_id": "2e383c4c-196d-4c60-b729-068c27cb17e0",
+      "claim_type": "fact",
+      "section": "（三）配套设施与功能区的作用",
+      "subject": "云栖智造园研发孵化区",
+      "predicate": "配套设施",
+      "object": "共享实验室与路演厅",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c026",
+      "doc_id": "d8-003",
+      "chunk_id": "2e383c4c-196d-4c60-b729-068c27cb17e0",
+      "claim_type": "fact",
+      "section": "（三）配套设施与功能区的作用",
+      "subject": "云栖智造园生产制造区",
+      "predicate": "配套设施",
+      "object": "标准化厂房与中试车间",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c027",
+      "doc_id": "d8-003",
+      "chunk_id": "2e383c4c-196d-4c60-b729-068c27cb17e0",
+      "claim_type": "fact",
+      "section": "（三）配套设施与功能区的作用",
+      "subject": "云栖智造园综合服务区",
+      "predicate": "配套设施",
+      "object": "政务窗口、人才公寓与餐饮配套",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c028",
+      "doc_id": "d8-003",
+      "chunk_id": "2e383c4c-196d-4c60-b729-068c27cb17e0",
+      "claim_type": "numeric",
+      "section": "三、入驻企业数量变化与智能制造企业占比",
+      "subject": "云栖智造园 2024 年底入驻企业总数",
+      "predicate": "企业数量",
+      "object": "58 家",
+      "normalized": {
+        "value": "58",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c029",
+      "doc_id": "d8-003",
+      "chunk_id": "2e383c4c-196d-4c60-b729-068c27cb17e0",
+      "claim_type": "numeric",
+      "section": "三、入驻企业数量变化与智能制造企业占比",
+      "subject": "云栖智造园 2025 年底入驻企业总数",
+      "predicate": "企业数量",
+      "object": "87 家",
+      "normalized": {
+        "value": "87",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c030",
+      "doc_id": "d8-003",
+      "chunk_id": "2e383c4c-196d-4c60-b729-068c27cb17e0",
+      "claim_type": "numeric",
+      "section": "三、入驻企业数量变化与智能制造企业占比",
+      "subject": "云栖智造园 2025 年新增入驻企业",
+      "predicate": "新增数量",
+      "object": "29 家",
+      "normalized": {
+        "value": "29",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c031",
+      "doc_id": "d8-003",
+      "chunk_id": "2e383c4c-196d-4c60-b729-068c27cb17e0",
+      "claim_type": "numeric",
+      "section": "三、入驻企业数量变化与智能制造企业占比",
+      "subject": "云栖智造园开园当日集中入驻企业",
+      "predicate": "企业数量",
+      "object": "42 家",
+      "normalized": {
+        "value": "42",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c032",
+      "doc_id": "d8-003",
+      "chunk_id": "2d5bcaeb-b2fa-4d54-82e3-75a48a520c69",
+      "claim_type": "fact",
+      "section": "（二）招商与服务机制",
+      "subject": "云栖园区运营 2025 年企业入驻一站式登记",
+      "predicate": "办理内容",
+      "object": "资质核验、场地分配、水电开通合并办理、一次办结",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c033",
+      "doc_id": "d8-003",
+      "chunk_id": "2d5bcaeb-b2fa-4d54-82e3-75a48a520c69",
+      "claim_type": "numeric",
+      "section": "（二）招商与服务机制",
+      "subject": "云栖园区运营政策申报代办初审",
+      "predicate": "初审周期",
+      "object": "3 个工作日",
+      "normalized": {
+        "value": "3",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c034",
+      "doc_id": "d8-003",
+      "chunk_id": "2d5bcaeb-b2fa-4d54-82e3-75a48a520c69",
+      "claim_type": "numeric",
+      "section": "（三）智能制造企业占比",
+      "subject": "云栖智造园 2025 年底智能制造企业",
+      "predicate": "占比",
+      "object": "69.0%",
+      "normalized": {
+        "value": "69.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c035",
+      "doc_id": "d8-003",
+      "chunk_id": "9e18e432-d1a1-4c29-956c-372f2ff992d6",
+      "claim_type": "numeric",
+      "section": "（一）就业情况",
+      "subject": "云栖智造园 2025 年就业人数",
+      "predicate": "就业人数",
+      "object": "6400 人",
+      "normalized": {
+        "value": "6400",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c036",
+      "doc_id": "d8-003",
+      "chunk_id": "9e18e432-d1a1-4c29-956c-372f2ff992d6",
+      "claim_type": "numeric",
+      "section": "（一）就业情况",
+      "subject": "云栖智造园 2024 年就业人数",
+      "predicate": "就业人数",
+      "object": "4100 人",
+      "normalized": {
+        "value": "4100",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c037",
+      "doc_id": "d8-003",
+      "chunk_id": "9e18e432-d1a1-4c29-956c-372f2ff992d6",
+      "claim_type": "numeric",
+      "section": "（二）满意率调查方法",
+      "subject": "2025 年企业政策满意率调查问卷",
+      "predicate": "回收率",
+      "object": "92%",
+      "normalized": {
+        "value": "92",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c038",
+      "doc_id": "d8-003",
+      "chunk_id": "9e18e432-d1a1-4c29-956c-372f2ff992d6",
+      "claim_type": "numeric",
+      "section": "（三）调查结果",
+      "subject": "云栖智造园 2025 年企业政策满意率",
+      "predicate": "满意率",
+      "object": "91.2%",
+      "normalized": {
+        "value": "91.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c039",
+      "doc_id": "d8-003",
+      "chunk_id": "9e18e432-d1a1-4c29-956c-372f2ff992d6",
+      "claim_type": "numeric",
+      "section": "（三）调查结果",
+      "subject": "云栖智造园 2024 年企业政策满意率",
+      "predicate": "满意率",
+      "object": "84.5%",
+      "normalized": {
+        "value": "84.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c040",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "fact",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "云栖智造园入驻企业扶持办法",
+      "predicate": "发布机构",
+      "object": "临江区人民政府",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c041",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "temporal",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "云栖智造园入驻企业扶持办法原版",
+      "predicate": "宣读施行时间",
+      "object": "2024-09-26 开园当日由临江区区长沈亦然在开园仪式上宣读施行",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c042",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "temporal",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "云栖智造园入驻企业扶持办法修订版",
+      "predicate": "正式施行日期",
+      "object": "2025-04-01",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c043",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "numeric",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "临江区经济发展与政策研究室 2024-11 起企业座谈",
+      "predicate": "收集诉求条数",
+      "object": "46 条",
+      "normalized": {
+        "value": "46",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c044",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "relation",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "租金补贴比例与期限（原版 2024）",
+      "predicate": "补贴标准",
+      "object": "按实付租金的 30% 补贴两年",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c045",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "relation",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "租金补贴比例与期限（修订版 2025）",
+      "predicate": "补贴标准",
+      "object": "按实付租金的 35% 补贴三年",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c046",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "relation",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "首次入驻奖励拨付方式（原版 2024）",
+      "predicate": "拨付方式",
+      "object": "一次性拨付 50 万元",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c047",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "relation",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "首次入驻奖励拨付方式（修订版 2025）",
+      "predicate": "拨付方式",
+      "object": "分两期拨付，首期 30 万元、验收达标后拨付余款 20 万元",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c048",
+      "doc_id": "d8-003",
+      "chunk_id": "30f569e8-09ed-4196-be3c-d2aaa3d7b05d",
+      "claim_type": "relation",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "研发投入补贴条款（修订版 2025）",
+      "predicate": "补贴标准",
+      "object": "按年度研发投入的 5% 给予补贴，单个企业上限 100 万元",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c049",
+      "doc_id": "d8-003",
+      "chunk_id": "9f5320c7-3cb7-4b37-b4d3-56ca508512d0",
+      "claim_type": "relation",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "申报窗口安排（原版 2024）",
+      "predicate": "受理方式",
+      "object": "每年 3 月与 9 月集中受理",
+      "confidence": "high",
+      "notes": "事实跨 chunk 30f569e8 与 9f5320c7",
+      "support_chunk_ids": [
+        "30f569e8-09ed-4196-be3c-d2aaa3d7b05d"
+      ]
+    },
+    {
+      "claim_id": "d8-003-c050",
+      "doc_id": "d8-003",
+      "chunk_id": "9f5320c7-3cb7-4b37-b4d3-56ca508512d0",
+      "claim_type": "relation",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "申报窗口安排（修订版 2025）",
+      "predicate": "受理方式",
+      "object": "全年受理、按季度集中评审",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c051",
+      "doc_id": "d8-003",
+      "chunk_id": "9f5320c7-3cb7-4b37-b4d3-56ca508512d0",
+      "claim_type": "fact",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "人才安家补贴上限",
+      "predicate": "修订版保留情况",
+      "object": "每人 8 万元在修订版中予以保留",
+      "normalized": {
+        "value": "8",
+        "unit": "万元/人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c052",
+      "doc_id": "d8-003",
+      "chunk_id": "9f5320c7-3cb7-4b37-b4d3-56ca508512d0",
+      "claim_type": "fact",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "修订版适用对象",
+      "predicate": "适用范围",
+      "object": "注册与纳税在云栖智造园内的企业、实际办公与生产场地在园区内、符合智能制造、工业互联网、机器人集成产业方向",
+      "confidence": "high",
+      "notes": "与原版一致"
+    },
+    {
+      "claim_id": "d8-003-c053",
+      "doc_id": "d8-003",
+      "chunk_id": "9f5320c7-3cb7-4b37-b4d3-56ca508512d0",
+      "claim_type": "fact",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "修订版条款结构",
+      "predicate": "组成部分",
+      "object": "总则、租金与入驻补贴、研发与人才补贴、申报与拨付流程、监督与退出机制、附则六个部分",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c054",
+      "doc_id": "d8-003",
+      "chunk_id": "28488378-d77c-4acd-be1e-49762d86c207",
+      "claim_type": "numeric",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "溪云机器人科技有限公司",
+      "predicate": "2024-09-26 开园当日租赁厂房面积",
+      "object": "2000 平方米",
+      "normalized": {
+        "value": "2000",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c055",
+      "doc_id": "d8-003",
+      "chunk_id": "28488378-d77c-4acd-be1e-49762d86c207",
+      "claim_type": "numeric",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "溪云机器人科技有限公司",
+      "predicate": "2025 年研发投入",
+      "object": "1500 万元",
+      "normalized": {
+        "value": "1500",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c056",
+      "doc_id": "d8-003",
+      "chunk_id": "28488378-d77c-4acd-be1e-49762d86c207",
+      "claim_type": "numeric",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "溪云机器人科技有限公司 2025 年研发补贴",
+      "predicate": "按修订版可获补贴金额",
+      "object": "75 万元",
+      "normalized": {
+        "value": "75",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "原文：1500 万元 × 5% = 75 万元，未触及 100 万元上限"
+    },
+    {
+      "claim_id": "d8-003-c057",
+      "doc_id": "d8-003",
+      "chunk_id": "28488378-d77c-4acd-be1e-49762d86c207",
+      "claim_type": "numeric",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "园区共享实验室使溪云机器人公司中试周期",
+      "predicate": "缩短幅度",
+      "object": "40%",
+      "normalized": {
+        "value": "40",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "顾清芜受访表示"
+    },
+    {
+      "claim_id": "d8-003-c058",
+      "doc_id": "d8-003",
+      "chunk_id": "28488378-d77c-4acd-be1e-49762d86c207",
+      "claim_type": "numeric",
+      "section": "五、2025 修订版政策实施效果评估",
+      "subject": "2025 年满意率提升",
+      "predicate": "提升幅度",
+      "object": "6.7%",
+      "normalized": {
+        "value": "6.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "修订版政策是主要政策性因素"
+    },
+    {
+      "claim_id": "d8-003-c059",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "fact",
+      "section": "（一）报告要点",
+      "subject": "本报告",
+      "predicate": "编制单位",
+      "object": "临江区经济发展与政策研究室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c060",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "fact",
+      "section": "（一）报告要点",
+      "subject": "本报告",
+      "predicate": "涵盖部分",
+      "object": "核心数据总览、产值与产业结构分析、入驻企业与就业分析、满意率调查方法说明、政策实施效果评估与下一年展望六个部分",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c061",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "fact",
+      "section": "（一）报告要点",
+      "subject": "全部数据",
+      "predicate": "提供方",
+      "object": "云栖园区运营按入驻企业数据统计上报口径提供，区经研室复核后形成本稿",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c062",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "fact",
+      "section": "（一）报告要点",
+      "subject": "沈亦然区长",
+      "predicate": "年度综述发布后的行为",
+      "object": "接受媒体访谈，再次强调园区对区域产业链的补链作用，并确认相关数据以本报告为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c063",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "numeric",
+      "section": "（二）下一年展望",
+      "subject": "园区",
+      "predicate": "三年产值目标",
+      "object": "60 亿元",
+      "normalized": {
+        "value": "60",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c064",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "numeric",
+      "section": "（二）下一年展望",
+      "subject": "园区",
+      "predicate": "2025 年产值基数",
+      "object": "28.3 亿元",
+      "normalized": {
+        "value": "28.3",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c065",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "numeric",
+      "section": "（二）下一年展望",
+      "subject": "园区",
+      "predicate": "一期用地面积",
+      "object": "1200 亩",
+      "normalized": {
+        "value": "1200",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c066",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "numeric",
+      "section": "（二）下一年展望",
+      "subject": "园区",
+      "predicate": "规划用地空间",
+      "object": "2800 亩",
+      "normalized": {
+        "value": "2800",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c067",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "fact",
+      "section": "（二）下一年展望",
+      "subject": "精准招商",
+      "predicate": "三大方向",
+      "object": "智能制造、工业互联网、机器人集成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c068",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "numeric",
+      "section": "（二）下一年展望",
+      "subject": "人才公寓",
+      "predicate": "套数",
+      "object": "860 套",
+      "normalized": {
+        "value": "860",
+        "unit": "套"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c069",
+      "doc_id": "d8-003",
+      "chunk_id": "60dde2c1-76d0-4d3c-9627-029960fa4b9d",
+      "claim_type": "fact",
+      "section": "（二）下一年展望",
+      "subject": "企业诉求评估",
+      "predicate": "信息收集渠道",
+      "object": "季度企业座谈会",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c070",
+      "doc_id": "d8-003",
+      "chunk_id": "8fb964ca-4c24-40d9-bbfc-35910da1f845",
+      "claim_type": "fact",
+      "section": "（三）结语",
+      "subject": "2025 年云栖智造园",
+      "predicate": "取得较好成绩的维度",
+      "object": "产值、企业集聚、就业吸纳与政策满意度四个维度",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c071",
+      "doc_id": "d8-003",
+      "chunk_id": "8fb964ca-4c24-40d9-bbfc-35910da1f845",
+      "claim_type": "fact",
+      "section": "（三）结语",
+      "subject": "企业和公众",
+      "predicate": "咨询联系邮箱",
+      "object": "service@yunqi-park.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c072",
+      "doc_id": "d8-003",
+      "chunk_id": "8fb964ca-4c24-40d9-bbfc-35910da1f845",
+      "claim_type": "fact",
+      "section": "（三）结语",
+      "subject": "本报告中各项数据",
+      "predicate": "最终解释权归属",
+      "object": "临江区经济发展与政策研究室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-003-c073",
+      "doc_id": "d8-003",
+      "chunk_id": "8fb964ca-4c24-40d9-bbfc-35910da1f845",
+      "claim_type": "fact",
+      "section": "（三）结语",
+      "subject": "区经研室",
+      "predicate": "跟踪频率",
+      "object": "按季度持续跟踪园区运行情况",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

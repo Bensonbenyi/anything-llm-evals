@@ -1,0 +1,443 @@
+{
+  "cluster_id": "D2-c7",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "青梧数联（杭州）科技有限公司",
+      "short_name": "青梧数联",
+      "english_name": "Qingwu DigitalLink (Hangzhou) Technology Co., Ltd.",
+      "legal_name": "青梧数联（杭州）科技有限公司",
+      "aliases": [
+        "数据委托方",
+        "DPA协议控制方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91330106MA7QWDQX4K",
+        "法定代表人": "顾清岚",
+        "注册住所": "浙江省杭州市西湖区文一西路青梧数联大厦12层",
+        "业务背景": "跨境电商会员运营平台，将会员数据的存储、分析与运维外包",
+        "核心关切要点": [
+          "数据处理目的限于会员订单履约与营销分析",
+          "保存期限不得超过24个月",
+          "泄露事件24小时内获通知",
+          "每年至少一次现场审计权"
+        ],
+        "联系人": "dpo@qingwu-dl.example"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "白鹭云算数据服务有限公司",
+      "short_name": "白鹭云算",
+      "english_name": "Bailu Cloud Data Services Co., Ltd.",
+      "legal_name": "白鹭云算数据服务有限公司",
+      "aliases": [
+        "数据受托方",
+        "受托处理服务方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91330109MA8FRYKT2B",
+        "法定代表人": "闻兰溪",
+        "注册住所": "浙江省杭州市滨江区白鹭云算科技园3号楼",
+        "服务范围": [
+          "数据托管与备份",
+          "批量分析与报表",
+          "7×24运维值守"
+        ],
+        "SLA条款要点": [
+          "月度可用性承诺99.95%",
+          "未达标按月服务费0.5%/日计违约金，上限为年度服务费10%",
+          "泄露赔偿单次上限200万元"
+        ],
+        "安全控制要点": [
+          "静态数据AES-256加密",
+          "传输TLS1.3",
+          "每年2次渗透测试",
+          "RTO 4小时 / RPO 15分钟"
+        ],
+        "联系人": "soc@bailu-cloud.example"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "顾清岚",
+      "short_name": "顾总",
+      "english_name": "Gu Qinglan",
+      "legal_name": "",
+      "aliases": [
+        "青梧数联法定代表人",
+        "青梧数联DPO"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "青梧数联法定代表人兼数据保护负责人（DPO）",
+        "小传": "执业律师出身，主导公司数据合规体系搭建，负责DPA谈判与审计对接",
+        "立场要点": [
+          "坚持24小时泄露通知",
+          "要求删除权在合同终止后30天内履行",
+          "坚持年度现场审计不可替代"
+        ],
+        "引语主题": [
+          "数据最小化原则",
+          "期限就是信任",
+          "审计不设暗门"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "梧桐谷数据中心（乌镇园区）",
+      "short_name": "梧桐谷机房",
+      "english_name": "Wutong Valley Data Center (Wuzhen Campus)",
+      "legal_name": "",
+      "aliases": [
+        "机房编号DC-WZ-07",
+        "DC-WZ-07"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "位置": "浙江省桐乡市乌镇梧桐谷数字产业园7栋",
+        "认证": [
+          "ISO 27001",
+          "等保三级"
+        ],
+        "设施要点": [
+          "42个标准机柜",
+          "双路市电+柴油发电机冗余",
+          "N+1精密空调",
+          "生物识别+双人进入门禁"
+        ],
+        "运维值守": "7×24小时SOC，值班日志保留36个月"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "《数据委托处理协议（2025版）》及附件体系",
+      "short_name": "DPA 2025",
+      "english_name": "Data Entrusted Processing Agreement (2025)",
+      "legal_name": "",
+      "aliases": [
+        "DPA",
+        "协议编号QW-BL-DPA-2025-018",
+        "QW-BL-DPA-2025-018"
+      ],
+      "version": "2025",
+      "attributes": {
+        "编号": "QW-BL-DPA-2025-018",
+        "生效日": "2025-03-01",
+        "结构要点": {
+          "主文": [
+            "定义与处理范围",
+            "双方权责",
+            "保密与安全",
+            "泄露通知",
+            "审计",
+            "保存与删除",
+            "违约责任"
+          ],
+          "附件一": "数据处理目的与类别清单（附表）",
+          "附件二": "SLA与违约金测算规则",
+          "附件三": "审计与安全控制说明",
+          "附件四": "泄露通知应急预案",
+          "备忘": "保存期限与删除策略执行备忘"
+        },
+        "有效期": "24个月，自2025-03-01至2027-02-28"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "月度可用性承诺",
+      "value": 99.95,
+      "unit": "%",
+      "source_doc": "d2-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "月度总时长（按30天计）",
+      "value": 43200,
+      "unit": "分钟",
+      "source_doc": "d2-032",
+      "derived_from": "30*24*60=43200"
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "月度允许最大不可用时长",
+      "value": 21.6,
+      "unit": "分钟",
+      "source_doc": "d2-032",
+      "derived_from": "43200*(1-0.9995)=21.6"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "泄露事件告知委托方时限",
+      "value": 24,
+      "unit": "小时",
+      "source_doc": "d2-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "向监管机构报告时限",
+      "value": 72,
+      "unit": "小时",
+      "source_doc": "d2-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "年度现场审计提前通知期限",
+      "value": 10,
+      "unit": "个工作日",
+      "source_doc": "d2-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "年度现场审计最低次数",
+      "value": 1,
+      "unit": "次",
+      "source_doc": "d2-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "会员数据处理保存期限上限",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d2-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "合同终止后主数据删除期限",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d2-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "备份数据清除期限",
+      "value": 90,
+      "unit": "天",
+      "source_doc": "d2-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "月度服务费",
+      "value": 88000,
+      "unit": "元",
+      "source_doc": "d2-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "年度服务费合计",
+      "value": 1056000,
+      "unit": "元",
+      "source_doc": "d2-032",
+      "derived_from": "88000*12=1056000"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "SLA违约金日计费率",
+      "value": 0.5,
+      "unit": "%",
+      "source_doc": "d2-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "SLA违约金上限比例（占年度服务费）",
+      "value": 10,
+      "unit": "%",
+      "source_doc": "d2-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "SLA违约金上限金额",
+      "value": 105600,
+      "unit": "元",
+      "source_doc": "d2-032",
+      "derived_from": "1056000*0.10=105600"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "单次数据泄露赔偿上限",
+      "value": 2000000,
+      "unit": "元",
+      "source_doc": "d2-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "静态数据加密密钥长度（AES）",
+      "value": 256,
+      "unit": "位",
+      "source_doc": "d2-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "年度渗透测试次数",
+      "value": 2,
+      "unit": "次",
+      "source_doc": "d2-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "灾难恢复时间目标（RTO）",
+      "value": 4,
+      "unit": "小时",
+      "source_doc": "d2-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "恢复点目标（RPO）",
+      "value": 15,
+      "unit": "分钟",
+      "source_doc": "d2-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "梧桐谷数据中心（乌镇园区）",
+      "predicate": "标准机柜数量",
+      "value": 42,
+      "unit": "个",
+      "source_doc": "d2-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "梧桐谷数据中心（乌镇园区）",
+      "predicate": "值班日志保留期限",
+      "value": 36,
+      "unit": "个月",
+      "source_doc": "d2-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "青梧数联（杭州）科技有限公司",
+      "predicate": "受影响用户个别通知期限（重大泄露）",
+      "value": 5,
+      "unit": "个工作日",
+      "source_doc": "d2-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "协议有效期",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d2-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "生效日期",
+      "value": "2025-03-01",
+      "unit": "",
+      "source_doc": "d2-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "失效日期",
+      "value": "2027-02-28",
+      "unit": "",
+      "source_doc": "d2-031",
+      "derived_from": "2025-03-01起24个月届满=2027-02-28"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "白鹭云算数据服务有限公司",
+      "predicate": "年度SLA报告提交次数（按季度）",
+      "value": 4,
+      "unit": "次",
+      "source_doc": "d2-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《数据委托处理协议（2025版）》及附件体系",
+      "predicate": "SLA可用性阈值区间（月度）",
+      "value": "[99.90, 99.95, 99.99]",
+      "unit": "%",
+      "source_doc": "d2-032",
+      "derived_from": "阈值从小到大有序：<99.90为重大违约；99.90–99.95按0.5%/日计违约金；≥99.95达标"
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d2-031",
+      "format": "pdf",
+      "version": "2025",
+      "role": "dpa_master_agreement"
+    },
+    {
+      "doc_id": "d2-032",
+      "format": "pdf",
+      "version": "2025",
+      "role": "sla_annex_schedule"
+    },
+    {
+      "doc_id": "d2-033",
+      "format": "docx",
+      "version": "2025",
+      "role": "audit_security_control_document"
+    },
+    {
+      "doc_id": "d2-034",
+      "format": "docx",
+      "version": "2025",
+      "role": "breach_notification_playbook"
+    },
+    {
+      "doc_id": "d2-035",
+      "format": "md",
+      "version": "2025",
+      "role": "retention_deletion_policy_memo"
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "cluster_id": "D8-c5",
+  "domain": "D8",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "place",
+      "canonical_name": "青屿文旅小镇",
+      "short_name": "青屿小镇",
+      "english_name": "Qingyu Culture & Tourism Town",
+      "legal_name": "",
+      "aliases": [
+        "青屿",
+        "青屿镇"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "区位": "虚构澜川市屿南区沿海丘陵地带，距市区约40公里",
+        "定位": "山海民宿+非遗手作+节庆市集一体化的文旅小镇",
+        "分期": [
+          "一期山海民宿片区（2023年动工）",
+          "二期非遗手作街区（2024年启动）",
+          "三期滨湖度假区（2025年规划）"
+        ],
+        "事件时间线": [
+          "2023-05-12 一期动工",
+          "2024-03-28 规划版方案发布",
+          "2024-09-30 非遗街区开街",
+          "2025-02-14 修订版方案发布",
+          "2025-10-01 滨湖度假区试运营"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "云汀文旅开发有限公司",
+      "short_name": "云汀文旅",
+      "english_name": "Yunting Culture & Tourism Development Co., Ltd.",
+      "legal_name": "云汀文旅开发有限公司",
+      "aliases": [
+        "云汀公司"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "角色": "青屿文旅小镇投资建设与运营主体",
+        "业务板块": [
+          "民宿集群运营",
+          "景区与市集管理",
+          "非遗手作工坊招商",
+          "节庆活动策划"
+        ],
+        "负责人": "董事长程晚舟",
+        "融资背景": "澜川市屿南区国资平台与社会资本合资"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "company",
+      "canonical_name": "沐澜民宿集群",
+      "short_name": "沐澜民宿",
+      "english_name": "Muland B&B Cluster",
+      "legal_name": "",
+      "aliases": [
+        "沐澜山宿",
+        "沐澜湖宿"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "构成": [
+          "沐澜山宿片区（丘陵民宿带）",
+          "沐澜湖宿片区（滨湖民宿带）"
+        ],
+        "运营模式": "统一品牌、分散产权、委托经营",
+        "商户关系": "由云汀文旅统一招商，个体业主联营"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "贺屿青",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "屿南区委宣传委员贺屿青",
+        "小镇项目新闻发言人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "澜川市屿南区文化和旅游局副局长、青屿小镇项目新闻发言人",
+        "小传": "1985年生，曾主导屿南区非遗普查，2023年起负责小镇宣传与政策口径",
+        "引语主题": [
+          "修订版投资结构调整的必要性",
+          "淡旺季客流均衡策略",
+          "民宿品质分级管理"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "short_name": "青屿规划",
+      "english_name": "Qingyu Town Development Plan",
+      "legal_name": "",
+      "aliases": [
+        "规划版方案（2024）",
+        "修订版方案（2025）"
+      ],
+      "version": "2024规划版→2025修订版",
+      "attributes": {
+        "发布主体": "澜川市屿南区人民政府、云汀文旅联合编制",
+        "规划版要点": [
+          "总投资6.5亿元",
+          "民宿规模120家",
+          "带动就业1800人",
+          "年接待游客45万人次目标",
+          "2024-03-28发布"
+        ],
+        "修订版要点": [
+          "总投资增至8.2亿元，新增滨湖度假区板块",
+          "民宿规模增至160家并推行星级评定",
+          "就业带动增至2400人",
+          "年接待游客目标上调至68万人次",
+          "2025-02-14发布"
+        ],
+        "修订理由": [
+          "一期客流淡旺季失衡",
+          "滨湖岸线资源闲置",
+          "民宿同质化竞争"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "规划版总投资",
+      "value": 6.5,
+      "unit": "亿元",
+      "source_doc": "d8-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "修订版总投资",
+      "value": 8.2,
+      "unit": "亿元",
+      "source_doc": "d8-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "投资增加额",
+      "value": 1.7,
+      "unit": "亿元",
+      "source_doc": "d8-022",
+      "derived_from": "(8.2 - 6.5) = 1.7亿元"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "投资增幅",
+      "value": 26.2,
+      "unit": "%",
+      "source_doc": "d8-022",
+      "derived_from": "(8.2 - 6.5) / 6.5 * 100 = 26.2%"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "规划版民宿规模目标",
+      "value": 120,
+      "unit": "家",
+      "source_doc": "d8-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "修订版民宿规模目标",
+      "value": 160,
+      "unit": "家",
+      "source_doc": "d8-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "民宿新增数量",
+      "value": 40,
+      "unit": "家",
+      "source_doc": "d8-023",
+      "derived_from": "(160 - 120) = 40家"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "民宿规模增幅",
+      "value": 33.3,
+      "unit": "%",
+      "source_doc": "d8-023",
+      "derived_from": "(160 - 120) / 120 * 100 = 33.3%"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "规划版就业带动目标",
+      "value": 1800,
+      "unit": "人",
+      "source_doc": "d8-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "修订版就业带动目标",
+      "value": 2400,
+      "unit": "人",
+      "source_doc": "d8-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "就业新增人数",
+      "value": 600,
+      "unit": "人",
+      "source_doc": "d8-023",
+      "derived_from": "(2400 - 1800) = 600人"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "就业增幅",
+      "value": 33.3,
+      "unit": "%",
+      "source_doc": "d8-023",
+      "derived_from": "(2400 - 1800) / 1800 * 100 = 33.3%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "规划版年游客量目标",
+      "value": 45,
+      "unit": "万人次",
+      "source_doc": "d8-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "修订版年游客量目标",
+      "value": 68,
+      "unit": "万人次",
+      "source_doc": "d8-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "游客量目标增幅",
+      "value": 51.1,
+      "unit": "%",
+      "source_doc": "d8-022",
+      "derived_from": "(68 - 45) / 45 * 100 = 51.1%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "青屿文旅小镇",
+      "predicate": "2024年实际接待游客量",
+      "value": 38,
+      "unit": "万人次",
+      "source_doc": "d8-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "青屿文旅小镇",
+      "predicate": "2024年游客量目标完成率",
+      "value": 84.4,
+      "unit": "%",
+      "source_doc": "d8-023",
+      "derived_from": "38 / 45 * 100 = 84.4%"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "青屿文旅小镇",
+      "predicate": "2024年国庆假期接待游客量",
+      "value": 6.2,
+      "unit": "万人次",
+      "source_doc": "d8-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "青屿文旅小镇",
+      "predicate": "国庆假期游客占全年比重",
+      "value": 16.3,
+      "unit": "%",
+      "source_doc": "d8-024",
+      "derived_from": "6.2 / 38 * 100 = 16.3%"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "沐澜民宿集群",
+      "predicate": "2024年末实际开业民宿数量",
+      "value": 96,
+      "unit": "家",
+      "source_doc": "d8-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "沐澜民宿集群",
+      "predicate": "2024年平均入住率",
+      "value": 58,
+      "unit": "%",
+      "source_doc": "d8-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "沐澜民宿集群",
+      "predicate": "2024年国庆假期入住率",
+      "value": 92,
+      "unit": "%",
+      "source_doc": "d8-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "沐澜民宿集群",
+      "predicate": "星级评定首批三星级以上民宿数量",
+      "value": 37,
+      "unit": "家",
+      "source_doc": "d8-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "沐澜民宿集群",
+      "predicate": "星级民宿占开业民宿比重",
+      "value": 38.5,
+      "unit": "%",
+      "source_doc": "d8-022",
+      "derived_from": "37 / 96 * 100 = 38.5%"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "云汀文旅开发有限公司",
+      "predicate": "修订版中滨湖度假区板块投资额",
+      "value": 2.3,
+      "unit": "亿元",
+      "source_doc": "d8-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "云汀文旅开发有限公司",
+      "predicate": "滨湖板块投资占总投资比重",
+      "value": 28.0,
+      "unit": "%",
+      "source_doc": "d8-022",
+      "derived_from": "2.3 / 8.2 * 100 = 28.0%"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "青屿文旅小镇",
+      "predicate": "非遗手作街区入驻工坊数量",
+      "value": 52,
+      "unit": "家",
+      "source_doc": "d8-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "青屿文旅小镇",
+      "predicate": "2024年小镇综合营业收入",
+      "value": 1.9,
+      "unit": "亿元",
+      "source_doc": "d8-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "青屿文旅小镇",
+      "predicate": "游客满意度",
+      "value": 90.6,
+      "unit": "%",
+      "source_doc": "d8-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "青屿文旅小镇",
+      "predicate": "小镇距市区距离",
+      "value": 40,
+      "unit": "公里",
+      "source_doc": "d8-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "青屿文旅小镇",
+      "predicate": "一期动工日期",
+      "value": "2023-05-12",
+      "unit": "",
+      "source_doc": "d8-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "规划版发布日期",
+      "value": "2024-03-28",
+      "unit": "",
+      "source_doc": "d8-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "青屿文旅小镇",
+      "predicate": "非遗街区开街日期",
+      "value": "2024-09-30",
+      "unit": "",
+      "source_doc": "d8-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "《青屿文旅小镇建设规划（2024年）》（含2025年修订）",
+      "predicate": "修订版发布日期",
+      "value": "2025-02-14",
+      "unit": "",
+      "source_doc": "d8-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "青屿文旅小镇",
+      "predicate": "滨湖度假区试运营日期",
+      "value": "2025-10-01",
+      "unit": "",
+      "source_doc": "d8-022",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "2024规划版",
+      "new_version": "2025修订版",
+      "field": "总投资",
+      "old_value": "6.5亿元",
+      "new_value": "8.2亿元（新增滨湖度假区板块投资2.3亿元）"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "2024规划版",
+      "new_version": "2025修订版",
+      "field": "民宿规模目标",
+      "old_value": "120家",
+      "new_value": "160家，并新增民宿星级评定制度（首批三星级以上37家）"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "2024规划版",
+      "new_version": "2025修订版",
+      "field": "就业带动目标",
+      "old_value": "1800人",
+      "new_value": "2400人（新增600个滨湖与节庆运营岗位）"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "2024规划版",
+      "new_version": "2025修订版",
+      "field": "年接待游客目标",
+      "old_value": "45万人次",
+      "new_value": "68万人次，并增加淡季客流均衡专项措施"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "2024规划版",
+      "new_version": "2025修订版",
+      "field": "功能分区",
+      "old_value": "两期开发（山海民宿片区、非遗手作街区）",
+      "new_value": "三期开发（新增滨湖度假区，2025-10-01试运营）"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d8-021",
+      "format": "pdf",
+      "version": "2024规划版",
+      "role": "policy_release_report_old"
+    },
+    {
+      "doc_id": "d8-022",
+      "format": "pdf",
+      "version": "2025修订版",
+      "role": "policy_revision_report_new"
+    },
+    {
+      "doc_id": "d8-023",
+      "format": "docx",
+      "version": "2025修订版",
+      "role": "annual_review_report"
+    },
+    {
+      "doc_id": "d8-024",
+      "format": "md",
+      "version": "2024规划版",
+      "role": "travel_blog_post"
+    },
+    {
+      "doc_id": "d8-025",
+      "format": "md",
+      "version": "2025修订版",
+      "role": "grand_opening_news"
+    }
+  ]
+}

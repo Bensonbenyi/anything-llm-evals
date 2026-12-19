@@ -1,0 +1,537 @@
+{
+  "cluster_id": "D3-c9",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "澜心健康科技有限公司",
+      "short_name": "澜心健康",
+      "english_name": "Lanxin Health Technology Co., Ltd.",
+      "legal_name": "澜心健康科技有限公司",
+      "aliases": [
+        "LanxinHealth"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "成立时间": "2014-06-18",
+        "总部地点": "溪云市青云高新区",
+        "业务板块": [
+          "家用医疗器械研发",
+          "可穿戴健康设备",
+          "健康数据云服务"
+        ],
+        "质量体系": "通过ISO 13485质量管理体系认证（证书编号LX-QMS-2022-07，2022-09-30签发）",
+        "客服渠道": "service@lanxin-health.example / 400-820-9931（虚构）",
+        "声明基调": "所有文档均注明'本资料不构成诊疗建议，血压异常请就医'"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "澜心安衡牌电子血压计 LX-BP320 型",
+      "short_name": "安衡 LX-BP320",
+      "english_name": "Anheng LX-BP320 Automatic Upper-Arm Blood Pressure Monitor",
+      "legal_name": "",
+      "aliases": [
+        "LX-BP320",
+        "安衡320",
+        "Anheng LX-BP320"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "测量原理": "示波法（振荡法）无创血压测量",
+        "测量部位": "上臂式，配可调节硬质袖带",
+        "测量范围_压力": "0–299 mmHg（袖带压力）",
+        "测量范围_脉率": "40–180 次/分",
+        "静态压力精度": "±3 mmHg",
+        "脉率精度": "读数的±5%以内",
+        "校准周期": "每24个月返厂校准一次",
+        "电源": "四节5号碱性电池（6V）或6V/1A外接电源适配器",
+        "数据存储": "双用户各100组记忆",
+        "临床验证": "参照ISO 81060-2:2018方案在两家虚构医院完成95例上臂验证（内部报告LX-CV-2024-031）",
+        "工作环境": "温度10–40℃，相对湿度15%–90%（无凝结）",
+        "整机重量": "不含电池约350 g"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "安衡专用袖带（成人标准型 22–32 cm）",
+      "short_name": "标准袖带",
+      "english_name": "Anheng Standard Adult Cuff 22–32 cm",
+      "legal_name": "",
+      "aliases": [
+        "LX-CUF-S22",
+        "袖带LX-CUF-S22"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "适用臂围": "22–32 cm",
+        "选配型号": "大臂围袖带 LX-CUF-L32（32–42 cm）、儿童袖带 LX-CUF-P18（18–22 cm，仅限8岁以上且在医师指导下使用）",
+        "佩戴要点": [
+          "气囊中心对准肱动脉",
+          "袖带下缘距肘窝2–3 cm",
+          "以能伸入一指的松紧度缠绕",
+          "缠在上臂裸露皮肤上而非衣物外"
+        ],
+        "禁忌": "袖带不得缠绕在水肿、皮损或动静脉造瘘侧手臂上",
+        "清洗方式": "不可水洗气囊，仅可用微湿布擦拭外层布套并自然晾干"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "闻柏舟",
+      "short_name": "闻顾问",
+      "english_name": "Bozhou Wen",
+      "legal_name": "",
+      "aliases": [
+        "闻柏舟顾问"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "澜心健康临床事务顾问、虚构溪云市第三医院心内科（原）副主任医师",
+        "分工": [
+          "审阅用户手册医学内容",
+          "主持LX-BP320临床验证方案设计",
+          "撰写《家庭血压监测科普手册》章节梗概"
+        ],
+        "科普主张": [
+          "家庭血压平均值≥135/85 mmHg提示需就医评估",
+          "清晨服药前与晚间各测一组更优",
+          "测量前静坐5分钟、测前30分钟避免咖啡因与吸烟"
+        ],
+        "联系方式": "wenbz@lanxin-health.example"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "青云医疗器械产业园",
+      "short_name": "青云园区",
+      "english_name": "Qingyun Medical Device Industrial Park",
+      "legal_name": "",
+      "aliases": [
+        "青云园区检测中心"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "位置": "溪云市青云高新区望衡路18号（虚构地址）",
+        "功能": [
+          "澜心健康总部与整机组装车间",
+          "第三方委托检测机构'青云量测技术服务有限公司'所在地",
+          "整机校准与售后维修工位"
+        ],
+        "校准流程要点": [
+          "用户寄回→外观与气密检查→静态压力三点校准（0/150/280 mmHg）→出具校准证书→回寄",
+          "校准周期5–7个工作日"
+        ],
+        "事件时间线": [
+          {
+            "date": "2024-03-11",
+            "event": "LX-BP320临床验证启动"
+          },
+          {
+            "date": "2024-07-02",
+            "event": "临床验证数据汇总"
+          },
+          {
+            "date": "2024-09-20",
+            "event": "注册检验报告出具（编号QY-JC-2024-1158）"
+          },
+          {
+            "date": "2025-01-15",
+            "event": "用户手册v1.0定稿发布"
+          }
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "袖带压力测量范围下限",
+      "value": 0,
+      "unit": "mmHg",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "袖带压力测量范围上限",
+      "value": 299,
+      "unit": "mmHg",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "静态压力测量精度",
+      "value": 3,
+      "unit": "±mmHg",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "脉率测量范围下限",
+      "value": 40,
+      "unit": "次/分",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "脉率测量范围上限",
+      "value": 180,
+      "unit": "次/分",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "脉率测量精度",
+      "value": 5,
+      "unit": "%",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "安衡专用袖带（成人标准型 22–32 cm）",
+      "predicate": "适用臂围下限",
+      "value": 22,
+      "unit": "cm",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "安衡专用袖带（成人标准型 22–32 cm）",
+      "predicate": "适用臂围上限",
+      "value": 32,
+      "unit": "cm",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "安衡专用袖带（成人标准型 22–32 cm）",
+      "predicate": "袖带下缘距肘窝距离",
+      "value": 3,
+      "unit": "cm",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "安衡专用袖带（成人标准型 22–32 cm）",
+      "predicate": "袖带下缘距肘窝最小距离",
+      "value": 2,
+      "unit": "cm",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "建议校准周期",
+      "value": 24,
+      "unit": "月",
+      "source_doc": "d3-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "单用户记忆组数",
+      "value": 100,
+      "unit": "组",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "支持用户数",
+      "value": 2,
+      "unit": "人",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "整机重量（不含电池）",
+      "value": 350,
+      "unit": "g",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "外接电源适配器输出电压",
+      "value": 6,
+      "unit": "V",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "适配器输出电流",
+      "value": 1,
+      "unit": "A",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "工作温度范围下限",
+      "value": 10,
+      "unit": "℃",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "工作温度范围上限",
+      "value": 40,
+      "unit": "℃",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "测量前建议静坐时间",
+      "value": 5,
+      "unit": "分钟",
+      "source_doc": "d3-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "测量前避免咖啡因与吸烟的提前时长",
+      "value": 30,
+      "unit": "分钟",
+      "source_doc": "d3-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "闻柏舟",
+      "predicate": "提示需就医评估的家庭血压平均值（收缩压）",
+      "value": 135,
+      "unit": "mmHg",
+      "source_doc": "d3-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "闻柏舟",
+      "predicate": "提示需就医评估的家庭血压平均值（舒张压）",
+      "value": 85,
+      "unit": "mmHg",
+      "source_doc": "d3-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "临床验证入组例数",
+      "value": 95,
+      "unit": "例",
+      "source_doc": "d3-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "静态压力符合±3 mmHg判据的比例",
+      "value": 97.9,
+      "unit": "%",
+      "source_doc": "d3-045",
+      "derived_from": "(93 / 95) * 100 = 97.9%"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "验证收缩压平均差",
+      "value": 1.2,
+      "unit": "mmHg",
+      "source_doc": "d3-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "验证舒张压平均差",
+      "value": -0.8,
+      "unit": "mmHg",
+      "source_doc": "d3-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "青云医疗器械产业园",
+      "predicate": "整机校准服务时长（最短）",
+      "value": 5,
+      "unit": "个工作日",
+      "source_doc": "d3-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "青云医疗器械产业园",
+      "predicate": "整机校准服务时长（最长）",
+      "value": 7,
+      "unit": "个工作日",
+      "source_doc": "d3-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "青云医疗器械产业园",
+      "predicate": "静态压力校准测试点（第1点）",
+      "value": 0,
+      "unit": "mmHg",
+      "source_doc": "d3-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "青云医疗器械产业园",
+      "predicate": "静态压力校准测试点（第2点）",
+      "value": 150,
+      "unit": "mmHg",
+      "source_doc": "d3-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "青云医疗器械产业园",
+      "predicate": "静态压力校准测试点（第3点）",
+      "value": 280,
+      "unit": "mmHg",
+      "source_doc": "d3-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "青云医疗器械产业园",
+      "predicate": "临床验证启动日期",
+      "value": "2024-03-11",
+      "unit": "",
+      "source_doc": "d3-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "青云医疗器械产业园",
+      "predicate": "注册检验报告出具日期",
+      "value": "2024-09-20",
+      "unit": "",
+      "source_doc": "d3-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "青云医疗器械产业园",
+      "predicate": "用户手册v1.0定稿发布日期",
+      "value": "2025-01-15",
+      "unit": "",
+      "source_doc": "d3-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "澜心安衡牌电子血压计 LX-BP320 型",
+      "predicate": "儿童袖带适用最小年龄",
+      "value": 8,
+      "unit": "岁",
+      "source_doc": "d3-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "安衡专用袖带（成人标准型 22–32 cm）",
+      "predicate": "大臂围袖带适用臂围上限",
+      "value": 42,
+      "unit": "cm",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "安衡专用袖带（成人标准型 22–32 cm）",
+      "predicate": "儿童袖带适用臂围上限",
+      "value": 22,
+      "unit": "cm",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "澜心健康科技有限公司",
+      "predicate": "公司成立年份",
+      "value": 2014,
+      "unit": "年",
+      "source_doc": "d3-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F39",
+      "subject": "青云医疗器械产业园",
+      "predicate": "临床验证数据汇总日期",
+      "value": "2024-07-02",
+      "unit": "",
+      "source_doc": "d3-045",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d3-041",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "user_manual"
+    },
+    {
+      "doc_id": "d3-042",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "quick_start_guide"
+    },
+    {
+      "doc_id": "d3-043",
+      "format": "md",
+      "version": "v1.0",
+      "role": "calibration_service_policy"
+    },
+    {
+      "doc_id": "d3-044",
+      "format": "md",
+      "version": "v1.0",
+      "role": "health_education_faq"
+    },
+    {
+      "doc_id": "d3-045",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "clinical_validation_summary_report"
+    }
+  ]
+}

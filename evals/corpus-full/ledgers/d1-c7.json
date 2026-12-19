@@ -1,0 +1,407 @@
+{
+  "cluster_id": "D1-c7",
+  "domain": "D1",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "product",
+      "canonical_name": "霁川 L8",
+      "short_name": "L8",
+      "english_name": "Jichuan L8",
+      "legal_name": "",
+      "aliases": [
+        "JC-L8Z"
+      ],
+      "version": "v4.1",
+      "attributes": {
+        "category": "全自动智能门锁",
+        "key_features": [
+          "C 级锁芯",
+          "指纹开锁",
+          "密码开锁",
+          "临时密码",
+          "NFC 卡开锁",
+          "应急机械钥匙",
+          "防撬报警"
+        ],
+        "included_items": [
+          "锁体一套",
+          "前后面板",
+          "机械钥匙两把",
+          "NFC 卡两张",
+          "安装螺丝包",
+          "说明书",
+          "保修卡"
+        ],
+        "usage_steps": [
+          "按安装说明固定锁体与面板",
+          "装入电池并合上电池盖",
+          "按语音提示录入管理员指纹",
+          "可设置数字密码与临时密码",
+          "关门后自动上锁"
+        ],
+        "maintenance": [
+          "每 3 个月用干布擦拭指纹识别区",
+          "电池电量低于阈值时及时更换",
+          "每 6 个月检查锁体螺丝是否松动",
+          "定期检查门框与锁舌位置"
+        ],
+        "safety_notes": [
+          "妥善保管机械钥匙并置于门外安全处",
+          "不要把管理员密码告知陌生人",
+          "门锁报警时先确认门体状态",
+          "更换电池时应保持手部干燥",
+          "安装不得破坏门体防火结构"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "霁川 L8 上一代",
+      "short_name": "L8 上一代",
+      "english_name": "Jichuan L8 Gen2",
+      "legal_name": "",
+      "aliases": [
+        "JC-L8Y"
+      ],
+      "version": "v4.0",
+      "attributes": {
+        "category": "全自动智能门锁（旧版）",
+        "key_features": [
+          "C 级锁芯",
+          "指纹开锁",
+          "密码开锁",
+          "NFC 卡开锁",
+          "机械钥匙",
+          "防撬报警"
+        ],
+        "included_items": [
+          "锁体一套",
+          "前后面板",
+          "机械钥匙两把",
+          "NFC 卡两张"
+        ],
+        "usage_steps": [
+          "安装后录入管理员指纹",
+          "设置密码后正常使用"
+        ],
+        "maintenance": [
+          "擦拭指纹识别区",
+          "检查锁体螺丝"
+        ],
+        "safety_notes": [
+          "保管好机械钥匙",
+          "不要泄露管理员密码"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "NFC 门卡 NC-L8",
+      "short_name": "NC-L8",
+      "english_name": "NFC Card NC-L8",
+      "legal_name": "",
+      "aliases": [
+        "NC-L8"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "category": "配套 NFC 卡",
+        "key_features": [
+          "轻薄卡片",
+          "加密芯片",
+          "支持挂绳孔"
+        ],
+        "included_items": [
+          "NFC 卡两张"
+        ],
+        "usage_steps": [
+          "将卡片贴近门锁感应区"
+        ],
+        "maintenance": [
+          "避免弯折与高温"
+        ],
+        "safety_notes": [
+          "遗失后请立即在门锁端删除"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "霁川安防科技",
+      "short_name": "霁川安防",
+      "english_name": "Jichuan Security",
+      "legal_name": "霁川安防科技（虚构）有限公司",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "address": "虚构市石门路 8 号",
+        "service_hotline": "400-800-0707",
+        "service_hours": "每日 08:30 至 20:30",
+        "website": "jichuan.example",
+        "after_sales_policy": "提供上门检修与寄修服务；保修期内非人为故障免费维修。"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "霁川 L8",
+      "predicate": "指纹容量",
+      "value": 100,
+      "unit": "枚",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "霁川 L8",
+      "predicate": "密码组数",
+      "value": 20,
+      "unit": "组",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "霁川 L8",
+      "predicate": "NFC 卡容量",
+      "value": 20,
+      "unit": "张",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "霁川 L8",
+      "predicate": "电池容量（v4.1）",
+      "value": 5000,
+      "unit": "mAh",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "霁川 L8",
+      "predicate": "电池容量（v4.0）",
+      "value": 4200,
+      "unit": "mAh",
+      "source_doc": "d1-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "霁川 L8",
+      "predicate": "续航时长（v4.1）",
+      "value": 8,
+      "unit": "个月",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "霁川 L8",
+      "predicate": "续航时长（v4.0）",
+      "value": 6,
+      "unit": "个月",
+      "source_doc": "d1-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "霁川 L8",
+      "predicate": "适配门厚",
+      "value": "40–120",
+      "unit": "mm",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "霁川 L8",
+      "predicate": "工作温度范围（v4.1）",
+      "value": "-20–60",
+      "unit": "°C",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "霁川 L8",
+      "predicate": "工作温度范围（v4.0）",
+      "value": "-10–55",
+      "unit": "°C",
+      "source_doc": "d1-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "霁川 L8",
+      "predicate": "防护等级",
+      "value": "IP54",
+      "unit": "",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "霁川 L8",
+      "predicate": "管理员数量上限",
+      "value": 5,
+      "unit": "个",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "霁川 L8",
+      "predicate": "临时密码有效时长",
+      "value": 24,
+      "unit": "小时",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "霁川 L8",
+      "predicate": "低电量提醒阈值",
+      "value": 20,
+      "unit": "%",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "霁川 L8",
+      "predicate": "锁芯等级",
+      "value": "C 级",
+      "unit": "",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "霁川 L8",
+      "predicate": "指纹识别区清洁周期",
+      "value": 3,
+      "unit": "个月",
+      "source_doc": "d1-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "霁川 L8",
+      "predicate": "锁体螺丝检查周期",
+      "value": 6,
+      "unit": "个月",
+      "source_doc": "d1-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "霁川 L8",
+      "predicate": "整机保修期限",
+      "value": 3,
+      "unit": "年",
+      "source_doc": "d1-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "霁川 L8",
+      "predicate": "锁芯保修期限",
+      "value": 3,
+      "unit": "年",
+      "source_doc": "d1-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "霁川 L8",
+      "predicate": "售后响应时限",
+      "value": 24,
+      "unit": "小时",
+      "source_doc": "d1-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "霁川 L8",
+      "predicate": "发布日期（v4.1）",
+      "value": "2025-11",
+      "unit": "",
+      "source_doc": "d1-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "霁川 L8",
+      "predicate": "发布日期（v4.0）",
+      "value": "2024-09",
+      "unit": "",
+      "source_doc": "d1-032",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v4.0",
+      "new_version": "v4.1",
+      "field": "电池容量",
+      "old_value": "4200 mAh",
+      "new_value": "5000 mAh"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v4.0",
+      "new_version": "v4.1",
+      "field": "续航时长",
+      "old_value": "6 个月",
+      "new_value": "8 个月"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v4.0",
+      "new_version": "v4.1",
+      "field": "工作温度范围",
+      "old_value": "-10–55 °C",
+      "new_value": "-20–60 °C"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d1-031",
+      "format": "pdf",
+      "version": "v4.1",
+      "role": "manual_new"
+    },
+    {
+      "doc_id": "d1-032",
+      "format": "docx",
+      "version": "v4.0",
+      "role": "manual_old"
+    },
+    {
+      "doc_id": "d1-033",
+      "format": "xlsx",
+      "version": "v4.1",
+      "role": "spec_table_both_versions"
+    },
+    {
+      "doc_id": "d1-034",
+      "format": "md",
+      "version": "v4.1",
+      "role": "install_and_maintenance"
+    },
+    {
+      "doc_id": "d1-035",
+      "format": "md",
+      "version": "v4.1",
+      "role": "faq_and_warranty"
+    }
+  ]
+}

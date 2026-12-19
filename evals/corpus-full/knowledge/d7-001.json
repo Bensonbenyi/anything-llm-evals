@@ -1,0 +1,1400 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d7-001",
+    "title": "泓川智能仓储设备股份有限公司2024年年度主要财务数据表（更正版 v1.1）",
+    "domain": "D7",
+    "sub_domain": "D7.1 上市公司年报",
+    "format": "xlsx",
+    "doc_version": "v1.1",
+    "summary": "本表为泓川智能仓储设备股份有限公司2024年年度主要财务数据（更正版 v1.1），涵盖营业收入、归母净利润、毛利率、资产负债率、研发投入等核心财务指标，并给出三大业务板块收入构成、季度收入、AGV销量与产能利用率，同时列示更正前后（v1.0 与 v1.1）主要指标的对比及更正说明。",
+    "topics": [
+      "年度主要财务数据",
+      "现金流量表",
+      "每股收益",
+      "净资产收益率",
+      "更正版说明",
+      "利润表主要科目",
+      "资产负债表主要科目",
+      "更正版口径",
+      "2024年年度财务数据",
+      "年报更正",
+      "财务数据",
+      "子公司收入更正",
+      "审计意见",
+      "治理结构",
+      "年度财务数据",
+      "更正版数据对比",
+      "业务板块收入构成",
+      "AGV销量与产能",
+      "研发投入",
+      "更正版",
+      "研发投入占营业收入比例",
+      "销售净利率",
+      "基本每股收益",
+      "虚构声明"
+    ],
+    "entities": [
+      {
+        "name": "泓川智能仓储设备股份有限公司",
+        "type": "organization",
+        "aliases": [
+          "泓川"
+        ]
+      },
+      {
+        "name": "智能搬运机器人系统板块",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "仓储软件与售后服务板块",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "川澄自动化",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "澄衡会计师事务所",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "2024年年度主要财务数据表（更正版 v1.1）",
+        "type": "publication",
+        "aliases": [
+          "泓年报〔2025〕006号"
+        ]
+      },
+      {
+        "name": "川澄自动化科技有限公司",
+        "type": "organization",
+        "aliases": [
+          "川澄自动化"
+        ]
+      },
+      {
+        "name": "澄州证券交易所",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "沈砚舟",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "泓川控股",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "川流调度大脑",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "HC7751",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "川流A3智能搬运机器人",
+        "type": "product",
+        "aliases": [
+          "CL-A3",
+          "川流A3"
+        ]
+      },
+      {
+        "name": "澄湖智造产业园",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "泓川智储2024年年度报告（更正版）",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "研发投入占营业收入比例",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "销售净利率",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "基本每股收益",
+        "type": "term",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025",
+      "effective_date": "not-stated",
+      "supersedes": "v1.0",
+      "time_scope": "2024年度"
+    },
+    "sections": [
+      {
+        "heading": "板块与关联数据参考",
+        "chunk_ids": [
+          "430fede8-fe7a-4e29-bb5c-f0fa094771e0"
+        ]
+      },
+      {
+        "heading": "现金流量表主要科目",
+        "chunk_ids": [
+          "432bd989-7070-44cc-af21-1b0287d5030e"
+        ]
+      },
+      {
+        "heading": "每股收益与净资产收益率",
+        "chunk_ids": [
+          "452c1fbb-9720-4d1a-8b33-35cac4d4193f"
+        ]
+      },
+      {
+        "heading": "利润表主要科目",
+        "chunk_ids": [
+          "5e038931-c1a7-4fef-9674-aabe889b1189"
+        ]
+      },
+      {
+        "heading": "资产负债表主要科目",
+        "chunk_ids": [
+          "77856173-6d1f-4f62-a8be-e0c15384df80"
+        ]
+      },
+      {
+        "heading": "说明与声明",
+        "chunk_ids": [
+          "9c685873-df28-4982-83b4-e2042ec6e9ce"
+        ]
+      },
+      {
+        "heading": "项目内容",
+        "chunk_ids": [
+          "978696f0-b936-4673-8489-18c1fe76a7a7"
+        ]
+      },
+      {
+        "heading": "年度主要财务数据",
+        "chunk_ids": [
+          "9bfa2239-8bad-44bc-a957-8e0b085e0835"
+        ]
+      },
+      {
+        "heading": "业务板块与经营数据",
+        "chunk_ids": [
+          "ad918b4f-4655-41b2-a14a-36fee534d3d9"
+        ]
+      },
+      {
+        "heading": "更正前后数据对比",
+        "chunk_ids": [
+          "b9b03ce5-3f8b-44a9-86f5-ba58d43cae91"
+        ]
+      },
+      {
+        "heading": "更正后财务指标",
+        "chunk_ids": [
+          "fffd3a33-fdec-4702-9d55-541dba3c058a"
+        ]
+      },
+      {
+        "heading": "投资者关系与虚构声明",
+        "chunk_ids": [
+          "c8b43cb8-e830-4f82-82f9-1817fee22218"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d7-001-c001",
+      "doc_id": "d7-001",
+      "chunk_id": "430fede8-fe7a-4e29-bb5c-f0fa094771e0",
+      "claim_type": "fact",
+      "section": "板块与关联数据参考",
+      "subject": "泓川智能仓储设备股份有限公司2024年年度主要财务数据表（更正版 v1.1）",
+      "predicate": "文号",
+      "object": "泓年报〔2025〕006号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c002",
+      "doc_id": "d7-001",
+      "chunk_id": "430fede8-fe7a-4e29-bb5c-f0fa094771e0",
+      "claim_type": "fact",
+      "section": "板块与关联数据参考",
+      "subject": "该文档",
+      "predicate": "虚构声明性质",
+      "object": "本文为虚构语料，仅用于 RAG 评测，不构成任何投资或经营建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c003",
+      "doc_id": "d7-001",
+      "chunk_id": "432bd989-7070-44cc-af21-1b0287d5030e",
+      "claim_type": "numeric",
+      "section": "现金流量表主要科目",
+      "subject": "经营活动产生的现金流量净额",
+      "predicate": "2024年度（更正版）金额",
+      "object": "21300万元",
+      "normalized": {
+        "value": "21300",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "报告期合并口径"
+    },
+    {
+      "claim_id": "d7-001-c004",
+      "doc_id": "d7-001",
+      "chunk_id": "432bd989-7070-44cc-af21-1b0287d5030e",
+      "claim_type": "relation",
+      "section": "现金流量表主要科目",
+      "subject": "经营活动产生的现金流量净额",
+      "predicate": "与归母净利润关系",
+      "object": "经营现金流21300万元高于归母净利润19420万元，收现质量良好",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c005",
+      "doc_id": "d7-001",
+      "chunk_id": "432bd989-7070-44cc-af21-1b0287d5030e",
+      "claim_type": "fact",
+      "section": "现金流量表主要科目",
+      "subject": "经营现金流回款主要来源",
+      "predicate": "主要来自板块",
+      "object": "智能搬运机器人系统板块与仓储软件与售后服务板块回款",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c006",
+      "doc_id": "d7-001",
+      "chunk_id": "432bd989-7070-44cc-af21-1b0287d5030e",
+      "claim_type": "fact",
+      "section": "现金流量表主要科目",
+      "subject": "现金流量表",
+      "predicate": "是否因更正调整",
+      "object": "未因收入确认更正发生调整",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c007",
+      "doc_id": "d7-001",
+      "chunk_id": "452c1fbb-9720-4d1a-8b33-35cac4d4193f",
+      "claim_type": "numeric",
+      "section": "每股收益与净资产收益率",
+      "subject": "期末总股本",
+      "predicate": "2024年末数值",
+      "object": "24000万股",
+      "normalized": {
+        "value": "24000",
+        "unit": "万股"
+      },
+      "confidence": "high",
+      "notes": "更正前后未变动"
+    },
+    {
+      "claim_id": "d7-001-c008",
+      "doc_id": "d7-001",
+      "chunk_id": "452c1fbb-9720-4d1a-8b33-35cac4d4193f",
+      "claim_type": "numeric",
+      "section": "每股收益与净资产收益率",
+      "subject": "基本每股收益（更正前 v1.0）",
+      "predicate": "数值",
+      "object": "0.78元/股",
+      "normalized": {
+        "value": "0.78",
+        "unit": "元/股"
+      },
+      "confidence": "high",
+      "notes": "18750/24000=0.78元/股"
+    },
+    {
+      "claim_id": "d7-001-c009",
+      "doc_id": "d7-001",
+      "chunk_id": "452c1fbb-9720-4d1a-8b33-35cac4d4193f",
+      "claim_type": "numeric",
+      "section": "每股收益与净资产收益率",
+      "subject": "基本每股收益（更正后 v1.1）",
+      "predicate": "数值",
+      "object": "0.81元/股",
+      "normalized": {
+        "value": "0.81",
+        "unit": "元/股"
+      },
+      "confidence": "high",
+      "notes": "19420/24000=0.81元/股"
+    },
+    {
+      "claim_id": "d7-001-c010",
+      "doc_id": "d7-001",
+      "chunk_id": "452c1fbb-9720-4d1a-8b33-35cac4d4193f",
+      "claim_type": "numeric",
+      "section": "每股收益与净资产收益率",
+      "subject": "每股收益变动",
+      "predicate": "变动幅度",
+      "object": "+0.03元/股",
+      "normalized": {
+        "value": "+0.03",
+        "unit": "元/股"
+      },
+      "confidence": "high",
+      "notes": "随归母净利润调增670万元相应提升"
+    },
+    {
+      "claim_id": "d7-001-c011",
+      "doc_id": "d7-001",
+      "chunk_id": "452c1fbb-9720-4d1a-8b33-35cac4d4193f",
+      "claim_type": "fact",
+      "section": "每股收益与净资产收益率",
+      "subject": "净资产收益率",
+      "predicate": "计算口径",
+      "object": "以2024年末归母所有者权益94700万元为基数口径披露",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c012",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度（更正版）",
+      "predicate": "营业收入",
+      "object": "125800 万元",
+      "normalized": {
+        "value": "125800",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "更正版口径，含川澄自动化重分类收入2300万元"
+    },
+    {
+      "claim_id": "d7-001-c013",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度（更正版）",
+      "predicate": "营业成本",
+      "object": "84915 万元",
+      "normalized": {
+        "value": "84915",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c014",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度（更正版）",
+      "predicate": "综合毛利率",
+      "object": "32.5%",
+      "normalized": {
+        "value": "32.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "(125800-84915)/125800*100=32.5%"
+    },
+    {
+      "claim_id": "d7-001-c015",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度（更正版）",
+      "predicate": "归母净利润",
+      "object": "19420 万元",
+      "normalized": {
+        "value": "19420",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "随收入确认更正同步调增670万元"
+    },
+    {
+      "claim_id": "d7-001-c016",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度（更正版）",
+      "predicate": "销售净利率",
+      "object": "15.43%",
+      "normalized": {
+        "value": "15.43",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "19420/125800*100=15.43%"
+    },
+    {
+      "claim_id": "d7-001-c017",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度（更正版）",
+      "predicate": "研发投入",
+      "object": "9860 万元",
+      "normalized": {
+        "value": "9860",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "更正版口径"
+    },
+    {
+      "claim_id": "d7-001-c018",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度（更正版）",
+      "predicate": "研发投入占营业收入比例",
+      "object": "7.84%",
+      "normalized": {
+        "value": "7.84",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "9860/125800*100=7.84%"
+    },
+    {
+      "claim_id": "d7-001-c019",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2023年度",
+      "predicate": "营业收入",
+      "object": "108200 万元",
+      "normalized": {
+        "value": "108200",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c020",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度营业收入（更正版口径）",
+      "predicate": "同比增长率",
+      "object": "16.27%",
+      "normalized": {
+        "value": "16.27",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "初版口径下为14.14%"
+    },
+    {
+      "claim_id": "d7-001-c021",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年度营业收入（初版口径）",
+      "predicate": "同比增长率",
+      "object": "14.14%",
+      "normalized": {
+        "value": "14.14",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c022",
+      "doc_id": "d7-001",
+      "chunk_id": "5e038931-c1a7-4fef-9674-aabe889b1189",
+      "claim_type": "numeric",
+      "section": "利润表主要科目",
+      "subject": "更正版营业收入中的川澄自动化重分类收入",
+      "predicate": "金额",
+      "object": "2300 万元",
+      "normalized": {
+        "value": "2300",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c023",
+      "doc_id": "d7-001",
+      "chunk_id": "77856173-6d1f-4f62-a8be-e0c15384df80",
+      "claim_type": "numeric",
+      "section": "资产负债表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年末（更正版）",
+      "predicate": "总资产",
+      "object": "156800 万元",
+      "normalized": {
+        "value": "156800",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "报告期末合并口径"
+    },
+    {
+      "claim_id": "d7-001-c024",
+      "doc_id": "d7-001",
+      "chunk_id": "77856173-6d1f-4f62-a8be-e0c15384df80",
+      "claim_type": "numeric",
+      "section": "资产负债表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年末（更正版）",
+      "predicate": "总负债",
+      "object": "62100 万元",
+      "normalized": {
+        "value": "62100",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "报告期末合并口径"
+    },
+    {
+      "claim_id": "d7-001-c025",
+      "doc_id": "d7-001",
+      "chunk_id": "77856173-6d1f-4f62-a8be-e0c15384df80",
+      "claim_type": "numeric",
+      "section": "资产负债表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年末（更正版）",
+      "predicate": "归母所有者权益",
+      "object": "94700 万元",
+      "normalized": {
+        "value": "94700",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "扣除少数股东权益1000万元后为94700万元"
+    },
+    {
+      "claim_id": "d7-001-c026",
+      "doc_id": "d7-001",
+      "chunk_id": "77856173-6d1f-4f62-a8be-e0c15384df80",
+      "claim_type": "numeric",
+      "section": "资产负债表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年末（更正版）",
+      "predicate": "资产负债率",
+      "object": "39.6%",
+      "normalized": {
+        "value": "39.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "62100/156800*100=39.6%"
+    },
+    {
+      "claim_id": "d7-001-c027",
+      "doc_id": "d7-001",
+      "chunk_id": "77856173-6d1f-4f62-a8be-e0c15384df80",
+      "claim_type": "fact",
+      "section": "资产负债表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年年度财务数据表（更正版）资产负债表科目",
+      "predicate": "是否因收入确认更正发生调整",
+      "object": "未因更正调整，与更正前一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c028",
+      "doc_id": "d7-001",
+      "chunk_id": "77856173-6d1f-4f62-a8be-e0c15384df80",
+      "claim_type": "fact",
+      "section": "资产负债表主要科目",
+      "subject": "泓川智能仓储设备股份有限公司2024年年度财务数据表（更正版）",
+      "predicate": "审计机构及审计意见",
+      "object": "经澄衡会计师事务所审计并出具标准无保留意见",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c029",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "泓川智能仓储设备股份有限公司",
+      "predicate": "证券代码",
+      "object": "HC7751",
+      "normalized": {
+        "value": "HC7751"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c030",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "泓川智能仓储设备股份有限公司",
+      "predicate": "证券简称",
+      "object": "泓川智储",
+      "normalized": {
+        "value": "泓川智储"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c031",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "泓川智能仓储设备股份有限公司",
+      "predicate": "上市交易所",
+      "object": "澄州证券交易所主板",
+      "normalized": {
+        "value": "澄州证券交易所主板"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c032",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "temporal",
+      "section": "项目内容",
+      "subject": "泓川智能仓储设备股份有限公司",
+      "predicate": "上市年份",
+      "object": "2021年",
+      "normalized": {
+        "value": "2021",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c033",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "temporal",
+      "section": "项目内容",
+      "subject": "泓川智储2024年年度报告（更正版）主要财务数据表",
+      "predicate": "更正版披露日期",
+      "object": "2024-05-30",
+      "normalized": {
+        "value": "2024-05-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c034",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "temporal",
+      "section": "项目内容",
+      "subject": "泓川智储2024年年度报告",
+      "predicate": "初版披露日期",
+      "object": "2024-04-18",
+      "normalized": {
+        "value": "2024-04-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c035",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "泓川智储2024年年度报告更正版",
+      "predicate": "更正原因",
+      "object": "初版将子公司川澄自动化第四季度两笔系统集成合同收入错误计入预收款，导致营业收入与净利润低估，合并范围口径调整后予以更正",
+      "normalized": {
+        "value": "子公司第四季度系统集成合同收入误计为预收款"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c036",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "numeric",
+      "section": "项目内容",
+      "subject": "营业收入",
+      "predicate": "更正调增金额",
+      "object": "2300万元",
+      "normalized": {
+        "value": "2300",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c037",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "numeric",
+      "section": "项目内容",
+      "subject": "归母净利润",
+      "predicate": "更正调增金额",
+      "object": "670万元",
+      "normalized": {
+        "value": "670",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c038",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "relation",
+      "section": "项目内容",
+      "subject": "川澄自动化科技有限公司",
+      "predicate": "与泓川智能仓储设备股份有限公司的持股关系",
+      "object": "持股100%的全资子公司",
+      "normalized": {
+        "value": "100%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c039",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "川澄自动化科技有限公司",
+      "predicate": "负责开发的系统",
+      "object": "仓储管理软件与AGV集群调度系统川流调度大脑",
+      "normalized": {
+        "value": "仓储管理软件与AGV集群调度系统川流调度大脑"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c040",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "泓川智能仓储设备股份有限公司财务报告",
+      "predicate": "审计机构",
+      "object": "澄衡会计师事务所",
+      "normalized": {
+        "value": "澄衡会计师事务所"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c041",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "泓川智能仓储设备股份有限公司财务报告",
+      "predicate": "审计意见",
+      "object": "标准无保留意见",
+      "normalized": {
+        "value": "标准无保留意见"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c042",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "泓川智能仓储设备股份有限公司治理结构",
+      "predicate": "董事会、监事会、高级管理人员人数",
+      "object": "董事会9人、监事会3人、高级管理人员6人",
+      "normalized": {
+        "value": "9/3/6",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c043",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "沈砚舟",
+      "predicate": "职务",
+      "object": "董事长兼总经理",
+      "normalized": {
+        "value": "董事长兼总经理"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c044",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "numeric",
+      "section": "项目内容",
+      "subject": "沈砚舟",
+      "predicate": "通过泓川控股间接持股比例",
+      "object": "28.6%",
+      "normalized": {
+        "value": "28.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c045",
+      "doc_id": "d7-001",
+      "chunk_id": "978696f0-b936-4673-8489-18c1fe76a7a7",
+      "claim_type": "fact",
+      "section": "项目内容",
+      "subject": "泓川智能仓储设备股份有限公司",
+      "predicate": "主营业务",
+      "object": "智能仓储设备研发、制造与系统集成，产品覆盖AGV搬运机器人、自动化输送分拣线与仓储管理软件",
+      "normalized": {
+        "value": "智能仓储设备研发制造与系统集成"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c046",
+      "doc_id": "d7-001",
+      "chunk_id": "9bfa2239-8bad-44bc-a957-8e0b085e0835",
+      "claim_type": "numeric",
+      "section": "年度主要财务数据",
+      "subject": "泓川智能仓储设备股份有限公司2024年度营业收入（更正版）",
+      "predicate": "金额",
+      "object": "125800 万元",
+      "normalized": {
+        "value": "125800",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c047",
+      "doc_id": "d7-001",
+      "chunk_id": "9bfa2239-8bad-44bc-a957-8e0b085e0835",
+      "claim_type": "numeric",
+      "section": "年度主要财务数据",
+      "subject": "泓川智能仓储设备股份有限公司2024年度归母净利润（更正版）",
+      "predicate": "金额",
+      "object": "19420 万元",
+      "normalized": {
+        "value": "19420",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c048",
+      "doc_id": "d7-001",
+      "chunk_id": "9bfa2239-8bad-44bc-a957-8e0b085e0835",
+      "claim_type": "numeric",
+      "section": "年度主要财务数据",
+      "subject": "泓川智能仓储设备股份有限公司2024年度综合毛利率（更正版）",
+      "predicate": "数值",
+      "object": "32.5%",
+      "normalized": {
+        "value": "32.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c049",
+      "doc_id": "d7-001",
+      "chunk_id": "9bfa2239-8bad-44bc-a957-8e0b085e0835",
+      "claim_type": "numeric",
+      "section": "年度主要财务数据",
+      "subject": "泓川智能仓储设备股份有限公司2024年度资产负债率（更正版）",
+      "predicate": "数值",
+      "object": "39.6%",
+      "normalized": {
+        "value": "39.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c050",
+      "doc_id": "d7-001",
+      "chunk_id": "9bfa2239-8bad-44bc-a957-8e0b085e0835",
+      "claim_type": "numeric",
+      "section": "年度主要财务数据",
+      "subject": "泓川智能仓储设备股份有限公司2024年度基本每股收益（更正版）",
+      "predicate": "数值",
+      "object": "0.81 元/股",
+      "normalized": {
+        "value": "0.81",
+        "unit": "元/股"
+      },
+      "confidence": "high",
+      "notes": "按总股本24000万股计算"
+    },
+    {
+      "claim_id": "d7-001-c051",
+      "doc_id": "d7-001",
+      "chunk_id": "9bfa2239-8bad-44bc-a957-8e0b085e0835",
+      "claim_type": "numeric",
+      "section": "年度主要财务数据",
+      "subject": "泓川智能仓储设备股份有限公司2024年度研发投入占比（更正版）",
+      "predicate": "数值",
+      "object": "7.84%",
+      "normalized": {
+        "value": "7.84",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "较初版7.87%下降0.03个百分点；研发投入9860万元，研发人员320人占员工总数1860人的17.2%"
+    },
+    {
+      "claim_id": "d7-001-c052",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "numeric",
+      "section": "业务板块与经营数据",
+      "subject": "智能搬运机器人系统板块2024年营业收入（更正版口径）",
+      "predicate": "金额",
+      "object": "68200 万元",
+      "normalized": {
+        "value": "68200",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c053",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "numeric",
+      "section": "业务板块与经营数据",
+      "subject": "输送分拣设备板块2024年营业收入（更正版口径）",
+      "predicate": "金额",
+      "object": "41300 万元",
+      "normalized": {
+        "value": "41300",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c054",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "numeric",
+      "section": "业务板块与经营数据",
+      "subject": "仓储软件与售后服务板块2024年营业收入（更正版口径）",
+      "predicate": "金额",
+      "object": "16300 万元",
+      "normalized": {
+        "value": "16300",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c055",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "numeric",
+      "section": "业务板块与经营数据",
+      "subject": "智能搬运机器人系统板块营业收入占全年营业收入比重",
+      "predicate": "占比",
+      "object": "54.21%",
+      "normalized": {
+        "value": "54.21",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "68200/125800*100=54.21%"
+    },
+    {
+      "claim_id": "d7-001-c056",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "numeric",
+      "section": "业务板块与经营数据",
+      "subject": "泓川智能仓储设备股份有限公司2024年第四季度营业收入（更正版）",
+      "predicate": "金额",
+      "object": "38900 万元",
+      "normalized": {
+        "value": "38900",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "初版为36600万元"
+    },
+    {
+      "claim_id": "d7-001-c057",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "numeric",
+      "section": "业务板块与经营数据",
+      "subject": "泓川智能仓储设备股份有限公司2024年AGV整机销量",
+      "predicate": "数量",
+      "object": "3480 台",
+      "normalized": {
+        "value": "3480",
+        "unit": "台"
+      },
+      "confidence": "high",
+      "notes": "川流A3智能搬运机器人等产品线合计口径"
+    },
+    {
+      "claim_id": "d7-001-c058",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "numeric",
+      "section": "业务板块与经营数据",
+      "subject": "澄湖智造产业园总装产线年产能",
+      "predicate": "产能",
+      "object": "4200 台AGV整机",
+      "normalized": {
+        "value": "4200",
+        "unit": "台"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c059",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "numeric",
+      "section": "业务板块与经营数据",
+      "subject": "产能利用率",
+      "predicate": "数值",
+      "object": "82.9%",
+      "normalized": {
+        "value": "82.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "3480/4200*100=82.9%"
+    },
+    {
+      "claim_id": "d7-001-c060",
+      "doc_id": "d7-001",
+      "chunk_id": "ad918b4f-4655-41b2-a14a-36fee534d3d9",
+      "claim_type": "fact",
+      "section": "业务板块与经营数据",
+      "subject": "川流A3智能搬运机器人（CL-A3，版本A3.2）",
+      "predicate": "产品特性",
+      "object": "激光SLAM导航，定位精度±5毫米，额定载重800公斤，支持自动充电与集群调度",
+      "confidence": "high",
+      "notes": "旗舰产品"
+    },
+    {
+      "claim_id": "d7-001-c061",
+      "doc_id": "d7-001",
+      "chunk_id": "b9b03ce5-3f8b-44a9-86f5-ba58d43cae91",
+      "claim_type": "numeric",
+      "section": "更正前后数据对比",
+      "subject": "泓川智能仓储设备股份有限公司营业收入（v1.0初版）",
+      "predicate": "金额",
+      "object": "123500 万元",
+      "normalized": {
+        "value": "123500",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c062",
+      "doc_id": "d7-001",
+      "chunk_id": "b9b03ce5-3f8b-44a9-86f5-ba58d43cae91",
+      "claim_type": "numeric",
+      "section": "更正前后数据对比",
+      "subject": "泓川智能仓储设备股份有限公司归母净利润（v1.1更正版较v1.0初版）",
+      "predicate": "更正幅度",
+      "object": "+670 万元",
+      "normalized": {
+        "value": "670",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "18750万元更正为19420万元，随收入确认更正同步调增670万元"
+    },
+    {
+      "claim_id": "d7-001-c063",
+      "doc_id": "d7-001",
+      "chunk_id": "b9b03ce5-3f8b-44a9-86f5-ba58d43cae91",
+      "claim_type": "fact",
+      "section": "更正前后数据对比",
+      "subject": "营业收入更正原因",
+      "predicate": "更正说明",
+      "object": "川澄自动化第四季度两笔系统集成合同收入2300万元由预收款重分类为营业收入，更正幅度+2300万元",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c064",
+      "doc_id": "d7-001",
+      "chunk_id": "b9b03ce5-3f8b-44a9-86f5-ba58d43cae91",
+      "claim_type": "numeric",
+      "section": "更正前后数据对比",
+      "subject": "泓川智能仓储设备股份有限公司营业收入同比增长率（v1.1更正版）",
+      "predicate": "数值",
+      "object": "16.27%",
+      "normalized": {
+        "value": "16.27",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "以2023年度营业收入108200万元为基数复算，较初版14.14%上调2.13个百分点"
+    },
+    {
+      "claim_id": "d7-001-c065",
+      "doc_id": "d7-001",
+      "chunk_id": "b9b03ce5-3f8b-44a9-86f5-ba58d43cae91",
+      "claim_type": "numeric",
+      "section": "更正前后数据对比",
+      "subject": "泓川智能仓储设备股份有限公司研发投入（v1.1更正版）",
+      "predicate": "金额",
+      "object": "9860 万元",
+      "normalized": {
+        "value": "9860",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "较初版9720万元增加140万元，随合并口径调整"
+    },
+    {
+      "claim_id": "d7-001-c066",
+      "doc_id": "d7-001",
+      "chunk_id": "c8b43cb8-e830-4f82-82f9-1817fee22218",
+      "claim_type": "fact",
+      "section": "投资者关系与虚构声明",
+      "subject": "泓川智能仓储设备股份有限公司",
+      "predicate": "投资者关系邮箱",
+      "object": "ir@hongchuan-stor.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c067",
+      "doc_id": "d7-001",
+      "chunk_id": "c8b43cb8-e830-4f82-82f9-1817fee22218",
+      "claim_type": "fact",
+      "section": "投资者关系与虚构声明",
+      "subject": "本文",
+      "predicate": "虚构声明",
+      "object": "本文为虚构语料，仅用于RAG评测，文中人物、机构、产品、财务数据均为虚构，不构成任何投资或经营建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c068",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "研发投入占营业收入比例",
+      "predicate": "更正前数值",
+      "object": "7.87%",
+      "normalized": {
+        "value": "7.87",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c069",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "研发投入占营业收入比例",
+      "predicate": "更正后数值",
+      "object": "7.84%",
+      "normalized": {
+        "value": "7.84",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "更正前后差异为-0.03个百分点"
+    },
+    {
+      "claim_id": "d7-001-c070",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "研发投入占营业收入比例",
+      "predicate": "更正前后变动",
+      "object": "-0.03个百分点",
+      "normalized": {
+        "value": "-0.03",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c071",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "fact",
+      "section": "更正后财务指标",
+      "subject": "研发投入占营业收入比例",
+      "predicate": "复算依据",
+      "object": "研发投入与营业收入同步更正后复算，9860/125800*100=7.84%",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c072",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "销售净利率",
+      "predicate": "更正前数值",
+      "object": "15.18%",
+      "normalized": {
+        "value": "15.18",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c073",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "销售净利率",
+      "predicate": "更正后数值",
+      "object": "15.43%",
+      "normalized": {
+        "value": "15.43",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c074",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "销售净利率",
+      "predicate": "更正前后变动",
+      "object": "+0.25个百分点",
+      "normalized": {
+        "value": "0.25",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": "复算依据19420/125800*100=15.43%"
+    },
+    {
+      "claim_id": "d7-001-c075",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "基本每股收益",
+      "predicate": "更正前数值",
+      "object": "0.78元/股",
+      "normalized": {
+        "value": "0.78",
+        "unit": "元/股"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c076",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "基本每股收益",
+      "predicate": "更正后数值",
+      "object": "0.81元/股",
+      "normalized": {
+        "value": "0.81",
+        "unit": "元/股"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c077",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "numeric",
+      "section": "更正后财务指标",
+      "subject": "基本每股收益",
+      "predicate": "更正前后变动",
+      "object": "+0.03",
+      "normalized": {
+        "value": "0.03"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-001-c078",
+      "doc_id": "d7-001",
+      "chunk_id": "fffd3a33-fdec-4702-9d55-541dba3c058a",
+      "claim_type": "fact",
+      "section": "更正后财务指标",
+      "subject": "基本每股收益",
+      "predicate": "复算依据",
+      "object": "19420/24000=0.81元/股，按期末总股本24000万股复算",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

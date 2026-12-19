@@ -1,0 +1,1356 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d1-005",
+    "title": "泠杉 L5保修条款与常见问题（v2.1）",
+    "domain": "D1",
+    "sub_domain": "D1.1 大家电说明书",
+    "format": "docx",
+    "doc_version": "v2.1",
+    "summary": "本文档是泠杉 L5（型号别名 LS-L5C）壁挂式全直流变频空调的保修条款与常见问题说明，版本 v2.1，发布日期 2025-08。内容涵盖适用范围、随机附件清单，以及整机、压缩机、遥控器的保修期限与范围，并说明售后服务方式。文档由沂禾环境电器（虚构）有限公司出品。",
+    "topics": [
+      "保修条款",
+      "整机保修期限",
+      "压缩机保修",
+      "遥控器保修",
+      "随机附件",
+      "售后服务",
+      "版本差异",
+      "性能参数",
+      "常见问题",
+      "滤网清洗",
+      "版本差异 v2.0 与 v2.1",
+      "安装与移机",
+      "噪声与适用面积",
+      "用电安全",
+      "循环风量",
+      "APF 能耗",
+      "报修流程",
+      "使用与保养"
+    ],
+    "entities": [
+      {
+        "name": "泠杉 L5",
+        "type": "product",
+        "aliases": [
+          "LS-L5C",
+          "Lingshan L5"
+        ]
+      },
+      {
+        "name": "泠杉 L5 初代",
+        "type": "product",
+        "aliases": [
+          "LS-L5A",
+          "Lingshan L5 Gen1"
+        ]
+      },
+      {
+        "name": "沂禾环境电器（虚构）有限公司",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "遥控器 RC-L5",
+        "type": "product",
+        "aliases": [
+          "RC-L5"
+        ]
+      },
+      {
+        "name": "R32",
+        "type": "term",
+        "aliases": [
+          "制冷剂R32"
+        ]
+      },
+      {
+        "name": "沂禾环境电器",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "R32 冷媒",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "睡眠曲线功能",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "自清洁功能",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "《泠杉 L5 安装与维护指南》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "APF（全年能源消耗效率）",
+        "type": "term",
+        "aliases": [
+          "APF"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-08",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.1"
+    },
+    "sections": [
+      {
+        "heading": "一、适用范围",
+        "chunk_ids": [
+          "91295976-0738-4c6b-b131-6789b334d306"
+        ]
+      },
+      {
+        "heading": "二、保修期限与范围",
+        "chunk_ids": [
+          "6596685c-9dfa-44c3-b7c9-905519c4d41a",
+          "a5d0199c-ea05-4090-987c-29c23b070203"
+        ]
+      },
+      {
+        "heading": "2.1 整机保修",
+        "chunk_ids": [
+          "6596685c-9dfa-44c3-b7c9-905519c4d41a"
+        ]
+      },
+      {
+        "heading": "2.2 压缩机保修",
+        "chunk_ids": [
+          "a5d0199c-ea05-4090-987c-29c23b070203"
+        ]
+      },
+      {
+        "heading": "2.3 遥控器保修",
+        "chunk_ids": [
+          "a5d0199c-ea05-4090-987c-29c23b070203"
+        ]
+      },
+      {
+        "heading": "2.4 售后服务方式与时限",
+        "chunk_ids": [
+          "45b0be35-edad-43ef-b6de-4a78b86dbd6f"
+        ]
+      },
+      {
+        "heading": "2.5 不属于免费保修的情形",
+        "chunk_ids": [
+          "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+          "210d48a0-6177-4dd6-8ddb-412ef761a506"
+        ]
+      },
+      {
+        "heading": "三、版本差异与保修的关系",
+        "chunk_ids": [
+          "210d48a0-6177-4dd6-8ddb-412ef761a506",
+          "f1b0ffba-a665-48d7-98a9-7d43f4d9c7bb"
+        ]
+      },
+      {
+        "heading": "四、常见问题（FAQ）",
+        "chunk_ids": [
+          "f1b0ffba-a665-48d7-98a9-7d43f4d9c7bb"
+        ]
+      },
+      {
+        "heading": "常见问题（问 2 至问 12）",
+        "chunk_ids": [
+          "6b473748-c13e-4f9a-9691-1e95c0059f7e",
+          "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+          "39f7cecd-51b7-4618-98c9-31634d431653"
+        ]
+      },
+      {
+        "heading": "常见问题（问13、问14）",
+        "chunk_ids": [
+          "7c04b0a6-2a3c-44ed-843e-46d4a98f628d"
+        ]
+      },
+      {
+        "heading": "五、报修流程与信息准备",
+        "chunk_ids": [
+          "7c04b0a6-2a3c-44ed-843e-46d4a98f628d"
+        ]
+      },
+      {
+        "heading": "六、日常使用与保养提示",
+        "chunk_ids": [
+          "a30e5b57-b43e-4763-8644-8be01e3b6a00"
+        ]
+      },
+      {
+        "heading": "七、其他说明",
+        "chunk_ids": [
+          "a30e5b57-b43e-4763-8644-8be01e3b6a00"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d1-005-c001",
+      "doc_id": "d1-005",
+      "chunk_id": "91295976-0738-4c6b-b131-6789b334d306",
+      "claim_type": "fact",
+      "section": "一、适用范围",
+      "subject": "泠杉 L5",
+      "predicate": "产品类型",
+      "object": "壁挂式全直流变频空调",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c002",
+      "doc_id": "d1-005",
+      "chunk_id": "91295976-0738-4c6b-b131-6789b334d306",
+      "claim_type": "relation",
+      "section": "一、适用范围",
+      "subject": "泠杉 L5",
+      "predicate": "型号别名",
+      "object": "LS-L5C",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c003",
+      "doc_id": "d1-005",
+      "chunk_id": "91295976-0738-4c6b-b131-6789b334d306",
+      "claim_type": "relation",
+      "section": "一、适用范围",
+      "subject": "泠杉 L5",
+      "predicate": "出品公司",
+      "object": "沂禾环境电器（虚构）有限公司",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c004",
+      "doc_id": "d1-005",
+      "chunk_id": "91295976-0738-4c6b-b131-6789b334d306",
+      "claim_type": "fact",
+      "section": "一、适用范围",
+      "subject": "泠杉 L5 初代（LS-L5A）",
+      "predicate": "产品版本",
+      "object": "v2.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c005",
+      "doc_id": "d1-005",
+      "chunk_id": "91295976-0738-4c6b-b131-6789b334d306",
+      "claim_type": "fact",
+      "section": "一、适用范围",
+      "subject": "泠杉 L5 初代（d1-002）的保修规则",
+      "predicate": "与本文保修规则的关系",
+      "object": "保持一致，但相关性能参数以该版本说明书为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c006",
+      "doc_id": "d1-005",
+      "chunk_id": "6596685c-9dfa-44c3-b7c9-905519c4d41a",
+      "claim_type": "numeric",
+      "section": "2.1 整机保修",
+      "subject": "泠杉 L5 整机",
+      "predicate": "保修期限",
+      "object": "自购机之日起 3 年",
+      "normalized": {
+        "value": "3",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c007",
+      "doc_id": "d1-005",
+      "chunk_id": "6596685c-9dfa-44c3-b7c9-905519c4d41a",
+      "claim_type": "fact",
+      "section": "2.1 整机保修",
+      "subject": "泠杉 L5 保修期内免费维修服务",
+      "predicate": "不收取的费用项目",
+      "object": "维修费、配件费与上门费",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c008",
+      "doc_id": "d1-005",
+      "chunk_id": "6596685c-9dfa-44c3-b7c9-905519c4d41a",
+      "claim_type": "fact",
+      "section": "2.1 整机保修",
+      "subject": "泠杉 L5 保修资格与起算日期的主要依据",
+      "predicate": "凭证要求",
+      "object": "购机凭证与保修卡",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c009",
+      "doc_id": "d1-005",
+      "chunk_id": "6596685c-9dfa-44c3-b7c9-905519c4d41a",
+      "claim_type": "fact",
+      "section": "一、适用范围",
+      "subject": "泠杉 L5 随整机出厂的标准附件",
+      "predicate": "附件清单",
+      "object": "室内机一台、室外机一台、配套遥控器 RC-L5 一只、安装说明书、保修卡与排水管",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c010",
+      "doc_id": "d1-005",
+      "chunk_id": "6596685c-9dfa-44c3-b7c9-905519c4d41a",
+      "claim_type": "fact",
+      "section": "一、适用范围",
+      "subject": "遥控器 RC-L5",
+      "predicate": "随机附送电池",
+      "object": "两节七号电池",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c011",
+      "doc_id": "d1-005",
+      "chunk_id": "6596685c-9dfa-44c3-b7c9-905519c4d41a",
+      "claim_type": "fact",
+      "section": "一、适用范围",
+      "subject": "遥控器 RC-L5",
+      "predicate": "功能",
+      "object": "液晶背光、一键睡眠与童锁组合键功能",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c012",
+      "doc_id": "d1-005",
+      "chunk_id": "a5d0199c-ea05-4090-987c-29c23b070203",
+      "claim_type": "numeric",
+      "section": "2.2 压缩机保修",
+      "subject": "泠杉 L5 压缩机",
+      "predicate": "保修期限",
+      "object": "自购机之日起 5 年",
+      "normalized": {
+        "value": "5",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c013",
+      "doc_id": "d1-005",
+      "chunk_id": "a5d0199c-ea05-4090-987c-29c23b070203",
+      "claim_type": "fact",
+      "section": "2.2 压缩机保修",
+      "subject": "泠杉 L5",
+      "predicate": "制冷剂",
+      "object": "R32",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c014",
+      "doc_id": "d1-005",
+      "chunk_id": "a5d0199c-ea05-4090-987c-29c23b070203",
+      "claim_type": "numeric",
+      "section": "2.2 压缩机保修",
+      "subject": "泠杉 L5 整机冷媒充注量（v2.1 版本）",
+      "predicate": "冷媒充注量",
+      "object": "0.9 kg",
+      "normalized": {
+        "value": "0.9",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c015",
+      "doc_id": "d1-005",
+      "chunk_id": "a5d0199c-ea05-4090-987c-29c23b070203",
+      "claim_type": "numeric",
+      "section": "2.3 遥控器保修",
+      "subject": "遥控器 RC-L5",
+      "predicate": "保修期限",
+      "object": "自购机之日起 1 年",
+      "normalized": {
+        "value": "1",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c016",
+      "doc_id": "d1-005",
+      "chunk_id": "a5d0199c-ea05-4090-987c-29c23b070203",
+      "claim_type": "fact",
+      "section": "2.3 遥控器保修",
+      "subject": "遥控器 RC-L5 免费保修范围",
+      "predicate": "覆盖范围",
+      "object": "遥控功能失效、按键失灵、液晶显示异常等非人为故障；因跌落、进水导致的损坏不在免费保修范围内",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c017",
+      "doc_id": "d1-005",
+      "chunk_id": "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+      "claim_type": "fact",
+      "section": "2.4 售后服务方式与时限",
+      "subject": "沂禾环境电器",
+      "predicate": "提供的售后服务方式",
+      "object": "上门检修与寄修两种服务方式",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c018",
+      "doc_id": "d1-005",
+      "chunk_id": "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+      "claim_type": "fact",
+      "section": "2.4 售后服务方式与时限",
+      "subject": "沂禾环境电器",
+      "predicate": "保修期内非人为故障的维修收费政策",
+      "object": "免费维修",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c019",
+      "doc_id": "d1-005",
+      "chunk_id": "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+      "claim_type": "numeric",
+      "section": "2.4 售后服务方式与时限",
+      "subject": "沂禾环境电器",
+      "predicate": "对用户报修请求的响应承诺时限",
+      "object": "24 小时内",
+      "normalized": {
+        "value": "24",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c020",
+      "doc_id": "d1-005",
+      "chunk_id": "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+      "claim_type": "numeric",
+      "section": "2.4 售后服务方式与时限",
+      "subject": "泠杉 L5 室内机",
+      "predicate": "净质量",
+      "object": "11.5 kg",
+      "normalized": {
+        "value": "11.5",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c021",
+      "doc_id": "d1-005",
+      "chunk_id": "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+      "claim_type": "fact",
+      "section": "2.4 售后服务方式与时限",
+      "subject": "泠杉 L5 室内机",
+      "predicate": "外形尺寸",
+      "object": "845×290×195 mm",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c022",
+      "doc_id": "d1-005",
+      "chunk_id": "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+      "claim_type": "fact",
+      "section": "2.4 售后服务方式与时限",
+      "subject": "沂禾环境电器售后服务",
+      "predicate": "服务热线及服务时间",
+      "object": "400-800-0101，每日 08:30 至 20:30",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c023",
+      "doc_id": "d1-005",
+      "chunk_id": "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+      "claim_type": "fact",
+      "section": "2.4 售后服务方式与时限",
+      "subject": "沂禾环境电器",
+      "predicate": "公司地址与官方网站",
+      "object": "虚构市澄江路 18 号；yihe.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c024",
+      "doc_id": "d1-005",
+      "chunk_id": "45b0be35-edad-43ef-b6de-4a78b86dbd6f",
+      "claim_type": "fact",
+      "section": "2.5 不属于免费保修的情形",
+      "subject": "泠杉 L5 的安装与移机",
+      "predicate": "实施人员要求",
+      "object": "必须由持证人员操作",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c025",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "2.5 不属于免费保修的情形",
+      "subject": "泠杉 L5 滤网",
+      "predicate": "常规清洗周期",
+      "object": "每 14 天一次",
+      "normalized": {
+        "value": "14",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c026",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "temporal",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "发布时间",
+      "object": "2024-04",
+      "normalized": {
+        "value": "2024-04",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c027",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "temporal",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "发布时间",
+      "object": "2025-08",
+      "normalized": {
+        "value": "2025-08",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c028",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "fact",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 保修条款",
+      "predicate": "整机保修期限",
+      "object": "整机 3 年",
+      "normalized": {
+        "value": "3",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "v2.0 与 v2.1 保持一致"
+    },
+    {
+      "claim_id": "d1-005-c029",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "fact",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 保修条款",
+      "predicate": "压缩机保修期限",
+      "object": "压缩机 5 年",
+      "normalized": {
+        "value": "5",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "v2.0 与 v2.1 保持一致"
+    },
+    {
+      "claim_id": "d1-005-c030",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "fact",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 保修条款",
+      "predicate": "遥控器保修期限",
+      "object": "遥控器 1 年",
+      "normalized": {
+        "value": "1",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "v2.0 与 v2.1 保持一致"
+    },
+    {
+      "claim_id": "d1-005-c031",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "额定制冷量",
+      "object": "3500 W",
+      "normalized": {
+        "value": "3500",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c032",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "额定制冷量",
+      "object": "3600 W",
+      "normalized": {
+        "value": "3600",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c033",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "额定制热量",
+      "object": "4400 W",
+      "normalized": {
+        "value": "4400",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c034",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "额定制热量",
+      "object": "4500 W",
+      "normalized": {
+        "value": "4500",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c035",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "循环风量",
+      "object": "620 m³/h",
+      "normalized": {
+        "value": "620",
+        "unit": "m³/h"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c036",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "循环风量",
+      "object": "680 m³/h",
+      "normalized": {
+        "value": "680",
+        "unit": "m³/h"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c037",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "制冷额定输入功率",
+      "object": "1020 W",
+      "normalized": {
+        "value": "1020",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c038",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "制冷额定输入功率",
+      "object": "960 W",
+      "normalized": {
+        "value": "960",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c039",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "自清洁最高温度",
+      "object": "56 °C",
+      "normalized": {
+        "value": "56",
+        "unit": "°C"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c040",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "自清洁最高温度",
+      "object": "58 °C",
+      "normalized": {
+        "value": "58",
+        "unit": "°C"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c041",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "全年能源消耗效率 APF",
+      "object": "4.62",
+      "normalized": {
+        "value": "4.62",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c042",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "全年能源消耗效率 APF",
+      "object": "4.80",
+      "normalized": {
+        "value": "4.80",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c043",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "冷媒充注量",
+      "object": "0.85 kg",
+      "normalized": {
+        "value": "0.85",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "f1b0ffba-a665-48d7-98a9-7d43f4d9c7bb"
+      ]
+    },
+    {
+      "claim_id": "d1-005-c044",
+      "doc_id": "d1-005",
+      "chunk_id": "210d48a0-6177-4dd6-8ddb-412ef761a506",
+      "claim_type": "numeric",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "冷媒充注量",
+      "object": "0.9 kg",
+      "normalized": {
+        "value": "0.9",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "f1b0ffba-a665-48d7-98a9-7d43f4d9c7bb"
+      ]
+    },
+    {
+      "claim_id": "d1-005-c045",
+      "doc_id": "d1-005",
+      "chunk_id": "f1b0ffba-a665-48d7-98a9-7d43f4d9c7bb",
+      "claim_type": "fact",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 用户报修",
+      "predicate": "需要向售后人员说明的信息",
+      "object": "机身铭牌上的具体版本信息（v2.0 或 v2.1）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c046",
+      "doc_id": "d1-005",
+      "chunk_id": "f1b0ffba-a665-48d7-98a9-7d43f4d9c7bb",
+      "claim_type": "fact",
+      "section": "三、版本差异与保修的关系",
+      "subject": "泠杉 L5 两版本用户",
+      "predicate": "售后权利差异",
+      "object": "享有完全相同的售后权利",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c047",
+      "doc_id": "d1-005",
+      "chunk_id": "f1b0ffba-a665-48d7-98a9-7d43f4d9c7bb",
+      "claim_type": "fact",
+      "section": "四、常见问题（FAQ）",
+      "subject": "泠杉 L5 服务时间外的报修",
+      "predicate": "可通过的渠道及处理方式",
+      "object": "通过官方网站 yihe.example 留下报修信息，售后人员将在下一服务时段内处理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c048",
+      "doc_id": "d1-005",
+      "chunk_id": "6b473748-c13e-4f9a-9691-1e95c0059f7e",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 整机保修期限",
+      "predicate": "更换部件后是否重新起算",
+      "object": "整机保修期限以购机之日起 3 年为固定周期，更换部件后不重新起算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c049",
+      "doc_id": "d1-005",
+      "chunk_id": "6b473748-c13e-4f9a-9691-1e95c0059f7e",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 更换下来的旧部件",
+      "predicate": "处理方式",
+      "object": "由售后人员回收处理，用户无需额外付费",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c050",
+      "doc_id": "d1-005",
+      "chunk_id": "6b473748-c13e-4f9a-9691-1e95c0059f7e",
+      "claim_type": "numeric",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 压缩机",
+      "predicate": "保修期限",
+      "object": "5 年",
+      "normalized": {
+        "value": "5",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c051",
+      "doc_id": "d1-005",
+      "chunk_id": "6b473748-c13e-4f9a-9691-1e95c0059f7e",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 压缩机",
+      "predicate": "整机保修到期后的免费维修条件",
+      "object": "购机后 5 年内且经判定为非人为故障，压缩机维修仍然免费",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c052",
+      "doc_id": "d1-005",
+      "chunk_id": "6b473748-c13e-4f9a-9691-1e95c0059f7e",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "压缩机免费维修判定",
+      "predicate": "检查内容",
+      "object": "售后人员会检查室外机是否被私自拆解过",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c053",
+      "doc_id": "d1-005",
+      "chunk_id": "6b473748-c13e-4f9a-9691-1e95c0059f7e",
+      "claim_type": "numeric",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "遥控器 RC-L5",
+      "predicate": "保修期",
+      "object": "1 年",
+      "normalized": {
+        "value": "1",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c054",
+      "doc_id": "d1-005",
+      "chunk_id": "6b473748-c13e-4f9a-9691-1e95c0059f7e",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "遥控器 RC-L5",
+      "predicate": "进水、跌落损坏的保修范围",
+      "object": "属于人为损坏，不在免费保修范围内，售后可提供有偿维修或补购",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c055",
+      "doc_id": "d1-005",
+      "chunk_id": "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 滤网",
+      "predicate": "常规清洗周期",
+      "object": "每 14 天一次；空气质量差或养宠物时建议每周清洗一次",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c056",
+      "doc_id": "d1-005",
+      "chunk_id": "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+      "claim_type": "procedure",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 滤网清洗",
+      "predicate": "操作要求",
+      "object": "必须先切断电源，用清水从内向外冲洗并阴干后装回，禁止暴晒或热风烘干",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c057",
+      "doc_id": "d1-005",
+      "chunk_id": "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+      "claim_type": "numeric",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "额定制冷量",
+      "object": "3600 W",
+      "normalized": {
+        "value": "3600",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c058",
+      "doc_id": "d1-005",
+      "chunk_id": "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+      "claim_type": "numeric",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "额定制冷量",
+      "object": "3500 W",
+      "normalized": {
+        "value": "3500",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c059",
+      "doc_id": "d1-005",
+      "chunk_id": "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 v2.0 与 v2.1",
+      "predicate": "保修条款执行情况",
+      "object": "v2.0 执行与 v2.1 相同的保修条款：整机 3 年、压缩机 5 年、遥控器 1 年、24 小时内响应",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c060",
+      "doc_id": "d1-005",
+      "chunk_id": "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+      "claim_type": "numeric",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "建议适用面积",
+      "object": "18–28 平方米",
+      "normalized": {
+        "value": "18–28",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c061",
+      "doc_id": "d1-005",
+      "chunk_id": "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+      "claim_type": "numeric",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 自清洁功能",
+      "predicate": "v2.1 室内机换热器最高升温",
+      "object": "58 °C（v2.0 为 56 °C）",
+      "normalized": {
+        "value": "58",
+        "unit": "°C"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c062",
+      "doc_id": "d1-005",
+      "chunk_id": "a31dfd03-aad3-42b0-9b31-99f0b981e5cc",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 自清洁功能运行初期异味",
+      "predicate": "是否正常",
+      "object": "可能出现短暂水汽或轻微气味，属正常现象；异味持续请联系售后检修",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c063",
+      "doc_id": "d1-005",
+      "chunk_id": "39f7cecd-51b7-4618-98c9-31634d431653",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 安装与移机",
+      "predicate": "是否可自行操作",
+      "object": "不可以，涉及 R32 冷媒操作，必须由持证人员完成，自行拆装造成的故障不在免费保修范围内",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c064",
+      "doc_id": "d1-005",
+      "chunk_id": "39f7cecd-51b7-4618-98c9-31634d431653",
+      "claim_type": "numeric",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 室内机",
+      "predicate": "低档噪声",
+      "object": "22 dB(A)",
+      "normalized": {
+        "value": "22",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c065",
+      "doc_id": "d1-005",
+      "chunk_id": "39f7cecd-51b7-4618-98c9-31634d431653",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 室内机噪声明显异常",
+      "predicate": "可能原因与排查方式",
+      "object": "可能是滤网过脏或排水不畅，可先按 14 天周期清洗滤网、检查排水管，仍无法解决再报修",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c066",
+      "doc_id": "d1-005",
+      "chunk_id": "39f7cecd-51b7-4618-98c9-31634d431653",
+      "claim_type": "numeric",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5",
+      "predicate": "额定电压",
+      "object": "220 V",
+      "normalized": {
+        "value": "220",
+        "unit": "V"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c067",
+      "doc_id": "d1-005",
+      "chunk_id": "39f7cecd-51b7-4618-98c9-31634d431653",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5 电源插头",
+      "predicate": "异常发热时的处理要求",
+      "object": "立即停用并切断电源，严禁用湿手插拔插头，然后联系售后检修，请使用符合规格的独立插座",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c068",
+      "doc_id": "d1-005",
+      "chunk_id": "39f7cecd-51b7-4618-98c9-31634d431653",
+      "claim_type": "fact",
+      "section": "常见问题（问 2 至问 12）",
+      "subject": "泠杉 L5",
+      "predicate": "匹数",
+      "object": "1.5 匹机型",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c069",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "numeric",
+      "section": "常见问题（问13、问14）",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "循环风量",
+      "object": "680 m³/h",
+      "normalized": {
+        "value": "680",
+        "unit": "m³/h"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c070",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "numeric",
+      "section": "常见问题（问13、问14）",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "循环风量",
+      "object": "620 m³/h",
+      "normalized": {
+        "value": "620",
+        "unit": "m³/h"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c071",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "fact",
+      "section": "常见问题（问13、问14）",
+      "subject": "泠杉 L5 循环风量变化",
+      "predicate": "v2.1 相对 v2.0 的提升量及性质",
+      "object": "提升 60 m³/h，属正常设计差异，不是故障",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c072",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "numeric",
+      "section": "常见问题（问13、问14）",
+      "subject": "泠杉 L5 v2.1",
+      "predicate": "APF（全年能源消耗效率）",
+      "object": "4.80",
+      "normalized": {
+        "value": "4.80"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c073",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "numeric",
+      "section": "常见问题（问13、问14）",
+      "subject": "泠杉 L5 v2.0",
+      "predicate": "APF（全年能源消耗效率）",
+      "object": "4.62",
+      "normalized": {
+        "value": "4.62"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c074",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "fact",
+      "section": "常见问题（问13、问14）",
+      "subject": "APF 与保修条款的关系",
+      "predicate": "关系说明",
+      "object": "APF 与保修条款无关，仅作能耗参考",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c075",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "fact",
+      "section": "五、报修流程与信息准备",
+      "subject": "泠杉 L5 服务热线",
+      "predicate": "热线号码及服务时间",
+      "object": "400-800-0101，每日 08:30 至 20:30",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c076",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "numeric",
+      "section": "五、报修流程与信息准备",
+      "subject": "泠杉 L5 售后响应与派单",
+      "predicate": "完成时限",
+      "object": "24 小时内",
+      "normalized": {
+        "value": "24",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c077",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "fact",
+      "section": "五、报修流程与信息准备",
+      "subject": "泠杉 L5 报修所需机身信息",
+      "predicate": "机身铭牌上的型号与版本",
+      "object": "型号（LS-L5C）与版本（v2.1）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c078",
+      "doc_id": "d1-005",
+      "chunk_id": "7c04b0a6-2a3c-44ed-843e-46d4a98f628d",
+      "claim_type": "fact",
+      "section": "五、报修流程与信息准备",
+      "subject": "泠杉 L5 保修期内非人为故障",
+      "predicate": "维修收费政策",
+      "object": "免费维修",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c079",
+      "doc_id": "d1-005",
+      "chunk_id": "a30e5b57-b43e-4763-8644-8be01e3b6a00",
+      "claim_type": "procedure",
+      "section": "六、日常使用与保养提示",
+      "subject": "泠杉 L5 操作顺序",
+      "predicate": "推荐操作顺序",
+      "object": "接通电源后按遥控器开关键启动；用模式键选择制冷、制热、除湿或送风；用温度键设定目标温度；用风速键切换自动、低、中、高风",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c080",
+      "doc_id": "d1-005",
+      "chunk_id": "a30e5b57-b43e-4763-8644-8be01e3b6a00",
+      "claim_type": "fact",
+      "section": "六、日常使用与保养提示",
+      "subject": "泠杉 L5 违反安全注意事项造成的人为损坏",
+      "predicate": "保修责任",
+      "object": "不属于免费保修范围",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c081",
+      "doc_id": "d1-005",
+      "chunk_id": "a30e5b57-b43e-4763-8644-8be01e3b6a00",
+      "claim_type": "fact",
+      "section": "七、其他说明",
+      "subject": "泠杉 L5 保修条款与售后承诺",
+      "predicate": "制定与解释方",
+      "object": "沂禾环境电器（虚构）有限公司",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c082",
+      "doc_id": "d1-005",
+      "chunk_id": "a30e5b57-b43e-4763-8644-8be01e3b6a00",
+      "claim_type": "fact",
+      "section": "七、其他说明",
+      "subject": "泠杉 L5 保修条款与正式保修卡冲突时",
+      "predicate": "优先依据",
+      "object": "以正式保修卡为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-005-c083",
+      "doc_id": "d1-005",
+      "chunk_id": "a30e5b57-b43e-4763-8644-8be01e3b6a00",
+      "claim_type": "fact",
+      "section": "七、其他说明",
+      "subject": "本文版本对照表",
+      "predicate": "用途说明",
+      "object": "仅供保修服务参考，不做性能承诺",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

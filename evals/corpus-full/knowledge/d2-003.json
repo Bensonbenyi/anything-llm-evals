@@ -1,0 +1,917 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d2-003",
+    "title": "云驰智算与恒泰数科云数据库服务主协议（2024 版旧版存档，2024-04-01 生效）",
+    "domain": "D2",
+    "sub_domain": "D2.1 云服务与软件合同",
+    "format": "docx",
+    "doc_version": "2024",
+    "summary": "本文件为云驰智算与恒泰数科签署的云数据库（StarDB）托管服务主协议 2024 版旧版存档文本，2024 年 3 月 15 日签署、2024 年 4 月 1 日生效，原期限 24 个月，后因 2025 版协议签署而实际履行至 2025 年 3 月 31 日。文本含备份、数据隔离、费用结算、争议解决等条款，并汇总了已被 2025 版修订的条款及替代值。",
+    "topics": [
+      "云数据库服务主协议",
+      "旧版存档",
+      "版本替代",
+      "SLA 与验收要点",
+      "当事人信息",
+      "StarDB 托管服务",
+      "月度可用性计量",
+      "故障等级",
+      "RCA 报告",
+      "服务范围与数据中心",
+      "存储配额与 QPS 承诺",
+      "服务边界",
+      "SLA 可用性承诺",
+      "SLA 赔付阶梯",
+      "故障响应时限",
+      "单月赔付封顶",
+      "数据备份义务",
+      "RPO/RTO",
+      "云数据库托管服务",
+      "SLA 赔付",
+      "备份保留",
+      "数据隔离与加密",
+      "费用结算",
+      "协议替代与版本差异"
+    ],
+    "entities": [
+      {
+        "name": "恒泰数科（北京）有限公司",
+        "type": "organization",
+        "aliases": [
+          "甲方"
+        ]
+      },
+      {
+        "name": "云驰智算云计算有限公司",
+        "type": "organization",
+        "aliases": [
+          "乙方"
+        ]
+      },
+      {
+        "name": "顾岚",
+        "type": "person",
+        "aliases": [
+          "采购总监"
+        ]
+      },
+      {
+        "name": "沈砚青",
+        "type": "person",
+        "aliases": [
+          "乙方法定代表人"
+        ]
+      },
+      {
+        "name": "云驰智算",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "恒泰数科",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "驰云数据库 StarDB",
+        "type": "product",
+        "aliases": [
+          "StarDB Distributed Database",
+          "StarDB"
+        ]
+      },
+      {
+        "name": "云驰华东数据中心（苏州园区）",
+        "type": "location",
+        "aliases": [
+          "DC-SZ-02"
+        ]
+      },
+      {
+        "name": "d2-001《SLA 赔付测算工作簿》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "StarDB",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "苏州云仲裁中心",
+        "type": "organization",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2024-03-15",
+      "effective_date": "2024-04-01",
+      "supersedes": "not-stated",
+      "time_scope": "2024"
+    },
+    "sections": [
+      {
+        "heading": "存档说明",
+        "chunk_ids": [
+          "b120dbea-d638-4ca7-8edf-8b0477d5623c"
+        ]
+      },
+      {
+        "heading": "第一条 当事人",
+        "chunk_ids": [
+          "212bede3-fa65-400c-b6e8-2f18af709d46"
+        ]
+      },
+      {
+        "heading": "第二条 定义",
+        "chunk_ids": [
+          "93e1801b-69f8-41ea-92c1-8fac056481c7",
+          "a09a26a8-dd2c-4461-83a6-883862ccbc8b",
+          "87253476-dc71-45c7-8739-b1a62ed63f38"
+        ]
+      },
+      {
+        "heading": "第三条 服务范围",
+        "chunk_ids": [
+          "87253476-dc71-45c7-8739-b1a62ed63f38",
+          "2aad7cbd-b46d-4243-9d33-ff9597c7e6a2"
+        ]
+      },
+      {
+        "heading": "第四条 服务等级承诺",
+        "chunk_ids": [
+          "2aad7cbd-b46d-4243-9d33-ff9597c7e6a2"
+        ]
+      },
+      {
+        "heading": "故障等级与响应时限",
+        "chunk_ids": [
+          "eb3d22b1-9e5b-48bf-a441-29b5d018c34b"
+        ]
+      },
+      {
+        "heading": "第五条 SLA 赔付阶梯与封顶机制",
+        "chunk_ids": [
+          "eb3d22b1-9e5b-48bf-a441-29b5d018c34b",
+          "77cfa677-8c6c-43e1-8461-96f47ebe3820",
+          "6a0e474b-5e28-46ca-bb1b-aba827564249"
+        ]
+      },
+      {
+        "heading": "第六条 数据安全与备份义务",
+        "chunk_ids": [
+          "6a0e474b-5e28-46ca-bb1b-aba827564249"
+        ]
+      },
+      {
+        "heading": "6.2 备份保留",
+        "chunk_ids": [
+          "40ea866b-0b3b-4dc0-961b-f14736f0f170"
+        ]
+      },
+      {
+        "heading": "6.3 数据隔离与加密",
+        "chunk_ids": [
+          "40ea866b-0b3b-4dc0-961b-f14736f0f170"
+        ]
+      },
+      {
+        "heading": "6.4 合规支持",
+        "chunk_ids": [
+          "40ea866b-0b3b-4dc0-961b-f14736f0f170"
+        ]
+      },
+      {
+        "heading": "第七条 费用、结算与赔付抵扣",
+        "chunk_ids": [
+          "40ea866b-0b3b-4dc0-961b-f14736f0f170"
+        ]
+      },
+      {
+        "heading": "第八条 期限、生效与替代",
+        "chunk_ids": [
+          "afa02145-cf44-4f02-9bf4-9ea98da22e32"
+        ]
+      },
+      {
+        "heading": "第九条 争议解决",
+        "chunk_ids": [
+          "afa02145-cf44-4f02-9bf4-9ea98da22e32"
+        ]
+      },
+      {
+        "heading": "第十条 被替代条款标注汇总",
+        "chunk_ids": [
+          "afa02145-cf44-4f02-9bf4-9ea98da22e32",
+          "3ba36795-d425-4022-bc28-86d11da0b8c6"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d2-003-c001",
+      "doc_id": "d2-003",
+      "chunk_id": "b120dbea-d638-4ca7-8edf-8b0477d5623c",
+      "claim_type": "temporal",
+      "section": "存档说明",
+      "subject": "云驰智算与恒泰数科云数据库服务主协议（2024 版）",
+      "predicate": "签署日期",
+      "object": "2024 年 3 月 15 日",
+      "normalized": {
+        "value": "2024-03-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c002",
+      "doc_id": "d2-003",
+      "chunk_id": "b120dbea-d638-4ca7-8edf-8b0477d5623c",
+      "claim_type": "temporal",
+      "section": "存档说明",
+      "subject": "云驰智算与恒泰数科云数据库服务主协议（2024 版）",
+      "predicate": "生效日期",
+      "object": "2024 年 4 月 1 日",
+      "normalized": {
+        "value": "2024-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c003",
+      "doc_id": "d2-003",
+      "chunk_id": "b120dbea-d638-4ca7-8edf-8b0477d5623c",
+      "claim_type": "numeric",
+      "section": "存档说明",
+      "subject": "云驰智算与恒泰数科云数据库服务主协议（2024 版）",
+      "predicate": "协议期限",
+      "object": "24 个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c004",
+      "doc_id": "d2-003",
+      "chunk_id": "b120dbea-d638-4ca7-8edf-8b0477d5623c",
+      "claim_type": "temporal",
+      "section": "存档说明",
+      "subject": "云数据库服务主协议（2025 版）",
+      "predicate": "签署日期",
+      "object": "2025 年 3 月 1 日",
+      "normalized": {
+        "value": "2025-03-01"
+      },
+      "confidence": "high",
+      "notes": "存档编号 d2-002"
+    },
+    {
+      "claim_id": "d2-003-c005",
+      "doc_id": "d2-003",
+      "chunk_id": "b120dbea-d638-4ca7-8edf-8b0477d5623c",
+      "claim_type": "temporal",
+      "section": "存档说明",
+      "subject": "云数据库服务主协议（2025 版）",
+      "predicate": "生效日期",
+      "object": "2025 年 4 月 1 日",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c006",
+      "doc_id": "d2-003",
+      "chunk_id": "b120dbea-d638-4ca7-8edf-8b0477d5623c",
+      "claim_type": "relation",
+      "section": "存档说明",
+      "subject": "云驰智算与恒泰数科云数据库服务主协议（2024 版）",
+      "predicate": "被 2025 版协议整体替代的时点",
+      "object": "自 2025 版协议生效之日（2025 年 4 月 1 日）起不再作为双方履行义务的现行依据",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c007",
+      "doc_id": "d2-003",
+      "chunk_id": "212bede3-fa65-400c-b6e8-2f18af709d46",
+      "claim_type": "fact",
+      "section": "存档说明",
+      "subject": "本存档文本的编制目的",
+      "predicate": "包含的两项目的",
+      "object": "完整保留 2024 版协议原始条款措辞与数值口径；对已被 2025 版修订的条款逐条标注【已修订】并注明替代值与关联文件编号",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c008",
+      "doc_id": "d2-003",
+      "chunk_id": "212bede3-fa65-400c-b6e8-2f18af709d46",
+      "claim_type": "fact",
+      "section": "第一条 当事人",
+      "subject": "恒泰数科（北京）有限公司（甲方）",
+      "predicate": "住所",
+      "object": "北京市海淀区虚构科技走廊恒泰大厦 15 层",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c009",
+      "doc_id": "d2-003",
+      "chunk_id": "212bede3-fa65-400c-b6e8-2f18af709d46",
+      "claim_type": "fact",
+      "section": "第一条 当事人",
+      "subject": "恒泰数科（北京）有限公司（甲方）",
+      "predicate": "统一社会信用代码",
+      "object": "91110108MA01HT666K",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c010",
+      "doc_id": "d2-003",
+      "chunk_id": "212bede3-fa65-400c-b6e8-2f18af709d46",
+      "claim_type": "fact",
+      "section": "第一条 当事人",
+      "subject": "恒泰数科（北京）有限公司（甲方）",
+      "predicate": "商务对接人",
+      "object": "顾岚（采购总监）",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c011",
+      "doc_id": "d2-003",
+      "chunk_id": "212bede3-fa65-400c-b6e8-2f18af709d46",
+      "claim_type": "fact",
+      "section": "第一条 当事人",
+      "subject": "云驰智算云计算有限公司（乙方）",
+      "predicate": "住所",
+      "object": "江苏省苏州市高新区虚构软件园驰云大道 88 号",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c012",
+      "doc_id": "d2-003",
+      "chunk_id": "212bede3-fa65-400c-b6e8-2f18af709d46",
+      "claim_type": "fact",
+      "section": "第一条 当事人",
+      "subject": "云驰智算云计算有限公司（乙方）",
+      "predicate": "统一社会信用代码",
+      "object": "91320505MA1YCX888X",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c013",
+      "doc_id": "d2-003",
+      "chunk_id": "212bede3-fa65-400c-b6e8-2f18af709d46",
+      "claim_type": "fact",
+      "section": "第一条 当事人",
+      "subject": "云驰智算云计算有限公司（乙方）",
+      "predicate": "法定代表人",
+      "object": "沈砚青",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c014",
+      "doc_id": "d2-003",
+      "chunk_id": "93e1801b-69f8-41ea-92c1-8fac056481c7",
+      "claim_type": "fact",
+      "section": "1.1 甲方（当事人）",
+      "subject": "甲方（恒泰数科）",
+      "predicate": "采购云数据库托管服务的业务用途",
+      "object": "为旗下保险核心业务系统采购云数据库托管服务",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c015",
+      "doc_id": "d2-003",
+      "chunk_id": "93e1801b-69f8-41ea-92c1-8fac056481c7",
+      "claim_type": "fact",
+      "section": "1.1 甲方（当事人）",
+      "subject": "甲方要求的验收要点",
+      "predicate": "内容",
+      "object": "月度可用性出具第三方探测报告、SLA 赔付按月自动抵扣下期账单、重大故障在约定时限内出具 RCA 报告",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "已分别纳入协议第四条、第五条与第二条定义；标注【未修订】"
+    },
+    {
+      "claim_id": "d2-003-c016",
+      "doc_id": "d2-003",
+      "chunk_id": "93e1801b-69f8-41ea-92c1-8fac056481c7",
+      "claim_type": "fact",
+      "section": "1.2 乙方（当事人）",
+      "subject": "乙方（云驰智算）",
+      "predicate": "业务板块",
+      "object": "分布式数据库服务、云主机与算力租赁、数据安全与合规咨询",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c017",
+      "doc_id": "d2-003",
+      "chunk_id": "93e1801b-69f8-41ea-92c1-8fac056481c7",
+      "claim_type": "fact",
+      "section": "1.2 乙方（当事人）",
+      "subject": "乙方（云驰智算）",
+      "predicate": "故障受理承诺",
+      "object": "7×24 小时故障受理、三级工单响应分级，并每季度向甲方出具服务健康报告",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c018",
+      "doc_id": "d2-003",
+      "chunk_id": "93e1801b-69f8-41ea-92c1-8fac056481c7",
+      "claim_type": "fact",
+      "section": "1.2 乙方（当事人）",
+      "subject": "本协议（2024 版）的乙方签署人",
+      "predicate": "签署身份",
+      "object": "由乙方法定代表人沈砚青代表乙方签署",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c019",
+      "doc_id": "d2-003",
+      "chunk_id": "a09a26a8-dd2c-4461-83a6-883862ccbc8b",
+      "claim_type": "definition",
+      "section": "第二条 定义",
+      "subject": "托管服务（StarDB）",
+      "predicate": "产品编号",
+      "object": "P-DB-2025",
+      "normalized": {
+        "value": "P-DB-2025"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c020",
+      "doc_id": "d2-003",
+      "chunk_id": "a09a26a8-dd2c-4461-83a6-883862ccbc8b",
+      "claim_type": "definition",
+      "section": "第二条 定义",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "托管版版本",
+      "object": "v5.2",
+      "normalized": {
+        "value": "5.2"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c021",
+      "doc_id": "d2-003",
+      "chunk_id": "a09a26a8-dd2c-4461-83a6-883862ccbc8b",
+      "claim_type": "definition",
+      "section": "第二条 定义",
+      "subject": "托管服务",
+      "predicate": "服务形态",
+      "object": "主备多副本形态",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c022",
+      "doc_id": "d2-003",
+      "chunk_id": "a09a26a8-dd2c-4461-83a6-883862ccbc8b",
+      "claim_type": "numeric",
+      "section": "第二条 定义",
+      "subject": "月度可用性（30 天自然月）",
+      "predicate": "计量总时长",
+      "object": "43200 分钟",
+      "normalized": {
+        "value": "43200",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c023",
+      "doc_id": "d2-003",
+      "chunk_id": "a09a26a8-dd2c-4461-83a6-883862ccbc8b",
+      "claim_type": "definition",
+      "section": "第二条 定义",
+      "subject": "月度可用性",
+      "predicate": "计算公式",
+      "object": "（43200 分钟 − 当月不可用分钟数）÷ 43200 分钟 × 100%，非 30 天月份按实际天数折算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c024",
+      "doc_id": "d2-003",
+      "chunk_id": "87253476-dc71-45c7-8739-b1a62ed63f38",
+      "claim_type": "definition",
+      "section": "第二条 定义",
+      "subject": "P1 故障",
+      "predicate": "定义",
+      "object": "致命故障，即托管服务整体不可用、甲方核心业务无法读写",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c025",
+      "doc_id": "d2-003",
+      "chunk_id": "87253476-dc71-45c7-8739-b1a62ed63f38",
+      "claim_type": "definition",
+      "section": "第二条 定义",
+      "subject": "P2 故障",
+      "predicate": "定义",
+      "object": "严重故障，即部分副本失效、主备切换未按时完成或性能严重下降但未整体中断",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c026",
+      "doc_id": "d2-003",
+      "chunk_id": "87253476-dc71-45c7-8739-b1a62ed63f38",
+      "claim_type": "numeric",
+      "section": "第二条 定义",
+      "subject": "RCA 报告交付时限",
+      "predicate": "2024 版约定的重大故障处置完成后交付时限",
+      "object": "72 小时",
+      "normalized": {
+        "value": "72",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "2025 版缩短为 48 小时"
+    },
+    {
+      "claim_id": "d2-003-c027",
+      "doc_id": "d2-003",
+      "chunk_id": "87253476-dc71-45c7-8739-b1a62ed63f38",
+      "claim_type": "fact",
+      "section": "第三条 服务范围",
+      "subject": "StarDB 托管服务",
+      "predicate": "主服务机房",
+      "object": "云驰华东数据中心（苏州园区），机房编号 DC-SZ-02",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c028",
+      "doc_id": "d2-003",
+      "chunk_id": "87253476-dc71-45c7-8739-b1a62ed63f38",
+      "claim_type": "fact",
+      "section": "第三条 服务范围",
+      "subject": "云驰华东数据中心（苏州园区）机房",
+      "predicate": "网络安全等级保护备案等级",
+      "object": "第三级（备案号：苏等保 3205050220441）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c029",
+      "doc_id": "d2-003",
+      "chunk_id": "87253476-dc71-45c7-8739-b1a62ed63f38",
+      "claim_type": "fact",
+      "section": "第三条 服务范围",
+      "subject": "云驰华东数据中心（苏州园区）机房",
+      "predicate": "供电架构",
+      "object": "2N UPS、双路市电与柴油发电机冗余配置",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c030",
+      "doc_id": "d2-003",
+      "chunk_id": "2aad7cbd-b46d-4243-9d33-ff9597c7e6a2",
+      "claim_type": "numeric",
+      "section": "第三条 服务范围",
+      "subject": "存储资源配额",
+      "predicate": "配额大小",
+      "object": "500 TB",
+      "normalized": {
+        "value": "500",
+        "unit": "TB"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c031",
+      "doc_id": "d2-003",
+      "chunk_id": "2aad7cbd-b46d-4243-9d33-ff9597c7e6a2",
+      "claim_type": "numeric",
+      "section": "第三条 服务范围",
+      "subject": "峰值查询吞吐承诺",
+      "predicate": "承诺值",
+      "object": "120000 QPS",
+      "normalized": {
+        "value": "120000",
+        "unit": "QPS"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c032",
+      "doc_id": "d2-003",
+      "chunk_id": "2aad7cbd-b46d-4243-9d33-ff9597c7e6a2",
+      "claim_type": "fact",
+      "section": "第三条 服务范围",
+      "subject": "乙方服务支持",
+      "predicate": "故障受理通道时间",
+      "object": "7×24 小时，并每季度出具服务健康报告",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c033",
+      "doc_id": "d2-003",
+      "chunk_id": "2aad7cbd-b46d-4243-9d33-ff9597c7e6a2",
+      "claim_type": "numeric",
+      "section": "第四条 服务等级承诺",
+      "subject": "StarDB 托管服务月度可用性",
+      "predicate": "2024 版可用性承诺",
+      "object": "不低于 99.9%",
+      "normalized": {
+        "value": "99.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "2025 版上调至 99.95%"
+    },
+    {
+      "claim_id": "d2-003-c034",
+      "doc_id": "d2-003",
+      "chunk_id": "2aad7cbd-b46d-4243-9d33-ff9597c7e6a2",
+      "claim_type": "fact",
+      "section": "第三条 服务范围",
+      "subject": "服务边界",
+      "predicate": "不计入不可用时长的情形",
+      "object": "甲方应用侧缺陷、甲方自行操作失误、不可抗力及甲方未按乙方建议配置引发的异常",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c035",
+      "doc_id": "d2-003",
+      "chunk_id": "40ea866b-0b3b-4dc0-961b-f14736f0f170",
+      "claim_type": "numeric",
+      "section": "6.2 备份保留",
+      "subject": "全量与增量备份合计保留期",
+      "predicate": "保留天数",
+      "object": "7 天",
+      "normalized": {
+        "value": "7",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c036",
+      "doc_id": "d2-003",
+      "chunk_id": "40ea866b-0b3b-4dc0-961b-f14736f0f170",
+      "claim_type": "fact",
+      "section": "6.2 备份保留",
+      "subject": "备份对象",
+      "predicate": "异地存放位置",
+      "object": "与主服务机房不同的物理区域",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c037",
+      "doc_id": "d2-003",
+      "chunk_id": "40ea866b-0b3b-4dc0-961b-f14736f0f170",
+      "claim_type": "fact",
+      "section": "6.3 数据隔离与加密",
+      "subject": "乙方人员访问甲方数据",
+      "predicate": "访问记录保留期要求",
+      "object": "不少于备份保留期",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c038",
+      "doc_id": "d2-003",
+      "chunk_id": "40ea866b-0b3b-4dc0-961b-f14736f0f170",
+      "claim_type": "numeric",
+      "section": "第七条 费用、结算与赔付抵扣",
+      "subject": "StarDB 托管服务",
+      "predicate": "月服务费",
+      "object": "86400 元",
+      "normalized": {
+        "value": "86400",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c039",
+      "doc_id": "d2-003",
+      "chunk_id": "40ea866b-0b3b-4dc0-961b-f14736f0f170",
+      "claim_type": "numeric",
+      "section": "第七条 费用、结算与赔付抵扣",
+      "subject": "StarDB 托管服务（12 个自然月）",
+      "predicate": "年度服务费合计",
+      "object": "1036800 元",
+      "normalized": {
+        "value": "1036800",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "86400 元 × 12 = 1036800 元"
+    },
+    {
+      "claim_id": "d2-003-c040",
+      "doc_id": "d2-003",
+      "chunk_id": "40ea866b-0b3b-4dc0-961b-f14736f0f170",
+      "claim_type": "procedure",
+      "section": "第七条 费用、结算与赔付抵扣",
+      "subject": "乙方",
+      "predicate": "出具上月账单的时间",
+      "object": "每月 5 日前",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c041",
+      "doc_id": "d2-003",
+      "chunk_id": "40ea866b-0b3b-4dc0-961b-f14736f0f170",
+      "claim_type": "numeric",
+      "section": "第七条 费用、结算与赔付抵扣",
+      "subject": "乙方调整 SLA 参数、服务范围或服务费",
+      "predicate": "提前书面通知期限",
+      "object": "30 天",
+      "normalized": {
+        "value": "30",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c042",
+      "doc_id": "d2-003",
+      "chunk_id": "afa02145-cf44-4f02-9bf4-9ea98da22e32",
+      "claim_type": "numeric",
+      "section": "第八条 期限、生效与替代",
+      "subject": "本协议",
+      "predicate": "期限",
+      "object": "24 个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c043",
+      "doc_id": "d2-003",
+      "chunk_id": "afa02145-cf44-4f02-9bf4-9ea98da22e32",
+      "claim_type": "temporal",
+      "section": "第八条 期限、生效与替代",
+      "subject": "本协议",
+      "predicate": "生效日期",
+      "object": "2024 年 4 月 1 日",
+      "normalized": {
+        "value": "2024-04-01",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c044",
+      "doc_id": "d2-003",
+      "chunk_id": "afa02145-cf44-4f02-9bf4-9ea98da22e32",
+      "claim_type": "temporal",
+      "section": "第八条 期限、生效与替代",
+      "subject": "本协议",
+      "predicate": "原定届满日",
+      "object": "2026 年 3 月 31 日",
+      "normalized": {
+        "value": "2026-03-31",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c045",
+      "doc_id": "d2-003",
+      "chunk_id": "afa02145-cf44-4f02-9bf4-9ea98da22e32",
+      "claim_type": "temporal",
+      "section": "第八条 期限、生效与替代",
+      "subject": "本协议",
+      "predicate": "实际履行截止日（因 2025 版协议签署）",
+      "object": "2025 年 3 月 31 日",
+      "normalized": {
+        "value": "2025-03-31",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c046",
+      "doc_id": "d2-003",
+      "chunk_id": "afa02145-cf44-4f02-9bf4-9ea98da22e32",
+      "claim_type": "temporal",
+      "section": "第八条 期限、生效与替代",
+      "subject": "本协议",
+      "predicate": "签署日期",
+      "object": "2024 年 3 月 15 日",
+      "normalized": {
+        "value": "2024-03-15",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c047",
+      "doc_id": "d2-003",
+      "chunk_id": "afa02145-cf44-4f02-9bf4-9ea98da22e32",
+      "claim_type": "fact",
+      "section": "第九条 争议解决",
+      "subject": "本协议争议",
+      "predicate": "仲裁机构与适用法律",
+      "object": "苏州云仲裁中心仲裁，适用中国法律",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-003-c048",
+      "doc_id": "d2-003",
+      "chunk_id": "3ba36795-d425-4022-bc28-86d11da0b8c6",
+      "claim_type": "numeric",
+      "section": "第十条 被替代条款标注汇总",
+      "subject": "2024 版（本存档）可用性承诺（4.1）",
+      "predicate": "2025 版替代值",
+      "object": "99.95%",
+      "normalized": {
+        "value": "99.95",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "2024 版为 99.9%"
+    },
+    {
+      "claim_id": "d2-003-c049",
+      "doc_id": "d2-003",
+      "chunk_id": "3ba36795-d425-4022-bc28-86d11da0b8c6",
+      "claim_type": "numeric",
+      "section": "第十条 被替代条款标注汇总",
+      "subject": "2024 版（本存档）单月赔付上限（5.2）",
+      "predicate": "2025 版替代值",
+      "object": "月费 25%（21600 元）",
+      "normalized": {
+        "value": "21600",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "2024 版为月费 15%（12960 元）"
+    },
+    {
+      "claim_id": "d2-003-c050",
+      "doc_id": "d2-003",
+      "chunk_id": "3ba36795-d425-4022-bc28-86d11da0b8c6",
+      "claim_type": "numeric",
+      "section": "第十条 被替代条款标注汇总",
+      "subject": "2024 版（本存档）P1 响应时限（4.2）",
+      "predicate": "2025 版替代值",
+      "object": "15 分钟",
+      "normalized": {
+        "value": "15",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": "2024 版为 30 分钟"
+    }
+  ]
+}

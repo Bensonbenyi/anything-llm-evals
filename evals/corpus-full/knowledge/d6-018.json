@@ -1,0 +1,1295 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d6-018",
+    "title": "Migrating from Sync API v1.1 to v2.0: Developer Migration Guide",
+    "domain": "D6",
+    "sub_domain": "D6.2 Developer Guides",
+    "format": "md",
+    "doc_version": "v2.0",
+    "summary": "本文档是 TerraSync Sync API v1.1 到 v2.0 的开发者迁移指南，说明两个版本之间的破坏性变更及迁移步骤。文档给出了 v1.1 的发布时间、弃用计划和最终停用日期，并提供迁移核对清单。本文为虚构语料，仅用于 RAG 评测。",
+    "topics": [
+      "API 迁移",
+      "Sync API v2.0",
+      "弃用与停用时间表",
+      "破坏性变更",
+      "开发者指南",
+      "Sync API v2.0 迁移",
+      "API 弃用时间表",
+      "OAuth 2.0 认证",
+      "API Key 迁移",
+      "认证错误码",
+      "字段重命名",
+      "job 创建接口",
+      "分页变化",
+      "游标分页",
+      "job 保留期",
+      "同步模式映射",
+      "端点变更",
+      "异步作业轮询",
+      "速率限制",
+      "错误处理",
+      "分页大小",
+      "令牌轮换",
+      "Sync API 迁移",
+      "v1.1 到 v2.0",
+      "沙箱验证",
+      "生产流量切换"
+    ],
+    "entities": [
+      {
+        "name": "TerraSync Sync API v1.1",
+        "type": "product",
+        "aliases": [
+          "Legacy Sync API",
+          "sync-api/v1"
+        ]
+      },
+      {
+        "name": "TerraSync Sync API v2.0",
+        "type": "product",
+        "aliases": [
+          "sync-api/2024-06"
+        ]
+      },
+      {
+        "name": "TerraSync Labs",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "Priya Andelman",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "TerraSync Sync API",
+        "type": "product",
+        "aliases": [
+          "Sync API",
+          "v2.0",
+          "v1.1"
+        ]
+      },
+      {
+        "name": "TerraSync Data Platform",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "OAuth 2.0",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "Sync API",
+        "type": "product",
+        "aliases": [
+          "v2.0",
+          "v1.1"
+        ]
+      },
+      {
+        "name": "terrasync-labs",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "Sync API v1.1",
+        "type": "product",
+        "aliases": [
+          "v1.1"
+        ]
+      },
+      {
+        "name": "Sync API v2.0",
+        "type": "product",
+        "aliases": [
+          "v2.0"
+        ]
+      },
+      {
+        "name": "cursor pagination",
+        "type": "term",
+        "aliases": [
+          "游标分页"
+        ]
+      },
+      {
+        "name": "sync mode",
+        "type": "term",
+        "aliases": [
+          "同步模式"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "Migrating from Sync API v1.1 to v2.0: Developer Migration Guide（文档头）",
+        "chunk_ids": [
+          "e1c6f9f2-3d3e-43b8-b007-ed48b1b19380"
+        ]
+      },
+      {
+        "heading": "（导言：迁移概述与破坏性变更数量）",
+        "chunk_ids": [
+          "a63575f8-4cd2-4b02-9b14-3963262a1cff"
+        ]
+      },
+      {
+        "heading": "1. Why Migrate: Timeline and Shutdown Date",
+        "chunk_ids": [
+          "17afa36f-e55c-4710-a130-031de169fb3a"
+        ]
+      },
+      {
+        "heading": "2. Authentication Migration: API Key to OAuth 2.0",
+        "chunk_ids": [
+          "4903d430-98b6-44c1-a8a9-5d8ae2f1d04e",
+          "b81dacdd-7666-4121-a0de-fcbf29c12491"
+        ]
+      },
+      {
+        "heading": "Sample cURL request",
+        "chunk_ids": [
+          "ed2cfd69-f6a8-4712-b1c2-e3930f350974"
+        ]
+      },
+      {
+        "heading": "## 3. Field Renaming Map",
+        "chunk_ids": [
+          "abe7e705-2f2a-4237-97d6-e4054c2ae795",
+          "676a60a9-6a0a-480b-94a8-4108246c1e64"
+        ]
+      },
+      {
+        "heading": "4. Pagination Changes: 500 to 200 Limit, New Cursor Model",
+        "chunk_ids": [
+          "8781f808-ee24-4ddc-bc43-36fd78458505",
+          "e24f8c77-47ce-4ff7-8e1a-ad096a11e3bc"
+        ]
+      },
+      {
+        "heading": "5. Sync Mode Mapping",
+        "chunk_ids": [
+          "7d12317d-c6c9-478a-bbf8-c600700404f4"
+        ]
+      },
+      {
+        "heading": "同步模式映射（v1.1 → v2.0）",
+        "chunk_ids": [
+          "e3296965-9f23-41f0-a24d-e81c8d9cf599"
+        ]
+      },
+      {
+        "heading": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+        "chunk_ids": [
+          "042f1ade-6fb1-4657-b69f-e7824be4b9e3",
+          "53a0c5a7-e6ac-433c-a1ba-66c11ca2f85f"
+        ]
+      },
+      {
+        "heading": "7. Testing Checklist and Common Pitfalls",
+        "chunk_ids": [
+          "60650342-5d3b-4ae1-aee3-3dfe02428c95",
+          "25fa5c66-1031-4306-a4c7-813aaed44831",
+          "86b5916d-5d19-40d9-99b1-03b42c48d542"
+        ]
+      },
+      {
+        "heading": "迁移截止与切换要求",
+        "chunk_ids": [
+          "5ff9f9cf-321e-4db2-93d9-4678075c3400"
+        ]
+      },
+      {
+        "heading": "相关文档与联系方式",
+        "chunk_ids": [
+          "5ff9f9cf-321e-4db2-93d9-4678075c3400"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d6-018-c001",
+      "doc_id": "d6-018",
+      "chunk_id": "e1c6f9f2-3d3e-43b8-b007-ed48b1b19380",
+      "claim_type": "fact",
+      "section": "文档头",
+      "subject": "Migrating from Sync API v1.1 to v2.0: Developer Migration Guide",
+      "predicate": "文档作者",
+      "object": "Priya Andelman, Principal Developer Advocate, TerraSync Labs",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c002",
+      "doc_id": "d6-018",
+      "chunk_id": "e1c6f9f2-3d3e-43b8-b007-ed48b1b19380",
+      "claim_type": "fact",
+      "section": "文档头",
+      "subject": "Priya Andelman",
+      "predicate": "联系邮箱",
+      "object": "priya.andelman@terrasync-labs.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c003",
+      "doc_id": "d6-018",
+      "chunk_id": "a63575f8-4cd2-4b02-9b14-3963262a1cff",
+      "claim_type": "relation",
+      "section": "导言",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "别名",
+      "object": "Legacy Sync API / sync-api/v1",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c004",
+      "doc_id": "d6-018",
+      "chunk_id": "a63575f8-4cd2-4b02-9b14-3963262a1cff",
+      "claim_type": "relation",
+      "section": "导言",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "API 路径标识",
+      "object": "sync-api/2024-06",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c005",
+      "doc_id": "d6-018",
+      "chunk_id": "a63575f8-4cd2-4b02-9b14-3963262a1cff",
+      "claim_type": "numeric",
+      "section": "导言",
+      "subject": "TerraSync Sync API v1.1 与 v2.0 之间",
+      "predicate": "破坏性变更（breaking changes）数量",
+      "object": "4",
+      "normalized": {
+        "value": "4"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c006",
+      "doc_id": "d6-018",
+      "chunk_id": "a63575f8-4cd2-4b02-9b14-3963262a1cff",
+      "claim_type": "fact",
+      "section": "导言",
+      "subject": "迁移指南正文结构",
+      "predicate": "破坏性变更章节的组织方式",
+      "object": "每个章节将一项破坏性变更映射到具体迁移步骤并附 cURL 示例，最后一节提供核对清单",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c007",
+      "doc_id": "d6-018",
+      "chunk_id": "17afa36f-e55c-4710-a130-031de169fb3a",
+      "claim_type": "temporal",
+      "section": "1. Why Migrate: Timeline and Shutdown Date",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "发布日期",
+      "object": "2023-06-10",
+      "normalized": {
+        "value": "2023-06-10"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c008",
+      "doc_id": "d6-018",
+      "chunk_id": "17afa36f-e55c-4710-a130-031de169fb3a",
+      "claim_type": "temporal",
+      "section": "1. Why Migrate: Timeline and Shutdown Date",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "弃用（deprecated）日期",
+      "object": "2025-03-01",
+      "normalized": {
+        "value": "2025-03-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c009",
+      "doc_id": "d6-018",
+      "chunk_id": "17afa36f-e55c-4710-a130-031de169fb3a",
+      "claim_type": "temporal",
+      "section": "1. Why Migrate: Timeline and Shutdown Date",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "最终停用（final shutdown）日期",
+      "object": "2025-09-01",
+      "normalized": {
+        "value": "2025-09-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c010",
+      "doc_id": "d6-018",
+      "chunk_id": "17afa36f-e55c-4710-a130-031de169fb3a",
+      "claim_type": "fact",
+      "section": "1. Why Migrate: Timeline and Shutdown Date",
+      "subject": "TerraSync Labs",
+      "predicate": "对 v1.1 无固定停用日期支持状态的判断",
+      "object": "v1.1 在无固定停用日期的情况下继续受支持对平台而言不再是可持续的做法",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c011",
+      "doc_id": "d6-018",
+      "chunk_id": "eeb9c238-9e5e-4587-9fbe-1f7c6c3ce9f4",
+      "claim_type": "temporal",
+      "section": "not-stated",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "正式发布（GA）日期",
+      "object": "2024-11-15",
+      "normalized": {
+        "value": "2024-11-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c012",
+      "doc_id": "d6-018",
+      "chunk_id": "eeb9c238-9e5e-4587-9fbe-1f7c6c3ce9f4",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "迁移窗口（从弃用日期到停用日期）",
+      "predicate": "持续天数",
+      "object": "184 天",
+      "normalized": {
+        "value": "184",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c013",
+      "doc_id": "d6-018",
+      "chunk_id": "eeb9c238-9e5e-4587-9fbe-1f7c6c3ce9f4",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "迁移计划开始时 v1.1 流量占比",
+      "predicate": "占所有同步流量的比例",
+      "object": "38%",
+      "normalized": {
+        "value": "38",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c014",
+      "doc_id": "d6-018",
+      "chunk_id": "eeb9c238-9e5e-4587-9fbe-1f7c6c3ce9f4",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "经过 90 天迁移推广后的 v1.1 流量占比",
+      "predicate": "占比",
+      "object": "9%",
+      "normalized": {
+        "value": "9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c015",
+      "doc_id": "d6-018",
+      "chunk_id": "eeb9c238-9e5e-4587-9fbe-1f7c6c3ce9f4",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "v1.1 流量占比在 90 天迁移推广后的下降幅度",
+      "predicate": "下降百分点（相对降幅 76.3%）",
+      "object": "29 个百分点",
+      "normalized": {
+        "value": "29",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": "相对降幅 76.3% 在同一句中明示"
+    },
+    {
+      "claim_id": "d6-018-c016",
+      "doc_id": "d6-018",
+      "chunk_id": "eeb9c238-9e5e-4587-9fbe-1f7c6c3ce9f4",
+      "claim_type": "temporal",
+      "section": "not-stated",
+      "subject": "剩余 v1.1 流量的预期迁移完成时间",
+      "predicate": "预期在此之前完成迁移的日期",
+      "object": "2025-09-01",
+      "normalized": {
+        "value": "2025-09-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c017",
+      "doc_id": "d6-018",
+      "chunk_id": "4903d430-98b6-44c1-a8a9-5d8ae2f1d04e",
+      "claim_type": "fact",
+      "section": "not-stated",
+      "subject": "2025-09-01 之后发往 https://api.terrasync-labs.example/v1 的所有请求",
+      "predicate": "返回的响应",
+      "object": "503 service_unavailable",
+      "normalized": {
+        "value": "503 service_unavailable"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c018",
+      "doc_id": "d6-018",
+      "chunk_id": "4903d430-98b6-44c1-a8a9-5d8ae2f1d04e",
+      "claim_type": "fact",
+      "section": "2. Authentication Migration: API Key to OAuth 2.0",
+      "subject": "Sync API v1.1 认证方式",
+      "predicate": "使用的认证机制",
+      "object": "在 X-Api-Key 请求头中发送静态 API key",
+      "normalized": {
+        "value": "X-Api-Key 静态 API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c019",
+      "doc_id": "d6-018",
+      "chunk_id": "4903d430-98b6-44c1-a8a9-5d8ae2f1d04e",
+      "claim_type": "fact",
+      "section": "2. Authentication Migration: API Key to OAuth 2.0",
+      "subject": "Sync API v2.0 认证方式",
+      "predicate": "使用的认证机制",
+      "object": "OAuth 2.0 client credentials bearer token",
+      "normalized": {
+        "value": "OAuth 2.0 client credentials bearer token"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c020",
+      "doc_id": "d6-018",
+      "chunk_id": "b81dacdd-7666-4121-a0de-fcbf29c12491",
+      "claim_type": "procedure",
+      "section": "2. Authentication Migration: API Key to OAuth 2.0",
+      "subject": "认证迁移步骤 1",
+      "predicate": "操作内容",
+      "object": "在 TerraSync Data Platform 开发者控制台注册 OAuth client 并获取 client_id 和 client_secret",
+      "normalized": {
+        "value": "注册 OAuth client 获取 client_id/client_secret"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c021",
+      "doc_id": "d6-018",
+      "chunk_id": "b81dacdd-7666-4121-a0de-fcbf29c12491",
+      "claim_type": "procedure",
+      "section": "2. Authentication Migration: API Key to OAuth 2.0",
+      "subject": "认证迁移步骤 2",
+      "predicate": "操作内容",
+      "object": "在 token endpoint 用凭据换取 bearer token",
+      "normalized": {
+        "value": "凭据换 bearer token"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c022",
+      "doc_id": "d6-018",
+      "chunk_id": "b81dacdd-7666-4121-a0de-fcbf29c12491",
+      "claim_type": "procedure",
+      "section": "2. Authentication Migration: API Key to OAuth 2.0",
+      "subject": "认证迁移步骤 3",
+      "predicate": "操作内容",
+      "object": "将 X-Api-Key 请求头替换为 Authorization: Bearer <token> 请求头",
+      "normalized": {
+        "value": "替换请求头"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c023",
+      "doc_id": "d6-018",
+      "chunk_id": "ed2cfd69-f6a8-4712-b1c2-e3930f350974",
+      "claim_type": "fact",
+      "section": "Sample cURL request",
+      "subject": "v2.0 job 创建接口",
+      "predicate": "示例请求 URL",
+      "object": "https://api.terrasync-labs.example/v2/sync/jobs",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c024",
+      "doc_id": "d6-018",
+      "chunk_id": "ed2cfd69-f6a8-4712-b1c2-e3930f350974",
+      "claim_type": "fact",
+      "section": "Sample cURL request",
+      "subject": "v2.0 job 创建接口",
+      "predicate": "示例请求所需 headers",
+      "object": "Authorization: Bearer $TOKEN 和 Content-Type: application/json",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c025",
+      "doc_id": "d6-018",
+      "chunk_id": "ed2cfd69-f6a8-4712-b1c2-e3930f350974",
+      "claim_type": "fact",
+      "section": "Sample cURL request",
+      "subject": "v2.0 job 创建接口示例请求的 JSON body",
+      "predicate": "包含的字段",
+      "object": "dataset_id: ds_42 和 mode: incremental_cursor",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c026",
+      "doc_id": "d6-018",
+      "chunk_id": "abe7e705-2f2a-4237-97d6-e4054c2ae795",
+      "claim_type": "fact",
+      "section": "## 3. Field Renaming Map",
+      "subject": "v2.0 中凭据不正确的请求",
+      "predicate": "返回的错误码",
+      "object": "401 invalid_token",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c027",
+      "doc_id": "d6-018",
+      "chunk_id": "abe7e705-2f2a-4237-97d6-e4054c2ae795",
+      "claim_type": "fact",
+      "section": "## 3. Field Renaming Map",
+      "subject": "v2.0 中 token 缺少所需 scopes 的请求",
+      "predicate": "返回的错误码",
+      "object": "403 insufficient_scope",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c028",
+      "doc_id": "d6-018",
+      "chunk_id": "abe7e705-2f2a-4237-97d6-e4054c2ae795",
+      "claim_type": "relation",
+      "section": "## 3. Field Renaming Map",
+      "subject": "v1.1 可用的静态 key",
+      "predicate": "发送到任何 /v2 端点时的返回",
+      "object": "401 invalid_token",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c029",
+      "doc_id": "d6-018",
+      "chunk_id": "676a60a9-6a0a-480b-94a8-4108246c1e64",
+      "claim_type": "relation",
+      "section": "## 3. Field Renaming Map",
+      "subject": "v2.0 记录负载中的字段 record_id",
+      "predicate": "重命名为",
+      "object": "record_key",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c030",
+      "doc_id": "d6-018",
+      "chunk_id": "676a60a9-6a0a-480b-94a8-4108246c1e64",
+      "claim_type": "relation",
+      "section": "## 3. Field Renaming Map",
+      "subject": "v2.0 记录负载中的字段 last_modified",
+      "predicate": "重命名为",
+      "object": "updated_at",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c031",
+      "doc_id": "d6-018",
+      "chunk_id": "676a60a9-6a0a-480b-94a8-4108246c1e64",
+      "claim_type": "fact",
+      "section": "## 3. Field Renaming Map",
+      "subject": "v2.0 record payload 示例",
+      "predicate": "record_key 与 updated_at 的值",
+      "object": "record_key: rec_88121，updated_at: 2024-11-15T08:30:00Z",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c032",
+      "doc_id": "d6-018",
+      "chunk_id": "676a60a9-6a0a-480b-94a8-4108246c1e64",
+      "claim_type": "procedure",
+      "section": "## 3. Field Renaming Map",
+      "subject": "字段重命名后的安全切换方式",
+      "predicate": "推荐做法",
+      "object": "在过渡窗口内同时接受两种字段名，然后移除旧名称",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c033",
+      "doc_id": "d6-018",
+      "chunk_id": "8781f808-ee24-4ddc-bc43-36fd78458505",
+      "claim_type": "numeric",
+      "section": "4. Pagination Changes: 500 to 200 Limit, New Cursor Model",
+      "subject": "Sync API v1.1",
+      "predicate": "page_size 最大值",
+      "object": "500 records",
+      "normalized": {
+        "value": "500",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c034",
+      "doc_id": "d6-018",
+      "chunk_id": "8781f808-ee24-4ddc-bc43-36fd78458505",
+      "claim_type": "numeric",
+      "section": "4. Pagination Changes: 500 to 200 Limit, New Cursor Model",
+      "subject": "Sync API v1.1",
+      "predicate": "page_size 默认值",
+      "object": "100 records",
+      "normalized": {
+        "value": "100",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c035",
+      "doc_id": "d6-018",
+      "chunk_id": "8781f808-ee24-4ddc-bc43-36fd78458505",
+      "claim_type": "numeric",
+      "section": "4. Pagination Changes: 500 to 200 Limit, New Cursor Model",
+      "subject": "Sync API v2.0",
+      "predicate": "page_size 最大值",
+      "object": "200 records",
+      "normalized": {
+        "value": "200",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c036",
+      "doc_id": "d6-018",
+      "chunk_id": "8781f808-ee24-4ddc-bc43-36fd78458505",
+      "claim_type": "numeric",
+      "section": "4. Pagination Changes: 500 to 200 Limit, New Cursor Model",
+      "subject": "Sync API v2.0",
+      "predicate": "page_size 默认值",
+      "object": "50 records",
+      "normalized": {
+        "value": "50",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c037",
+      "doc_id": "d6-018",
+      "chunk_id": "8781f808-ee24-4ddc-bc43-36fd78458505",
+      "claim_type": "numeric",
+      "section": "4. Pagination Changes: 500 to 200 Limit, New Cursor Model",
+      "subject": "Sync API v2.0 相对 v1.1 的 page_size 最大值缩减量",
+      "predicate": "最大记录数减少",
+      "object": "300 records（60%）",
+      "normalized": {
+        "value": "300",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c038",
+      "doc_id": "d6-018",
+      "chunk_id": "e24f8c77-47ce-4ff7-8e1a-ad096a11e3bc",
+      "claim_type": "procedure",
+      "section": "4. Pagination Changes: 500 to 200 Limit, New Cursor Model",
+      "subject": "从 v1.1 迁移到 v2.0 的分页方式",
+      "predicate": "v2.0 推荐使用的分页模型",
+      "object": "游标分页：每个响应包含 next_cursor 值，将其作为 cursor 查询参数传入直至为 null",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c039",
+      "doc_id": "d6-018",
+      "chunk_id": "e24f8c77-47ce-4ff7-8e1a-ad096a11e3bc",
+      "claim_type": "relation",
+      "section": "4. Pagination Changes: 500 to 200 Limit, New Cursor Model",
+      "subject": "GET /v2/datasets/{dataset_id}/records",
+      "predicate": "替代的 v1.1 端点（大页请求场景）",
+      "object": "GET /v1/records",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c040",
+      "doc_id": "d6-018",
+      "chunk_id": "7d12317d-c6c9-478a-bbf8-c600700404f4",
+      "claim_type": "numeric",
+      "section": "5. Sync Mode Mapping",
+      "subject": "Sync API v1.1",
+      "predicate": "job 保留期",
+      "object": "7 days",
+      "normalized": {
+        "value": "7",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c041",
+      "doc_id": "d6-018",
+      "chunk_id": "7d12317d-c6c9-478a-bbf8-c600700404f4",
+      "claim_type": "numeric",
+      "section": "5. Sync Mode Mapping",
+      "subject": "Sync API v2.0",
+      "predicate": "job 保留期",
+      "object": "14 days",
+      "normalized": {
+        "value": "14",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c042",
+      "doc_id": "d6-018",
+      "chunk_id": "7d12317d-c6c9-478a-bbf8-c600700404f4",
+      "claim_type": "numeric",
+      "section": "5. Sync Mode Mapping",
+      "subject": "Sync API job 保留期从 v1.1 到 v2.0 的变化",
+      "predicate": "保留期增加量",
+      "object": "7 days",
+      "normalized": {
+        "value": "7",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c043",
+      "doc_id": "d6-018",
+      "chunk_id": "7d12317d-c6c9-478a-bbf8-c600700404f4",
+      "claim_type": "fact",
+      "section": "5. Sync Mode Mapping",
+      "subject": "Sync API v1.1",
+      "predicate": "提供的同步模式数量",
+      "object": "2 种（full 和 delta）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c044",
+      "doc_id": "d6-018",
+      "chunk_id": "7d12317d-c6c9-478a-bbf8-c600700404f4",
+      "claim_type": "fact",
+      "section": "5. Sync Mode Mapping",
+      "subject": "Sync API v2.0",
+      "predicate": "提供的同步模式数量",
+      "object": "3 种",
+      "normalized": {
+        "value": "3"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c045",
+      "doc_id": "d6-018",
+      "chunk_id": "e3296965-9f23-41f0-a24d-e81c8d9cf599",
+      "claim_type": "relation",
+      "section": "同步模式映射（v1.1 → v2.0）",
+      "subject": "Sync API v1.1 的 full 模式",
+      "predicate": "在 v2.0 中对应的模式",
+      "object": "full_snapshot",
+      "confidence": "high",
+      "notes": "原文注明语义等价，仅需在 payload 中改名"
+    },
+    {
+      "claim_id": "d6-018-c046",
+      "doc_id": "d6-018",
+      "chunk_id": "e3296965-9f23-41f0-a24d-e81c8d9cf599",
+      "claim_type": "relation",
+      "section": "同步模式映射（v1.1 → v2.0）",
+      "subject": "Sync API v1.1 的基于时间戳的 delta 模式",
+      "predicate": "在 v2.0 中对应的模式",
+      "object": "incremental_timestamp",
+      "confidence": "high",
+      "notes": "需提供 anchor column"
+    },
+    {
+      "claim_id": "d6-018-c047",
+      "doc_id": "d6-018",
+      "chunk_id": "e3296965-9f23-41f0-a24d-e81c8d9cf599",
+      "claim_type": "relation",
+      "section": "同步模式映射（v1.1 → v2.0）",
+      "subject": "Sync API v1.1 的基于 cursor 的 delta 模式",
+      "predicate": "在 v2.0 中对应的模式",
+      "object": "incremental_cursor",
+      "confidence": "high",
+      "notes": "推荐用于高变更频率（high-churn）数据集"
+    },
+    {
+      "claim_id": "d6-018-c048",
+      "doc_id": "d6-018",
+      "chunk_id": "e3296965-9f23-41f0-a24d-e81c8d9cf599",
+      "claim_type": "fact",
+      "section": "同步模式映射（v1.1 → v2.0）",
+      "subject": "v1.1 的 delta 模式",
+      "predicate": "在 v2.0 中的拆分情况",
+      "object": "拆分为两个不同的 v2.0 模式",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c049",
+      "doc_id": "d6-018",
+      "chunk_id": "042f1ade-6fb1-4657-b69f-e7824be4b9e3",
+      "claim_type": "numeric",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "legacy API（v1.1）暴露的端点数量",
+      "predicate": "端点数量",
+      "object": "3 个",
+      "normalized": {
+        "value": "3",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c050",
+      "doc_id": "d6-018",
+      "chunk_id": "042f1ade-6fb1-4657-b69f-e7824be4b9e3",
+      "claim_type": "numeric",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "v2.0 暴露的端点数量",
+      "predicate": "端点数量",
+      "object": "5 个",
+      "normalized": {
+        "value": "5",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "较 v1.1 新增 2 个端点"
+    },
+    {
+      "claim_id": "d6-018-c051",
+      "doc_id": "d6-018",
+      "chunk_id": "042f1ade-6fb1-4657-b69f-e7824be4b9e3",
+      "claim_type": "relation",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "v1.1 端点 POST /v1/sync（blocking）",
+      "predicate": "v2.0 替代端点",
+      "object": "POST /v2/sync/jobs",
+      "confidence": "high",
+      "notes": "异步；202 Accepted 返回 job_id"
+    },
+    {
+      "claim_id": "d6-018-c052",
+      "doc_id": "d6-018",
+      "chunk_id": "042f1ade-6fb1-4657-b69f-e7824be4b9e3",
+      "claim_type": "relation",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "v1.1 端点 GET /v1/status/{job_id}",
+      "predicate": "v2.0 替代端点",
+      "object": "GET /v2/sync/jobs/{job_id}",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c053",
+      "doc_id": "d6-018",
+      "chunk_id": "042f1ade-6fb1-4657-b69f-e7824be4b9e3",
+      "claim_type": "relation",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "v1.1 端点 GET /v1/records",
+      "predicate": "v2.0 替代端点",
+      "object": "GET /v2/datasets/{dataset_id}/records",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c054",
+      "doc_id": "d6-018",
+      "chunk_id": "042f1ade-6fb1-4657-b69f-e7824be4b9e3",
+      "claim_type": "fact",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "GET /v2/datasets",
+      "predicate": "端点性质",
+      "object": "v2.0 新增端点，提供 cursor 分页列表",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c055",
+      "doc_id": "d6-018",
+      "chunk_id": "042f1ade-6fb1-4657-b69f-e7824be4b9e3",
+      "claim_type": "fact",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "POST /v2/sync/jobs/{job_id}/cancel",
+      "predicate": "端点性质",
+      "object": "v2.0 新增端点，返回 204 No Content",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c056",
+      "doc_id": "d6-018",
+      "chunk_id": "53a0c5a7-e6ac-433c-a1ba-66c11ca2f85f",
+      "claim_type": "fact",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "v2.0 中作业创建的行为",
+      "predicate": "同步/异步属性",
+      "object": "异步（asynchronous）",
+      "confidence": "high",
+      "notes": "原文称这是最重要的行为变化"
+    },
+    {
+      "claim_id": "d6-018-c057",
+      "doc_id": "d6-018",
+      "chunk_id": "53a0c5a7-e6ac-433c-a1ba-66c11ca2f85f",
+      "claim_type": "fact",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "GET /v2/sync/jobs/{job_id} 返回的 state 字段取值",
+      "predicate": "可能的取值集合",
+      "object": "queued、running、completed、failed",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c058",
+      "doc_id": "d6-018",
+      "chunk_id": "53a0c5a7-e6ac-433c-a1ba-66c11ca2f85f",
+      "claim_type": "numeric",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "作业状态轮询的初始间隔",
+      "predicate": "初始轮询间隔",
+      "object": "2 秒",
+      "normalized": {
+        "value": "2",
+        "unit": "秒"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c059",
+      "doc_id": "d6-018",
+      "chunk_id": "53a0c5a7-e6ac-433c-a1ba-66c11ca2f85f",
+      "claim_type": "numeric",
+      "section": "6. Endpoint-by-Endpoint Migration with cURL Samples",
+      "subject": "作业状态轮询的最大退避间隔",
+      "predicate": "最大轮询间隔",
+      "object": "30 秒",
+      "normalized": {
+        "value": "30",
+        "unit": "秒"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c060",
+      "doc_id": "d6-018",
+      "chunk_id": "60650342-5d3b-4ae1-aee3-3dfe02428c95",
+      "claim_type": "fact",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "轮询端点 https://api.terrasync-labs.example/v2/sync/jobs/{job_id} 上的 404 resource_not_found",
+      "predicate": "通常含义",
+      "object": "job 保留期已超出其保留窗口，或 job_id 错误",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c061",
+      "doc_id": "d6-018",
+      "chunk_id": "25fa5c66-1031-4306-a4c7-813aaed44831",
+      "claim_type": "numeric",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "Sync API v1.1 每个 API key 的速率限制",
+      "predicate": "每分钟请求数",
+      "object": "750 requests per minute",
+      "normalized": {
+        "value": "750",
+        "unit": "requests per minute"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c062",
+      "doc_id": "d6-018",
+      "chunk_id": "25fa5c66-1031-4306-a4c7-813aaed44831",
+      "claim_type": "numeric",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "Sync API v2.0 每个 API key 的速率限制",
+      "predicate": "每分钟请求数",
+      "object": "600 requests per minute",
+      "normalized": {
+        "value": "600",
+        "unit": "requests per minute"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c063",
+      "doc_id": "d6-018",
+      "chunk_id": "25fa5c66-1031-4306-a4c7-813aaed44831",
+      "claim_type": "numeric",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "v2.0 相比 v1.1 的速率限制降幅",
+      "predicate": "每分钟减少请求数",
+      "object": "150 requests per minute",
+      "normalized": {
+        "value": "150",
+        "unit": "requests per minute"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c064",
+      "doc_id": "d6-018",
+      "chunk_id": "25fa5c66-1031-4306-a4c7-813aaed44831",
+      "claim_type": "fact",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "超出速率限制时的响应",
+      "predicate": "返回",
+      "object": "429 rate_limit_exceeded，并带 Retry-After 头",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c065",
+      "doc_id": "d6-018",
+      "chunk_id": "25fa5c66-1031-4306-a4c7-813aaed44831",
+      "claim_type": "numeric",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "sandbox 环境的速率上限",
+      "predicate": "每分钟请求数",
+      "object": "60 requests per minute",
+      "normalized": {
+        "value": "60",
+        "unit": "requests per minute"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c066",
+      "doc_id": "d6-018",
+      "chunk_id": "25fa5c66-1031-4306-a4c7-813aaed44831",
+      "claim_type": "numeric",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "page_size 请求",
+      "predicate": "拒绝阈值（最大记录数）",
+      "object": "200 records",
+      "normalized": {
+        "value": "200",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c067",
+      "doc_id": "d6-018",
+      "chunk_id": "25fa5c66-1031-4306-a4c7-813aaed44831",
+      "claim_type": "fact",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "v1.1 中 300 records 的分页余量",
+      "predicate": "在 v2.0 中是否存在",
+      "object": "不再存在（no longer exist）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c068",
+      "doc_id": "d6-018",
+      "chunk_id": "86b5916d-5d19-40d9-99b1-03b42c48d542",
+      "claim_type": "fact",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "v2.0 迁移需要添加处理器的错误码",
+      "predicate": "包括",
+      "object": "401 invalid_token、403 insufficient_scope、404 resource_not_found、429 rate_limit_exceeded、500 internal_error、503 service_unavailable",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c069",
+      "doc_id": "d6-018",
+      "chunk_id": "86b5916d-5d19-40d9-99b1-03b42c48d542",
+      "claim_type": "fact",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "将 POST /v2/sync/jobs 当作同步调用的代码",
+      "predicate": "后果",
+      "object": "会把 202 Accepted 响应误读为任务完成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c070",
+      "doc_id": "d6-018",
+      "chunk_id": "86b5916d-5d19-40d9-99b1-03b42c48d542",
+      "claim_type": "fact",
+      "section": "7. Testing Checklist and Common Pitfalls",
+      "subject": "Bearer tokens",
+      "predicate": "刷新方式",
+      "object": "令牌会过期；应在每个长批次前通过 client credentials 刷新，而不是每次部署只刷新一次",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c071",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "procedure",
+      "section": "迁移截止与切换要求",
+      "subject": "迁移流程",
+      "predicate": "第一步",
+      "object": "针对沙箱环境运行清单（run the checklist against the sandbox）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c072",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "procedure",
+      "section": "迁移截止与切换要求",
+      "subject": "生产流量切换",
+      "predicate": "时间要求",
+      "object": "至少在 2025-09-01 之前两周完成切换",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c073",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "relation",
+      "section": "相关文档与联系方式",
+      "subject": "迁移问题咨询",
+      "predicate": "联系方式",
+      "object": "api-support@terrasync-labs.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c074",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "fact",
+      "section": "相关文档与联系方式",
+      "subject": "TerraSync Labs",
+      "predicate": "总部所在地",
+      "object": "虚构城市 Corvale",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c075",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "relation",
+      "section": "相关文档与联系方式",
+      "subject": "FAQ 文档",
+      "predicate": "文档编号",
+      "object": "d6-019",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c076",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "relation",
+      "section": "相关文档与联系方式",
+      "subject": "v1.1 Reference 文档",
+      "predicate": "文档编号",
+      "object": "d6-016",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c077",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "relation",
+      "section": "相关文档与联系方式",
+      "subject": "v2.0 Reference 文档",
+      "predicate": "文档编号",
+      "object": "d6-017",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c078",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "relation",
+      "section": "相关文档与联系方式",
+      "subject": "Release Notes 文档",
+      "predicate": "文档编号",
+      "object": "d6-020",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-018-c079",
+      "doc_id": "d6-018",
+      "chunk_id": "5ff9f9cf-321e-4db2-93d9-4678075c3400",
+      "claim_type": "temporal",
+      "section": "迁移截止与切换要求",
+      "subject": "迁移完成截止日期",
+      "predicate": "日期",
+      "object": "2025-09-01",
+      "normalized": {
+        "value": "2025-09-01"
+      },
+      "confidence": "high",
+      "notes": "原文要求在此之前至少两周完成生产流量切换"
+    }
+  ]
+}

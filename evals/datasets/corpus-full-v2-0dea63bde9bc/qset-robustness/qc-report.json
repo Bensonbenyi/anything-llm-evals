@@ -1,0 +1,194 @@
+{
+  "report_type": "v3-p5-qc-report",
+  "generated_at": "2026-12-18T04:11:47.086505+00:00",
+  "schema_version": "v3-formal",
+  "files": [
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-robustness/robustness.jsonl"
+  ],
+  "total_records": 40,
+  "quota": {
+    "T1": 10,
+    "T2": 3,
+    "T3": 5,
+    "T4": 11,
+    "T5": 0,
+    "T6": 0,
+    "T7": 0,
+    "T8": 5,
+    "T9": 6
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 2,
+    "warnings_reviewed": 2,
+    "warnings_unreviewed": 0,
+    "issues_by_rule": {
+      "answer_overlap_high": 2
+    },
+    "strict_ok": true
+  },
+  "semantic_gates": {
+    "T1": {
+      "total": 10,
+      "passed": 10,
+      "failed_ids": [],
+      "rules": [
+        "t1_scope_ambiguous"
+      ]
+    },
+    "T2": {
+      "total": 3,
+      "passed": 3,
+      "failed_ids": [],
+      "rules": [
+        "t2_keyword_overlap"
+      ]
+    },
+    "T3": {
+      "total": 5,
+      "passed": 5,
+      "failed_ids": [],
+      "rules": [
+        "t3_cross_evidence"
+      ]
+    },
+    "T5": {
+      "total": 0,
+      "passed": 0,
+      "failed_ids": [],
+      "rules": [
+        "t5_attribute_soup",
+        "t5_multi_fact"
+      ]
+    },
+    "T6": {
+      "total": 0,
+      "passed": 0,
+      "failed_ids": [],
+      "rules": [
+        "t6_history_dependency",
+        "t6_history_leak"
+      ]
+    },
+    "T7": {
+      "total": 0,
+      "passed": 0,
+      "failed_ids": [],
+      "rules": [
+        "t7_expected_refusal",
+        "t7_reason_too_short",
+        "t7_negative_recheck",
+        "t7_missing_near_miss_review",
+        "t7_invalid_near_miss_review"
+      ]
+    },
+    "T8": {
+      "total": 5,
+      "passed": 5,
+      "failed_ids": [],
+      "rules": [
+        "t8_target_lock",
+        "t8_distractor_unrelated"
+      ]
+    },
+    "T9": {
+      "total": 6,
+      "passed": 6,
+      "failed_ids": [],
+      "rules": [
+        "t9_version_pair"
+      ]
+    },
+    "answer_leak": {
+      "checked_tasks": [
+        "T2",
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "checked_records": 8,
+      "errors": 0,
+      "warnings": 2,
+      "max_3gram_coverage": 0.42,
+      "max_cjk_lcs": 10,
+      "thresholds": {
+        "3gram_error": 0.6,
+        "3gram_warn": 0.5,
+        "lcs_error": 12,
+        "lcs_warn": 10
+      }
+    }
+  },
+  "evidence_closure": {
+    "key_facts_total": 98,
+    "key_facts_required": 97,
+    "key_facts_with_derivation": 18,
+    "key_facts_supported": 98,
+    "key_fact_support_rate": 1.0,
+    "required_key_facts_answer_covered": 97,
+    "required_key_fact_answer_coverage_rate": 1.0,
+    "bidirectional_coverage_consistent": true,
+    "deprecated_field_residue": 0,
+    "cross_chunk_claims_in_knowledge": 46,
+    "cross_chunk_claims_used": [
+      "d1-042-c021"
+    ]
+  },
+  "warnings_review": [
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-rob-partial-d7-01",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.30（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的实体名、年份与计算对象（如公司/项目/线路名称），以及 expected_answer 对同一对象的复述；题干未给出最终数值、计算过程或结论，且该变体只增加鲁棒性说明、不改变 gold 事实，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-rob-partial-d8-01",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.42（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的实体名、年份与计算对象（如公司/项目/线路名称），以及 expected_answer 对同一对象的复述；题干未给出最终数值、计算过程或结论，且该变体只增加鲁棒性说明、不改变 gold 事实，不构成答案泄漏，保留。"
+    }
+  ],
+  "duplication_summary": {
+    "questions": 40,
+    "near_duplicate_questions_error": 0,
+    "near_duplicate_questions_warn": 0,
+    "duplicate_answers_error": 0,
+    "duplicate_answers_warn": 0,
+    "gold_reuse_error_docs": 0,
+    "gold_reuse_warn_docs": 0,
+    "template_trigram_repetition_rate": 0.2331,
+    "template_trigram_ok": true,
+    "template_prefix_distinct": 39,
+    "template_prefix_max_share": 0.05,
+    "template_prefix_ok": true,
+    "errors_total": 0,
+    "warnings_total": 0,
+    "warnings_reviewed": 0,
+    "warnings_unreviewed": 0,
+    "template_diversity_ok": true
+  },
+  "issues": [
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-robustness/robustness.jsonl:35 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.30（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-rob-partial-d7-01",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的实体名、年份与计算对象（如公司/项目/线路名称），以及 expected_answer 对同一对象的复述；题干未给出最终数值、计算过程或结论，且该变体只增加鲁棒性说明、不改变 gold 事实，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-robustness/robustness.jsonl:40 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.42（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-rob-partial-d8-01",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的实体名、年份与计算对象（如公司/项目/线路名称），以及 expected_answer 对同一对象的复述；题干未给出最终数值、计算过程或结论，且该变体只增加鲁棒性说明、不改变 gold 事实，不构成答案泄漏，保留。"
+    }
+  ]
+}

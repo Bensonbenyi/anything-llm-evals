@@ -1,0 +1,509 @@
+{
+  "cluster_id": "D8-c10",
+  "domain": "D8",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "2025滨川国际马拉松赛",
+      "short_name": "滨川马拉松",
+      "english_name": "Binchuan International Marathon 2025",
+      "legal_name": "",
+      "aliases": [
+        "2025滨川马拉松",
+        "滨马"
+      ],
+      "version": "2025",
+      "attributes": {
+        "赛事定位": "面向大众与精英选手的城市马拉松，兼设半程与欢乐跑项目",
+        "举办日期": "2025-03-16（星期日）",
+        "举办地点": "澜港市滨川新区",
+        "项目设置": {
+          "全程马拉松": "28000人规模",
+          "半程马拉松": "8000人规模",
+          "欢乐跑": "6000人规模"
+        },
+        "起终点": "起点滨川中心广场，终点沄帆体育公园",
+        "赛道特点": "沿望江大道、澜堤绿道、跨澜支流水岸线，累计爬升约86米",
+        "组委会架构": "竞赛部、安全保障部、医疗救援部、志愿服务部、宣传推广部"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "滨川马拉松赛事组委会",
+      "short_name": "滨川组委会",
+      "english_name": "Binchuan Marathon Organizing Committee",
+      "legal_name": "澜港市滨川马拉松赛事运营有限公司",
+      "aliases": [
+        "滨川赛事运营公司",
+        "滨马组委会"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职能": "赛事筹备、赛道丈量、报名抽签、现场指挥、成绩认证与赛后满意度调查",
+        "合作单位": [
+          "澜港市滨川新区管委会",
+          "沄航体育科技有限公司",
+          "滨川新区公安分局",
+          "滨川新区红十字会"
+        ],
+        "关键动作时间线": [
+          "2025-01-10 开放报名",
+          "2025-02-05 公布抽签结果",
+          "2025-02-28 赛道丈量与联调演练",
+          "2025-03-16 正式开赛",
+          "2025-03-25 发布赛后满意度调查报告"
+        ],
+        "新闻发言人": "苏晚棠"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "place",
+      "canonical_name": "澜港市滨川新区",
+      "short_name": "滨川新区",
+      "english_name": "Binchuan New District, Langang City",
+      "legal_name": "",
+      "aliases": [
+        "滨川",
+        "望江片区"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": "以体育休闲与滨江旅游为特色的新城区",
+        "赛事相关设施": [
+          "滨川中心广场（起点）",
+          "沄帆体育公园（终点）",
+          "望江大道",
+          "澜堤绿道",
+          "跨澜支流水岸线"
+        ],
+        "交通保障": "赛事当日 06:00-14:00 对望江大道等核心路段分时分段管制",
+        "城市配套": "沿线设置 24 处补给站、18 处医疗点、6 处赛后拉伸恢复区"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "祁慕野",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "全马男子组冠军"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "业余精英跑者，来自澜港市启潮路跑俱乐部",
+        "夺冠成绩": "02:14:36",
+        "赛后引语主题": [
+          "后半程配速策略",
+          "澜堤绿道逆风段",
+          "感谢志愿者补给服务"
+        ],
+        "备战背景": "赛前以 12 周周期备赛，周跑量约 160 公里"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "苏晚棠",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "滨马组委会新闻发言人",
+        "志愿服务部负责人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "滨川马拉松赛事组委会新闻发言人，兼志愿服务部负责人",
+        "职责范围": [
+          "媒体通报",
+          "志愿者招募培训",
+          "赛后调查发布"
+        ],
+        "志愿者管理要点": "3600名志愿者按'1:7.8服务配比'分段编组，赛前完成两轮培训",
+        "引语主题": "满意度数据解读、医疗零重大事故、明年扩容意向"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "company",
+      "canonical_name": "沄航体育科技有限公司",
+      "short_name": "沄航体育",
+      "english_name": "Yunhang Sports Technology Co., Ltd.",
+      "legal_name": "沄航体育科技有限公司",
+      "aliases": [
+        "滨马冠名赞助商"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "角色": "赛事冠名赞助商，提供计时芯片、成绩查询小程序与赛道数据大屏",
+        "技术支撑": "计时地毯 12 处、分段成绩推送 5 次、完赛证书电子化生成",
+        "赞助权益": "冠名权、起点拱门广告、完赛奖牌联合设计",
+        "赛后服务承诺": "成绩查询小程序自开赛起 72 小时内持续稳定运行"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "举办日期",
+      "value": "2025-03-16",
+      "unit": "",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "全程马拉松赛道里程",
+      "value": 42.195,
+      "unit": "公里",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "半程马拉松赛道里程",
+      "value": 21.0975,
+      "unit": "公里",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "报名总人数",
+      "value": 31600,
+      "unit": "人",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "中签参赛人数",
+      "value": 28000,
+      "unit": "人",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "半程马拉松参赛人数",
+      "value": 8000,
+      "unit": "人",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "欢乐跑参赛人数",
+      "value": 6000,
+      "unit": "人",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "全程马拉松参赛人数",
+      "value": 14000,
+      "unit": "人",
+      "source_doc": "d8-046",
+      "derived_from": "(28000 - 8000 - 6000) = 14000"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "报名中签率",
+      "value": 88.6,
+      "unit": "%",
+      "source_doc": "d8-046",
+      "derived_from": "28000 / 31600 * 100 = 88.6%"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "全程完赛人数",
+      "value": 12972,
+      "unit": "人",
+      "source_doc": "d8-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "全程完赛率",
+      "value": 92.7,
+      "unit": "%",
+      "source_doc": "d8-047",
+      "derived_from": "12972 / 14000 * 100 = 92.7%"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "志愿者人数",
+      "value": 3600,
+      "unit": "人",
+      "source_doc": "d8-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "人均志愿者服务配比",
+      "value": 7.8,
+      "unit": "人/志愿者",
+      "source_doc": "d8-047",
+      "derived_from": "28000 / 3600 ≈ 7.8"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "赛道沿线观众人数",
+      "value": 120000,
+      "unit": "人",
+      "source_doc": "d8-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "补给站数量",
+      "value": 24,
+      "unit": "处",
+      "source_doc": "d8-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "医疗点数量",
+      "value": 18,
+      "unit": "处",
+      "source_doc": "d8-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "赛道累计爬升",
+      "value": 86,
+      "unit": "米",
+      "source_doc": "d8-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "计时地毯数量",
+      "value": 12,
+      "unit": "处",
+      "source_doc": "d8-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "分段成绩推送次数",
+      "value": 5,
+      "unit": "次",
+      "source_doc": "d8-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "交通管制时长",
+      "value": 8,
+      "unit": "小时",
+      "source_doc": "d8-046",
+      "derived_from": "(14 - 6) = 8"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "赛后跑者满意率",
+      "value": 96.8,
+      "unit": "%",
+      "source_doc": "d8-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "志愿者服务满意率",
+      "value": 97.5,
+      "unit": "%",
+      "source_doc": "d8-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "满意度调查回收有效问卷数",
+      "value": 10342,
+      "unit": "份",
+      "source_doc": "d8-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "有效问卷回收率",
+      "value": 36.9,
+      "unit": "%",
+      "source_doc": "d8-048",
+      "derived_from": "(10342 / 28000) * 100 = 36.9%"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "祁慕野",
+      "predicate": "男子全程冠军完赛成绩",
+      "value": "02:14:36",
+      "unit": "时:分:秒",
+      "source_doc": "d8-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "祁慕野",
+      "predicate": "全程男子冠军平均配速",
+      "value": "03:11/公里",
+      "unit": "分:秒/公里",
+      "source_doc": "d8-047",
+      "derived_from": "8076秒 / 42.195公里 ≈ 191秒/公里 = 03:11/公里"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "祁慕野",
+      "predicate": "赛前备赛周跑量",
+      "value": 160,
+      "unit": "公里/周",
+      "source_doc": "d8-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "祁慕野",
+      "predicate": "赛前备赛周期长度",
+      "value": 12,
+      "unit": "周",
+      "source_doc": "d8-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "男子全程组冠军奖金",
+      "value": 30000,
+      "unit": "元",
+      "source_doc": "d8-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "赛后恢复拉伸区数量",
+      "value": 6,
+      "unit": "处",
+      "source_doc": "d8-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "成绩查询小程序稳定运行时长",
+      "value": 72,
+      "unit": "小时",
+      "source_doc": "d8-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "报名开放日期",
+      "value": "2025-01-10",
+      "unit": "",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "抽签结果公布日期",
+      "value": "2025-02-05",
+      "unit": "",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "赛道丈量与联调演练日期",
+      "value": "2025-02-28",
+      "unit": "",
+      "source_doc": "d8-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "赛后满意度调查报告发布日期",
+      "value": "2025-03-25",
+      "unit": "",
+      "source_doc": "d8-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "2025滨川国际马拉松赛",
+      "predicate": "未完赛退赛人数（全程）",
+      "value": 1028,
+      "unit": "人",
+      "source_doc": "d8-047",
+      "derived_from": "(14000 - 12972) = 1028"
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d8-046",
+      "format": "pdf",
+      "version": "2025",
+      "role": "official_race_announcement"
+    },
+    {
+      "doc_id": "d8-047",
+      "format": "md",
+      "version": "2025",
+      "role": "news_race_report"
+    },
+    {
+      "doc_id": "d8-048",
+      "format": "md",
+      "version": "2025",
+      "role": "post_race_survey_summary"
+    },
+    {
+      "doc_id": "d8-049",
+      "format": "md",
+      "version": "2025",
+      "role": "champion_feature_blog"
+    },
+    {
+      "doc_id": "d8-050",
+      "format": "md",
+      "version": "2025",
+      "role": "volunteer_experience_blog"
+    }
+  ]
+}

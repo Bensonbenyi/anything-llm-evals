@@ -1,0 +1,433 @@
+{
+  "cluster_id": "D1-c4",
+  "domain": "D1",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "product",
+      "canonical_name": "禾刻 C4",
+      "short_name": "C4",
+      "english_name": "Heke C4",
+      "legal_name": "",
+      "aliases": [
+        "HK-C4R"
+      ],
+      "version": "v1.1",
+      "attributes": {
+        "category": "IH 智能电饭煲",
+        "key_features": [
+          "IH 电磁加热",
+          "厚釜内胆",
+          "十二种烹饪程序",
+          "二十四小时预约",
+          "防溢蒸汽阀",
+          "可拆洗内盖"
+        ],
+        "included_items": [
+          "电饭煲主机一台",
+          "内胆一只",
+          "蒸笼一只",
+          "饭勺一把",
+          "量杯一只",
+          "电源线一条",
+          "说明书"
+        ],
+        "usage_steps": [
+          "按内胆刻度加入米和水",
+          "将内胆放入煲内并盖好上盖",
+          "接通电源按功能键选择程序",
+          "按开始键开始烹饪",
+          "烹饪完成后进入保温"
+        ],
+        "maintenance": [
+          "每次使用后清洗内胆与内盖",
+          "每月清洗蒸汽阀",
+          "定期用软布擦拭加热盘并保持干燥",
+          "长期不用时拔掉电源"
+        ],
+        "safety_notes": [
+          "严禁空烧内胆",
+          "烹饪时不要打开上盖",
+          "禁止用水浸泡主机",
+          "内胆不得放在明火上加热",
+          "儿童使用时需有成人陪同"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "禾刻 C4 初代",
+      "short_name": "C4 初代",
+      "english_name": "Heke C4 Gen1",
+      "legal_name": "",
+      "aliases": [
+        "HK-C4P"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "category": "IH 智能电饭煲（旧版）",
+        "key_features": [
+          "IH 电磁加热",
+          "厚釜内胆",
+          "十种烹饪程序",
+          "二十四小时预约",
+          "可拆洗内盖"
+        ],
+        "included_items": [
+          "电饭煲主机一台",
+          "内胆一只",
+          "饭勺一把",
+          "量杯一只",
+          "电源线一条"
+        ],
+        "usage_steps": [
+          "加入米和水后放入内胆",
+          "选择程序并按开始"
+        ],
+        "maintenance": [
+          "清洗内胆与内盖",
+          "清洗蒸汽阀"
+        ],
+        "safety_notes": [
+          "严禁空烧",
+          "禁止用水浸泡主机"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "蒸笼组件 ST-C4",
+      "short_name": "ST-C4",
+      "english_name": "Steamer ST-C4",
+      "legal_name": "",
+      "aliases": [
+        "ST-C4"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "category": "配套蒸笼",
+        "key_features": [
+          "食品级材质",
+          "三档蒸格",
+          "可叠放收纳"
+        ],
+        "included_items": [
+          "蒸笼一只",
+          "蒸格两块"
+        ],
+        "usage_steps": [
+          "将蒸笼架在内胆上方后盖上上盖"
+        ],
+        "maintenance": [
+          "每次使用后清洗晾干"
+        ],
+        "safety_notes": [
+          "取出时注意高温蒸汽"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "禾刻厨房电器",
+      "short_name": "禾刻电器",
+      "english_name": "Heke Kitchen",
+      "legal_name": "禾刻厨房电器（虚构）有限公司",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "address": "虚构市稻香街 27 号",
+        "service_hotline": "400-800-0404",
+        "service_hours": "每日 08:30 至 20:30",
+        "website": "heke.example",
+        "after_sales_policy": "提供上门检修与寄修服务；保修期内非人为故障免费维修。"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "禾刻 C4",
+      "predicate": "额定容量",
+      "value": 4.0,
+      "unit": "L",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "禾刻 C4",
+      "predicate": "额定功率（v1.1）",
+      "value": 860,
+      "unit": "W",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "禾刻 C4",
+      "predicate": "额定功率（v1.0）",
+      "value": 800,
+      "unit": "W",
+      "source_doc": "d1-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "禾刻 C4",
+      "predicate": "内胆厚度（v1.1）",
+      "value": 3.0,
+      "unit": "mm",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "禾刻 C4",
+      "predicate": "内胆厚度（v1.0）",
+      "value": 2.5,
+      "unit": "mm",
+      "source_doc": "d1-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "禾刻 C4",
+      "predicate": "额定电压",
+      "value": 220,
+      "unit": "V",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "禾刻 C4",
+      "predicate": "整机质量",
+      "value": 4.2,
+      "unit": "kg",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "禾刻 C4",
+      "predicate": "外形尺寸",
+      "value": "320×280×240",
+      "unit": "mm",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "禾刻 C4",
+      "predicate": "烹饪程序数量（v1.1）",
+      "value": 12,
+      "unit": "种",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "禾刻 C4",
+      "predicate": "烹饪程序数量（v1.0）",
+      "value": 10,
+      "unit": "种",
+      "source_doc": "d1-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "禾刻 C4",
+      "predicate": "预约最长时长",
+      "value": 24,
+      "unit": "小时",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "禾刻 C4",
+      "predicate": "保温最长时长",
+      "value": 12,
+      "unit": "小时",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "禾刻 C4",
+      "predicate": "米量刻度线级数",
+      "value": 6,
+      "unit": "级",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "禾刻 C4",
+      "predicate": "快速饭程序时长（v1.1）",
+      "value": 28,
+      "unit": "分钟",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "禾刻 C4",
+      "predicate": "快速饭程序时长（v1.0）",
+      "value": 32,
+      "unit": "分钟",
+      "source_doc": "d1-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "禾刻 C4",
+      "predicate": "蒸煮程序时长",
+      "value": 35,
+      "unit": "分钟",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "禾刻 C4",
+      "predicate": "蒸汽阀清洗周期",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d1-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "禾刻 C4",
+      "predicate": "加热盘擦拭周期",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d1-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "禾刻 C4",
+      "predicate": "整机保修期限",
+      "value": 2,
+      "unit": "年",
+      "source_doc": "d1-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "禾刻 C4",
+      "predicate": "内胆保修期限",
+      "value": 1,
+      "unit": "年",
+      "source_doc": "d1-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "禾刻 C4",
+      "predicate": "售后响应时限",
+      "value": 48,
+      "unit": "小时",
+      "source_doc": "d1-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "禾刻 C4",
+      "predicate": "发布日期（v1.1）",
+      "value": "2025-09",
+      "unit": "",
+      "source_doc": "d1-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "禾刻 C4",
+      "predicate": "发布日期（v1.0）",
+      "value": "2024-08",
+      "unit": "",
+      "source_doc": "d1-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "禾刻 C4",
+      "predicate": "额定功率提升值",
+      "value": 60,
+      "unit": "W",
+      "source_doc": "d1-020",
+      "derived_from": "(860 - 800) = 60 W"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "额定功率",
+      "old_value": "800 W",
+      "new_value": "860 W"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "内胆厚度",
+      "old_value": "2.5 mm",
+      "new_value": "3.0 mm"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "烹饪程序数量",
+      "old_value": "10 种",
+      "new_value": "12 种"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "快速饭程序时长",
+      "old_value": "32 分钟",
+      "new_value": "28 分钟"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d1-016",
+      "format": "pdf",
+      "version": "v1.1",
+      "role": "manual_new"
+    },
+    {
+      "doc_id": "d1-017",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "manual_old"
+    },
+    {
+      "doc_id": "d1-018",
+      "format": "xlsx",
+      "version": "v1.1",
+      "role": "spec_table_both_versions"
+    },
+    {
+      "doc_id": "d1-019",
+      "format": "md",
+      "version": "v1.1",
+      "role": "care_and_cleaning"
+    },
+    {
+      "doc_id": "d1-020",
+      "format": "md",
+      "version": "v1.1",
+      "role": "troubleshooting_and_warranty"
+    }
+  ]
+}

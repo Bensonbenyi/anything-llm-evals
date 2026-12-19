@@ -1,0 +1,534 @@
+{
+  "cluster_id": "D5-c5",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "《云上图鉴》",
+      "short_name": "云图",
+      "english_name": "The Cloud Codex",
+      "legal_name": "",
+      "aliases": [
+        "云上图鉴（初版）",
+        "云上图鉴（修订版）"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "题材": "东方奇幻冒险长篇小说，围绕一本可召唤云中幻兽的图鉴展开",
+        "初版要点": [
+          "24章，单卷完结",
+          "主角为雾岫镇画铺学徒，年龄十六岁",
+          "主线为寻找图鉴残页、唤醒云兽并化解岚川城百年云障",
+          "首章标题《落页》",
+          "终章标题《云开之约》"
+        ],
+        "修订版要点": [
+          "26章，新增《拾遗》《登阁》两章",
+          "主角身份由学徒画师改为见习图鉴师，年龄改为十七岁",
+          "新增云顶书阁支线，补写云兽谱系设定",
+          "首章标题改为《坠页之夜》",
+          "终章标题改为《云开之约·重订》"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "迟砚秋",
+      "short_name": "迟先生",
+      "english_name": "Chi Yanqiu",
+      "legal_name": "",
+      "aliases": [
+        "笔名'岚中拾页人'"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "虚构奇幻小说作家，曾为美术志供稿，因着迷于云兽传说开始创作《云上图鉴》",
+        "创作时间线": [
+          "2022年完成初稿",
+          "2023年整理出版初版",
+          "2023年底至2024年中进行修订",
+          "2024年推出修订版"
+        ],
+        "修订动机引语主题": [
+          "让主角成长弧线更完整",
+          "补足云兽谱系的世界观漏洞",
+          "回应读者对云顶书阁设定的提问"
+        ],
+        "写作习惯": [
+          "习惯先画草图再写章节",
+          "修订期间保留双色批注手稿"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "顾湄",
+      "short_name": "阿湄",
+      "english_name": "Gu Mei",
+      "legal_name": "",
+      "aliases": [
+        "见习图鉴师顾湄（修订版）",
+        "画铺学徒顾湄（初版）"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "初版设定": [
+          "十六岁，岚川城下辖雾岫镇的画铺学徒",
+          "在画铺废墟中拾得图鉴残页",
+          "性格倔强、观察力强",
+          "结局与云兽'絮青'立下云开之约"
+        ],
+        "修订版设定": [
+          "十七岁，岚川城云顶书阁见习图鉴师",
+          "在书阁倾塌之夜拾得图鉴残页",
+          "新增与阁主的师徒线索",
+          "结局增加返回书阁补全谱系的后记式收束"
+        ],
+        "性格关键词": [
+          "倔强",
+          "敏锐",
+          "惜物",
+          "重诺"
+        ],
+        "关键道具": [
+          "云上图鉴残页",
+          "素墨笔",
+          "阁主所赠云纹护腕"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "岚川城",
+      "short_name": "岚川",
+      "english_name": "Lanchuan City",
+      "legal_name": "",
+      "aliases": [
+        "雾岫镇（初版主角居地）",
+        "云顶书阁所在之城"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地理设定": [
+          "山城，常年云障笼罩，分下城街市与上城云台",
+          "下城有画铺、书坊、渡云码头",
+          "上城云台为旧图鉴师聚居地"
+        ],
+        "初版地名": "主角居地为下城雾岫镇",
+        "修订版地名": "主角居地移至上城云台旁的云顶书阁",
+        "核心冲突": [
+          "百年云障遮蔽山道导致商旅断绝",
+          "图鉴残页散落引发争夺"
+        ],
+        "标志性场景": [
+          "渡云码头夜航",
+          "书阁倾塌之夜",
+          "云开之约祭典"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "陆萤",
+      "short_name": "萤姐",
+      "english_name": "Lu Ying",
+      "legal_name": "",
+      "aliases": [
+        "修订版插画师"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "角色": "《云上图鉴》修订版特邀插画师，负责绘制云兽谱系图与卷首地图",
+        "与作者关系": "迟砚秋多年画友，初版曾以文字描写代替插图，修订版采纳其画稿",
+        "作品": [
+          "卷首《岚川城全域图》",
+          "《云兽谱系十二幅》"
+        ],
+        "引语主题": [
+          "为云兽造型取材于高山积云的形态",
+          "坚持手绘上墨再制版"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "place",
+      "canonical_name": "云顶书阁",
+      "short_name": "书阁",
+      "english_name": "Cloudtop Pavilion",
+      "legal_name": "",
+      "aliases": [
+        "上城云台书阁"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": "修订版新增核心场景，收藏历代图鉴师手稿的阁楼",
+        "结构要点": [
+          "九层木构，顶层藏谱系总纲",
+          "中庭悬'云衡'古钟",
+          "地下藏页窖"
+        ],
+        "关键人物": [
+          "阁主（顾湄修订版师父）",
+          "守窖老人"
+        ],
+        "剧情功能": [
+          "补写云兽谱系",
+          "解释图鉴来历",
+          "承载《登阁》《拾遗》两章主戏"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《云上图鉴》",
+      "predicate": "初版出版日期",
+      "value": "2023-05-10",
+      "unit": "",
+      "source_doc": "d5-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版出版日期",
+      "value": "2024-08-20",
+      "unit": "",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《云上图鉴》",
+      "predicate": "修订历时天数（2023-12-01至2024-06-30）",
+      "value": 212,
+      "unit": "天",
+      "source_doc": "d5-024",
+      "derived_from": "(2024-06-30 - 2023-12-01) = 212天"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《云上图鉴》",
+      "predicate": "初版章节数",
+      "value": 24,
+      "unit": "章",
+      "source_doc": "d5-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版章节数",
+      "value": 26,
+      "unit": "章",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《云上图鉴》",
+      "predicate": "新增章节数",
+      "value": 2,
+      "unit": "章",
+      "source_doc": "d5-023",
+      "derived_from": "26 - 24 = 2"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《云上图鉴》",
+      "predicate": "初版字数",
+      "value": 320000,
+      "unit": "字",
+      "source_doc": "d5-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版字数",
+      "value": 356000,
+      "unit": "字",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《云上图鉴》",
+      "predicate": "修订新增字数",
+      "value": 36000,
+      "unit": "字",
+      "source_doc": "d5-023",
+      "derived_from": "356000 - 320000 = 36000"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版字数增幅",
+      "value": 11.3,
+      "unit": "%",
+      "source_doc": "d5-023",
+      "derived_from": "(356000 - 320000) / 320000 * 100 = 11.3%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "顾湄",
+      "predicate": "初版年龄",
+      "value": 16,
+      "unit": "岁",
+      "source_doc": "d5-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "顾湄",
+      "predicate": "修订版年龄",
+      "value": 17,
+      "unit": "岁",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "顾湄",
+      "predicate": "初版拾得残页日期（故事内时间）",
+      "value": "云历四十一年三月十七",
+      "unit": "",
+      "source_doc": "d5-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "顾湄",
+      "predicate": "修订版拾得残页日期（故事内时间）",
+      "value": "云历四十二年三月十七",
+      "unit": "",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《云上图鉴》",
+      "predicate": "初版定价",
+      "value": 58,
+      "unit": "元",
+      "source_doc": "d5-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版定价",
+      "value": 68,
+      "unit": "元",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版较初版提价",
+      "value": 10,
+      "unit": "元",
+      "source_doc": "d5-023",
+      "derived_from": "68 - 58 = 10"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版提价幅度",
+      "value": 17.2,
+      "unit": "%",
+      "source_doc": "d5-023",
+      "derived_from": "(68 - 58) / 58 * 100 = 17.2%"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《云上图鉴》",
+      "predicate": "初版首印册数",
+      "value": 8000,
+      "unit": "册",
+      "source_doc": "d5-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版首印册数",
+      "value": 15000,
+      "unit": "册",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《云上图鉴》",
+      "predicate": "首印增册",
+      "value": 7000,
+      "unit": "册",
+      "source_doc": "d5-025",
+      "derived_from": "15000 - 8000 = 7000"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《云上图鉴》",
+      "predicate": "首印增幅",
+      "value": 87.5,
+      "unit": "%",
+      "source_doc": "d5-025",
+      "derived_from": "(15000 - 8000) / 8000 * 100 = 87.5%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版云兽谱系收录数",
+      "value": 12,
+      "unit": "种",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《云上图鉴》",
+      "predicate": "初版明确描写云兽数",
+      "value": 7,
+      "unit": "种",
+      "source_doc": "d5-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版新增云兽数",
+      "value": 5,
+      "unit": "种",
+      "source_doc": "d5-023",
+      "derived_from": "12 - 7 = 5"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版插画幅数",
+      "value": 13,
+      "unit": "幅",
+      "source_doc": "d5-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "陆萤",
+      "predicate": "谱系图绘制历时",
+      "value": 96,
+      "unit": "天",
+      "source_doc": "d5-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《云上图鉴》",
+      "predicate": "修订说明引用读者提问数",
+      "value": 214,
+      "unit": "条",
+      "source_doc": "d5-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《云上图鉴》",
+      "predicate": "修订版收录回应条目数",
+      "value": 36,
+      "unit": "条",
+      "source_doc": "d5-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《云上图鉴》",
+      "predicate": "云顶书阁层数",
+      "value": 9,
+      "unit": "层",
+      "source_doc": "d5-022",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主角年龄",
+      "old_value": "顾湄十六岁",
+      "new_value": "顾湄十七岁"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主角身份与居地",
+      "old_value": "雾岫镇画铺学徒",
+      "new_value": "云顶书阁见习图鉴师"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "章节数与章节标题",
+      "old_value": "24章，首章《落页》",
+      "new_value": "26章（新增《拾遗》《登阁》），首章改为《坠页之夜》"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "云兽谱系设定",
+      "old_value": "明确描写云兽7种，无谱系图",
+      "new_value": "谱系收录云兽12种，附陆萤绘谱系图12幅"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "故事内拾得残页年份",
+      "old_value": "云历四十一年三月十七",
+      "new_value": "云历四十二年三月十七"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d5-021",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "novel_first_edition_fulltext"
+    },
+    {
+      "doc_id": "d5-022",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "novel_revised_edition_fulltext"
+    },
+    {
+      "doc_id": "d5-023",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "revision_changelog_and_comparison"
+    },
+    {
+      "doc_id": "d5-024",
+      "format": "md",
+      "version": "v2.0",
+      "role": "author_afterword_and_revision_notes"
+    },
+    {
+      "doc_id": "d5-025",
+      "format": "md",
+      "version": "v1.0",
+      "role": "first_edition_reading_guide"
+    }
+  ]
+}

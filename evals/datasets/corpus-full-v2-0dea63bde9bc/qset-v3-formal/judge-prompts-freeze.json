@@ -1,0 +1,35 @@
+{
+  "frozen_at": "2026-12-18",
+  "dataset_version": "formal-v3.0",
+  "judge_question": {
+    "prompt": "judge-question.v1",
+    "path": "evals/corpus-full/prompts/judge-question.v1.md",
+    "sha256": "b45cb368c936c8d8b66072aa0265b99817bea94eec217bbcd9036f5b23a7d59b",
+    "model": "glm-5.3-flash",
+    "temperature": 0.0,
+    "reasoning_effort": "low"
+  },
+  "judge_answer": {
+    "prompt": "judge-answer.v2",
+    "path": "evals/corpus-full/prompts/judge-answer.v2.md",
+    "sha256": "7cc7a7d33f0dfe98f3746188b5948566d170dbbe0ad8cedee119b72ecb744fa6",
+    "model": "glm-5.3-flash",
+    "temperature": 0.0,
+    "reasoning_effort": "low",
+    "changes": [
+      "显式拆分 GOLD_EVIDENCE_JSON 与 RETRIEVED_CONTEXT_JSON",
+      "citation_accuracy 拆分为 citation_source_support 与 citation_explicit_accuracy",
+      "无模型显式引用时 explicit 项按口径 5 分（自动来源只计入 source support）"
+    ]
+  },
+  "annotators": {
+    "A": "glm-5.3-flash",
+    "B": "glm-4-flash"
+  },
+  "calibration_set": {
+    "path": "judge-calibration-set.jsonl",
+    "records": 20,
+    "sha256": "99cd5c4192ed8f5211703e2816dff6b57bfdbd9e5672b3b22c2a5f75ca4da3d9"
+  },
+  "versioning": "prompt/model/rubric 任一变更须升版本并重跑校准集"
+}

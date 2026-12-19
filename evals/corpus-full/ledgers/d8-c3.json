@@ -1,0 +1,569 @@
+{
+  "cluster_id": "D8-c3",
+  "domain": "D8",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "清河市轨道交通集团有限公司",
+      "short_name": "清河轨道集团",
+      "english_name": "Qinghe Metro Group Co., Ltd.",
+      "legal_name": "清河市轨道交通集团有限公司",
+      "aliases": [
+        "清轨集团"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "简介": "清河市属国有轨道交通建设与运营主体，负责3号线的投融资、建设与运营",
+        "成立时间": "2009-06-18",
+        "业务板块": [
+          "线路建设",
+          "运营调度",
+          "票务清分",
+          "车辆维保"
+        ],
+        "发言人": "副总裁沈既明（对外口径统一人）",
+        "组织要点": [
+          "建设事业部负责3号线土建",
+          "运营事业部负责开通演练与开通后运营"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "清河市轨道交通3号线",
+      "short_name": "3号线",
+      "english_name": "Qinghe Metro Line 3",
+      "legal_name": "",
+      "aliases": [
+        "清轨3号线",
+        "青蓝色线路"
+      ],
+      "version": "2024规划版→2025调整版",
+      "attributes": {
+        "线路标识色": "青蓝色",
+        "线路走向要点": [
+          "起于西岭湖站",
+          "经老城区核心",
+          "跨清河大桥段",
+          "至东港新城站"
+        ],
+        "2024规划版要点": [
+          "正线全长24.6公里",
+          "全地下敷设",
+          "设站19座",
+          "总投资约173.5亿元",
+          "总工期54个月"
+        ],
+        "2025调整版要点": [
+          "正线全长26.8公里",
+          "设站21座",
+          "总投资增至186.2亿元",
+          "总工期延长至60个月",
+          "新增东延段接入东港新区"
+        ],
+        "列车编组": "6节B型编组，最高时速80公里"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "place",
+      "canonical_name": "清河市",
+      "short_name": "",
+      "english_name": "Qinghe City",
+      "legal_name": "清河市",
+      "aliases": [
+        "清河"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": "虚构的沿河省会副中心级城市，轨道交通网络规划6条线",
+        "轨道交通要点": [
+          "1号线2016年开通",
+          "2号线2021年开通",
+          "3号线为第三条开通线路",
+          "3号线开通后线网里程突破90公里"
+        ],
+        "地名要点": [
+          "西岭湖",
+          "老城核心区",
+          "清河大桥段",
+          "东港新城",
+          "东港新区"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "沈既明",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "清轨集团副总裁"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "清河市轨道交通集团有限公司副总裁、3号线建设指挥部常务副总指挥",
+        "小传": "54岁，土木工程出身，2018年起参与3号线前期规划与报批",
+        "引语主题": [
+          "调整方案的必要性与资金安排",
+          "工期延长的原因说明",
+          "开通前安全评估与试运行安排"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "《清河市轨道交通3号线建设方案（调整版）》",
+      "short_name": "调整版方案",
+      "english_name": "Construction Plan of Qinghe Metro Line 3 (Adjusted)",
+      "legal_name": "",
+      "aliases": [
+        "调整方案",
+        "2025版方案"
+      ],
+      "version": "2025",
+      "attributes": {
+        "性质": "清河市发改委批复的建设方案文件，2024版为基础版本，2025年为调整版本",
+        "调整要点": [
+          "东延段2.2公里纳入建设范围",
+          "新增东港科技园站、盐仓街站2座车站",
+          "投资增列12.7亿元用于东延段",
+          "工期延长6个月以匹配东延段施工"
+        ],
+        "论证结构": [
+          "背景与必要性",
+          "线路方案调整说明",
+          "投资与资金来源",
+          "工期与实施计划",
+          "公众意见与回应"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "《清河市轨道交通3号线建设方案》",
+      "short_name": "原版方案",
+      "english_name": "Construction Plan of Qinghe Metro Line 3 (2024)",
+      "legal_name": "",
+      "aliases": [
+        "2024版方案",
+        "规划版方案"
+      ],
+      "version": "2024",
+      "attributes": {
+        "性质": "2024年4月批复的原版建设方案，为调整版的对照基础",
+        "要点": [
+          "西岭湖站至东港新城站24.6公里",
+          "19座车站",
+          "投资173.5亿元",
+          "54个月工期",
+          "不包含东延段"
+        ],
+        "论证结构": [
+          "线网衔接",
+          "客流预测",
+          "土建方案",
+          "机电系统",
+          "实施安排"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2024规划版正线全长",
+      "value": 24.6,
+      "unit": "公里",
+      "source_doc": "d8-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2025调整版正线全长",
+      "value": 26.8,
+      "unit": "公里",
+      "source_doc": "d8-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "东延段新增长度",
+      "value": 2.2,
+      "unit": "公里",
+      "source_doc": "d8-012",
+      "derived_from": "(26.8 - 24.6) = 2.2公里"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2024规划版车站数",
+      "value": 19,
+      "unit": "座",
+      "source_doc": "d8-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2025调整版车站数",
+      "value": 21,
+      "unit": "座",
+      "source_doc": "d8-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "新增车站数",
+      "value": 2,
+      "unit": "座",
+      "source_doc": "d8-012",
+      "derived_from": "(21 - 19) = 2座"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2024规划版总投资",
+      "value": 173.5,
+      "unit": "亿元",
+      "source_doc": "d8-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2025调整版总投资",
+      "value": 186.2,
+      "unit": "亿元",
+      "source_doc": "d8-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "投资增加额",
+      "value": 12.7,
+      "unit": "亿元",
+      "source_doc": "d8-012",
+      "derived_from": "(186.2 - 173.5) = 12.7亿元"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "投资增幅",
+      "value": 7.32,
+      "unit": "%",
+      "source_doc": "d8-012",
+      "derived_from": "(186.2 - 173.5) / 173.5 * 100 = 7.32%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2024规划版总工期",
+      "value": 54,
+      "unit": "个月",
+      "source_doc": "d8-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2025调整版总工期",
+      "value": 60,
+      "unit": "个月",
+      "source_doc": "d8-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "工期延长月数",
+      "value": 6,
+      "unit": "个月",
+      "source_doc": "d8-012",
+      "derived_from": "(60 - 54) = 6个月"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2025调整版预期日均客流",
+      "value": 32.5,
+      "unit": "万人次",
+      "source_doc": "d8-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2024规划版预期日均客流",
+      "value": 28.6,
+      "unit": "万人次",
+      "source_doc": "d8-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "东延段客流贡献",
+      "value": 3.9,
+      "unit": "万人次",
+      "source_doc": "d8-012",
+      "derived_from": "(32.5 - 28.6) = 3.9万人次"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "原批复日期（2024版方案）",
+      "value": "2024-04-26",
+      "unit": "",
+      "source_doc": "d8-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "调整方案批复日期（2025版）",
+      "value": "2025-03-14",
+      "unit": "",
+      "source_doc": "d8-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "计划开通日期",
+      "value": "2029-11-30",
+      "unit": "",
+      "source_doc": "d8-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "原计划开通日期",
+      "value": "2028-11-30",
+      "unit": "",
+      "source_doc": "d8-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "列车最高运行时速",
+      "value": 80,
+      "unit": "公里/小时",
+      "source_doc": "d8-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "列车编组节数",
+      "value": 6,
+      "unit": "节",
+      "source_doc": "d8-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "试运行空载演练时长",
+      "value": 90,
+      "unit": "天",
+      "source_doc": "d8-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "参建施工标段数",
+      "value": 11,
+      "unit": "个",
+      "source_doc": "d8-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "线路平均站间距",
+      "value": 1.28,
+      "unit": "公里",
+      "source_doc": "d8-013",
+      "derived_from": "26.8 / 21 = 1.28公里"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "清河市",
+      "predicate": "3号线开通后线网总里程",
+      "value": 91.4,
+      "unit": "公里",
+      "source_doc": "d8-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "清河市",
+      "predicate": "1号线开通年份",
+      "value": 2016,
+      "unit": "年",
+      "source_doc": "d8-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "清河市",
+      "predicate": "2号线开通年份",
+      "value": 2021,
+      "unit": "年",
+      "source_doc": "d8-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "东延段占全线的长度比例",
+      "value": 8.21,
+      "unit": "%",
+      "source_doc": "d8-014",
+      "derived_from": "2.2 / 26.8 * 100 = 8.21%"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "公众意见调查中支持调整方案的比例",
+      "value": 86.4,
+      "unit": "%",
+      "source_doc": "d8-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "意见调查回收份数",
+      "value": 12800,
+      "unit": "份",
+      "source_doc": "d8-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "支持调整方案的问卷份数",
+      "value": 11059,
+      "unit": "份",
+      "source_doc": "d8-015",
+      "derived_from": "12800 * 86.4 / 100 = 11059.2，四舍五入为11059份"
+    },
+    {
+      "fact_id": "F33",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "2025调整版地下线路占比",
+      "value": 96.64,
+      "unit": "%",
+      "source_doc": "d8-012",
+      "derived_from": "25.9 / 26.8 * 100 = 96.64%"
+    },
+    {
+      "fact_id": "F34",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "地下线路长度",
+      "value": 25.9,
+      "unit": "公里",
+      "source_doc": "d8-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "调整方案批复日至计划开通日的间隔",
+      "value": 1726,
+      "unit": "天",
+      "source_doc": "d8-012",
+      "derived_from": "2025-03-14 至 2029-11-30 = 1726天"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "正线全长",
+      "old_value": "24.6公里",
+      "new_value": "26.8公里（新增东延段2.2公里）"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "车站数量",
+      "old_value": "19座",
+      "new_value": "21座（新增东港科技园站、盐仓街站）"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "总投资",
+      "old_value": "173.5亿元",
+      "new_value": "186.2亿元（增加12.7亿元用于东延段）"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "总工期",
+      "old_value": "54个月",
+      "new_value": "60个月"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "计划开通日期",
+      "old_value": "2028-11-30",
+      "new_value": "2029-11-30"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d8-011",
+      "format": "pdf",
+      "version": "2024",
+      "role": "old_plan_report"
+    },
+    {
+      "doc_id": "d8-012",
+      "format": "pdf",
+      "version": "2025",
+      "role": "adjusted_plan_report"
+    },
+    {
+      "doc_id": "d8-013",
+      "format": "docx",
+      "version": "2025",
+      "role": "news_feature"
+    },
+    {
+      "doc_id": "d8-014",
+      "format": "md",
+      "version": "2025",
+      "role": "blog_overview"
+    },
+    {
+      "doc_id": "d8-015",
+      "format": "md",
+      "version": "2025",
+      "role": "public_comment_digest"
+    }
+  ]
+}

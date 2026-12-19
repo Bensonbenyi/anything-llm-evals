@@ -1,0 +1,10 @@
+{
+  "reviewed_at": "2026-12-18",
+  "reviewer": "proxy-review",
+  "note": "WARN 逐条代理复核（非人类双标）；基于 validator/duplication 报告与逐题题干-答案对照，不冒充人工审核。",
+  "validator": {
+    "answer_overlap_high|v3-rob-partial-d7-01|question": "已复核：重合来自题干中必须出现的实体名、年份与计算对象（如公司/项目/线路名称），以及 expected_answer 对同一对象的复述；题干未给出最终数值、计算过程或结论，且该变体只增加鲁棒性说明、不改变 gold 事实，不构成答案泄漏，保留。",
+    "answer_overlap_high|v3-rob-partial-d8-01|question": "已复核：重合来自题干中必须出现的实体名、年份与计算对象（如公司/项目/线路名称），以及 expected_answer 对同一对象的复述；题干未给出最终数值、计算过程或结论，且该变体只增加鲁棒性说明、不改变 gold 事实，不构成答案泄漏，保留。"
+  },
+  "duplication": {}
+}

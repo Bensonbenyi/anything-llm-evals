@@ -1,0 +1,548 @@
+{
+  "report_type": "v3-p5-duplication-report",
+  "generated_at": "2026-12-18T04:11:47.078673+00:00",
+  "thresholds": {
+    "near_duplicate_questions_jaccard_error": 0.9,
+    "near_duplicate_questions_jaccard_warn": 0.8,
+    "near_duplicate_questions_lcs_error": 20,
+    "duplicate_answers_jaccard_error": 0.97,
+    "duplicate_answers_jaccard_warn": 0.9,
+    "gold_reuse_warn_count": 5,
+    "gold_reuse_error_count": 10,
+    "template_trigram_repetition_warn": 0.35,
+    "template_trigram_repetition_error": 0.5,
+    "template_prefix_len": 6,
+    "template_prefix_max_share_warn": 0.15,
+    "template_prefix_max_share_error": 0.25
+  },
+  "summary": {
+    "questions": 40,
+    "near_duplicate_questions_error": 0,
+    "near_duplicate_questions_warn": 0,
+    "duplicate_answers_error": 0,
+    "duplicate_answers_warn": 0,
+    "gold_reuse_error_docs": 0,
+    "gold_reuse_warn_docs": 0,
+    "template_trigram_repetition_rate": 0.2331,
+    "template_trigram_ok": true,
+    "template_prefix_distinct": 39,
+    "template_prefix_max_share": 0.05,
+    "template_prefix_ok": true,
+    "errors_total": 0,
+    "warnings_total": 0,
+    "warnings_reviewed": 0,
+    "warnings_unreviewed": 0,
+    "template_diversity_ok": true
+  },
+  "near_duplicate_questions": {
+    "error": [],
+    "warn": []
+  },
+  "duplicate_answers": {
+    "error": [],
+    "warn": []
+  },
+  "gold_reuse": {
+    "error": [],
+    "warn": [],
+    "counts": {
+      "d1-042": {
+        "count": 2,
+        "questions": [
+          "v3-rob-distractor-d1-01",
+          "v3-rob-version-d1-01"
+        ]
+      },
+      "d1-043": {
+        "count": 2,
+        "questions": [
+          "v3-rob-false-d1-01",
+          "v3-rob-version-d1-01"
+        ]
+      },
+      "d2-001": {
+        "count": 2,
+        "questions": [
+          "v3-rob-false-d2-01",
+          "v3-rob-version-d2-01"
+        ]
+      },
+      "d8-004": {
+        "count": 2,
+        "questions": [
+          "v3-rob-partial-d7-01",
+          "v3-rob-partial-d8-01"
+        ]
+      },
+      "d1-005": {
+        "count": 1,
+        "questions": [
+          "v3-rob-missing-d1-01"
+        ]
+      },
+      "d1-044": {
+        "count": 1,
+        "questions": [
+          "v3-rob-conflict-d1-01"
+        ]
+      },
+      "d2-002": {
+        "count": 1,
+        "questions": [
+          "v3-rob-conflict-d2-01"
+        ]
+      },
+      "d2-003": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d2-01"
+        ]
+      },
+      "d2-005": {
+        "count": 1,
+        "questions": [
+          "v3-rob-distractor-d2-01"
+        ]
+      },
+      "d2-007": {
+        "count": 1,
+        "questions": [
+          "v3-rob-missing-d2-01"
+        ]
+      },
+      "d3-006": {
+        "count": 1,
+        "questions": [
+          "v3-rob-conflict-d3-01"
+        ]
+      },
+      "d3-009": {
+        "count": 1,
+        "questions": [
+          "v3-rob-distractor-d3-01"
+        ]
+      },
+      "d3-010": {
+        "count": 1,
+        "questions": [
+          "v3-rob-false-d3-01"
+        ]
+      },
+      "d3-011": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d3-01"
+        ]
+      },
+      "d3-015": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d3-01"
+        ]
+      },
+      "d3-025": {
+        "count": 1,
+        "questions": [
+          "v3-rob-missing-d3-01"
+        ]
+      },
+      "d4-003": {
+        "count": 1,
+        "questions": [
+          "v3-rob-missing-d4-01"
+        ]
+      },
+      "d4-005": {
+        "count": 1,
+        "questions": [
+          "v3-rob-false-d4-01"
+        ]
+      },
+      "d4-010": {
+        "count": 1,
+        "questions": [
+          "v3-rob-conflict-d4-01"
+        ]
+      },
+      "d4-013": {
+        "count": 1,
+        "questions": [
+          "v3-rob-distractor-d4-01"
+        ]
+      },
+      "d4-018": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d4-01"
+        ]
+      },
+      "d4-019": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d4-01"
+        ]
+      },
+      "d5-001": {
+        "count": 1,
+        "questions": [
+          "v3-rob-conflict-d5-01"
+        ]
+      },
+      "d5-002": {
+        "count": 1,
+        "questions": [
+          "v3-rob-false-d5-01"
+        ]
+      },
+      "d5-003": {
+        "count": 1,
+        "questions": [
+          "v3-rob-missing-d5-01"
+        ]
+      },
+      "d5-005": {
+        "count": 1,
+        "questions": [
+          "v3-rob-partial-d5-01"
+        ]
+      },
+      "d5-006": {
+        "count": 1,
+        "questions": [
+          "v3-rob-partial-d5-01"
+        ]
+      },
+      "d5-011": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d5-01"
+        ]
+      },
+      "d5-014": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d5-01"
+        ]
+      },
+      "d6-002": {
+        "count": 1,
+        "questions": [
+          "v3-rob-false-d6-01"
+        ]
+      },
+      "d6-003": {
+        "count": 1,
+        "questions": [
+          "v3-rob-partial-d6-01"
+        ]
+      },
+      "d6-005": {
+        "count": 1,
+        "questions": [
+          "v3-rob-missing-d6-01"
+        ]
+      },
+      "d6-009": {
+        "count": 1,
+        "questions": [
+          "v3-rob-partial-d6-01"
+        ]
+      },
+      "d6-010": {
+        "count": 1,
+        "questions": [
+          "v3-rob-conflict-d6-01"
+        ]
+      },
+      "d6-016": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d6-01"
+        ]
+      },
+      "d6-018": {
+        "count": 1,
+        "questions": [
+          "v3-rob-version-d6-01"
+        ]
+      },
+      "d7-004": {
+        "count": 1,
+        "questions": [
+          "v3-rob-conflict-d7-01"
+        ]
+      },
+      "d7-006": {
+        "count": 1,
+        "questions": [
+          "v3-rob-false-d7-01"
+        ]
+      },
+      "d7-008": {
+        "count": 1,
+        "questions": [
+          "v3-rob-missing-d7-01"
+        ]
+      },
+      "d7-009": {
+        "count": 1,
+        "questions": [
+          "v3-rob-partial-d7-01"
+        ]
+      },
+      "d7-025": {
+        "count": 1,
+        "questions": [
+          "v3-rob-distractor-d7-01"
+        ]
+      },
+      "d8-001": {
+        "count": 1,
+        "questions": [
+          "v3-rob-missing-d8-01"
+        ]
+      },
+      "d8-011": {
+        "count": 1,
+        "questions": [
+          "v3-rob-partial-d8-01"
+        ]
+      },
+      "d8-012": {
+        "count": 1,
+        "questions": [
+          "v3-rob-distractor-d8-01"
+        ]
+      },
+      "d8-030": {
+        "count": 1,
+        "questions": [
+          "v3-rob-conflict-d8-01"
+        ]
+      },
+      "d8-035": {
+        "count": 1,
+        "questions": [
+          "v3-rob-false-d8-01"
+        ]
+      }
+    }
+  },
+  "template_diversity": {
+    "trigram": {
+      "overall": {
+        "trigram_tokens": 2827,
+        "unique_trigrams": 2168,
+        "repetition_rate": 0.2331
+      },
+      "by_task": {
+        "T1": {
+          "trigram_tokens": 418,
+          "unique_trigrams": 340,
+          "repetition_rate": 0.1866
+        },
+        "T2": {
+          "trigram_tokens": 136,
+          "unique_trigrams": 136,
+          "repetition_rate": 0.0
+        },
+        "T3": {
+          "trigram_tokens": 522,
+          "unique_trigrams": 497,
+          "repetition_rate": 0.0479
+        },
+        "T4": {
+          "trigram_tokens": 883,
+          "unique_trigrams": 655,
+          "repetition_rate": 0.2582
+        },
+        "T8": {
+          "trigram_tokens": 293,
+          "unique_trigrams": 283,
+          "repetition_rate": 0.0341
+        },
+        "T9": {
+          "trigram_tokens": 575,
+          "unique_trigrams": 456,
+          "repetition_rate": 0.207
+        }
+      },
+      "thresholds": {
+        "warn": 0.35,
+        "error": 0.5
+      }
+    },
+    "prefix": {
+      "prefix_length": 6,
+      "distinct": 39,
+      "max_share": 0.05,
+      "top": [
+        {
+          "prefix": "《雾港旧信》",
+          "count": 2,
+          "share": 0.05
+        },
+        {
+          "prefix": "家里那台泠杉",
+          "count": 1,
+          "share": 0.025
+        },
+        {
+          "prefix": "核对一种说法",
+          "count": 1,
+          "share": 0.025
+        },
+        {
+          "prefix": "关于本问题，",
+          "count": 1,
+          "share": 0.025
+        },
+        {
+          "prefix": "檀风 D3 ",
+          "count": 1,
+          "share": 0.025
+        },
+        {
+          "prefix": "数据库里新旧",
+          "count": 1,
+          "share": 0.025
+        },
+        {
+          "prefix": "在云衡数创和",
+          "count": 1,
+          "share": 0.025
+        },
+        {
+          "prefix": "我看到的记录",
+          "count": 1,
+          "share": 0.025
+        },
+        {
+          "prefix": "本知识库对同",
+          "count": 1,
+          "share": 0.025
+        },
+        {
+          "prefix": "关于2024",
+          "count": 1,
+          "share": 0.025
+        }
+      ],
+      "by_task": {
+        "T1": {
+          "distinct_prefixes": 10,
+          "max_share": 0.1,
+          "top": [
+            {
+              "prefix": "关于本问题，",
+              "count": 1
+            },
+            {
+              "prefix": "本知识库对同",
+              "count": 1
+            },
+            {
+              "prefix": "关于2024",
+              "count": 1
+            }
+          ]
+        },
+        "T2": {
+          "distinct_prefixes": 3,
+          "max_share": 0.3333,
+          "top": [
+            {
+              "prefix": "家里那台泠杉",
+              "count": 1
+            },
+            {
+              "prefix": "在云衡数创和",
+              "count": 1
+            },
+            {
+              "prefix": "曜石新材那份",
+              "count": 1
+            }
+          ]
+        },
+        "T3": {
+          "distinct_prefixes": 4,
+          "max_share": 0.4,
+          "top": [
+            {
+              "prefix": "《雾港旧信》",
+              "count": 2
+            },
+            {
+              "prefix": "Quartz",
+              "count": 1
+            },
+            {
+              "prefix": "请分别完成以",
+              "count": 1
+            }
+          ]
+        },
+        "T4": {
+          "distinct_prefixes": 11,
+          "max_share": 0.0909,
+          "top": [
+            {
+              "prefix": "核对一种说法",
+              "count": 1
+            },
+            {
+              "prefix": "我看到的记录",
+              "count": 1
+            },
+            {
+              "prefix": "6-12岁儿",
+              "count": 1
+            }
+          ]
+        },
+        "T8": {
+          "distinct_prefixes": 5,
+          "max_share": 0.2,
+          "top": [
+            {
+              "prefix": "檀风 D3 ",
+              "count": 1
+            },
+            {
+              "prefix": "在衍证方法的",
+              "count": 1
+            },
+            {
+              "prefix": "手头笔记提到",
+              "count": 1
+            }
+          ]
+        },
+        "T9": {
+          "distinct_prefixes": 6,
+          "max_share": 0.1667,
+          "top": [
+            {
+              "prefix": "数据库里新旧",
+              "count": 1
+            },
+            {
+              "prefix": "材料中同时收",
+              "count": 1
+            },
+            {
+              "prefix": "同一药品的新",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "thresholds": {
+        "warn": 0.15,
+        "error": 0.25
+      }
+    },
+    "warnings": []
+  }
+}

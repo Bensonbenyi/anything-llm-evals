@@ -1,0 +1,476 @@
+{
+  "cluster_id": "D4-c5",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "泠泉大学对话式检索实验室",
+      "short_name": "泠泉对话检索实验室",
+      "english_name": "Lingquan Conversational Retrieval Laboratory",
+      "legal_name": "泠泉大学（虚构）",
+      "aliases": [
+        "LQ-CRL",
+        "泠泉实验室"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "机构背景": "泠泉大学信息学院下属研究实验室，专注对话式信息检索与查询改写",
+        "团队分工": "改写模型组负责生成式改写器；评测组负责溯问评测集维护与复算；系统组负责延迟测量与流水线优化",
+        "发表渠道": "论文投稿至虚构期刊《对话系统学报》，预印本与修订版均由实验室发布",
+        "可复现承诺": "v2.0 修订版附完整实验明细与随机种子清单，支持第三方逐项复算"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "work",
+      "canonical_name": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "short_name": "徊询",
+      "english_name": "HuiXun: Context-Aware Query Rewriting for Conversational Retrieval",
+      "legal_name": "",
+      "aliases": [
+        "HuiXun",
+        "徊询方法",
+        "徊询框架",
+        "徊询v1.0",
+        "徊询v2.0"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "方法结构": "三阶段流水线：多轮历史压缩编码器→生成式改写器→改写-检索联合打分",
+        "核心思想": "将多轮对话历史压缩为对话状态向量，与当前轮查询拼接后生成独立、自包含的检索查询",
+        "v1.0要点": "历史压缩编码器 + 生成式改写器两阶段，训练数据152000条对话轮次对，MRR@10=0.412",
+        "v2.0要点": "新增改写-检索联合打分阶段并改用课程化训练调度，MRR@10=0.448，P95延迟从380ms降至295ms",
+        "训练配置": "改写模型参数量340M，v1.0训练消耗1280 GPU小时，v2.0重训练消耗960 GPU小时",
+        "论文结构": "摘要、引言、相关工作、方法、实验设置、结果与分析、消融研究、结论"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "work",
+      "canonical_name": "直连检索基线",
+      "short_name": "直连基线",
+      "english_name": "Direct-Retrieval Baseline",
+      "legal_name": "",
+      "aliases": [
+        "Direct-Retrieval",
+        "直连基线方法"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定义": "不进行查询改写，直接将用户当前轮原文送入稠密检索器的对照方法",
+        "用途": "衡量改写收益的下界；徊询v1.0与v2.0均与之对比",
+        "已知结果": "MRR@10=0.379，Recall@100=0.583，P95延迟210ms",
+        "实现细节": "与徊询使用同一稠密检索器与同一向量索引，保证对比公平",
+        "局限": "无法消解多轮对话中的指代省略，在第三轮及以后查询上退化明显"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "work",
+      "canonical_name": "溯问多轮对话检索评测集",
+      "short_name": "溯问评测集",
+      "english_name": "SuWen Multi-Turn Conversational Retrieval Benchmark",
+      "legal_name": "",
+      "aliases": [
+        "SuWen",
+        "溯问",
+        "溯问基准",
+        "溯问v1.0",
+        "溯问v2.0"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "构成": "真实用户模拟对话+人工校验的查询改写标注，覆盖电商客服、旅游问答、政策咨询三个领域",
+        "规模演变": "v1.0含5800条查询，v2.0追加多轮深层指代子集后扩充至8400条",
+        "标注协议": "每条对话平均4.6轮，改写标注由两名标注员独立完成，分歧由第三人仲裁",
+        "指标口径": "主指标MRR@10与Recall@100，辅助指标P95端到端延迟（毫秒）",
+        "评测流程": "检索库125万文档，固定随机种子42，所有指标由评测组统一复算后入表"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "闻黎",
+      "short_name": "闻黎",
+      "english_name": "Wen Li",
+      "legal_name": "",
+      "aliases": [
+        "W. Li",
+        "第一作者闻黎"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "泠泉大学对话式检索实验室副研究员，徊询论文第一作者",
+        "研究背景": "长期从事查询改写与对话状态建模，主导v1.0两阶段流水线设计",
+        "v2.0贡献": "提出改写-检索联合打分阶段，并将消融实验整理为独立章节",
+        "署名立场": "对全部表格数字负责，公开复算脚本供第三方核对"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "季泠鸢",
+      "short_name": "季泠鸢",
+      "english_name": "Ji Lingyuan",
+      "legal_name": "",
+      "aliases": [
+        "L. Ji",
+        "通讯作者季泠鸢"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "泠泉大学信息学院教授，对话式检索实验室主任，徊询论文通讯作者",
+        "研究背景": "信息检索系统与评测方法学方向，负责溯问评测集的标注协议设计",
+        "v2.0贡献": "主导延迟测量方案修订，统一P95口径并复核端到端流水线计时边界",
+        "学术态度": "坚持在修订版中同时报告相对v1.0与相对直连基线的双重对比，避免选择性汇报"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "溯问多轮对话检索评测集",
+      "predicate": "v1.0版本查询条数",
+      "value": 5800,
+      "unit": "",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "溯问多轮对话检索评测集",
+      "predicate": "v2.0版本查询条数",
+      "value": 8400,
+      "unit": "",
+      "source_doc": "d4-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "溯问多轮对话检索评测集",
+      "predicate": "v1.0到v2.0查询条数增幅",
+      "value": 44.8,
+      "unit": "%",
+      "source_doc": "d4-022",
+      "derived_from": "(8400 - 5800) / 5800 * 100 = 44.83 ≈ 44.8%"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "溯问多轮对话检索评测集",
+      "predicate": "v2.0版本追加多轮深层指代子集条数",
+      "value": 2600,
+      "unit": "",
+      "source_doc": "d4-022",
+      "derived_from": "(8400 - 5800) = 2600"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "溯问多轮对话检索评测集",
+      "predicate": "检索库文档总数",
+      "value": 1250000,
+      "unit": "",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "溯问多轮对话检索评测集",
+      "predicate": "平均对话轮数",
+      "value": 4.6,
+      "unit": "轮",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v1.0版本MRR@10",
+      "value": 0.412,
+      "unit": "",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v1.0版本Recall@100",
+      "value": 0.615,
+      "unit": "",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v1.0版本P95端到端延迟",
+      "value": 380,
+      "unit": "ms",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0版本MRR@10",
+      "value": 0.448,
+      "unit": "",
+      "source_doc": "d4-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0版本Recall@100",
+      "value": 0.652,
+      "unit": "",
+      "source_doc": "d4-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0版本P95端到端延迟",
+      "value": 295,
+      "unit": "ms",
+      "source_doc": "d4-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0相对v1.0的MRR@10提升",
+      "value": 3.6,
+      "unit": "个百分点",
+      "source_doc": "d4-022",
+      "derived_from": "(0.448 - 0.412) * 100 = 3.6个百分点"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0相对v1.0的Recall@100提升",
+      "value": 3.7,
+      "unit": "个百分点",
+      "source_doc": "d4-022",
+      "derived_from": "(0.652 - 0.615) * 100 = 3.7个百分点"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0相对v1.0的P95延迟降幅",
+      "value": 22.4,
+      "unit": "%",
+      "source_doc": "d4-022",
+      "derived_from": "(380 - 295) / 380 * 100 = 22.37 ≈ 22.4%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "直连检索基线",
+      "predicate": "MRR@10",
+      "value": 0.379,
+      "unit": "",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "直连检索基线",
+      "predicate": "Recall@100",
+      "value": 0.583,
+      "unit": "",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "直连检索基线",
+      "predicate": "P95端到端延迟",
+      "value": 210,
+      "unit": "ms",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0相对直连基线的MRR@10提升",
+      "value": 6.9,
+      "unit": "个百分点",
+      "source_doc": "d4-022",
+      "derived_from": "(0.448 - 0.379) * 100 = 6.9个百分点"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0相对直连基线的Recall@100提升",
+      "value": 6.9,
+      "unit": "个百分点",
+      "source_doc": "d4-022",
+      "derived_from": "(0.652 - 0.583) * 100 = 6.9个百分点"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0相对直连基线的P95延迟增加",
+      "value": 85,
+      "unit": "ms",
+      "source_doc": "d4-022",
+      "derived_from": "(295 - 210) = 85ms"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "改写模型参数量",
+      "value": 340,
+      "unit": "M",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "训练对话轮次对数量",
+      "value": 152000,
+      "unit": "",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v1.0训练GPU小时数",
+      "value": 1280,
+      "unit": "GPU小时",
+      "source_doc": "d4-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0重训练GPU小时数",
+      "value": 960,
+      "unit": "GPU小时",
+      "source_doc": "d4-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "消融-去除历史压缩编码器后v2.0的MRR@10",
+      "value": 0.421,
+      "unit": "",
+      "source_doc": "d4-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "消融-去除历史压缩编码器导致的MRR@10下降",
+      "value": 2.7,
+      "unit": "个百分点",
+      "source_doc": "d4-024",
+      "derived_from": "(0.448 - 0.421) * 100 = 2.7个百分点"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "消融-去除改写-检索联合打分后v2.0的MRR@10",
+      "value": 0.433,
+      "unit": "",
+      "source_doc": "d4-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "消融-去除改写-检索联合打分导致的MRR@10下降",
+      "value": 1.5,
+      "unit": "个百分点",
+      "source_doc": "d4-024",
+      "derived_from": "(0.448 - 0.433) * 100 = 1.5个百分点"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "徊询：面向对话式检索的上下文感知查询改写方法",
+      "predicate": "v2.0复现运行随机种子",
+      "value": 42,
+      "unit": "",
+      "source_doc": "d4-023",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主结果MRR@10",
+      "old_value": "0.412",
+      "new_value": "0.448"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主结果Recall@100与P95延迟",
+      "old_value": "Recall@100=0.615，P95延迟380ms",
+      "new_value": "Recall@100=0.652，P95延迟295ms"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "方法结构",
+      "old_value": "两阶段：历史压缩编码器+生成式改写器",
+      "new_value": "三阶段：新增改写-检索联合打分并改用课程化训练调度"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "评测规模",
+      "old_value": "溯问评测集5800条查询",
+      "new_value": "扩充至8400条查询（新增2600条多轮深层指代子集）"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "章节结构",
+      "old_value": "无独立消融研究章节，消融结果并入结果与分析",
+      "new_value": "新增独立'消融研究'章节与完整实验明细附录"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d4-021",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "preprint_paper"
+    },
+    {
+      "doc_id": "d4-022",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "revised_published_paper"
+    },
+    {
+      "doc_id": "d4-023",
+      "format": "md",
+      "version": "v2.0",
+      "role": "reproduction_guide"
+    },
+    {
+      "doc_id": "d4-024",
+      "format": "md",
+      "version": "v2.0",
+      "role": "ablation_appendix"
+    },
+    {
+      "doc_id": "d4-025",
+      "format": "md",
+      "version": "v2.0",
+      "role": "result_data_tables"
+    }
+  ]
+}

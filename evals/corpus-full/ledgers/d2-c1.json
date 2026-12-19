@@ -1,0 +1,528 @@
+{
+  "cluster_id": "D2-c1",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "云驰智算云计算有限公司",
+      "short_name": "云驰智算",
+      "english_name": "Yunchi Cloud Computing Co., Ltd.",
+      "legal_name": "云驰智算云计算有限公司",
+      "aliases": [
+        "服务方",
+        "甲方服务商",
+        "乙方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "住所": "江苏省苏州市高新区虚构软件园驰云大道 88 号",
+        "统一社会信用代码": "91320505MA1YCX888X",
+        "业务板块": [
+          "分布式数据库服务",
+          "云主机与算力租赁",
+          "数据安全与合规咨询"
+        ],
+        "服务承诺要点": [
+          "7×24 小时故障受理",
+          "三级工单响应分级",
+          "每季度出具服务健康报告"
+        ],
+        "法定代表人": "沈砚青"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "恒泰数科（北京）有限公司",
+      "short_name": "恒泰数科",
+      "english_name": "Hengtai Digital Technology (Beijing) Co., Ltd.",
+      "legal_name": "恒泰数科（北京）有限公司",
+      "aliases": [
+        "客户方",
+        "甲方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "住所": "北京市海淀区虚构科技走廊恒泰大厦 15 层",
+        "统一社会信用代码": "91110108MA01HT666K",
+        "采购用途": "为旗下保险核心业务系统采购云数据库托管服务",
+        "商务对接人": "顾岚（采购总监）",
+        "验收要求要点": [
+          "月度可用性出具第三方探测报告",
+          "赔付按月自动抵扣下期账单",
+          "重大故障 48 小时内出具 RCA 报告"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "驰云数据库 StarDB",
+      "short_name": "StarDB",
+      "english_name": "StarDB Distributed Database",
+      "legal_name": "",
+      "aliases": [
+        "驰云StarDB",
+        "StarDB 托管版",
+        "产品编号 P-DB-2025"
+      ],
+      "version": "v5.2",
+      "attributes": {
+        "形态": "分布式关系型数据库托管服务（主备多副本）",
+        "SLA 门槛结构（2025 版）": [
+          "可用性 <99.0%：赔付月费 30%",
+          "99.0%≤可用性<99.5%：赔付月费 15%",
+          "99.5%≤可用性<99.95%：赔付月费 8%",
+          "可用性≥99.95%：不赔付"
+        ],
+        "SLA 门槛结构（2024 版）": [
+          "可用性 <99.0%：赔付月费 20%",
+          "99.0%≤可用性<99.9%：赔付月费 10%",
+          "可用性≥99.9%：不赔付"
+        ],
+        "单月赔付上限": "2025 版为月服务费的 25%；2024 版为月服务费的 15%",
+        "故障响应分级": [
+          "P1 致命故障：15 分钟内响应（2024 版为 30 分钟）",
+          "P2 严重故障：30 分钟内响应",
+          "P3 一般故障：4 小时内响应"
+        ],
+        "数据保护参数": [
+          "RPO≤15 秒",
+          "RTO≤600 秒",
+          "备份保留 7 天",
+          "跨机房异步复制"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "云驰华东数据中心（苏州园区）",
+      "short_name": "苏州园区",
+      "english_name": "Yunchi East China Data Center (Suzhou Campus)",
+      "legal_name": "",
+      "aliases": [
+        "机房编号 DC-SZ-02",
+        "主服务机房"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "位置": "江苏省苏州市高新区虚构软件园驰云大道 88 号地下数据中心楼",
+        "等保备案": "网络安全等级保护第三级（备案号虚构：苏等保 3205050220441）",
+        "供电冗余": "2N UPS + 双路市电 + 柴油发电机",
+        "故障时间线要点": [
+          "2025-06-14 机房空调管路渗水导致部分机柜降载（对应 6 月停机事件）",
+          "2025-05-02 上游专线抖动引发主备切换（对应 5 月停机事件）"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "沈砚青",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "云驰智算法定代表人",
+        "签约代表（服务方）"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "云驰智算云计算有限公司法定代表人、总经理",
+        "签约角色": "代表服务方签署 2024 版与 2025 版主协议",
+        "谈判立场要点": [
+          "主张以服务信用额度代替现金赔付",
+          "同意上调赔付上限以换取三年期框架",
+          "承诺每季度向客户开放可用性明细账单"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "《云数据库服务主协议（2025 版）》及配套文件体系",
+      "short_name": "主协议文件体系",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "主协议 2024/2025 版",
+        "SLA 补充条款",
+        "SLA 赔付测算表",
+        "两版变更谈判纪要"
+      ],
+      "version": "2024→2025",
+      "attributes": {
+        "文件构成": [
+          "d2-002 主协议 2025 版（正式修订版）",
+          "d2-003 主协议 2024 版（旧版存档）",
+          "d2-004 SLA 补充条款 2025 版",
+          "d2-001 SLA 赔付测算工作簿",
+          "d2-005 两版差异与谈判纪要"
+        ],
+        "2024 版核心条款要点": [
+          "可用性承诺 99.9%",
+          "赔付月费比例阶梯 10%/20%",
+          "赔付上限 15%",
+          "P1 响应 30 分钟",
+          "协议期 24 个月，2024-04-01 起生效"
+        ],
+        "2025 版核心条款要点": [
+          "可用性承诺上调至 99.95%",
+          "赔付阶梯细化为 8%/15%/30%",
+          "赔付上限上调至 25%",
+          "P1 响应缩短至 15 分钟",
+          "续签期 24 个月，2025-04-01 起生效"
+        ],
+        "争议解决": "提交虚构的苏州云仲裁中心仲裁，适用中国法律"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "月服务费",
+      "value": 86400,
+      "unit": "元",
+      "source_doc": "d2-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "年度服务费合计",
+      "value": 1036800,
+      "unit": "元",
+      "source_doc": "d2-001",
+      "derived_from": "86400 * 12 = 1036800 元"
+    },
+    {
+      "fact_id": "F3",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "月度可用性计量总时长（30 天自然月）",
+      "value": 43200,
+      "unit": "分钟",
+      "source_doc": "d2-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 年 6 月不可用时长",
+      "value": 216,
+      "unit": "分钟",
+      "source_doc": "d2-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 年 6 月可用性",
+      "value": 99.5,
+      "unit": "%",
+      "source_doc": "d2-001",
+      "derived_from": "(43200 - 216) / 43200 * 100 = 99.5%"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 年 5 月不可用时长",
+      "value": 432,
+      "unit": "分钟",
+      "source_doc": "d2-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 年 5 月可用性",
+      "value": 99.0,
+      "unit": "%",
+      "source_doc": "d2-001",
+      "derived_from": "(43200 - 432) / 43200 * 100 = 99.0%"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 年 6 月 SLA 赔付金额（可用性 99.5%，落入 8% 档）",
+      "value": 6912,
+      "unit": "元",
+      "source_doc": "d2-001",
+      "derived_from": "86400 * 0.08 = 6912 元"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 年 5 月 SLA 赔付金额（可用性 99.0%，落入 15% 档）",
+      "value": 12960,
+      "unit": "元",
+      "source_doc": "d2-001",
+      "derived_from": "86400 * 0.15 = 12960 元"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 版单月赔付上限",
+      "value": 21600,
+      "unit": "元",
+      "source_doc": "d2-004",
+      "derived_from": "86400 * 0.25 = 21600 元"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2024 版单月赔付上限",
+      "value": 12960,
+      "unit": "元",
+      "source_doc": "d2-003",
+      "derived_from": "86400 * 0.15 = 12960 元"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 版 P1 故障响应时限",
+      "value": 15,
+      "unit": "分钟",
+      "source_doc": "d2-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2024 版 P1 故障响应时限",
+      "value": 30,
+      "unit": "分钟",
+      "source_doc": "d2-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 版可用性承诺阈值",
+      "value": 99.95,
+      "unit": "%",
+      "source_doc": "d2-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2024 版可用性承诺阈值",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d2-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 版最低档赔付比例（可用性 <99.0%）",
+      "value": 30,
+      "unit": "%",
+      "source_doc": "d2-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2024 版最低档赔付比例（可用性 <99.0%）",
+      "value": 20,
+      "unit": "%",
+      "source_doc": "d2-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "2025 版赔付上限相对 2024 版的增幅",
+      "value": 66.7,
+      "unit": "%",
+      "source_doc": "d2-005",
+      "derived_from": "(21600 - 12960) / 12960 * 100 = 66.7%"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "恢复点目标（RPO）",
+      "value": 15,
+      "unit": "秒",
+      "source_doc": "d2-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "恢复时间目标（RTO）",
+      "value": 600,
+      "unit": "秒",
+      "source_doc": "d2-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "备份保留天数",
+      "value": 7,
+      "unit": "天",
+      "source_doc": "d2-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "存储资源配额",
+      "value": 500,
+      "unit": "TB",
+      "source_doc": "d2-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "驰云数据库 StarDB",
+      "predicate": "峰值查询吞吐承诺",
+      "value": 120000,
+      "unit": "QPS",
+      "source_doc": "d2-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《云数据库服务主协议（2025 版）》",
+      "predicate": "签署日期",
+      "value": "2025-03-01",
+      "unit": "",
+      "source_doc": "d2-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《云数据库服务主协议（2025 版）》",
+      "predicate": "生效日期",
+      "value": "2025-04-01",
+      "unit": "",
+      "source_doc": "d2-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《云数据库服务主协议（2024 版）》",
+      "predicate": "签署日期",
+      "value": "2024-03-15",
+      "unit": "",
+      "source_doc": "d2-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《云数据库服务主协议（2024 版）》",
+      "predicate": "生效日期",
+      "value": "2024-04-01",
+      "unit": "",
+      "source_doc": "d2-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《云数据库服务主协议（2025 版）》",
+      "predicate": "协议期限",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d2-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "恒泰数科（北京）有限公司",
+      "predicate": "变更通知提前天数",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d2-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "云驰华东数据中心（苏州园区）",
+      "predicate": "6 月停机事件持续时长",
+      "value": 216,
+      "unit": "分钟",
+      "source_doc": "d2-005",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "可用性承诺阈值",
+      "old_value": "99.9%",
+      "new_value": "99.95%"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "SLA 赔付阶梯（按月服务费比例）",
+      "old_value": "两档：<99.0% 赔 20%，99.0%–99.9% 赔 10%，≥99.9% 不赔",
+      "new_value": "三档：<99.0% 赔 30%，99.0%–99.5% 赔 15%，99.5%–99.95% 赔 8%，≥99.95% 不赔"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "单月赔付上限",
+      "old_value": "月服务费的 15%（12960 元）",
+      "new_value": "月服务费的 25%（21600 元）"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "P1 致命故障响应时限",
+      "old_value": "30 分钟",
+      "new_value": "15 分钟"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "重大故障 RCA 报告交付时限",
+      "old_value": "72 小时",
+      "new_value": "48 小时"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d2-001",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "sla_calculation_workbook"
+    },
+    {
+      "doc_id": "d2-002",
+      "format": "pdf",
+      "version": "2025",
+      "role": "master_agreement_new"
+    },
+    {
+      "doc_id": "d2-003",
+      "format": "docx",
+      "version": "2024",
+      "role": "master_agreement_archive"
+    },
+    {
+      "doc_id": "d2-004",
+      "format": "docx",
+      "version": "2025",
+      "role": "sla_addendum_new"
+    },
+    {
+      "doc_id": "d2-005",
+      "format": "md",
+      "version": "2025",
+      "role": "change_negotiation_notes"
+    }
+  ]
+}

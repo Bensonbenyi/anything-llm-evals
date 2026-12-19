@@ -1,0 +1,1352 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d6-009",
+    "title": "QuartzQueue v3.0 Developer FAQ: Pagination, Retries and Rate Limits",
+    "domain": "D6",
+    "sub_domain": "D6.2 Developer Guides",
+    "format": "md",
+    "doc_version": "v3.0",
+    "summary": "QuartzQueue v3.0 开发者 FAQ 的一部分，涵盖令牌错误对应的 HTTP 状态码（401/403）、分页机制从 v2.0 的 offset/limit 切换到 v3.0 的基于游标（page_token）分页的原因与使用方法，包括默认页大小 100、最大页大小 500。",
+    "topics": [
+      "QuartzQueue",
+      "v3.0 API",
+      "分页",
+      "重试",
+      "速率限制",
+      "API 版本生命周期",
+      "at-least-once 投递保证",
+      "分片键排序",
+      "幂等键",
+      "v3.0 迁移",
+      "认证与 Scoped Token",
+      "QuartzQueue v3.0",
+      "认证变更",
+      "作用域令牌",
+      "令牌有效期",
+      "认证错误码",
+      "游标分页",
+      "版本变更",
+      "page_token",
+      "重试机制",
+      "死信订阅",
+      "限流",
+      "HTTP 429",
+      "HTTP 429 处理",
+      "Retry-After",
+      "指数退避",
+      "分页迁移",
+      "cursor pagination",
+      "API 字段重命名",
+      "常见问题与排障",
+      "base URL 与端点",
+      "消息约束",
+      "错误码",
+      "发布质量",
+      "开发者 FAQ",
+      "技术支持"
+    ],
+    "entities": [
+      {
+        "name": "QuartzQueue Message Queue",
+        "type": "product",
+        "aliases": [
+          "QQ"
+        ]
+      },
+      {
+        "name": "Nexafrost Systems Ltd.",
+        "type": "organization",
+        "aliases": [
+          "Nexafrost Systems"
+        ]
+      },
+      {
+        "name": "Marla Devane",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "QuartzQueue REST API v3.0",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "QuartzQueue REST API v2.0 Reference",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "QuartzQueue v3.0 Migration Guide",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "Operations Runbook",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "QuartzQueue",
+        "type": "product",
+        "aliases": [
+          "QQ Service"
+        ]
+      },
+      {
+        "name": "Nexafrost",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "at-least-once delivery",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "idempotency keys",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "scoped publish token",
+        "type": "term",
+        "aliases": [
+          "publish-scoped token"
+        ]
+      },
+      {
+        "name": "X-Api-Key",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "Authorization header",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "API v3.0",
+        "type": "other",
+        "aliases": [
+          "v3.0"
+        ]
+      },
+      {
+        "name": "API v2.0",
+        "type": "other",
+        "aliases": [
+          "v2.0"
+        ]
+      },
+      {
+        "name": "page_token",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "support@quartzqueue.example",
+        "type": "other",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v3.0"
+    },
+    "sections": [
+      {
+        "heading": "文档头部信息",
+        "chunk_ids": [
+          "676b5588-2914-4e5e-adc4-35355f2b5b88",
+          "075a1f87-c343-47d6-90e7-99849b24597c"
+        ]
+      },
+      {
+        "heading": "1. General Questions about v3.0",
+        "chunk_ids": [
+          "075a1f87-c343-47d6-90e7-99849b24597c",
+          "9f6c1498-98a5-4c11-8a8d-b0b6da7e32ee"
+        ]
+      },
+      {
+        "heading": "API v2 availability Q&A",
+        "chunk_ids": [
+          "5746f2d1-4ce4-42fb-af15-31daafea9c2d"
+        ]
+      },
+      {
+        "heading": "Delivery guarantees Q&A",
+        "chunk_ids": [
+          "7ed36e98-cd0e-470b-9b1b-08f2ec87595c"
+        ]
+      },
+      {
+        "heading": "Migration guide relationship Q&A",
+        "chunk_ids": [
+          "342edb42-d536-4841-8afa-eb8041772d9b"
+        ]
+      },
+      {
+        "heading": "2. Authentication and Scoped Token FAQs",
+        "chunk_ids": [
+          "342edb42-d536-4841-8afa-eb8041772d9b"
+        ]
+      },
+      {
+        "heading": "Q: How did authentication change in v3.0?",
+        "chunk_ids": [
+          "521cf938-cbcd-4c37-b7e3-d2e12e9b3293"
+        ]
+      },
+      {
+        "heading": "Q: What is the default expiry of a scoped publish token?",
+        "chunk_ids": [
+          "4986c435-db18-4a6e-a9a2-fdc304afe6c8"
+        ]
+      },
+      {
+        "heading": "Q: Why were scoped tokens introduced?",
+        "chunk_ids": [
+          "a8056267-eedf-4431-999a-8517c035895d"
+        ]
+      },
+      {
+        "heading": "Token 问题错误码 FAQ",
+        "chunk_ids": [
+          "ea371161-5344-49de-b8ec-cc17b71b316c"
+        ]
+      },
+      {
+        "heading": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+        "chunk_ids": [
+          "83761aba-1714-4300-b53f-d7c7fcdf5606",
+          "1c827af0-7bde-45c1-8936-1be82cbf1cb3"
+        ]
+      },
+      {
+        "heading": "4. Retry and Dead-Letter FAQs",
+        "chunk_ids": [
+          "704af2d3-5c10-46b1-a72e-3b1c566a5822",
+          "13ac2f02-8387-4d8d-a628-8aa66a73b049"
+        ]
+      },
+      {
+        "heading": "5. Rate Limit FAQs and Handling HTTP 429",
+        "chunk_ids": [
+          "13ac2f02-8387-4d8d-a628-8aa66a73b049",
+          "2b8fd866-2326-40c2-af4b-f445af6ab3bd"
+        ]
+      },
+      {
+        "heading": "Q: How should clients handle HTTP 429?",
+        "chunk_ids": [
+          "f874c9bd-6881-4335-8865-cd4283a37085"
+        ]
+      },
+      {
+        "heading": "6. Sample Project Walkthrough: Updating 14 Endpoints",
+        "chunk_ids": [
+          "6c03c6b5-be79-4b6e-9f07-530a36e3e0fa",
+          "c432e05f-bd37-497b-8f32-3e7bd9eb3efa"
+        ]
+      },
+      {
+        "heading": "7. Common Pitfalls and Troubleshooting",
+        "chunk_ids": [
+          "11f4c010-4769-4c62-8fe0-97d3e02b1d26",
+          "937d50b6-1e10-4f3c-8429-b15c08048c05",
+          "7f7f5979-2748-4ed3-acf8-ea25f0648fb5"
+        ]
+      },
+      {
+        "heading": "支持渠道",
+        "chunk_ids": [
+          "ac5a3bd6-8bb0-4800-833d-b34a743c23e1"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d6-009-c001",
+      "doc_id": "d6-009",
+      "chunk_id": "075a1f87-c343-47d6-90e7-99849b24597c",
+      "claim_type": "fact",
+      "section": "文档头部信息",
+      "subject": "QuartzQueue Message Queue (QQ)",
+      "predicate": "版本",
+      "object": "v3.0",
+      "normalized": {
+        "value": "v3.0"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c002",
+      "doc_id": "d6-009",
+      "chunk_id": "075a1f87-c343-47d6-90e7-99849b24597c",
+      "claim_type": "relation",
+      "section": "文档头部信息",
+      "subject": "QuartzQueue Message Queue (QQ)",
+      "predicate": "供应商",
+      "object": "Nexafrost Systems Ltd.",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c003",
+      "doc_id": "d6-009",
+      "chunk_id": "075a1f87-c343-47d6-90e7-99849b24597c",
+      "claim_type": "relation",
+      "section": "文档头部信息",
+      "subject": "QuartzQueue Message Queue (QQ)",
+      "predicate": "维护者",
+      "object": "Marla Devane, Principal Developer Advocate, Nexafrost Systems",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c004",
+      "doc_id": "d6-009",
+      "chunk_id": "075a1f87-c343-47d6-90e7-99849b24597c",
+      "claim_type": "fact",
+      "section": "文档头部信息",
+      "subject": "QuartzQueue Message Queue (QQ)",
+      "predicate": "支持邮箱",
+      "object": "support@quartzqueue.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c005",
+      "doc_id": "d6-009",
+      "chunk_id": "075a1f87-c343-47d6-90e7-99849b24597c",
+      "claim_type": "fact",
+      "section": "文档头部信息",
+      "subject": "QuartzQueue Message Queue (QQ)",
+      "predicate": "支持门户",
+      "object": "https://api.quartzqueue.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c006",
+      "doc_id": "d6-009",
+      "chunk_id": "075a1f87-c343-47d6-90e7-99849b24597c",
+      "claim_type": "relation",
+      "section": "文档头部信息",
+      "subject": "本文档",
+      "predicate": "相关文档包括",
+      "object": "QuartzQueue REST API v2.0 Reference (d6-006), QuartzQueue REST API v3.0 Reference (d6-007), QuartzQueue v3.0 Migration Guide (d6-008), Operations Runbook (d6-010)",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c007",
+      "doc_id": "d6-009",
+      "chunk_id": "9f6c1498-98a5-4c11-8a8d-b0b6da7e32ee",
+      "claim_type": "temporal",
+      "section": "1. General Questions about v3.0",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "正式发布（GA）日期",
+      "object": "2025-10-01",
+      "normalized": {
+        "value": "2025-10-01",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c008",
+      "doc_id": "d6-009",
+      "chunk_id": "9f6c1498-98a5-4c11-8a8d-b0b6da7e32ee",
+      "claim_type": "fact",
+      "section": "1. General Questions about v3.0",
+      "subject": "QuartzQueue v3.0 新功能（scoped tokens, cursor-based pagination, dead-letter subscriptions, Retry-After header on HTTP 429）",
+      "predicate": "可用性范围",
+      "object": "仅在 v3.0 端点上可用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c009",
+      "doc_id": "d6-009",
+      "chunk_id": "5746f2d1-4ce4-42fb-af15-31daafea9c2d",
+      "claim_type": "numeric",
+      "section": "API v2 availability Q&A",
+      "subject": "Nexafrost",
+      "predicate": "新主版本发布后旧主版本保持可访问的时长",
+      "object": "180 days",
+      "normalized": {
+        "value": "180",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c010",
+      "doc_id": "d6-009",
+      "chunk_id": "5746f2d1-4ce4-42fb-af15-31daafea9c2d",
+      "claim_type": "temporal",
+      "section": "API v2 availability Q&A",
+      "subject": "API v2.0",
+      "predicate": "进入弃用（deprecation）的日期",
+      "object": "2026-03-31",
+      "normalized": {
+        "value": "2026-03-31",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c011",
+      "doc_id": "d6-009",
+      "chunk_id": "5746f2d1-4ce4-42fb-af15-31daafea9c2d",
+      "claim_type": "temporal",
+      "section": "API v2 availability Q&A",
+      "subject": "API v2.0",
+      "predicate": "关闭（shut down）日期",
+      "object": "2026-09-28",
+      "normalized": {
+        "value": "2026-09-28",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c012",
+      "doc_id": "d6-009",
+      "chunk_id": "5746f2d1-4ce4-42fb-af15-31daafea9c2d",
+      "claim_type": "fact",
+      "section": "API v2 availability Q&A",
+      "subject": "v2 endpoints",
+      "predicate": "API v2.0 关闭后返回的 HTTP 状态码",
+      "object": "HTTP 410 Gone",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c013",
+      "doc_id": "d6-009",
+      "chunk_id": "5746f2d1-4ce4-42fb-af15-31daafea9c2d",
+      "claim_type": "procedure",
+      "section": "API v2 availability Q&A",
+      "subject": "开发者",
+      "predicate": "针对 API v2 弃用的建议迁移截止时间",
+      "object": "before 2026-09-28",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c014",
+      "doc_id": "d6-009",
+      "chunk_id": "7ed36e98-cd0e-470b-9b1b-08f2ec87595c",
+      "claim_type": "fact",
+      "section": "Delivery guarantees Q&A",
+      "subject": "QuartzQueue",
+      "predicate": "提供的投递保证之一（投递语义）",
+      "object": "at-least-once delivery",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c015",
+      "doc_id": "d6-009",
+      "chunk_id": "7ed36e98-cd0e-470b-9b1b-08f2ec87595c",
+      "claim_type": "fact",
+      "section": "Delivery guarantees Q&A",
+      "subject": "QuartzQueue",
+      "predicate": "提供的投递保证之一（排序保证）",
+      "object": "ordering per partition key",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c016",
+      "doc_id": "d6-009",
+      "chunk_id": "7ed36e98-cd0e-470b-9b1b-08f2ec87595c",
+      "claim_type": "fact",
+      "section": "Delivery guarantees Q&A",
+      "subject": "QuartzQueue",
+      "predicate": "发布（publish）时支持的幂等机制",
+      "object": "idempotency keys on publish",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c017",
+      "doc_id": "d6-009",
+      "chunk_id": "7ed36e98-cd0e-470b-9b1b-08f2ec87595c",
+      "claim_type": "relation",
+      "section": "Delivery guarantees Q&A",
+      "subject": "QuartzQueue 投递保证",
+      "predicate": "在 v2.0 与 v3.0 之间是否变化",
+      "object": "unchanged between v2.0 and v3.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c018",
+      "doc_id": "d6-009",
+      "chunk_id": "7ed36e98-cd0e-470b-9b1b-08f2ec87595c",
+      "claim_type": "fact",
+      "section": "Delivery guarantees Q&A",
+      "subject": "v3.0 迁移",
+      "predicate": "迁移影响的范围",
+      "object": "authentication, pagination, retries, rate limits and field naming only",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c019",
+      "doc_id": "d6-009",
+      "chunk_id": "342edb42-d536-4841-8afa-eb8041772d9b",
+      "claim_type": "relation",
+      "section": "Migration guide relationship Q&A",
+      "subject": "migration guide (d6-008)",
+      "predicate": "文档类型与用途",
+      "object": "step-by-step walkthrough",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c020",
+      "doc_id": "d6-009",
+      "chunk_id": "342edb42-d536-4841-8afa-eb8041772d9b",
+      "claim_type": "fact",
+      "section": "Migration guide relationship Q&A",
+      "subject": "本 FAQ",
+      "predicate": "收录问题的来源",
+      "object": "Marla Devane 在季度开发者网络研讨会（quarterly developer webinar）上最常收到的问题",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c021",
+      "doc_id": "d6-009",
+      "chunk_id": "342edb42-d536-4841-8afa-eb8041772d9b",
+      "claim_type": "procedure",
+      "section": "Migration guide relationship Q&A",
+      "subject": "migration guide 与本 FAQ 的使用建议",
+      "predicate": "各自用途定位",
+      "object": "Use the guide for sequencing and this FAQ for quick lookups",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c022",
+      "doc_id": "d6-009",
+      "chunk_id": "521cf938-cbcd-4c37-b7e3-d2e12e9b3293",
+      "claim_type": "fact",
+      "section": "Q: How did authentication change in v3.0?",
+      "subject": "QuartzQueue REST API v2.0",
+      "predicate": "认证方式",
+      "object": "通过 X-Api-Key header 发送静态 API key",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c023",
+      "doc_id": "d6-009",
+      "chunk_id": "521cf938-cbcd-4c37-b7e3-d2e12e9b3293",
+      "claim_type": "fact",
+      "section": "Q: How did authentication change in v3.0?",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "认证方式",
+      "object": "改为 bearer token，并支持可选作用域令牌（publish/receive/admin），通过 Authorization header 发送",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c024",
+      "doc_id": "d6-009",
+      "chunk_id": "4986c435-db18-4a6e-a9a2-fdc304afe6c8",
+      "claim_type": "numeric",
+      "section": "Q: What is the default expiry of a scoped publish token?",
+      "subject": "scoped publish token",
+      "predicate": "默认有效期",
+      "object": "3600 seconds",
+      "normalized": {
+        "value": "3600",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c025",
+      "doc_id": "d6-009",
+      "chunk_id": "4986c435-db18-4a6e-a9a2-fdc304afe6c8",
+      "claim_type": "numeric",
+      "section": "Q: What is the default expiry of a scoped publish token?",
+      "subject": "scoped token",
+      "predicate": "最大生命周期",
+      "object": "86400 seconds",
+      "normalized": {
+        "value": "86400",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c026",
+      "doc_id": "d6-009",
+      "chunk_id": "4986c435-db18-4a6e-a9a2-fdc304afe6c8",
+      "claim_type": "fact",
+      "section": "Q: What is the default expiry of a scoped publish token?",
+      "subject": "CI jobs",
+      "predicate": "推荐令牌策略",
+      "object": "为 CI 任务签发短生命周期的 publish tokens，为消费者签发更长的 receive tokens",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c027",
+      "doc_id": "d6-009",
+      "chunk_id": "a8056267-eedf-4431-999a-8517c035895d",
+      "claim_type": "fact",
+      "section": "Q: Why were scoped tokens introduced?",
+      "subject": "Marla Devane",
+      "predicate": "对引入作用域令牌目的的总结",
+      "object": "减少凭证爆炸半径（reducing credential blast radius）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c028",
+      "doc_id": "d6-009",
+      "chunk_id": "a8056267-eedf-4431-999a-8517c035895d",
+      "claim_type": "fact",
+      "section": "Q: Why were scoped tokens introduced?",
+      "subject": "泄露的 publish-scoped token",
+      "predicate": "能力限制",
+      "object": "无法调用 admin 操作",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c029",
+      "doc_id": "d6-009",
+      "chunk_id": "a8056267-eedf-4431-999a-8517c035895d",
+      "claim_type": "fact",
+      "section": "Q: Why were scoped tokens introduced?",
+      "subject": "v2.0 静态 API key",
+      "predicate": "凭证共享方式",
+      "object": "单一 secret 被共享用于所有操作",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c030",
+      "doc_id": "d6-009",
+      "chunk_id": "ea371161-5344-49de-b8ec-cc17b71b316c",
+      "claim_type": "fact",
+      "section": "Token 问题错误码 FAQ",
+      "subject": "HTTP 401",
+      "predicate": "含义",
+      "object": "bearer token 缺失、过期或格式错误",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c031",
+      "doc_id": "d6-009",
+      "chunk_id": "ea371161-5344-49de-b8ec-cc17b71b316c",
+      "claim_type": "fact",
+      "section": "Token 问题错误码 FAQ",
+      "subject": "HTTP 403",
+      "predicate": "含义",
+      "object": "token 有效但其 scope 不覆盖该操作（例如用 publish 范围 token 调用 admin 端点）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c032",
+      "doc_id": "d6-009",
+      "chunk_id": "83761aba-1714-4300-b53f-d7c7fcdf5606",
+      "claim_type": "fact",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "API v2.0",
+      "predicate": "分页参数方式",
+      "object": "offset/limit 参数",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c033",
+      "doc_id": "d6-009",
+      "chunk_id": "83761aba-1714-4300-b53f-d7c7fcdf5606",
+      "claim_type": "numeric",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "API v2.0",
+      "predicate": "默认 limit",
+      "object": "50",
+      "normalized": {
+        "value": "50",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c034",
+      "doc_id": "d6-009",
+      "chunk_id": "83761aba-1714-4300-b53f-d7c7fcdf5606",
+      "claim_type": "numeric",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "API v2.0",
+      "predicate": "最大 limit",
+      "object": "200",
+      "normalized": {
+        "value": "200",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c035",
+      "doc_id": "d6-009",
+      "chunk_id": "83761aba-1714-4300-b53f-d7c7fcdf5606",
+      "claim_type": "fact",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "API v3.0",
+      "predicate": "分页方式",
+      "object": "通过 page_token 实现基于游标（cursor-based）的分页",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c036",
+      "doc_id": "d6-009",
+      "chunk_id": "83761aba-1714-4300-b53f-d7c7fcdf5606",
+      "claim_type": "numeric",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "API v3.0",
+      "predicate": "默认页大小",
+      "object": "100",
+      "normalized": {
+        "value": "100",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c037",
+      "doc_id": "d6-009",
+      "chunk_id": "83761aba-1714-4300-b53f-d7c7fcdf5606",
+      "claim_type": "numeric",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "API v3.0",
+      "predicate": "最大页大小",
+      "object": "500",
+      "normalized": {
+        "value": "500",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c038",
+      "doc_id": "d6-009",
+      "chunk_id": "1c827af0-7bde-45c1-8936-1be82cbf1cb3",
+      "claim_type": "fact",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "v2.0 API 的 offset 分页",
+      "predicate": "缺陷",
+      "object": "当请求之间创建或确认（acked）topics 时可能跳过或重复条目",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c039",
+      "doc_id": "d6-009",
+      "chunk_id": "1c827af0-7bde-45c1-8936-1be82cbf1cb3",
+      "claim_type": "fact",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "v3.0 游标",
+      "predicate": "特性",
+      "object": "在并发发布时保持稳定，且更大的默认页减少请求量",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c040",
+      "doc_id": "d6-009",
+      "chunk_id": "1c827af0-7bde-45c1-8936-1be82cbf1cb3",
+      "claim_type": "procedure",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "v3.0 获取下一页",
+      "predicate": "操作步骤",
+      "object": "每次响应返回 page_token，在下一次调用时将其作为 page_token 传入；当不再返回 token 时停止，v3.0 中没有 offset 运算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c041",
+      "doc_id": "d6-009",
+      "chunk_id": "1c827af0-7bde-45c1-8936-1be82cbf1cb3",
+      "claim_type": "fact",
+      "section": "3. Pagination FAQs: Default Page Size 100 and Max 500",
+      "subject": "v3.0",
+      "predicate": "是否使用 offset 运算",
+      "object": "不存在 offset 运算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c042",
+      "doc_id": "d6-009",
+      "chunk_id": "704af2d3-5c10-46b1-a72e-3b1c566a5822",
+      "claim_type": "numeric",
+      "section": "4. Retry and Dead-Letter FAQs",
+      "subject": "QuartzQueue v2.0 API",
+      "predicate": "默认重试次数",
+      "object": "3 retries",
+      "normalized": {
+        "value": "3",
+        "unit": "retries"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c043",
+      "doc_id": "d6-009",
+      "chunk_id": "704af2d3-5c10-46b1-a72e-3b1c566a5822",
+      "claim_type": "numeric",
+      "section": "4. Retry and Dead-Letter FAQs",
+      "subject": "QuartzQueue v3.0 API",
+      "predicate": "默认重试次数",
+      "object": "5 retries",
+      "normalized": {
+        "value": "5",
+        "unit": "retries"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c044",
+      "doc_id": "d6-009",
+      "chunk_id": "704af2d3-5c10-46b1-a72e-3b1c566a5822",
+      "claim_type": "fact",
+      "section": "4. Retry and Dead-Letter FAQs",
+      "subject": "QuartzQueue v3.0 publish calls",
+      "predicate": "重试字段名",
+      "object": "retry_limit（v2.0 上为 retry_max）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c045",
+      "doc_id": "d6-009",
+      "chunk_id": "13ac2f02-8387-4d8d-a628-8aa66a73b049",
+      "claim_type": "fact",
+      "section": "4. Retry and Dead-Letter FAQs",
+      "subject": "Dead-letter subscriptions",
+      "predicate": "版本适用范围",
+      "object": "v3.0-only feature",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c046",
+      "doc_id": "d6-009",
+      "chunk_id": "13ac2f02-8387-4d8d-a628-8aa66a73b049",
+      "claim_type": "fact",
+      "section": "4. Retry and Dead-Letter FAQs",
+      "subject": "耗尽重试预算的消息",
+      "predicate": "去向",
+      "object": "路由到该订阅的 dead-letter subscription",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c047",
+      "doc_id": "d6-009",
+      "chunk_id": "13ac2f02-8387-4d8d-a628-8aa66a73b049",
+      "claim_type": "numeric",
+      "section": "4. Retry and Dead-Letter FAQs",
+      "subject": "Dead-letter subscription 的重新投递",
+      "predicate": "延迟时间",
+      "object": "60 seconds",
+      "normalized": {
+        "value": "60",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c048",
+      "doc_id": "d6-009",
+      "chunk_id": "2b8fd866-2326-40c2-af4b-f445af6ab3bd",
+      "claim_type": "numeric",
+      "section": "5. Rate Limit FAQs and Handling HTTP 429",
+      "subject": "QuartzQueue API v2.0",
+      "predicate": "每 API key 每分钟限流额度",
+      "object": "600 requests per minute per API key",
+      "normalized": {
+        "value": "600",
+        "unit": "requests per minute per API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c049",
+      "doc_id": "d6-009",
+      "chunk_id": "2b8fd866-2326-40c2-af4b-f445af6ab3bd",
+      "claim_type": "numeric",
+      "section": "5. Rate Limit FAQs and Handling HTTP 429",
+      "subject": "QuartzQueue API v3.0",
+      "predicate": "每 token 每分钟限流额度",
+      "object": "1200 requests per minute per token",
+      "normalized": {
+        "value": "1200",
+        "unit": "requests per minute per token"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c050",
+      "doc_id": "d6-009",
+      "chunk_id": "2b8fd866-2326-40c2-af4b-f445af6ab3bd",
+      "claim_type": "numeric",
+      "section": "5. Rate Limit FAQs and Handling HTTP 429",
+      "subject": "v3.0 相对 v2.0 的限流额度提升",
+      "predicate": "增幅",
+      "object": "100.0%",
+      "normalized": {
+        "value": "100.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c051",
+      "doc_id": "d6-009",
+      "chunk_id": "2b8fd866-2326-40c2-af4b-f445af6ab3bd",
+      "claim_type": "numeric",
+      "section": "5. Rate Limit FAQs and Handling HTTP 429",
+      "subject": "Operations runbook 的限流合规目标",
+      "predicate": "目标值",
+      "object": "99.9%",
+      "normalized": {
+        "value": "99.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c052",
+      "doc_id": "d6-009",
+      "chunk_id": "f874c9bd-6881-4335-8865-cd4283a37085",
+      "claim_type": "fact",
+      "section": "Q: How should clients handle HTTP 429?",
+      "subject": "QuartzQueue v3.0",
+      "predicate": "HTTP 429 响应包含的头",
+      "object": "Retry-After header",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c053",
+      "doc_id": "d6-009",
+      "chunk_id": "f874c9bd-6881-4335-8865-cd4283a37085",
+      "claim_type": "procedure",
+      "section": "Q: How should clients handle HTTP 429?",
+      "subject": "QuartzQueue v3.0 客户端处理 HTTP 429 的方式",
+      "predicate": "建议做法",
+      "object": "等待 Retry-After 指示的间隔后重试",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c054",
+      "doc_id": "d6-009",
+      "chunk_id": "f874c9bd-6881-4335-8865-cd4283a37085",
+      "claim_type": "fact",
+      "section": "Q: How should clients handle HTTP 429?",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "HTTP 429 响应是否包含 Retry-After header",
+      "object": "没有 Retry-After header，客户端使用固定退避（fixed backoff）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c055",
+      "doc_id": "d6-009",
+      "chunk_id": "f874c9bd-6881-4335-8865-cd4283a37085",
+      "claim_type": "procedure",
+      "section": "Q: How should clients handle HTTP 429?",
+      "subject": "HTTP 5xx（v2.0 与 v3.0 两个版本）",
+      "predicate": "含义与处理方式",
+      "object": "内部服务错误；使用指数退避（exponential backoff）重试",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c056",
+      "doc_id": "d6-009",
+      "chunk_id": "6c03c6b5-be79-4b6e-9f07-530a36e3e0fa",
+      "claim_type": "numeric",
+      "section": "6. Sample Project Walkthrough: Updating 14 Endpoints",
+      "subject": "Nexafrost 跟踪的典型集成示例项目",
+      "predicate": "需更新的端点数量",
+      "object": "14 个端点",
+      "normalized": {
+        "value": "14",
+        "unit": "endpoints"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c057",
+      "doc_id": "d6-009",
+      "chunk_id": "6c03c6b5-be79-4b6e-9f07-530a36e3e0fa",
+      "claim_type": "numeric",
+      "section": "6. Sample Project Walkthrough: Updating 14 Endpoints",
+      "subject": "Nexafrost 示例项目",
+      "predicate": "使用分页的端点数量",
+      "object": "5 个端点，占项目 35.7%",
+      "normalized": {
+        "value": "35.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c058",
+      "doc_id": "d6-009",
+      "chunk_id": "6c03c6b5-be79-4b6e-9f07-530a36e3e0fa",
+      "claim_type": "fact",
+      "section": "6. Sample Project Walkthrough: Updating 14 Endpoints",
+      "subject": "Nexafrost 示例项目中的分页端点",
+      "predicate": "需要的重写",
+      "object": "从 offset/limit 改为 page_token",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c059",
+      "doc_id": "d6-009",
+      "chunk_id": "6c03c6b5-be79-4b6e-9f07-530a36e3e0fa",
+      "claim_type": "numeric",
+      "section": "6. Sample Project Walkthrough: Updating 14 Endpoints",
+      "subject": "Nexafrost 示例项目",
+      "predicate": "预估迁移工作量",
+      "object": "6 person-hours",
+      "normalized": {
+        "value": "6",
+        "unit": "person-hours"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c060",
+      "doc_id": "d6-009",
+      "chunk_id": "6c03c6b5-be79-4b6e-9f07-530a36e3e0fa",
+      "claim_type": "procedure",
+      "section": "6. Sample Project Walkthrough: Updating 14 Endpoints",
+      "subject": "迁移工作",
+      "predicate": "字段替换",
+      "object": "将 X-Api-Key 换为 bearer tokens；msg_body 改名为 body；retry_max 改名为 retry_limit；topic_name 改名为 topic_id",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c061",
+      "doc_id": "d6-009",
+      "chunk_id": "6c03c6b5-be79-4b6e-9f07-530a36e3e0fa",
+      "claim_type": "procedure",
+      "section": "6. Sample Project Walkthrough: Updating 14 Endpoints",
+      "subject": "消息确认接口",
+      "predicate": "替换方式",
+      "object": "用 POST /v3/messages/{message_id}/ack 替代 DELETE /v2/messages/{message_id}",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c062",
+      "doc_id": "d6-009",
+      "chunk_id": "c432e05f-bd37-497b-8f32-3e7bd9eb3efa",
+      "claim_type": "procedure",
+      "section": "6. Sample Project Walkthrough: Updating 14 Endpoints",
+      "subject": "Nexafrost 示例项目中的 5 个分页端点",
+      "predicate": "需转换为",
+      "object": "cursor pagination",
+      "support_chunk_ids": [
+        "6c03c6b5-be79-4b6e-9f07-530a36e3e0fa"
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c063",
+      "doc_id": "d6-009",
+      "chunk_id": "937d50b6-1e10-4f3c-8429-b15c08048c05",
+      "claim_type": "fact",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "base URL",
+      "object": "https://api.quartzqueue.example/v2",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c064",
+      "doc_id": "d6-009",
+      "chunk_id": "937d50b6-1e10-4f3c-8429-b15c08048c05",
+      "claim_type": "fact",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "QuartzQueue v3.0",
+      "predicate": "base URL",
+      "object": "https://api.quartzqueue.example/v3",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c065",
+      "doc_id": "d6-009",
+      "chunk_id": "937d50b6-1e10-4f3c-8429-b15c08048c05",
+      "claim_type": "fact",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "QuartzQueue v3.0",
+      "predicate": "topics 相关端点",
+      "object": "POST /v3/topics, GET /v3/topics/{topic_id}, POST /v3/topics/{topic_id}/messages",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c066",
+      "doc_id": "d6-009",
+      "chunk_id": "937d50b6-1e10-4f3c-8429-b15c08048c05",
+      "claim_type": "fact",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "QuartzQueue v3.0",
+      "predicate": "接收消息端点",
+      "object": "POST /v3/subscriptions/{subscription_id}/receive",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c067",
+      "doc_id": "d6-009",
+      "chunk_id": "937d50b6-1e10-4f3c-8429-b15c08048c05",
+      "claim_type": "numeric",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "消息体大小上限",
+      "predicate": "最大消息体大小",
+      "object": "256 KiB",
+      "normalized": {
+        "value": "256",
+        "unit": "KiB"
+      },
+      "confidence": "high",
+      "notes": "v2.0 与 v3.0 均适用"
+    },
+    {
+      "claim_id": "d6-009-c068",
+      "doc_id": "d6-009",
+      "chunk_id": "937d50b6-1e10-4f3c-8429-b15c08048c05",
+      "claim_type": "numeric",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "消息保留期上限",
+      "predicate": "最大消息保留期",
+      "object": "7 days",
+      "normalized": {
+        "value": "7",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": "v2.0 与 v3.0 均适用"
+    },
+    {
+      "claim_id": "d6-009-c069",
+      "doc_id": "d6-009",
+      "chunk_id": "7f7f5979-2748-4ed3-acf8-ea25f0648fb5",
+      "claim_type": "numeric",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "v3.0 参考文档",
+      "predicate": "错误码数量",
+      "object": "12 error codes",
+      "normalized": {
+        "value": "12",
+        "unit": "codes"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c070",
+      "doc_id": "d6-009",
+      "chunk_id": "7f7f5979-2748-4ed3-acf8-ea25f0648fb5",
+      "claim_type": "numeric",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "v2.0 参考文档",
+      "predicate": "错误码数量",
+      "object": "9 codes",
+      "normalized": {
+        "value": "9",
+        "unit": "codes"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c071",
+      "doc_id": "d6-009",
+      "chunk_id": "7f7f5979-2748-4ed3-acf8-ea25f0648fb5",
+      "claim_type": "numeric",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "v3.0",
+      "predicate": "新增错误码数量",
+      "object": "3 new codes",
+      "normalized": {
+        "value": "3",
+        "unit": "codes"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c072",
+      "doc_id": "d6-009",
+      "chunk_id": "7f7f5979-2748-4ed3-acf8-ea25f0648fb5",
+      "claim_type": "fact",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "错误码表",
+      "predicate": "维护者",
+      "object": "Marla Devane",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c073",
+      "doc_id": "d6-009",
+      "chunk_id": "7f7f5979-2748-4ed3-acf8-ea25f0648fb5",
+      "claim_type": "numeric",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "发布检查清单",
+      "predicate": "一致性测试用例数量",
+      "object": "48 conformance-test cases",
+      "normalized": {
+        "value": "48",
+        "unit": "cases"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c074",
+      "doc_id": "d6-009",
+      "chunk_id": "7f7f5979-2748-4ed3-acf8-ea25f0648fb5",
+      "claim_type": "numeric",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "v3.0 GA",
+      "predicate": "通过的测试用例数量",
+      "object": "47 passed",
+      "normalized": {
+        "value": "47",
+        "unit": "cases"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c075",
+      "doc_id": "d6-009",
+      "chunk_id": "7f7f5979-2748-4ed3-acf8-ea25f0648fb5",
+      "claim_type": "numeric",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "v3.0 GA",
+      "predicate": "测试通过率",
+      "object": "97.9%",
+      "normalized": {
+        "value": "97.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c076",
+      "doc_id": "d6-009",
+      "chunk_id": "7f7f5979-2748-4ed3-acf8-ea25f0648fb5",
+      "claim_type": "fact",
+      "section": "7. Common Pitfalls and Troubleshooting",
+      "subject": "v3.0 GA 唯一失败用例",
+      "predicate": "处理方式",
+      "object": "documented, not a blocking defect",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c077",
+      "doc_id": "d6-009",
+      "chunk_id": "ac5a3bd6-8bb0-4800-833d-b34a743c23e1",
+      "claim_type": "fact",
+      "section": "支持渠道",
+      "subject": "QuartzQueue 开发者 FAQ",
+      "predicate": "问题未被解答时的支持渠道",
+      "object": "发送邮件至 support@quartzqueue.example 或参加季度 QuartzQueue 最佳实践网络研讨会",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c078",
+      "doc_id": "d6-009",
+      "chunk_id": "ac5a3bd6-8bb0-4800-833d-b34a743c23e1",
+      "claim_type": "fact",
+      "section": "支持渠道",
+      "subject": "QuartzQueue 官方支持邮箱",
+      "predicate": "邮箱地址",
+      "object": "support@quartzqueue.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c079",
+      "doc_id": "d6-009",
+      "chunk_id": "ac5a3bd6-8bb0-4800-833d-b34a743c23e1",
+      "claim_type": "temporal",
+      "section": "支持渠道",
+      "subject": "QuartzQueue 最佳实践网络研讨会",
+      "predicate": "举办频率",
+      "object": "每季度一次（quarterly）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-009-c080",
+      "doc_id": "d6-009",
+      "chunk_id": "ac5a3bd6-8bb0-4800-833d-b34a743c23e1",
+      "claim_type": "fact",
+      "section": "支持渠道",
+      "subject": "QuartzQueue 最佳实践网络研讨会",
+      "predicate": "主题内容",
+      "object": "QuartzQueue 最佳实践",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

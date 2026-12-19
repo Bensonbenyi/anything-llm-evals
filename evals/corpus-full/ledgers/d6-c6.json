@@ -1,0 +1,464 @@
+{
+  "cluster_id": "D6-c6",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "Bramblewick Software Ltd.",
+      "short_name": "Bramblewick",
+      "english_name": "Bramblewick Software Ltd.",
+      "legal_name": "Bramblewick Software Ltd.",
+      "aliases": [
+        "Bramblewick Ltd."
+      ],
+      "version": "n/a",
+      "attributes": {
+        "business": "Cloud infrastructure software vendor; builds caching, messaging and observability tools for backend engineering teams.",
+        "background": "Founded 2018; headquartered in a fictional city; self-hosted and managed offerings; publishes all technical documentation in English under a docs-first policy.",
+        "sections": [
+          "Company overview and product portfolio",
+          "Documentation governance and style rules",
+          "Support channels and escalation policy",
+          "Trademarks and fictional-content disclaimer"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "CinderCache",
+      "short_name": "",
+      "english_name": "CinderCache",
+      "legal_name": "",
+      "aliases": [
+        "CinderCache Cache Service",
+        "CinderCache Server"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "summary": "In-memory distributed cache service with TTL controls, pluggable eviction policies and connection pooling.",
+        "endpoints": [
+          "PUT /v1/cache/keys/{key} — set a value; returns 201 on create, 200 on overwrite",
+          "GET /v1/cache/keys/{key} — read a value; 404 if missing or expired",
+          "DELETE /v1/cache/keys/{key} — evict a key; 204 on success, 404 if missing",
+          "POST /v1/cache/bulk — bulk get/set for up to 128 keys; 400 if payload exceeds limit",
+          "GET /v1/cache/stats — hit ratio, eviction counts, connection usage"
+        ],
+        "ttl_semantics": "Default TTL 900 seconds; max TTL 86400 seconds; TTL=0 means no expiry but subject to eviction; expired keys return 404 and are purged by a background sweeper.",
+        "eviction_policies": [
+          "lru — evict least recently used (default)",
+          "lfu — evict least frequently used",
+          "ttl — evict soonest-expiring first",
+          "none — reject writes once memory limit reached (HTTP 507)"
+        ],
+        "limits": "Max 512 concurrent connections per client token; request rate limit 2000 requests/minute per token (HTTP 429 when exceeded); max value size 1 MiB.",
+        "error_semantics": "401 missing/invalid API token; 403 token valid but lacks cache scope; 404 key absent or expired; 429 rate limit exceeded with Retry-After header; 5xx server-side fault with retry-safe idempotent reads."
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "api",
+      "canonical_name": "CinderCache REST API v1.0",
+      "short_name": "Cache API v1.0",
+      "english_name": "CinderCache REST API v1.0",
+      "legal_name": "",
+      "aliases": [
+        "Cache API",
+        "CinderCache API"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "auth": "Bearer token in Authorization header; tokens issued via the developer console; token rotation every 90 days recommended.",
+        "pagination": "GET /v1/cache/keys supports cursor pagination: limit parameter (default 50, max 500) plus cursor token in response body; cursors valid for 5 minutes.",
+        "response_envelope": "All responses use {\"data\": ..., \"meta\": {...}} envelope; errors carry code, message, request_id fields.",
+        "idempotency": "Bulk POST accepts an Idempotency-Key header; replayed keys within 24 hours return the stored result.",
+        "error_codes": [
+          "CCH-1001 invalid_token (HTTP 401)",
+          "CCH-1002 insufficient_scope (HTTP 403)",
+          "CCH-2001 key_not_found (HTTP 404)",
+          "CCH-3001 rate_limited (HTTP 429)",
+          "CCH-4001 memory_exhausted (HTTP 507)",
+          "CCH-5000 internal_error (HTTP 500)"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "Odell Farrington",
+      "short_name": "Odell",
+      "english_name": "Odell Farrington",
+      "legal_name": "",
+      "aliases": [
+        "O. Farrington"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Principal Engineer, Cache Platform at Bramblewick; authored the architecture guide and eviction-policy deep dive.",
+        "bio": "Joined Bramblewick in 2019; previously worked on database internals; writes the quarterly capacity-planning notes and reviews all API contract changes.",
+        "quotes": [
+          "TTL is a lease, not a guarantee — the sweeper defines the real upper bound.",
+          "Choose the eviction policy by workload skew, not by intuition."
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "Kettle Harbor",
+      "short_name": "",
+      "english_name": "Kettle Harbor",
+      "legal_name": "",
+      "aliases": [
+        "Kettle Harbor Data Center"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Fictional primary data center hosting the CinderCache cluster used in all examples; region code kh-1.",
+        "details": "Region kh-1 endpoints use cache.kh-1.cindercache.example; a fictional secondary region (ashgrove-2) is mentioned only for failover guidance; latency between regions in examples is illustrative."
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "CinderCache",
+      "predicate": "Default TTL in seconds",
+      "value": 900,
+      "unit": "s",
+      "source_doc": "d6-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "CinderCache",
+      "predicate": "Maximum TTL in seconds",
+      "value": 86400,
+      "unit": "s",
+      "source_doc": "d6-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "CinderCache",
+      "predicate": "Maximum TTL in hours",
+      "value": 24,
+      "unit": "h",
+      "source_doc": "d6-026",
+      "derived_from": "86400 / 3600 = 24"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "CinderCache",
+      "predicate": "Maximum concurrent connections per client token",
+      "value": 512,
+      "unit": "",
+      "source_doc": "d6-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "CinderCache",
+      "predicate": "Request rate limit per token per minute",
+      "value": 2000,
+      "unit": "requests/min",
+      "source_doc": "d6-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "CinderCache",
+      "predicate": "Maximum value size",
+      "value": 1,
+      "unit": "MiB",
+      "source_doc": "d6-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "CinderCache REST API v1.0",
+      "predicate": "Bulk operation maximum keys per request",
+      "value": 128,
+      "unit": "keys",
+      "source_doc": "d6-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "CinderCache REST API v1.0",
+      "predicate": "Default page size for key listing",
+      "value": 50,
+      "unit": "items",
+      "source_doc": "d6-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "CinderCache REST API v1.0",
+      "predicate": "Maximum page size for key listing",
+      "value": 500,
+      "unit": "items",
+      "source_doc": "d6-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "CinderCache REST API v1.0",
+      "predicate": "Cursor validity window",
+      "value": 5,
+      "unit": "min",
+      "source_doc": "d6-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "CinderCache REST API v1.0",
+      "predicate": "Idempotency key retention",
+      "value": 24,
+      "unit": "h",
+      "source_doc": "d6-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "CinderCache REST API v1.0",
+      "predicate": "Recommended token rotation interval",
+      "value": 90,
+      "unit": "days",
+      "source_doc": "d6-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "CinderCache",
+      "predicate": "Rate limit per second equivalent",
+      "value": 33.3,
+      "unit": "requests/s",
+      "source_doc": "d6-029",
+      "derived_from": "2000 / 60 ≈ 33.3"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "CinderCache",
+      "predicate": "Cache hit ratio observed in reference workload",
+      "value": 87.5,
+      "unit": "%",
+      "source_doc": "d6-028",
+      "derived_from": "7000 / 8000 * 100 = 87.5%"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "CinderCache",
+      "predicate": "Total requests in reference workload",
+      "value": 8000,
+      "unit": "requests",
+      "source_doc": "d6-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "CinderCache",
+      "predicate": "Cache hits in reference workload",
+      "value": 7000,
+      "unit": "requests",
+      "source_doc": "d6-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "CinderCache",
+      "predicate": "Cache misses in reference workload",
+      "value": 1000,
+      "unit": "requests",
+      "source_doc": "d6-028",
+      "derived_from": "8000 - 7000 = 1000"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "CinderCache",
+      "predicate": "Key evictions in 24-hour benchmark",
+      "value": 3410,
+      "unit": "keys",
+      "source_doc": "d6-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "CinderCache",
+      "predicate": "Keys evicted per hour average",
+      "value": 142.1,
+      "unit": "keys/h",
+      "source_doc": "d6-028",
+      "derived_from": "3410 / 24 ≈ 142.1"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "CinderCache",
+      "predicate": "Memory limit in example cluster configuration",
+      "value": 16,
+      "unit": "GiB",
+      "source_doc": "d6-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "CinderCache",
+      "predicate": "Background sweeper interval",
+      "value": 60,
+      "unit": "s",
+      "source_doc": "d6-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "CinderCache",
+      "predicate": "Maximum sweeper purge delay beyond expiry",
+      "value": 60,
+      "unit": "s",
+      "source_doc": "d6-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "CinderCache",
+      "predicate": "Example TTL used in quickstart cURL",
+      "value": 300,
+      "unit": "s",
+      "source_doc": "d6-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "CinderCache",
+      "predicate": "Retry-After header value on HTTP 429 in examples",
+      "value": 30,
+      "unit": "s",
+      "source_doc": "d6-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "CinderCache",
+      "predicate": "Maximum client-side connection pool size recommended",
+      "value": 64,
+      "unit": "connections",
+      "source_doc": "d6-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "Bramblewick Software Ltd.",
+      "predicate": "Year founded",
+      "value": "2018-01-01",
+      "unit": "",
+      "source_doc": "d6-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "CinderCache",
+      "predicate": "v1.0 general availability date",
+      "value": "2025-03-17",
+      "unit": "",
+      "source_doc": "d6-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "CinderCache",
+      "predicate": "v0.9 end-of-support date",
+      "value": "2025-09-30",
+      "unit": "",
+      "source_doc": "d6-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "CinderCache",
+      "predicate": "Days between GA and v0.9 end of support",
+      "value": 197,
+      "unit": "days",
+      "source_doc": "d6-030",
+      "derived_from": "2025-03-17 to 2025-09-30 = 197 days"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "CinderCache",
+      "predicate": "Number of documented HTTP error codes",
+      "value": 6,
+      "unit": "codes",
+      "source_doc": "d6-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "CinderCache",
+      "predicate": "Number of supported eviction policies",
+      "value": 4,
+      "unit": "policies",
+      "source_doc": "d6-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "CinderCache",
+      "predicate": "p99 read latency in benchmark",
+      "value": 4.2,
+      "unit": "ms",
+      "source_doc": "d6-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "CinderCache",
+      "predicate": "Mean read latency in benchmark",
+      "value": 1.8,
+      "unit": "ms",
+      "source_doc": "d6-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "CinderCache",
+      "predicate": "p99 latency over mean ratio",
+      "value": 2.3,
+      "unit": "x",
+      "source_doc": "d6-028",
+      "derived_from": "4.2 / 1.8 ≈ 2.3"
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d6-026",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "api_reference_manual"
+    },
+    {
+      "doc_id": "d6-027",
+      "format": "md",
+      "version": "v1.0",
+      "role": "developer_guide"
+    },
+    {
+      "doc_id": "d6-028",
+      "format": "md",
+      "version": "v1.0",
+      "role": "architecture_deep_dive"
+    },
+    {
+      "doc_id": "d6-029",
+      "format": "md",
+      "version": "v1.0",
+      "role": "quickstart_tutorial"
+    },
+    {
+      "doc_id": "d6-030",
+      "format": "md",
+      "version": "v1.0",
+      "role": "operations_runbook_release_notes"
+    }
+  ]
+}

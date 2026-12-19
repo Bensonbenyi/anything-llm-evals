@@ -1,0 +1,1111 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d1-050",
+    "title": "朔野 G6常见问题与保修条款（v2.3）",
+    "domain": "D1",
+    "sub_domain": "D1.2 小家电与个护",
+    "format": "md",
+    "doc_version": "v2.3",
+    "summary": "本文档汇总朔野 G6 便携式筋膜枪在售前咨询、日常使用、保养维护、版本区分及售后保修等环节的常见问题，并附完整保修条款。文档版本为 v2.3，由朔野运动康复设备（虚构）有限公司编制，与《朔野 G6 使用说明书（v2.3）》等文档属同一产品文档簇。",
+    "topics": [
+      "朔野 G6",
+      "便携式筋膜枪",
+      "产品参数",
+      "常见问题",
+      "保修条款",
+      "版本区分",
+      "力度档位",
+      "电池续航",
+      "充电",
+      "运行噪声",
+      "重量尺寸",
+      "使用步骤",
+      "按摩头",
+      "禁止使用部位",
+      "特殊人群使用限制",
+      "清洁保养",
+      "存放要求",
+      "按摩头更换",
+      "版本差异",
+      "保修范围",
+      "免费保修排除情形",
+      "售后服务流程",
+      "保修凭证",
+      "保修期外服务",
+      "附则"
+    ],
+    "entities": [
+      {
+        "name": "朔野 G6",
+        "type": "product",
+        "aliases": [
+          "Shuoye G6",
+          "SY-G6L"
+        ]
+      },
+      {
+        "name": "朔野 G6（v2.2）",
+        "type": "product",
+        "aliases": [
+          "SY-G6K"
+        ]
+      },
+      {
+        "name": "朔野康复",
+        "type": "organization",
+        "aliases": [
+          "朔野运动康复设备（虚构）有限公司"
+        ]
+      },
+      {
+        "name": "按摩头套装 PH-G6",
+        "type": "product",
+        "aliases": [
+          "Massage Heads PH-G6",
+          "PH-G6"
+        ]
+      },
+      {
+        "name": "Type-C",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "朔野 G6 v2.2",
+        "type": "product",
+        "aliases": [
+          "SY-G6K"
+        ]
+      },
+      {
+        "name": "朔野 G6 上一代",
+        "type": "product",
+        "aliases": [
+          "SY-G6K"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-12",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.3"
+    },
+    "sections": [
+      {
+        "heading": "一、文档说明",
+        "chunk_ids": [
+          "c1aa3069-6912-4004-8647-a122ffe62718",
+          "46147373-7781-4d3e-bbfb-f9c349345a78"
+        ]
+      },
+      {
+        "heading": "二、产品参数常见问题",
+        "chunk_ids": [
+          "37fec822-1266-4347-8bfe-7a0581cd8ced"
+        ]
+      },
+      {
+        "heading": "2.4 电池容量和续航表现如何？",
+        "chunk_ids": [
+          "b390d7fe-7e9d-448f-a997-105bbeeafc01"
+        ]
+      },
+      {
+        "heading": "2.5 充电需要多长时间？使用什么接口？",
+        "chunk_ids": [
+          "b390d7fe-7e9d-448f-a997-105bbeeafc01"
+        ]
+      },
+      {
+        "heading": "2.6 运行噪声有多大？会不会打扰别人？",
+        "chunk_ids": [
+          "128000d2-f670-4290-86a7-6611bc3400d7"
+        ]
+      },
+      {
+        "heading": "2.7 整机重量和尺寸是多少？便携性如何？",
+        "chunk_ids": [
+          "128000d2-f670-4290-86a7-6611bc3400d7"
+        ]
+      },
+      {
+        "heading": "3.1 首次使用应按什么步骤操作？",
+        "chunk_ids": [
+          "128000d2-f670-4290-86a7-6611bc3400d7"
+        ]
+      },
+      {
+        "heading": "3.2 单个部位可以使用多久？",
+        "chunk_ids": [
+          "128000d2-f670-4290-86a7-6611bc3400d7",
+          "452cc730-e9a0-4089-8967-a3dd2d5d67fe"
+        ]
+      },
+      {
+        "heading": "3.3 四种按摩头分别适用于什么场景？",
+        "chunk_ids": [
+          "452cc730-e9a0-4089-8967-a3dd2d5d67fe"
+        ]
+      },
+      {
+        "heading": "3.4 按摩头如何安装与更换？",
+        "chunk_ids": [
+          "452cc730-e9a0-4089-8967-a3dd2d5d67fe"
+        ]
+      },
+      {
+        "heading": "3.5 哪些部位与场景禁止使用？",
+        "chunk_ids": [
+          "d2ceb659-ad87-401c-87d4-9225fd9bd817"
+        ]
+      },
+      {
+        "heading": "3.6 特殊人群使用有什么限制？",
+        "chunk_ids": [
+          "d2ceb659-ad87-401c-87d4-9225fd9bd817"
+        ]
+      },
+      {
+        "heading": "4.1 日常如何清洁保养？",
+        "chunk_ids": [
+          "d2ceb659-ad87-401c-87d4-9225fd9bd817"
+        ]
+      },
+      {
+        "heading": "4.2 长期不用时应如何存放？",
+        "chunk_ids": [
+          "d2ceb659-ad87-401c-87d4-9225fd9bd817",
+          "d203aa2a-18e3-4c0d-9945-5d84e7f254a7"
+        ]
+      },
+      {
+        "heading": "4.3 按摩头破损或老化怎么办？",
+        "chunk_ids": [
+          "d203aa2a-18e3-4c0d-9945-5d84e7f254a7"
+        ]
+      },
+      {
+        "heading": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+        "chunk_ids": [
+          "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+          "e1a162ba-fdc3-4d59-8f73-b90472fff19f"
+        ]
+      },
+      {
+        "heading": "5.2 如何确认我手中的设备是哪个版本？",
+        "chunk_ids": [
+          "e1a162ba-fdc3-4d59-8f73-b90472fff19f"
+        ]
+      },
+      {
+        "heading": "5.3 旧版设备还能享受保修吗？",
+        "chunk_ids": [
+          "e1a162ba-fdc3-4d59-8f73-b90472fff19f"
+        ]
+      },
+      {
+        "heading": "6.1 保修期限",
+        "chunk_ids": [
+          "e1a162ba-fdc3-4d59-8f73-b90472fff19f"
+        ]
+      },
+      {
+        "heading": "6.2 保修范围",
+        "chunk_ids": [
+          "16954a57-2cf3-4330-b113-7f1311284ca3"
+        ]
+      },
+      {
+        "heading": "6.3 不属于免费保修范围的情形",
+        "chunk_ids": [
+          "16954a57-2cf3-4330-b113-7f1311284ca3"
+        ]
+      },
+      {
+        "heading": "6.4 售后服务流程",
+        "chunk_ids": [
+          "16954a57-2cf3-4330-b113-7f1311284ca3"
+        ]
+      },
+      {
+        "heading": "6.5 保修凭证",
+        "chunk_ids": [
+          "d8ca9615-5802-4af8-9639-d5389c2261bc"
+        ]
+      },
+      {
+        "heading": "6.6 保修期外服务",
+        "chunk_ids": [
+          "d8ca9615-5802-4af8-9639-d5389c2261bc"
+        ]
+      },
+      {
+        "heading": "七、附则",
+        "chunk_ids": [
+          "d8ca9615-5802-4af8-9639-d5389c2261bc"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d1-050-c001",
+      "doc_id": "d1-050",
+      "chunk_id": "c1aa3069-6912-4004-8647-a122ffe62718",
+      "claim_type": "fact",
+      "section": "一、文档说明",
+      "subject": "朔野 G6",
+      "predicate": "产品类别",
+      "object": "便携式筋膜枪",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c002",
+      "doc_id": "d1-050",
+      "chunk_id": "c1aa3069-6912-4004-8647-a122ffe62718",
+      "claim_type": "fact",
+      "section": "一、文档说明",
+      "subject": "朔野 G6常见问题与保修条款",
+      "predicate": "适用文档版本",
+      "object": "v2.3",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c003",
+      "doc_id": "d1-050",
+      "chunk_id": "c1aa3069-6912-4004-8647-a122ffe62718",
+      "claim_type": "temporal",
+      "section": "一、文档说明",
+      "subject": "朔野 G6常见问题与保修条款（v2.3）",
+      "predicate": "发布日期",
+      "object": "2025-12",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c004",
+      "doc_id": "d1-050",
+      "chunk_id": "c1aa3069-6912-4004-8647-a122ffe62718",
+      "claim_type": "fact",
+      "section": "一、文档说明",
+      "subject": "朔野 G6常见问题与保修条款（v2.3）",
+      "predicate": "编制单位",
+      "object": "朔野运动康复设备（虚构）有限公司（以下简称“朔野康复”）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c005",
+      "doc_id": "d1-050",
+      "chunk_id": "c1aa3069-6912-4004-8647-a122ffe62718",
+      "claim_type": "fact",
+      "section": "一、文档说明",
+      "subject": "朔野康复服务热线",
+      "predicate": "服务时间",
+      "object": "每日 08:30 至 20:30",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c006",
+      "doc_id": "d1-050",
+      "chunk_id": "46147373-7781-4d3e-bbfb-f9c349345a78",
+      "claim_type": "fact",
+      "section": "一、文档说明",
+      "subject": "朔野 G6",
+      "predicate": "整机质量",
+      "object": "0.85 kg",
+      "normalized": {
+        "value": "0.85",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c007",
+      "doc_id": "d1-050",
+      "chunk_id": "46147373-7781-4d3e-bbfb-f9c349345a78",
+      "claim_type": "fact",
+      "section": "一、文档说明",
+      "subject": "朔野 G6",
+      "predicate": "外形尺寸",
+      "object": "185×88×52 mm",
+      "normalized": {
+        "value": "185×88×52",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c008",
+      "doc_id": "d1-050",
+      "chunk_id": "46147373-7781-4d3e-bbfb-f9c349345a78",
+      "claim_type": "fact",
+      "section": "一、文档说明",
+      "subject": "朔野 G6",
+      "predicate": "充电接口类型",
+      "object": "Type-C",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c009",
+      "doc_id": "d1-050",
+      "chunk_id": "46147373-7781-4d3e-bbfb-f9c349345a78",
+      "claim_type": "fact",
+      "section": "一、文档说明",
+      "subject": "朔野 G6",
+      "predicate": "力度调节档位数",
+      "object": "五档",
+      "normalized": {
+        "value": "5",
+        "unit": "档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c010",
+      "doc_id": "d1-050",
+      "chunk_id": "37fec822-1266-4347-8bfe-7a0581cd8ced",
+      "claim_type": "numeric",
+      "section": "二、产品参数常见问题",
+      "subject": "朔野 G6（v2.3）",
+      "predicate": "最高转速",
+      "object": "3200 转/分钟",
+      "normalized": {
+        "value": "3200",
+        "unit": "转/分钟"
+      },
+      "confidence": "high",
+      "notes": "最高档位下测得"
+    },
+    {
+      "claim_id": "d1-050-c011",
+      "doc_id": "d1-050",
+      "chunk_id": "37fec822-1266-4347-8bfe-7a0581cd8ced",
+      "claim_type": "numeric",
+      "section": "二、产品参数常见问题",
+      "subject": "朔野 G6（v2.2，型号别名 SY-G6K）",
+      "predicate": "最高转速",
+      "object": "3000 转/分钟",
+      "normalized": {
+        "value": "3000",
+        "unit": "转/分钟"
+      },
+      "confidence": "high",
+      "notes": "上一代旧版，2024-12 发布"
+    },
+    {
+      "claim_id": "d1-050-c012",
+      "doc_id": "d1-050",
+      "chunk_id": "37fec822-1266-4347-8bfe-7a0581cd8ced",
+      "claim_type": "numeric",
+      "section": "二、产品参数常见问题",
+      "subject": "朔野 G6（v2.3）",
+      "predicate": "冲程深度",
+      "object": "12 mm",
+      "normalized": {
+        "value": "12",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c013",
+      "doc_id": "d1-050",
+      "chunk_id": "37fec822-1266-4347-8bfe-7a0581cd8ced",
+      "claim_type": "numeric",
+      "section": "二、产品参数常见问题",
+      "subject": "朔野 G6（v2.3）",
+      "predicate": "堵转力",
+      "object": "35 kg",
+      "normalized": {
+        "value": "35",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c014",
+      "doc_id": "d1-050",
+      "chunk_id": "37fec822-1266-4347-8bfe-7a0581cd8ced",
+      "claim_type": "numeric",
+      "section": "二、产品参数常见问题",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "冲程深度",
+      "object": "10 mm",
+      "normalized": {
+        "value": "10",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c015",
+      "doc_id": "d1-050",
+      "chunk_id": "37fec822-1266-4347-8bfe-7a0581cd8ced",
+      "claim_type": "numeric",
+      "section": "二、产品参数常见问题",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "堵转力",
+      "object": "30 kg",
+      "normalized": {
+        "value": "30",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c016",
+      "doc_id": "d1-050",
+      "chunk_id": "b390d7fe-7e9d-448f-a997-105bbeeafc01",
+      "claim_type": "numeric",
+      "section": "2.3 力度档位（本批chunk上文）",
+      "subject": "朔野 G6（v2.3）",
+      "predicate": "力度档位数量",
+      "object": "5 档",
+      "normalized": {
+        "value": "5",
+        "unit": "档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c017",
+      "doc_id": "d1-050",
+      "chunk_id": "b390d7fe-7e9d-448f-a997-105bbeeafc01",
+      "claim_type": "numeric",
+      "section": "2.3 力度档位（本批chunk上文）",
+      "subject": "朔野 G6 上一代（v2.2）",
+      "predicate": "力度档位数量",
+      "object": "3 档",
+      "normalized": {
+        "value": "3",
+        "unit": "档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c018",
+      "doc_id": "d1-050",
+      "chunk_id": "b390d7fe-7e9d-448f-a997-105bbeeafc01",
+      "claim_type": "numeric",
+      "section": "2.4 电池容量和续航表现如何？",
+      "subject": "朔野 G6",
+      "predicate": "电池容量",
+      "object": "2400 mAh",
+      "normalized": {
+        "value": "2400",
+        "unit": "mAh"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c019",
+      "doc_id": "d1-050",
+      "chunk_id": "b390d7fe-7e9d-448f-a997-105bbeeafc01",
+      "claim_type": "numeric",
+      "section": "2.4 电池容量和续航表现如何？",
+      "subject": "朔野 G6",
+      "predicate": "满电续航时间（标准测试条件参考值）",
+      "object": "约 6 小时",
+      "normalized": {
+        "value": "6",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "实际续航因档位、压力、连续使用时长而浮动"
+    },
+    {
+      "claim_id": "d1-050-c020",
+      "doc_id": "d1-050",
+      "chunk_id": "b390d7fe-7e9d-448f-a997-105bbeeafc01",
+      "claim_type": "numeric",
+      "section": "2.5 充电需要多长时间？使用什么接口？",
+      "subject": "朔野 G6",
+      "predicate": "充电接口类型",
+      "object": "Type-C",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c021",
+      "doc_id": "d1-050",
+      "chunk_id": "b390d7fe-7e9d-448f-a997-105bbeeafc01",
+      "claim_type": "numeric",
+      "section": "2.5 充电需要多长时间？使用什么接口？",
+      "subject": "朔野 G6",
+      "predicate": "从电量耗尽到充满所需时间",
+      "object": "约 2.5 小时",
+      "normalized": {
+        "value": "2.5",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c022",
+      "doc_id": "d1-050",
+      "chunk_id": "128000d2-f670-4290-86a7-6611bc3400d7",
+      "claim_type": "numeric",
+      "section": "2.6 运行噪声有多大？会不会打扰别人？",
+      "subject": "朔野 G6",
+      "predicate": "正常运行噪声",
+      "object": "约 45 dB(A)",
+      "normalized": {
+        "value": "45",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c023",
+      "doc_id": "d1-050",
+      "chunk_id": "128000d2-f670-4290-86a7-6611bc3400d7",
+      "claim_type": "numeric",
+      "section": "2.7 整机重量和尺寸是多少？便携性如何？",
+      "subject": "朔野 G6",
+      "predicate": "整机质量",
+      "object": "0.85 kg",
+      "normalized": {
+        "value": "0.85",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c024",
+      "doc_id": "d1-050",
+      "chunk_id": "128000d2-f670-4290-86a7-6611bc3400d7",
+      "claim_type": "numeric",
+      "section": "2.7 整机重量和尺寸是多少？便携性如何？",
+      "subject": "朔野 G6",
+      "predicate": "外形尺寸",
+      "object": "185×88×52 mm",
+      "normalized": {
+        "value": "185×88×52",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c025",
+      "doc_id": "d1-050",
+      "chunk_id": "128000d2-f670-4290-86a7-6611bc3400d7",
+      "claim_type": "procedure",
+      "section": "3.1 首次使用应按什么步骤操作？",
+      "subject": "朔野 G6 首次使用",
+      "predicate": "推荐操作步骤",
+      "object": "1.选择合适按摩头并插入接口；2.长按电源键开机；3.按档位键选择力度；4.将按摩头轻贴目标肌群缓慢移动；5.每部位使用不超过十分钟",
+      "confidence": "high",
+      "notes": "摘自产品说明书"
+    },
+    {
+      "claim_id": "d1-050-c026",
+      "doc_id": "d1-050",
+      "chunk_id": "452cc730-e9a0-4089-8967-a3dd2d5d67fe",
+      "claim_type": "numeric",
+      "section": "3.2 单个部位可以使用多久？",
+      "subject": "朔野 G6 单部位按摩时长",
+      "predicate": "单部位使用时长上限",
+      "object": "不超过 10 分钟",
+      "normalized": {
+        "value": "10",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": "3.1 中写作十分钟，3.2 中写作 10 分钟"
+    },
+    {
+      "claim_id": "d1-050-c027",
+      "doc_id": "d1-050",
+      "chunk_id": "452cc730-e9a0-4089-8967-a3dd2d5d67fe",
+      "claim_type": "relation",
+      "section": "3.3 四种按摩头分别适用于什么场景？",
+      "subject": "朔野 G6 随附按摩头",
+      "predicate": "随附按摩头种类",
+      "object": "球形按摩头、扁平按摩头、圆柱按摩头和 U 形按摩头各一个",
+      "confidence": "high",
+      "notes": "球形适合大面积肌群日常放松；扁平适合较平坦部位；圆柱适合针对性按压；U 形适合需避开特定结构的部位"
+    },
+    {
+      "claim_id": "d1-050-c028",
+      "doc_id": "d1-050",
+      "chunk_id": "452cc730-e9a0-4089-8967-a3dd2d5d67fe",
+      "claim_type": "fact",
+      "section": "3.4 按摩头如何安装与更换？",
+      "subject": "朔野 G6",
+      "predicate": "按摩头安装不到位时的操作限制",
+      "object": "禁止开机",
+      "confidence": "high",
+      "notes": "否则可能导致按摩头松脱或接口损坏"
+    },
+    {
+      "claim_id": "d1-050-c029",
+      "doc_id": "d1-050",
+      "chunk_id": "452cc730-e9a0-4089-8967-a3dd2d5d67fe",
+      "claim_type": "fact",
+      "section": "3.4 按摩头如何安装与更换？",
+      "subject": "朔野康复官方配件按摩头套装 PH-G6",
+      "predicate": "套装内容与材质",
+      "object": "内含球形头、扁平头、圆柱头、U 形头各一个，采用食品级硅胶外层，支持快速插拔，与朔野 G6 接口完全兼容",
+      "confidence": "high",
+      "notes": "英文名 Massage Heads PH-G6"
+    },
+    {
+      "claim_id": "d1-050-c030",
+      "doc_id": "d1-050",
+      "chunk_id": "d2ceb659-ad87-401c-87d4-9225fd9bd817",
+      "claim_type": "fact",
+      "section": "3.5 哪些部位与场景禁止使用？",
+      "subject": "朔野 G6 使用",
+      "predicate": "禁止使用的部位与场景",
+      "object": "禁止在骨骼突出处与关节处长时间停留；禁止用于头部与胸腹部",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c031",
+      "doc_id": "d1-050",
+      "chunk_id": "d2ceb659-ad87-401c-87d4-9225fd9bd817",
+      "claim_type": "fact",
+      "section": "3.6 特殊人群使用有什么限制？",
+      "subject": "配有心脏起搏器等医疗设备者",
+      "predicate": "使用建议",
+      "object": "使用前应咨询医生，确认是否可以接受此类按摩设备的刺激",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c032",
+      "doc_id": "d1-050",
+      "chunk_id": "d2ceb659-ad87-401c-87d4-9225fd9bd817",
+      "claim_type": "fact",
+      "section": "4.1 日常如何清洁保养？",
+      "subject": "朔野 G6 按摩头接口检查周期",
+      "predicate": "检查周期",
+      "object": "每三个月检查按摩头接口是否松动",
+      "normalized": {
+        "value": "3",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c033",
+      "doc_id": "d1-050",
+      "chunk_id": "d2ceb659-ad87-401c-87d4-9225fd9bd817",
+      "claim_type": "fact",
+      "section": "4.1 日常如何清洁保养？",
+      "subject": "朔野 G6 机身清洁",
+      "predicate": "清洁禁忌",
+      "object": "禁止浸泡机身，也不建议使用强腐蚀性清洁剂",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c034",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "fact",
+      "section": "4.2 长期不用时应如何存放？",
+      "subject": "朔野 G6 长期不用时的存放要求",
+      "predicate": "存放方式",
+      "object": "保持半电存放，存放位置应干燥、通风、避免阳光直射，并远离高温与潮湿环境",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c035",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "fact",
+      "section": "4.3 按摩头破损或老化怎么办？",
+      "subject": "朔野 G6 官方配件按摩头套装",
+      "predicate": "更换用配件型号",
+      "object": "PH-G6",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c036",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "numeric",
+      "section": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+      "subject": "朔野 G6 v2.2（上一代）",
+      "predicate": "最高转速",
+      "object": "3000 转/分钟",
+      "normalized": {
+        "value": "3000",
+        "unit": "转/分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c037",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "numeric",
+      "section": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+      "subject": "朔野 G6 v2.3（当前版本）",
+      "predicate": "最高转速",
+      "object": "3200 转/分钟",
+      "normalized": {
+        "value": "3200",
+        "unit": "转/分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c038",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "numeric",
+      "section": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+      "subject": "朔野 G6 v2.3（当前版本）",
+      "predicate": "冲程深度",
+      "object": "12 mm",
+      "normalized": {
+        "value": "12",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c039",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "numeric",
+      "section": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+      "subject": "朔野 G6 v2.3（当前版本）",
+      "predicate": "堵转力",
+      "object": "35 kg",
+      "normalized": {
+        "value": "35",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c040",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "numeric",
+      "section": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+      "subject": "朔野 G6 v2.3（当前版本）",
+      "predicate": "力度档位",
+      "object": "5 档",
+      "normalized": {
+        "value": "5",
+        "unit": "档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c041",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "temporal",
+      "section": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+      "subject": "朔野 G6 当前版本 v2.3",
+      "predicate": "发布时间",
+      "object": "2025-12",
+      "normalized": {
+        "value": "2025-12"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c042",
+      "doc_id": "d1-050",
+      "chunk_id": "d203aa2a-18e3-4c0d-9945-5d84e7f254a7",
+      "claim_type": "temporal",
+      "section": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+      "subject": "朔野 G6 上一代版本 v2.2",
+      "predicate": "发布时间",
+      "object": "2024-12",
+      "normalized": {
+        "value": "2024-12"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c043",
+      "doc_id": "d1-050",
+      "chunk_id": "e1a162ba-fdc3-4d59-8f73-b90472fff19f",
+      "claim_type": "fact",
+      "section": "5.1 v2.3 与上一代 v2.2 有哪些区别？",
+      "subject": "朔野 G6 v2.3",
+      "predicate": "新增功能与配件",
+      "object": "新增压力反馈灯环；配件清单随附圆柱按摩头、U 形按摩头、Type-C 充电线与收纳包",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c044",
+      "doc_id": "d1-050",
+      "chunk_id": "e1a162ba-fdc3-4d59-8f73-b90472fff19f",
+      "claim_type": "fact",
+      "section": "5.2 如何确认我手中的设备是哪个版本？",
+      "subject": "朔野 G6 型号别名",
+      "predicate": "版本对应的型号别名",
+      "object": "旧版（v2.2）型号别名为 SY-G6K，当前版本（v2.3）型号别名为 SY-G6L",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c045",
+      "doc_id": "d1-050",
+      "chunk_id": "e1a162ba-fdc3-4d59-8f73-b90472fff19f",
+      "claim_type": "fact",
+      "section": "5.2 如何确认我手中的设备是哪个版本？",
+      "subject": "朔野 G6 版本确认客服电话",
+      "predicate": "联系电话",
+      "object": "400-800-1010",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c046",
+      "doc_id": "d1-050",
+      "chunk_id": "e1a162ba-fdc3-4d59-8f73-b90472fff19f",
+      "claim_type": "fact",
+      "section": "5.3 旧版设备还能享受保修吗？",
+      "subject": "朔野 G6 旧版设备（v2.2）",
+      "predicate": "保修政策",
+      "object": "在保修期限内的旧版设备同样按照本文保修条款执行，保修范围、保修期限与售后流程均与当前版本保持一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c047",
+      "doc_id": "d1-050",
+      "chunk_id": "e1a162ba-fdc3-4d59-8f73-b90472fff19f",
+      "claim_type": "numeric",
+      "section": "6.1 保修期限",
+      "subject": "朔野 G6 整机",
+      "predicate": "保修期限",
+      "object": "1 年，自购买之日起计算",
+      "normalized": {
+        "value": "1",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c048",
+      "doc_id": "d1-050",
+      "chunk_id": "e1a162ba-fdc3-4d59-8f73-b90472fff19f",
+      "claim_type": "numeric",
+      "section": "6.1 保修期限",
+      "subject": "朔野 G6 电机",
+      "predicate": "保修期限",
+      "object": "2 年，自购买之日起计算",
+      "normalized": {
+        "value": "2",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c049",
+      "doc_id": "d1-050",
+      "chunk_id": "16954a57-2cf3-4330-b113-7f1311284ca3",
+      "claim_type": "fact",
+      "section": "6.2 保修范围",
+      "subject": "朔野康复",
+      "predicate": "保修期内对产品本身质量问题导致的非人为故障提供的服务",
+      "object": "免费维修",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c050",
+      "doc_id": "d1-050",
+      "chunk_id": "16954a57-2cf3-4330-b113-7f1311284ca3",
+      "claim_type": "fact",
+      "section": "6.2 保修范围",
+      "subject": "保修期内免费维修服务",
+      "predicate": "提供的服务方式",
+      "object": "上门检修与寄修服务两种方式",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c051",
+      "doc_id": "d1-050",
+      "chunk_id": "16954a57-2cf3-4330-b113-7f1311284ca3",
+      "claim_type": "fact",
+      "section": "6.2 保修范围",
+      "subject": "按摩头、充电线等随附配件",
+      "predicate": "耗材属性",
+      "object": "属正常耗材，按具体损耗情况处理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c052",
+      "doc_id": "d1-050",
+      "chunk_id": "16954a57-2cf3-4330-b113-7f1311284ca3",
+      "claim_type": "fact",
+      "section": "6.3 不属于免费保修范围的情形",
+      "subject": "机身因浸泡导致的故障",
+      "predicate": "是否属于免费保修范围",
+      "object": "不属于免费保修范围",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c053",
+      "doc_id": "d1-050",
+      "chunk_id": "16954a57-2cf3-4330-b113-7f1311284ca3",
+      "claim_type": "fact",
+      "section": "6.3 不属于免费保修范围的情形",
+      "subject": "按摩头破损",
+      "predicate": "处理方式",
+      "object": "属正常耗材损耗，可通过购买按摩头套装 PH-G6 完成替换",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c054",
+      "doc_id": "d1-050",
+      "chunk_id": "16954a57-2cf3-4330-b113-7f1311284ca3",
+      "claim_type": "fact",
+      "section": "6.4 售后服务流程",
+      "subject": "朔野康复服务热线",
+      "predicate": "服务时间",
+      "object": "每日 08:30 至 20:30",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c055",
+      "doc_id": "d1-050",
+      "chunk_id": "16954a57-2cf3-4330-b113-7f1311284ca3",
+      "claim_type": "numeric",
+      "section": "6.4 售后服务流程",
+      "subject": "朔野康复服务热线号码",
+      "predicate": "热线电话",
+      "object": "400-800-1010",
+      "normalized": {
+        "value": "400-800-1010"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c056",
+      "doc_id": "d1-050",
+      "chunk_id": "16954a57-2cf3-4330-b113-7f1311284ca3",
+      "claim_type": "procedure",
+      "section": "6.4 售后服务流程",
+      "subject": "寄修服务",
+      "predicate": "寄回要求",
+      "object": "将主机与随附说明书一并寄回，并妥善保留快递单号以便查询",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c057",
+      "doc_id": "d1-050",
+      "chunk_id": "d8ca9615-5802-4af8-9639-d5389c2261bc",
+      "claim_type": "fact",
+      "section": "6.5 保修凭证",
+      "subject": "申请保修",
+      "predicate": "所需凭证",
+      "object": "购买凭证（发票或有效订单记录），并说明机身版本信息",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c058",
+      "doc_id": "d1-050",
+      "chunk_id": "d8ca9615-5802-4af8-9639-d5389c2261bc",
+      "claim_type": "fact",
+      "section": "6.5 保修凭证",
+      "subject": "购买凭证遗失时的保修资格判断",
+      "predicate": "判断依据",
+      "object": "依据机身出厂信息合理判断保修资格",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c059",
+      "doc_id": "d1-050",
+      "chunk_id": "d8ca9615-5802-4af8-9639-d5389c2261bc",
+      "claim_type": "fact",
+      "section": "6.6 保修期外服务",
+      "subject": "保修期满后的设备",
+      "predicate": "提供的服务",
+      "object": "付费检修服务，收费标准以官方网站公示为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c060",
+      "doc_id": "d1-050",
+      "chunk_id": "d8ca9615-5802-4af8-9639-d5389c2261bc",
+      "claim_type": "fact",
+      "section": "七、附则",
+      "subject": "本保修条款",
+      "predicate": "适用的产品范围",
+      "object": "朔野 G6（v2.3，SY-G6L）以及保修期内的朔野 G6 上一代（v2.2，SY-G6K）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c061",
+      "doc_id": "d1-050",
+      "chunk_id": "d8ca9615-5802-4af8-9639-d5389c2261bc",
+      "claim_type": "fact",
+      "section": "七、附则",
+      "subject": "本条款内容与国家法律法规相抵触时",
+      "predicate": "以何者为准",
+      "object": "以国家法律法规为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-050-c062",
+      "doc_id": "d1-050",
+      "chunk_id": "d8ca9615-5802-4af8-9639-d5389c2261bc",
+      "claim_type": "fact",
+      "section": "七、附则",
+      "subject": "朔野康复",
+      "predicate": "对售后服务流程的权利",
+      "object": "保留在本条款框架内持续优化售后服务流程的权利，调整将在官网公示",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

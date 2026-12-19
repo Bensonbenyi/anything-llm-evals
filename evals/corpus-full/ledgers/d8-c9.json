@@ -1,0 +1,539 @@
+{
+  "cluster_id": "D8-c9",
+  "domain": "D8",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "云州博物馆",
+      "short_name": "云博",
+      "english_name": "Yunzhou Museum",
+      "legal_name": "云州博物馆（事业法人）",
+      "aliases": [
+        "云州博",
+        "云博"
+      ],
+      "version": "2025",
+      "attributes": {
+        "简介": "虚构地方综合性博物馆，位于云州市临湖新区湖畔文化街区，2025年推出新展并全面实行线上预约制",
+        "场馆要点": [
+          "主馆三层展陈区",
+          "一层设临展厅与讲解服务台",
+          "负一层文物修复观察窗",
+          "地下藏品库房不对外开放"
+        ],
+        "组织架构": [
+          "馆长办公室",
+          "展陈部",
+          "社会教育部",
+          "数字信息部",
+          "保护修复部"
+        ],
+        "参观制度": [
+          "线上实名预约",
+          "每周一闭馆（法定节假日顺延）",
+          "每日限流1.2万人次",
+          "特展厅需单独核销"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "work",
+      "canonical_name": "汐光遗珍——湖底沉船出水文物特展",
+      "short_name": "汐光遗珍特展",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "汐光特展",
+        "湖底沉船特展"
+      ],
+      "version": "2025",
+      "attributes": {
+        "展览主题": "以虚构的‘汐光号’沉船出水文物为主线，呈现古代湖运贸易与制瓷、漆木器工艺",
+        "单元结构": [
+          "第一单元：汐光号沉没之谜",
+          "第二单元：出水瓷器与窑口",
+          "第三单元：漆木器与商货",
+          "第四单元：打捞与保护",
+          "第五单元：数字重 sailing航迹复原"
+        ],
+        "重点展品": [
+          "青灰釉刻花执壶",
+          "杉木船板构件组",
+          "黑漆戗金食盒",
+          "湖砂结块货捆标本",
+          "沉船微缩复原模型"
+        ],
+        "展陈特色": [
+          "出水文物与数字影像并置",
+          "修复过程可视化展柜",
+          "观众可在观察窗观看工作人员现场修复"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "place",
+      "canonical_name": "临湖新区湖畔文化街区",
+      "short_name": "湖畔文化街区",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "临湖新区",
+        "湖畔街区"
+      ],
+      "version": "2025",
+      "attributes": {
+        "区位要点": [
+          "位于云州城北临湖新区",
+          "地铁 fictional‘湖滨线’湖畔站B口步行约500米",
+          "街区设非机动车停放区与旅游大巴落客点"
+        ],
+        "配套设施": [
+          "游客服务中心",
+          "公共停车场（收费）",
+          "街区文化市集",
+          "无障碍通道全覆盖"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "程叙白",
+      "short_name": "程馆长",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "云州博物馆馆长程叙白",
+        "策展负责人"
+      ],
+      "version": "2025",
+      "attributes": {
+        "小传": "虚构考古学与博物馆学背景出身的云州博物馆馆长，长期从事沉船与水下出土文物保护研究，‘汐光遗珍’特展总策展人",
+        "职责": [
+          "特展总体策划",
+          "媒体采访主谈人",
+          "开幕致辞",
+          "年度综述撰述指导"
+        ],
+        "引语主题": [
+          "展览策展理念",
+          "出水文物保护难度",
+          "预约制与限流安排",
+          "后续巡展意向"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "阮眠舟",
+      "short_name": "阮老师",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "金牌讲解员阮眠舟",
+        "社会教育部讲解员"
+      ],
+      "version": "2025",
+      "attributes": {
+        "小传": "虚构云州博物馆社会教育部资深讲解员，负责特展重点场次讲解与新讲解员带教",
+        "职责": [
+          "每日重点场次讲解",
+          "讲解词修订",
+          "讲解排期执行",
+          "观众问题收集反馈"
+        ],
+        "讲解特色": [
+          "以‘一件文物讲一段航程’串联全展线",
+          "结尾设五分钟自由提问环节",
+          "针对儿童场次使用互动卡片"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "api",
+      "canonical_name": "云州博物馆预约小程序",
+      "short_name": "云博预约小程序",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "云博预约",
+        "预约小程序"
+      ],
+      "version": "2025",
+      "attributes": {
+        "功能端点": [
+          "实名预约/取消（同一证件7日内限约3次）",
+          "特展门票核销码生成",
+          "讲解场次预约",
+          "限流余量实时查询",
+          "闭馆日提醒订阅"
+        ],
+        "预约规则": [
+          "提前7天放号，每日19:00统一释放次日名额",
+          "儿童需由成人随行并占用名额",
+          "爽约3次触发30日内限约"
+        ],
+        "错误语义": [
+          "名额已满返回排号候补提示",
+          "证件信息不一致拒绝核销",
+          "闭馆日选择直接拦截"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "汐光遗珍——湖底沉船出水文物特展",
+      "predicate": "展出文物总件数",
+      "value": 286,
+      "unit": "件",
+      "source_doc": "d8-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "汐光遗珍——湖底沉船出水文物特展",
+      "predicate": "重点展品件数",
+      "value": 32,
+      "unit": "件",
+      "source_doc": "d8-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "汐光遗珍——湖底沉船出水文物特展",
+      "predicate": "开展日期",
+      "value": "2025-05-18",
+      "unit": "",
+      "source_doc": "d8-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "汐光遗珍——湖底沉船出水文物特展",
+      "predicate": "闭展日期",
+      "value": "2025-10-08",
+      "unit": "",
+      "source_doc": "d8-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "汐光遗珍——湖底沉船出水文物特展",
+      "predicate": "总展期天数",
+      "value": 144,
+      "unit": "天",
+      "source_doc": "d8-041",
+      "derived_from": "(2025-05-18 至 2025-10-08 含首尾两端计算) = 144天"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "汐光遗珍——湖底沉船出水文物特展",
+      "predicate": "特展单元数量",
+      "value": 5,
+      "unit": "个",
+      "source_doc": "d8-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "汐光遗珍——湖底沉船出水文物特展",
+      "predicate": "特展期间博物馆周闭馆日数量（每周一闭馆）",
+      "value": 21,
+      "unit": "天",
+      "source_doc": "d8-042",
+      "derived_from": "144天/7天≈20.57，按实际周一计21个闭馆日"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "云州博物馆",
+      "predicate": "每日限流人次",
+      "value": 12000,
+      "unit": "人次",
+      "source_doc": "d8-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "云州博物馆",
+      "predicate": "特展期开放日总接待人次上限",
+      "value": 1476000,
+      "unit": "人次",
+      "source_doc": "d8-042",
+      "derived_from": "(144 - 21) * 12000 = 1476000"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "云州博物馆预约小程序",
+      "predicate": "特展期线上预约总量",
+      "value": 118000,
+      "unit": "人次",
+      "source_doc": "d8-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "云州博物馆预约小程序",
+      "predicate": "开展首日预约量",
+      "value": 8600,
+      "unit": "人次",
+      "source_doc": "d8-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "云州博物馆预约小程序",
+      "predicate": "开展首周累计预约量",
+      "value": 21500,
+      "unit": "人次",
+      "source_doc": "d8-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "云州博物馆",
+      "predicate": "免费预约名额占比",
+      "value": 60,
+      "unit": "%",
+      "source_doc": "d8-042",
+      "derived_from": "72000 / 120000 * 100 = 60%"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "云州博物馆",
+      "predicate": "特展免费预约名额总量",
+      "value": 72000,
+      "unit": "人次",
+      "source_doc": "d8-042",
+      "derived_from": "120000 * 60% = 72000"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "云州博物馆",
+      "predicate": "特展收费预约名额总量",
+      "value": 48000,
+      "unit": "人次",
+      "source_doc": "d8-042",
+      "derived_from": "120000 - 72000 = 48000"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "云州博物馆",
+      "predicate": "特展期讲解总场次",
+      "value": 738,
+      "unit": "场",
+      "source_doc": "d8-044",
+      "derived_from": "(144 - 21) * 6 = 738"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "云州博物馆",
+      "predicate": "每日讲解场次",
+      "value": 6,
+      "unit": "场",
+      "source_doc": "d8-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "云州博物馆",
+      "predicate": "重点场次（含讲解员阮眠舟）数量",
+      "value": 48,
+      "unit": "场",
+      "source_doc": "d8-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "云州博物馆",
+      "predicate": "重点场次占讲解总场次比例",
+      "value": 6.5,
+      "unit": "%",
+      "source_doc": "d8-044",
+      "derived_from": "48 / 738 * 100 = 6.5%"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "云州博物馆",
+      "predicate": "讲解单场时长",
+      "value": 60,
+      "unit": "分钟",
+      "source_doc": "d8-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "云州博物馆",
+      "predicate": "讲解单场观众上限",
+      "value": 30,
+      "unit": "人",
+      "source_doc": "d8-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "云州博物馆",
+      "predicate": "讲解服务满座率（截至综述统计）",
+      "value": 94.6,
+      "unit": "%",
+      "source_doc": "d8-043",
+      "derived_from": "已约698场 / 738场 * 100 = 94.6%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "云州博物馆",
+      "predicate": "观众满意率",
+      "value": 96.2,
+      "unit": "%",
+      "source_doc": "d8-043",
+      "derived_from": "满意评价样本 5128 / 回收有效问卷 5331 * 100 = 96.2%"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "云州博物馆",
+      "predicate": "有效问卷回收数量",
+      "value": 5331,
+      "unit": "份",
+      "source_doc": "d8-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "云州博物馆",
+      "predicate": "满意评价样本数量",
+      "value": 5128,
+      "unit": "份",
+      "source_doc": "d8-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "云州博物馆",
+      "predicate": "特展门票收费标准（全价）",
+      "value": 60,
+      "unit": "元",
+      "source_doc": "d8-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "云州博物馆",
+      "predicate": "特展门票优惠票价格",
+      "value": 30,
+      "unit": "元",
+      "source_doc": "d8-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "云州博物馆",
+      "predicate": "同一证件7日内可预约次数",
+      "value": 3,
+      "unit": "次",
+      "source_doc": "d8-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "云州博物馆预约小程序",
+      "predicate": "名额释放时间（每日）",
+      "value": 19,
+      "unit": "时",
+      "source_doc": "d8-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "云州博物馆",
+      "predicate": "湖畔站步行至场馆时长",
+      "value": 8,
+      "unit": "分钟",
+      "source_doc": "d8-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "云州博物馆",
+      "predicate": "文创联名款品类数量",
+      "value": 12,
+      "unit": "款",
+      "source_doc": "d8-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "云州博物馆",
+      "predicate": "开幕首日实际入场人次",
+      "value": 8120,
+      "unit": "人次",
+      "source_doc": "d8-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "云州博物馆",
+      "predicate": "开幕首日入场人次占首日预约量比例",
+      "value": 94.4,
+      "unit": "%",
+      "source_doc": "d8-041",
+      "derived_from": "8120 / 8600 * 100 = 94.4%"
+    },
+    {
+      "fact_id": "F34",
+      "subject": "汐光遗珍——湖底沉船出水文物特展",
+      "predicate": "修复观察窗现场展示位数量",
+      "value": 6,
+      "unit": "个",
+      "source_doc": "d8-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "阮眠舟",
+      "predicate": "重点场次讲解带队数量（截至统计）",
+      "value": 41,
+      "unit": "场",
+      "source_doc": "d8-044",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d8-041",
+      "format": "pdf",
+      "version": "2025",
+      "role": "press_release"
+    },
+    {
+      "doc_id": "d8-042",
+      "format": "md",
+      "version": "2025",
+      "role": "visit_notice"
+    },
+    {
+      "doc_id": "d8-043",
+      "format": "md",
+      "version": "2025",
+      "role": "annual_review"
+    },
+    {
+      "doc_id": "d8-044",
+      "format": "md",
+      "version": "2025",
+      "role": "tour_schedule"
+    },
+    {
+      "doc_id": "d8-045",
+      "format": "md",
+      "version": "2025",
+      "role": "interview_article"
+    }
+  ]
+}

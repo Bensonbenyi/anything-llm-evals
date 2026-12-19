@@ -1,0 +1,585 @@
+{
+  "cluster_id": "D4-c9",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "栖岭大学语言与信息计算实验室",
+      "short_name": "栖岭LIC实验室",
+      "english_name": "Qiling Lab of Language and Information Computing",
+      "legal_name": "栖岭大学语言与信息计算实验室",
+      "aliases": [
+        "QLIC",
+        "栖岭实验室"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "机构简介": "虚构高校实验室，研究方向为检索增强生成（RAG）的评测方法与基准构建",
+        "部门结构": [
+          "评测方法组",
+          "数据构建组",
+          "标注运营组"
+        ],
+        "本研究角色": [
+          "设计题目配额与难度分层方案",
+          "组织标注与一致性审计",
+          "发布基准与复现材料"
+        ],
+        "发布渠道": "实验室官网基准页与开放数据存档（域名均为 .example）"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "work",
+      "canonical_name": "阅衡基准",
+      "short_name": "阅衡",
+      "english_name": "YueHeng-Bench",
+      "legal_name": "",
+      "aliases": [
+        "YueHeng-Bench",
+        "阅衡RAG评测基准",
+        "阅衡数据集"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "定位": "面向RAG系统的检索与问答一体化评测基准，强调题目配额、难度分布与标注一致性",
+        "题型构成": {
+          "事实型问答": "占40%，考察单文档事实抽取与核对",
+          "多跳问答": "占30%，需跨2–4个文档组合证据",
+          "表格数值问答": "占20%，答案来自结构化表格",
+          "对抗性问答": "占10%，正文无答案或含误导线索，考察拒答能力"
+        },
+        "难度分层": {
+          "简单": "占50%，单文档单线索",
+          "中等": "占40%，双线索或轻推理",
+          "困难": "占10%，需多跳或数值比较"
+        },
+        "文档库": "来自虚构开放语料的12,800篇文档，含纯文本与表格文档",
+        "数据划分": "训练/开发/测试 = 60%/20%/20%",
+        "标注规范": "六名标注员按《阅衡基准标注指南》执行，35%题目双标注，冲突仲裁流程三步",
+        "配额算法": "采用题衡配额算法在题型×难度二维格子上按目标配额分配题目",
+        "禁止项": "不得复用其他基准的题目模板；每题必须挂接证据文档编号"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "api",
+      "canonical_name": "题衡配额算法",
+      "short_name": "题衡",
+      "english_name": "QuotaBalance",
+      "legal_name": "",
+      "aliases": [
+        "QuotaBalance",
+        "题衡配额法"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "核心思想": "将题型×难度构成二维格子，用最小成本流在格子间搬运题目以满足目标配额并保持难度边际分布",
+        "输入": [
+          "候选题池（含题型、难度、证据覆盖标签）",
+          "目标配额表",
+          "配额松弛上限"
+        ],
+        "输出": "满足配额的最终题集及每格实际数量报告",
+        "关键约束": [
+          "每格数量与目标配额偏差不超过松弛上限",
+          "证据文档重复使用次数上限",
+          "难度边际分布保持目标比例"
+        ],
+        "失败语义": "无可行分配时返回不可行原因（哪一格候选不足）",
+        "消融对照": "关闭配额约束即退化为按难度随机抽样"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "湛清越",
+      "short_name": "",
+      "english_name": "Qingyue Zhan",
+      "legal_name": "",
+      "aliases": [
+        "Q. Zhan"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "第一作者，栖岭大学语言与信息计算实验室助理研究员",
+        "分工": [
+          "提出题衡配额算法并推导其可行性条件",
+          "主笔方法章节与实验设计",
+          "负责结果表与附录复算脚本的一致性核对"
+        ],
+        "小传": "评测方法方向，关注基准构建中的分布偏差与可复算性",
+        "引语主题": "「配额不是装饰，而是让结论在格子上可被复查的前提」"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "柏砚秋",
+      "short_name": "",
+      "english_name": "Yanqiu Bai",
+      "legal_name": "",
+      "aliases": [
+        "Y. Bai"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "第二作者，栖岭大学语言与信息计算实验室博士研究生",
+        "分工": [
+          "搭建标注平台与双标注抽样流程",
+          "计算Kappa与Krippendorff's Alpha",
+          "撰写标注指南的分歧处理章节"
+        ],
+        "小传": "数据构建方向，关注标注一致性与仲裁流程设计",
+        "引语主题": "「一致性指标是基准可信度的体检报告」"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "温叙宁",
+      "short_name": "",
+      "english_name": "Xuning Wen",
+      "legal_name": "",
+      "aliases": [
+        "X. Wen"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "通信作者，栖岭大学语言与信息计算实验室研究员",
+        "分工": [
+          "统筹数据集卡与基准发布流程",
+          "审校结论与限制章节",
+          "对接复现说明中的环境与随机种子约定"
+        ],
+        "小传": "信息检索与问答方向，长期研究RAG评测的可复现性",
+        "引语主题": "「一个基准要经得起复算，才有资格谈 leaderboard」"
+      }
+    },
+    {
+      "entity_id": "E7",
+      "kind": "product",
+      "canonical_name": "栖檩检索器",
+      "short_name": "栖檩",
+      "english_name": "QiLin Retriever",
+      "legal_name": "",
+      "aliases": [
+        "QiLin-R",
+        "栖檩-1.3B",
+        "栖檩检索模型"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "定位": "论文中作为被测系统的稠密检索器，同时与稀疏基线对比",
+        "模块": [
+          "双塔编码模块",
+          "轻量重排模块",
+          "表格字段感知模块"
+        ],
+        "评测配置": [
+          "在阅衡基准测试集上评测",
+          "固定随机种子",
+          "报告Recall@5、nDCG@10、MRR@10与平均检索延迟"
+        ],
+        "基线": "BM25稀疏检索基线与未配额约束的随机抽样评测设置",
+        "限制": "对超长表格文档的分块策略仍在迭代"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "阅衡基准",
+      "predicate": "题目总数",
+      "value": 8600,
+      "unit": "题",
+      "source_doc": "d4-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "阅衡基准",
+      "predicate": "事实型问答题目数",
+      "value": 3440,
+      "unit": "题",
+      "source_doc": "d4-041",
+      "derived_from": "8600 * 0.4 = 3440"
+    },
+    {
+      "fact_id": "F3",
+      "subject": "阅衡基准",
+      "predicate": "多跳问答题目数",
+      "value": 2580,
+      "unit": "题",
+      "source_doc": "d4-041",
+      "derived_from": "8600 * 0.3 = 2580"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "阅衡基准",
+      "predicate": "表格数值问答题目数",
+      "value": 1720,
+      "unit": "题",
+      "source_doc": "d4-041",
+      "derived_from": "8600 * 0.2 = 1720"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "阅衡基准",
+      "predicate": "对抗性问答题目数",
+      "value": 860,
+      "unit": "题",
+      "source_doc": "d4-041",
+      "derived_from": "8600 * 0.1 = 860"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "阅衡基准",
+      "predicate": "简单难度题目数",
+      "value": 4300,
+      "unit": "题",
+      "source_doc": "d4-041",
+      "derived_from": "8600 * 0.5 = 4300"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "阅衡基准",
+      "predicate": "中等难度题目数",
+      "value": 3440,
+      "unit": "题",
+      "source_doc": "d4-041",
+      "derived_from": "8600 * 0.4 = 3440"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "阅衡基准",
+      "predicate": "困难难度题目数",
+      "value": 860,
+      "unit": "题",
+      "source_doc": "d4-041",
+      "derived_from": "8600 * 0.1 = 860"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "阅衡基准",
+      "predicate": "文档库文档总数",
+      "value": 12800,
+      "unit": "篇",
+      "source_doc": "d4-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "阅衡基准",
+      "predicate": "文档库平均文档长度",
+      "value": 1450,
+      "unit": "词",
+      "source_doc": "d4-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "阅衡基准",
+      "predicate": "训练集题目数",
+      "value": 5160,
+      "unit": "题",
+      "source_doc": "d4-044",
+      "derived_from": "8600 * 0.6 = 5160"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "阅衡基准",
+      "predicate": "开发集题目数",
+      "value": 1720,
+      "unit": "题",
+      "source_doc": "d4-044",
+      "derived_from": "8600 * 0.2 = 1720"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "阅衡基准",
+      "predicate": "测试集题目数",
+      "value": 1720,
+      "unit": "题",
+      "source_doc": "d4-044",
+      "derived_from": "8600 * 0.2 = 1720"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "阅衡基准",
+      "predicate": "标注员人数",
+      "value": 6,
+      "unit": "人",
+      "source_doc": "d4-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "阅衡基准",
+      "predicate": "双标注抽样比例",
+      "value": 35,
+      "unit": "%",
+      "source_doc": "d4-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "阅衡基准",
+      "predicate": "答案标注Cohen's Kappa",
+      "value": 0.83,
+      "unit": "",
+      "source_doc": "d4-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "阅衡基准",
+      "predicate": "难度标签Krippendorff's Alpha",
+      "value": 0.79,
+      "unit": "",
+      "source_doc": "d4-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "栖檩检索器",
+      "predicate": "参数量",
+      "value": 1300000000,
+      "unit": "个",
+      "source_doc": "d4-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "栖檩检索器",
+      "predicate": "测试集Recall@5",
+      "value": 0.71,
+      "unit": "",
+      "source_doc": "d4-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "栖檩检索器",
+      "predicate": "测试集nDCG@10",
+      "value": 0.63,
+      "unit": "",
+      "source_doc": "d4-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "栖檩检索器",
+      "predicate": "测试集MRR@10",
+      "value": 0.66,
+      "unit": "",
+      "source_doc": "d4-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "栖檩检索器",
+      "predicate": "平均检索延迟",
+      "value": 118,
+      "unit": "ms",
+      "source_doc": "d4-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "栖檩检索器",
+      "predicate": "相对BM25基线Recall@5提升",
+      "value": 9,
+      "unit": "个百分点",
+      "source_doc": "d4-041",
+      "derived_from": "(0.71 - 0.62) * 100 = 9"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "栖檩检索器",
+      "predicate": "相对BM25基线nDCG@10提升",
+      "value": 8,
+      "unit": "个百分点",
+      "source_doc": "d4-041",
+      "derived_from": "(0.63 - 0.55) * 100 = 8"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "栖檩检索器",
+      "predicate": "相对BM25基线MRR@10提升",
+      "value": 8,
+      "unit": "个百分点",
+      "source_doc": "d4-041",
+      "derived_from": "(0.66 - 0.58) * 100 = 8"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "栖檩检索器",
+      "predicate": "相对BM25基线延迟增加",
+      "value": 18,
+      "unit": "ms",
+      "source_doc": "d4-041",
+      "derived_from": "118 - 100 = 18"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "题衡配额算法",
+      "predicate": "消融（关闭配额约束）后nDCG@10",
+      "value": 0.6,
+      "unit": "",
+      "source_doc": "d4-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "题衡配额算法",
+      "predicate": "配额约束带来的nDCG@10提升",
+      "value": 3,
+      "unit": "个百分点",
+      "source_doc": "d4-042",
+      "derived_from": "(0.63 - 0.60) * 100 = 3"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "栖檩检索器",
+      "predicate": "简单难度题nDCG@10",
+      "value": 0.78,
+      "unit": "",
+      "source_doc": "d4-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "栖檩检索器",
+      "predicate": "中等难度题nDCG@10",
+      "value": 0.61,
+      "unit": "",
+      "source_doc": "d4-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "栖檩检索器",
+      "predicate": "困难难度题nDCG@10",
+      "value": 0.47,
+      "unit": "",
+      "source_doc": "d4-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "题衡配额算法",
+      "predicate": "配额松弛上限",
+      "value": 2,
+      "unit": "%",
+      "source_doc": "d4-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "题衡配额算法",
+      "predicate": "证据文档重复使用次数上限",
+      "value": 3,
+      "unit": "次",
+      "source_doc": "d4-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "阅衡基准",
+      "predicate": "交叉验证折数",
+      "value": 5,
+      "unit": "折",
+      "source_doc": "d4-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "阅衡基准",
+      "predicate": "随机种子",
+      "value": 42,
+      "unit": "",
+      "source_doc": "d4-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "阅衡基准",
+      "predicate": "对抗性问答拒答正确率（栖檩+重排）",
+      "value": 74,
+      "unit": "%",
+      "source_doc": "d4-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "阅衡基准",
+      "predicate": "对抗性问答拒答正确率（BM25基线）",
+      "value": 61,
+      "unit": "%",
+      "source_doc": "d4-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "阅衡基准",
+      "predicate": "对抗性问答拒答正确率提升",
+      "value": 13,
+      "unit": "个百分点",
+      "source_doc": "d4-042",
+      "derived_from": "74 - 61 = 13"
+    },
+    {
+      "fact_id": "F39",
+      "subject": "阅衡基准",
+      "predicate": "论文收稿日期",
+      "value": "2024-09-02",
+      "unit": "",
+      "source_doc": "d4-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F40",
+      "subject": "阅衡基准",
+      "predicate": "基准发布日期",
+      "value": "2024-12-20",
+      "unit": "",
+      "source_doc": "d4-044",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d4-041",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "main_paper"
+    },
+    {
+      "doc_id": "d4-042",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "supplementary_appendix"
+    },
+    {
+      "doc_id": "d4-043",
+      "format": "md",
+      "version": "v1.0",
+      "role": "annotation_guideline"
+    },
+    {
+      "doc_id": "d4-044",
+      "format": "md",
+      "version": "v1.0",
+      "role": "dataset_card"
+    },
+    {
+      "doc_id": "d4-045",
+      "format": "md",
+      "version": "v1.0",
+      "role": "reproduction_notes"
+    }
+  ]
+}

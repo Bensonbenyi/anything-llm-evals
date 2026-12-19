@@ -1,0 +1,342 @@
+{
+  "title": "LumenAuth Operations Workbook v1.4: Q1 2025 SLOs and Maintenance Windows",
+  "subtitle": "虚构声明：This workbook is fictional corpus content for RAG evaluation only; all entities, metrics and dates are invented and constitute no advice. 本工作簿为虚构语料，仅用于 RAG 评测，不构成任何建议。",
+  "version": "v1.4",
+  "publisher": "d6-015",
+  "sheets": [
+    {
+      "name": "Release Notes v1.4",
+      "headers": [
+        "Item",
+        "Detail",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Fictional disclaimer",
+          "Fictional corpus for RAG evaluation only; all entities, metrics and dates are invented and constitute no advice",
+          "Applies to every sheet in this workbook"
+        ],
+        [
+          "Document",
+          "LumenAuth Operations Workbook",
+          "d6-015"
+        ],
+        [
+          "API version",
+          "v1.4",
+          "Released 2025-03-17"
+        ],
+        [
+          "Vendor",
+          "Halocore Labs Ltd.",
+          "Northbridge Commerce Park, Building 7, Fernvale"
+        ],
+        [
+          "Release policy",
+          "Monthly minor releases; deprecations announced 180 days before removal",
+          "Company-wide policy"
+        ],
+        [
+          "v1.3 deprecation",
+          "Announced 2025-03-17",
+          "Same day as v1.4 release"
+        ],
+        [
+          "v1.3 end-of-life",
+          "2025-09-13",
+          "2025-03-17 + 180 days"
+        ],
+        [
+          "Regions",
+          "fv-east-1 (primary), fv-west-2 (failover)",
+          "Fernvale datacenter regions"
+        ],
+        [
+          "Maintainer",
+          "Priya Vantel",
+          "Principal Developer Advocate, priya.vantel@halocore.example"
+        ],
+        [
+          "Related documents",
+          "d6-011 API Reference, d6-012 Developer Guide, d6-013 Integration FAQ, d6-014 Error Code Catalog",
+          "All at v1.4"
+        ]
+      ]
+    },
+    {
+      "name": "Q1 2025 SLO Metrics",
+      "headers": [
+        "Metric",
+        "Measured Value",
+        "Target / SLO",
+        "Margin",
+        "Unit"
+      ],
+      "rows": [
+        [
+          "Availability Q1 2025",
+          "99.92",
+          "99.9 target",
+          "+0.02 percentage points",
+          "%"
+        ],
+        [
+          "Median p95 latency Q1 2025",
+          "240",
+          "300 SLO upper bound",
+          "20.0% below SLO",
+          "ms"
+        ],
+        [
+          "Total requests served Q1 2025",
+          "184500000",
+          "n/a",
+          "n/a",
+          "requests"
+        ],
+        [
+          "Availability margin explanation",
+          "99.92 - 99.9 = 0.02 percentage points above the 99.9 target",
+          "Computed",
+          "n/a",
+          "pp"
+        ],
+        [
+          "Latency margin explanation",
+          "(300 - 240) / 300 * 100 = 20.0% below the 300 ms SLO bound",
+          "Computed",
+          "n/a",
+          "%"
+        ]
+      ]
+    },
+    {
+      "name": "Rate Limits and 429",
+      "headers": [
+        "Item",
+        "Value",
+        "Unit",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Default rate limit",
+          "600",
+          "requests/minute",
+          "Per client"
+        ],
+        [
+          "Burst rate limit",
+          "900",
+          "requests/minute",
+          "Per client"
+        ],
+        [
+          "Burst headroom",
+          "300",
+          "requests/minute",
+          "900 - 600 = 300"
+        ],
+        [
+          "Burst headroom percentage",
+          "50.0",
+          "%",
+          "(900 - 600) / 600 * 100 = 50.0%"
+        ],
+        [
+          "Total requests served Q1 2025",
+          "184500000",
+          "requests",
+          "Baseline for 429 rate"
+        ],
+        [
+          "Total 429 responses Q1 2025",
+          "922500",
+          "responses",
+          "rate_limit_exceeded"
+        ],
+        [
+          "429 rate",
+          "0.5",
+          "%",
+          "922500 / 184500000 * 100 = 0.5%"
+        ],
+        [
+          "Minimum Retry-After for 429",
+          "1",
+          "seconds",
+          "Lower bound of header value"
+        ],
+        [
+          "Maximum Retry-After for 429",
+          "120",
+          "seconds",
+          "Upper bound of header value"
+        ],
+        [
+          "429 retryability",
+          "Retriable after Retry-After header",
+          "n/a",
+          "Per LumenAuth Error Code Catalog"
+        ],
+        [
+          "Non-retriable codes",
+          "401 invalid_token, 401 token_expired, 403 insufficient_scope, 403 org_suspended, 404 resource_not_found",
+          "n/a",
+          "Do not retry"
+        ],
+        [
+          "5xx retry policy",
+          "Retriable with exponential backoff up to 3 attempts",
+          "n/a",
+          "500 internal_error, 503 upstream_timeout"
+        ]
+      ]
+    },
+    {
+      "name": "Tier Quota Consumption",
+      "headers": [
+        "Tier",
+        "Monthly Quota",
+        "Unit",
+        "Relative Size",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Free integration tier",
+          "1000000",
+          "requests",
+          "1x",
+          "Entry tier quota"
+        ],
+        [
+          "Scale integration tier",
+          "20000000",
+          "requests",
+          "20x",
+          "20000000 / 1000000 = 20x"
+        ],
+        [
+          "Quota multiple",
+          "20",
+          "x",
+          "Scale over Free",
+          "Computed"
+        ]
+      ]
+    },
+    {
+      "name": "Maintenance Windows",
+      "headers": [
+        "Region",
+        "Window Start (UTC)",
+        "Duration",
+        "Unit",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "fv-east-1 (primary)",
+          "2025-06-14T02:00:00Z",
+          "90",
+          "minutes",
+          "Scheduled maintenance; failover to fv-west-2 expected"
+        ],
+        [
+          "fv-west-2 (failover)",
+          "Not scheduled",
+          "n/a",
+          "n/a",
+          "No maintenance window documented"
+        ],
+        [
+          "Timezone convention",
+          "All documented maintenance windows use UTC+0",
+          "n/a",
+          "n/a",
+          "Fernvale convention"
+        ],
+        [
+          "429 behavior during maintenance",
+          "Retry-After between 1 and 120 seconds",
+          "seconds",
+          "n/a",
+          "Clients should honor Retry-After header"
+        ]
+      ]
+    },
+    {
+      "name": "v1.3 EOL Checklist",
+      "headers": [
+        "Step",
+        "Action",
+        "Deadline / Value",
+        "Owner"
+      ],
+      "rows": [
+        [
+          "1",
+          "Confirm v1.3 end-of-life date",
+          "2025-09-13 (2025-03-17 + 180 days)",
+          "Integration teams"
+        ],
+        [
+          "2",
+          "Migrate to v1.4 base URL and endpoints",
+          "Before 2025-09-13",
+          "Integration teams"
+        ],
+        [
+          "3",
+          "Review token handling",
+          "Bearer token lifetime is 60 minutes via OAuth 2.0 client credentials",
+          "Integration teams"
+        ],
+        [
+          "4",
+          "Verify scope configuration",
+          "sessions.read, sessions.write, sessions.revoke (3 scopes)",
+          "Integration teams"
+        ],
+        [
+          "5",
+          "Check pagination settings",
+          "Cursor-based; default page size 50, max page size 200",
+          "Integration teams"
+        ],
+        [
+          "6",
+          "Confirm rate limit plan",
+          "600 requests/minute default, 900 burst",
+          "Integration teams"
+        ],
+        [
+          "7",
+          "Review retry logic",
+          "5xx retriable with exponential backoff up to 3 attempts; 429 retriable after Retry-After",
+          "Integration teams"
+        ],
+        [
+          "8",
+          "Consult Error Code Catalog",
+          "LumenAuth Error Code Catalog v1.4 lists 8 codes, 3 of them retriable (37.5%)",
+          "Integration teams"
+        ],
+        [
+          "9",
+          "Contact migration office-hours",
+          "Priya Vantel runs the program",
+          "Priya Vantel"
+        ],
+        [
+          "10",
+          "Verify token endpoint",
+          "POST /v1/oauth/token",
+          "Integration teams"
+        ]
+      ]
+    }
+  ]
+}

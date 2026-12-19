@@ -1,0 +1,530 @@
+{
+  "cluster_id": "D6-c1",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "NimbusGrid Technologies Ltd.",
+      "short_name": "NimbusGrid",
+      "english_name": "NimbusGrid Technologies Ltd.",
+      "legal_name": "NimbusGrid Technologies Ltd.",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "profile": "Fictional cloud software vendor operating the NimbusLedger ledger service",
+        "headquarters": "Fictional city of Veldhavn",
+        "support_email": "api-support@nimbusgrid.example",
+        "responsibilities": [
+          "publish API reference and migration guides",
+          "operate sandbox environment",
+          "manage deprecation timeline and developer notifications"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "api",
+      "canonical_name": "NimbusLedger API",
+      "short_name": "NimbusLedger",
+      "english_name": "NimbusLedger API",
+      "legal_name": "",
+      "aliases": [
+        "NimbusLedger Ledger Service API"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "base_url_sandbox": "https://sandbox.api.nimbusledger.example/v2",
+        "base_url_production": "https://api.nimbusledger.example/v2",
+        "v2_endpoints": [
+          "POST /v2/entries — create ledger entry",
+          "GET /v2/entries — list entries with cursor pagination",
+          "GET /v2/entries/{entry_id} — retrieve one entry",
+          "POST /v2/balances/query — query account balances",
+          "DELETE /v2/entries/{entry_id} — void an entry"
+        ],
+        "v2_auth": "Bearer token via OAuth2 client-credentials (Authorization: Bearer header)",
+        "v2_pagination": "cursor-based, default page_size=100, max page_size=500",
+        "v2_rate_limit": "1200 requests per minute per API key",
+        "renamed_fields_v2": [
+          "amountMinor (was amount_minor)",
+          "accountId (was account_id)",
+          "currencyCode (was currency_code)",
+          "postedAt (was posted_at)"
+        ],
+        "error_semantics": {
+          "401": "missing or invalid bearer token",
+          "403": "token valid but scope insufficient",
+          "404": "entry_id not found",
+          "429": "rate limit exceeded, honor Retry-After header",
+          "5xx": "server-side fault, safe to retry with backoff"
+        }
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "api",
+      "canonical_name": "NimbusLedger API v1.0",
+      "short_name": "NimbusLedger v1",
+      "english_name": "NimbusLedger API v1.0",
+      "legal_name": "",
+      "aliases": [
+        "Legacy NimbusLedger API"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "base_url": "https://api.nimbusledger.example/v1",
+        "v1_auth": "Static API key sent as X-Api-Key header",
+        "v1_pagination": "page-number pagination, default page_size=50, max page_size=200",
+        "v1_rate_limit": "600 requests per minute per API key",
+        "legacy_fields": [
+          "amount_minor",
+          "account_id",
+          "currency_code",
+          "posted_at"
+        ],
+        "deprecation": "deprecated at v2.0 GA; responses include Deprecation and Sunset headers"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "Marta Kellwyn",
+      "short_name": "Marta",
+      "english_name": "Marta Kellwyn",
+      "legal_name": "",
+      "aliases": [
+        "Principal API Architect"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Principal API Architect at NimbusGrid, owner of the v2.0 design",
+        "bio": "Joined NimbusGrid in the fictional year 2019; led the auth redesign from static API keys to OAuth2 bearer tokens",
+        "quoted_themes": [
+          "rationale for camelCase field naming",
+          "why cursor pagination replaced page numbers",
+          "migration guidance for high-volume integrators"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "Veldhavn Developer Summit",
+      "short_name": "Veldhavn Summit",
+      "english_name": "Veldhavn Developer Summit",
+      "legal_name": "",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "location": "Convention Hall, fictional city of Veldhavn",
+        "purpose": "Annual NimbusGrid developer conference where the v2.0 migration timeline was announced",
+        "sessions": [
+          "Keynote: The Road to NimbusLedger v2.0",
+          "Workshop: Migrating Pagination and Field Names",
+          "Office Hours with the API Platform Team"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "v1 GA release date",
+      "value": "2021-03-15",
+      "unit": "",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "NimbusLedger API",
+      "predicate": "v2.0 GA release date",
+      "value": "2024-06-10",
+      "unit": "",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "v1.0 deprecation announcement date",
+      "value": "2024-06-10",
+      "unit": "",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "v1.0 shutdown (sunset) date",
+      "value": "2025-06-30",
+      "unit": "",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "NimbusLedger API",
+      "predicate": "migration window length in days from v2 GA to v1 sunset",
+      "value": 385,
+      "unit": "days",
+      "source_doc": "d6-003",
+      "derived_from": "(2025-06-30 - 2024-06-10) in days = 385"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "NimbusLedger API",
+      "predicate": "v2 rate limit requests per minute",
+      "value": 1200,
+      "unit": "requests/minute",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "v1 rate limit requests per minute",
+      "value": 600,
+      "unit": "requests/minute",
+      "source_doc": "d6-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "NimbusLedger API",
+      "predicate": "rate limit increase from v1 to v2",
+      "value": 100,
+      "unit": "%",
+      "source_doc": "d6-003",
+      "derived_from": "(1200 - 600) / 600 * 100 = 100%"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "NimbusLedger API",
+      "predicate": "v2 default page size",
+      "value": 100,
+      "unit": "items",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "NimbusLedger API",
+      "predicate": "v2 maximum page size",
+      "value": 500,
+      "unit": "items",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "v1 default page size",
+      "value": 50,
+      "unit": "items",
+      "source_doc": "d6-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "v1 maximum page size",
+      "value": 200,
+      "unit": "items",
+      "source_doc": "d6-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "NimbusLedger API",
+      "predicate": "v2 default page size increase over v1",
+      "value": 100,
+      "unit": "%",
+      "source_doc": "d6-003",
+      "derived_from": "(100 - 50) / 50 * 100 = 100%"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "NimbusLedger API",
+      "predicate": "example page size used in guide request",
+      "value": 250,
+      "unit": "items",
+      "source_doc": "d6-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "NimbusLedger API",
+      "predicate": "number of v2 endpoints documented",
+      "value": 5,
+      "unit": "endpoints",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "NimbusLedger API",
+      "predicate": "number of renamed fields in v2",
+      "value": 4,
+      "unit": "fields",
+      "source_doc": "d6-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "NimbusLedger API",
+      "predicate": "sandbox access token lifetime",
+      "value": 3600,
+      "unit": "seconds",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "NimbusLedger API",
+      "predicate": "production access token lifetime",
+      "value": 7200,
+      "unit": "seconds",
+      "source_doc": "d6-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "NimbusLedger API",
+      "predicate": "429 response Retry-After guidance window",
+      "value": 60,
+      "unit": "seconds",
+      "source_doc": "d6-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "NimbusLedger API",
+      "predicate": "post-migration integration success rate in pilot cohort",
+      "value": 94.4,
+      "unit": "%",
+      "source_doc": "d6-003",
+      "derived_from": "85 / 90 * 100 = 94.4%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "NimbusLedger API",
+      "predicate": "number of pilot integrators in migration cohort",
+      "value": 90,
+      "unit": "integrators",
+      "source_doc": "d6-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "NimbusLedger API",
+      "predicate": "successful pilot migrations",
+      "value": 85,
+      "unit": "integrators",
+      "source_doc": "d6-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "NimbusLedger API",
+      "predicate": "failed pilot migrations",
+      "value": 5,
+      "unit": "integrators",
+      "source_doc": "d6-003",
+      "derived_from": "(90 - 85) = 5"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "NimbusLedger API",
+      "predicate": "median migration effort per integrator",
+      "value": 12,
+      "unit": "engineer-hours",
+      "source_doc": "d6-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "Veldhavn Developer Summit",
+      "predicate": "summit date of v2 announcement",
+      "value": "2024-05-22",
+      "unit": "",
+      "source_doc": "d6-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "Veldhavn Developer Summit",
+      "predicate": "summit attendee count",
+      "value": 640,
+      "unit": "attendees",
+      "source_doc": "d6-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "Veldhavn Developer Summit",
+      "predicate": "workshop seats for migration session",
+      "value": 180,
+      "unit": "seats",
+      "source_doc": "d6-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "Veldhavn Developer Summit",
+      "predicate": "workshop registration fill rate",
+      "value": 97.8,
+      "unit": "%",
+      "source_doc": "d6-005",
+      "derived_from": "176 registrations / 180 seats * 100 = 97.8%"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "Veldhavn Developer Summit",
+      "predicate": "workshop registrations received",
+      "value": 176,
+      "unit": "registrations",
+      "source_doc": "d6-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "NimbusLedger API",
+      "predicate": "p95 GET /v2/entries latency",
+      "value": 140,
+      "unit": "ms",
+      "source_doc": "d6-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "p95 GET /v1/entries latency",
+      "value": 210,
+      "unit": "ms",
+      "source_doc": "d6-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "NimbusLedger API",
+      "predicate": "p95 latency reduction v1 to v2",
+      "value": 33.3,
+      "unit": "%",
+      "source_doc": "d6-003",
+      "derived_from": "(210 - 140) / 210 * 100 = 33.3%"
+    },
+    {
+      "fact_id": "F33",
+      "subject": "NimbusLedger API",
+      "predicate": "first reminder email before sunset",
+      "value": "2025-03-31",
+      "unit": "",
+      "source_doc": "d6-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "NimbusLedger API",
+      "predicate": "final reminder email before sunset",
+      "value": "2025-06-16",
+      "unit": "",
+      "source_doc": "d6-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "NimbusLedger API",
+      "predicate": "deprecation header Sunset example date",
+      "value": "2025-06-30",
+      "unit": "",
+      "source_doc": "d6-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "NimbusLedger API",
+      "predicate": "example bearer token string length",
+      "value": 32,
+      "unit": "characters",
+      "source_doc": "d6-004",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "authentication",
+      "old_value": "Static API key in X-Api-Key header",
+      "new_value": "OAuth2 client-credentials bearer token in Authorization header"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "field naming",
+      "old_value": "snake_case fields: amount_minor, account_id, currency_code, posted_at",
+      "new_value": "camelCase fields: amountMinor, accountId, currencyCode, postedAt"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "pagination",
+      "old_value": "page-number pagination, default page_size=50, max 200",
+      "new_value": "cursor pagination, default page_size=100, max 500"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "rate limit",
+      "old_value": "600 requests per minute per API key",
+      "new_value": "1200 requests per minute per API key"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "deprecation timeline",
+      "old_value": "v1.0 supported with no sunset date",
+      "new_value": "v1.0 deprecated on 2024-06-10 with sunset on 2025-06-30"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d6-001",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "api_reference_manual"
+    },
+    {
+      "doc_id": "d6-002",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "legacy_api_reference"
+    },
+    {
+      "doc_id": "d6-003",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "migration_guide"
+    },
+    {
+      "doc_id": "d6-004",
+      "format": "md",
+      "version": "v2.0",
+      "role": "developer_faq"
+    },
+    {
+      "doc_id": "d6-005",
+      "format": "xlsx",
+      "version": "v2.0",
+      "role": "release_notes_tracker"
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "cluster_id": "D7-c7",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "霜川冷链物流股份有限公司",
+      "short_name": "霜川冷链",
+      "english_name": "Shuangchuan Cold Chain Logistics Co., Ltd.",
+      "legal_name": "霜川冷链物流股份有限公司",
+      "aliases": [
+        "霜川股份",
+        "SCCL"
+      ],
+      "version": "2025",
+      "attributes": {
+        "业务板块": [
+          "冷链干线整车运输",
+          "冷链城市支线配送",
+          "冷藏仓储与分拨",
+          "温控增值服务（恒温装载与全程温控记录）"
+        ],
+        "车队概况": "自营冷藏半挂车38台、冷藏厢式车16台，主干车辆车龄不超过4年",
+        "治理与披露": "设财务与运营分析委员会，季度发布线路级成本与毛利测算，数据经内部复核流程确认",
+        "披露纪律": "同一指标在运价表、汇总表、备忘录、定价说明、测算说明中口径一致",
+        "报告编号": "霜成价〔2025〕第021号",
+        "主要客户类型": [
+          "区域生鲜批发商",
+          "连锁商超冷链供应商",
+          "乳制品与冻品生产企业"
+        ],
+        "风险提示主题": [
+          "油价波动对变动成本的影响",
+          "旺季运力紧张与温控保障",
+          "货损赔付与保险安排"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "冷链干线整车运输服务",
+      "short_name": "干线整车",
+      "english_name": "Cold Chain Trunkline FTL Service",
+      "legal_name": "",
+      "aliases": [
+        "干线运输产品",
+        "整车温控运输"
+      ],
+      "version": "2025",
+      "attributes": {
+        "服务要点": [
+          "门到门冷藏整车承运",
+          "全程2—8℃或-18℃温区可选",
+          "车厢双温区隔断可选",
+          "运输全程温度与位置回传",
+          "货损先行赔付"
+        ],
+        "计价方式": "按车次计价，含基础运费、制冷费与温控服务费",
+        "运营要求": [
+          "发运前2小时预冷",
+          "单程温控记录留存不少于6个月",
+          "异常温控事件2小时内上报"
+        ],
+        "适用场景": "跨区域生鲜与冻品大批量调拨、产地至销地集散运输",
+        "时效承诺": "按线路公布时效执行，延迟达到赔付条件的按协议减免运费"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "冷链城市支线配送服务",
+      "short_name": "支线配送",
+      "english_name": "Cold Chain Feeder Delivery Service",
+      "legal_name": "",
+      "aliases": [
+        "支线运输产品",
+        "区域冷链配送"
+      ],
+      "version": "2025",
+      "attributes": {
+        "服务要点": [
+          "分拨中心至区域仓库与商超冷库的定线配送",
+          "多温度带拼载",
+          "当日达或次日达时效承诺",
+          "签收温度凭证交付"
+        ],
+        "计价方式": "按车次计价，旺季加收制冷保障附加费（另行公布）",
+        "适用场景": "区域补货、门店冷链配送到仓、干线落地后的末端分拨",
+        "服务纪律": "拼载按温度带分厢装载，交接双方核验车厢温度记录并签署回单"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "云樟市",
+      "short_name": "云樟",
+      "english_name": "Yunzhang",
+      "legal_name": "",
+      "aliases": [
+        "霜川冷链总部所在地",
+        "云樟中央冷链分拨中心所在城市"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": "公司总部与干线发运枢纽所在城市，负责调度中心、车辆与制冷机组的集中管理",
+        "设施": "云樟中央冷链分拨中心（含预冷库、双温区堆场、加油与制冷机组维护站、调度指挥室）",
+        "发运组织": [
+          "每日编发干线车次计划并排定司机班次",
+          "发运前完成车厢预冷与温区设定",
+          "枢纽内完成加油、过磅与出车检查登记"
+        ],
+        "支撑文档展开的要点": [
+          "调度规则与预冷流程可作为定价说明中的服务保障条款",
+          "维护站能耗与保养安排可作为固定成本分摊的解释材料",
+          "总部财务与运营分析团队的复核流程可作为数据口径一致性的来源说明"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "珉溪市",
+      "short_name": "珉溪",
+      "english_name": "Minxi",
+      "legal_name": "",
+      "aliases": [
+        "干线终点城市"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": "干线核心到达城市，覆盖区域生鲜集散冷库与商超冷链到仓节点",
+        "设施": "珉溪冷链交接仓（卸货、温控交接与回单管理、异常温控事件记录与上报窗口）",
+        "交接流程": [
+          "到车后先核验全程温度曲线再卸货",
+          "交接双方签署温度合格回单",
+          "异常温控事件当场封存记录并2小时内上报云樟调度"
+        ],
+        "支撑文档展开的要点": [
+          "交接仓验收规则可作为货损先行赔付条款的落地依据",
+          "回单回收与留存要求可支撑月度发运量统计口径说明",
+          "区域冷库客户结构可解释支线配送的时效与拼载安排"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "纪襄",
+      "short_name": "纪襄",
+      "english_name": "Ji Xiang",
+      "legal_name": "",
+      "aliases": [
+        "财务与运营分析负责人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "霜川冷链物流股份有限公司财务与运营分析负责人",
+        "职责": [
+          "牵头编制线路运价与成本参数表",
+          "主持月度发运量与收入成本汇总",
+          "复核毛利率测算与定价政策",
+          "对外口径统一归口人"
+        ],
+        "立场": "主张以线路级变动成本加固定分摊为定价下限，按温区与服务时效分层报价",
+        "工作方法": [
+          "先由运营部门提供里程、油耗与车次原始记录，再由财务侧逐项复核入表",
+          "所有派生指标要求写明算式以便复算",
+          "汇总表与备忘录、定价说明、测算说明之间建立核对清单"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "线路单程里程",
+      "value": 420,
+      "unit": "km",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "干线整车单价",
+      "value": 9800,
+      "unit": "元/车次",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "冷链干线整车运输服务",
+      "predicate": "干线牵引车百公里油耗",
+      "value": 34,
+      "unit": "L/100km",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "冷链干线整车运输服务",
+      "predicate": "制冷机组百公里油耗",
+      "value": 6.5,
+      "unit": "L/100km",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "霜川冷链物流股份有限公司",
+      "predicate": "0号柴油结算单价",
+      "value": 7.2,
+      "unit": "元/L",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "单车次油耗成本",
+      "value": 1028.16,
+      "unit": "元",
+      "source_doc": "d7-031",
+      "derived_from": "(420 * 34 / 100 * 7.2) = 1028.16"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "单车次制冷机组油耗成本",
+      "value": 196.56,
+      "unit": "元",
+      "source_doc": "d7-031",
+      "derived_from": "(420 * 6.5 / 100 * 7.2) = 196.56"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "单车次过路费",
+      "value": 1860,
+      "unit": "元",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "单车次司机人工",
+      "value": 1250,
+      "unit": "元",
+      "source_doc": "d7-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "单车次变动成本合计",
+      "value": 4334.72,
+      "unit": "元",
+      "source_doc": "d7-033",
+      "derived_from": "(1028.16 + 196.56 + 1860 + 1250) = 4334.72"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "单车次固定成本分摊",
+      "value": 1580,
+      "unit": "元",
+      "source_doc": "d7-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "单车次总成本",
+      "value": 5914.72,
+      "unit": "元",
+      "source_doc": "d7-033",
+      "derived_from": "(4334.72 + 1580) = 5914.72"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "单车次毛利率",
+      "value": 39.6,
+      "unit": "%",
+      "source_doc": "d7-033",
+      "derived_from": "(9800 - 5914.72) / 9800 * 100 = 39.6%"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "线路单程里程",
+      "value": 260,
+      "unit": "km",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "支线整车单价",
+      "value": 6800,
+      "unit": "元/车次",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "冷链城市支线配送服务",
+      "predicate": "支线厢式车百公里油耗",
+      "value": 31,
+      "unit": "L/100km",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "冷链城市支线配送服务",
+      "predicate": "支线制冷机组百公里油耗",
+      "value": 5.8,
+      "unit": "L/100km",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "单车次油耗成本",
+      "value": 580.32,
+      "unit": "元",
+      "source_doc": "d7-031",
+      "derived_from": "(260 * 31 / 100 * 7.2) = 580.32"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "单车次制冷机组油耗成本",
+      "value": 108.58,
+      "unit": "元",
+      "source_doc": "d7-031",
+      "derived_from": "(260 * 5.8 / 100 * 7.2) = 108.58"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "单车次过路费",
+      "value": 940,
+      "unit": "元",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "单车次司机人工",
+      "value": 980,
+      "unit": "元",
+      "source_doc": "d7-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "单车次变动成本合计",
+      "value": 2608.9,
+      "unit": "元",
+      "source_doc": "d7-034",
+      "derived_from": "(580.32 + 108.58 + 940 + 980) = 2608.90"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "单车次固定成本分摊",
+      "value": 1350,
+      "unit": "元",
+      "source_doc": "d7-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "单车次总成本",
+      "value": 3958.9,
+      "unit": "元",
+      "source_doc": "d7-034",
+      "derived_from": "(2608.90 + 1350) = 3958.90"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "单车次毛利率",
+      "value": 41.8,
+      "unit": "%",
+      "source_doc": "d7-034",
+      "derived_from": "(6800 - 3958.90) / 6800 * 100 = 41.8%"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "月均发运车次",
+      "value": 46,
+      "unit": "车次",
+      "source_doc": "d7-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "月均发运车次",
+      "value": 28,
+      "unit": "车次",
+      "source_doc": "d7-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "月度运输收入",
+      "value": 450800,
+      "unit": "元",
+      "source_doc": "d7-032",
+      "derived_from": "(46 * 9800) = 450800"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "月度运输收入",
+      "value": 190400,
+      "unit": "元",
+      "source_doc": "d7-032",
+      "derived_from": "(28 * 6800) = 190400"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "霜川冷链物流股份有限公司",
+      "predicate": "两条线路合计月度运输收入",
+      "value": 641200,
+      "unit": "元",
+      "source_doc": "d7-032",
+      "derived_from": "(450800 + 190400) = 641200"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "云樟—珉溪冷链干线",
+      "predicate": "月度运输成本",
+      "value": 272077.12,
+      "unit": "元",
+      "source_doc": "d7-032",
+      "derived_from": "(46 * 5914.72) = 272077.12"
+    },
+    {
+      "fact_id": "F32",
+      "subject": "云樟—青埠冷链支线",
+      "predicate": "月度运输成本",
+      "value": 110849.2,
+      "unit": "元",
+      "source_doc": "d7-032",
+      "derived_from": "(28 * 3958.90) = 110849.20"
+    },
+    {
+      "fact_id": "F33",
+      "subject": "霜川冷链物流股份有限公司",
+      "predicate": "两条线路合计月度运输成本",
+      "value": 382926.32,
+      "unit": "元",
+      "source_doc": "d7-032",
+      "derived_from": "(272077.12 + 110849.20) = 382926.32"
+    },
+    {
+      "fact_id": "F34",
+      "subject": "霜川冷链物流股份有限公司",
+      "predicate": "两条线路合计月度毛利",
+      "value": 258273.68,
+      "unit": "元",
+      "source_doc": "d7-032",
+      "derived_from": "(641200 - 382926.32) = 258273.68"
+    },
+    {
+      "fact_id": "F35",
+      "subject": "霜川冷链物流股份有限公司",
+      "predicate": "综合毛利率",
+      "value": 40.3,
+      "unit": "%",
+      "source_doc": "d7-032",
+      "derived_from": "(641200 - 382926.32) / 641200 * 100 = 40.3%"
+    },
+    {
+      "fact_id": "F36",
+      "subject": "霜川冷链物流股份有限公司",
+      "predicate": "运价与成本参数表生效日",
+      "value": "2025-04-01",
+      "unit": "",
+      "source_doc": "d7-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "霜川冷链物流股份有限公司",
+      "predicate": "月度经营数据统计起始日",
+      "value": "2025-07-01",
+      "unit": "",
+      "source_doc": "d7-032",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d7-031",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "price_cost_parameter_table"
+    },
+    {
+      "doc_id": "d7-032",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "monthly_volume_revenue_summary"
+    },
+    {
+      "doc_id": "d7-033",
+      "format": "docx",
+      "version": "2025",
+      "role": "trunkline_cost_analysis_memo"
+    },
+    {
+      "doc_id": "d7-034",
+      "format": "docx",
+      "version": "2025",
+      "role": "pricing_policy_statement"
+    },
+    {
+      "doc_id": "d7-035",
+      "format": "md",
+      "version": "2025",
+      "role": "gross_margin_calculation_notes"
+    }
+  ]
+}

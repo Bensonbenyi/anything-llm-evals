@@ -1,0 +1,1384 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d6-005",
+    "title": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+    "domain": "D6",
+    "sub_domain": "D6.3 Operations and Release Notes",
+    "format": "xlsx",
+    "doc_version": "v2.0",
+    "summary": "本工作簿为 NimbusLedger v2.0 的发布说明与弃用追踪工作簿（虚构语料，仅用于 RAG 评测），本批 chunk 涉及 Open Items and Post-GA Fixes、Reminder Email Schedule、Pilot Migration Cohort 三个部分。",
+    "topics": [
+      "发布说明",
+      "弃用追踪",
+      "Open Items",
+      "Post-GA Fixes",
+      "Reminder Email Schedule",
+      "Pilot Migration Cohort",
+      "Release Notes",
+      "Deprecation Tracking",
+      "Latency Benchmarks",
+      "Rate Limits",
+      "Release Timeline",
+      "NimbusLedger v2.0",
+      "Veldhavn Developer Summit",
+      "迁移试点",
+      "API 弃用跟踪",
+      "错误语义",
+      "迁移时间线",
+      "性能基准",
+      "速率限制",
+      "NimbusLedger API v2.0 GA",
+      "v1.0 弃用与下线",
+      "迁移窗口",
+      "迁移研讨会",
+      "分页大小",
+      "访问令牌有效期",
+      "字段重命名",
+      "迁移指引",
+      "API 端点",
+      "认证变更",
+      "字段命名变更",
+      "分页变更",
+      "限流变更",
+      "弃用跟踪",
+      "变更时间线",
+      "相关文档"
+    ],
+    "entities": [
+      {
+        "name": "NimbusLedger",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "NimbusLedger Ledger Service API",
+        "type": "product",
+        "aliases": [
+          "NimbusLedger API",
+          "NimbusLedger v2.0",
+          "Legacy NimbusLedger API"
+        ]
+      },
+      {
+        "name": "NimbusGrid Technologies Ltd.",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "Marta Kellwyn",
+        "type": "person",
+        "aliases": [
+          "Principal API Architect"
+        ]
+      },
+      {
+        "name": "Veldhavn Developer Summit",
+        "type": "other",
+        "aliases": [
+          "Summit"
+        ]
+      },
+      {
+        "name": "Veldhavn",
+        "type": "location",
+        "aliases": [
+          "fictional city of Veldhavn"
+        ]
+      },
+      {
+        "name": "NimbusGrid API Platform Team",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "NimbusGrid developer notifications team",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "NimbusLedger API v2.0",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "NimbusLedger API v1.0",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "NimbusLedger API",
+        "type": "product",
+        "aliases": [
+          "NimbusLedger API v1.0",
+          "NimbusLedger API v2.0"
+        ]
+      },
+      {
+        "name": "v2.0 API Reference Manual (d6-001)",
+        "type": "publication",
+        "aliases": [
+          "d6-001"
+        ]
+      },
+      {
+        "name": "OI-006",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "Change C5",
+        "type": "term",
+        "aliases": [
+          "C5"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "Open Items and Post-GA Fixes",
+        "chunk_ids": [
+          "4c2c4866-6e3d-43c7-91db-594e4ec6f332"
+        ]
+      },
+      {
+        "heading": "Reminder Email Schedule",
+        "chunk_ids": [
+          "579d8e8b-9e42-495e-963f-9ddb92b19df8"
+        ]
+      },
+      {
+        "heading": "Pilot Migration Cohort",
+        "chunk_ids": [
+          "5a42b270-c489-4958-b97f-b0ac778206d7"
+        ]
+      },
+      {
+        "heading": "Summit Announcement Metrics",
+        "chunk_ids": [
+          "b792f60f-c823-49da-9a32-f5abe8f9cc46"
+        ]
+      },
+      {
+        "heading": "Latency and Rate Limit Benchmarks",
+        "chunk_ids": [
+          "c9225234-54bc-4460-8e17-ef8e3cf1358f"
+        ]
+      },
+      {
+        "heading": "Release Timeline",
+        "chunk_ids": [
+          "fdfcaad9-1d8c-444f-8101-08d0db64faeb"
+        ]
+      },
+      {
+        "heading": "Summit Metrics",
+        "chunk_ids": [
+          "0c1bedb5-8b93-4247-9b30-d368baa6d223"
+        ]
+      },
+      {
+        "heading": "Workbook Details",
+        "chunk_ids": [
+          "0e8b30e7-4d5e-43e4-b480-1cf7fc810c05"
+        ]
+      },
+      {
+        "heading": "Pilot Cohort Migration Metrics",
+        "chunk_ids": [
+          "18e3edf4-9603-4936-ba2f-37fc27381c8e"
+        ]
+      },
+      {
+        "heading": "Open Items",
+        "chunk_ids": [
+          "4b286994-0901-4b49-8b9e-9a7125ffc689"
+        ]
+      },
+      {
+        "heading": "Deprecation Timeline",
+        "chunk_ids": [
+          "bbb3b193-2d29-4391-8847-d9ca8298b497"
+        ]
+      },
+      {
+        "heading": "Benchmarks",
+        "chunk_ids": [
+          "e31bd486-cbe5-4679-9e59-dae2d04ebe18"
+        ]
+      },
+      {
+        "heading": "v2.0 GA Release / Deprecation Timeline",
+        "chunk_ids": [
+          "0bac373e-6702-411e-bc13-8a80a4f2974f"
+        ]
+      },
+      {
+        "heading": "Open Items (OI-003 ~ OI-005)",
+        "chunk_ids": [
+          "0c108f47-4c11-4ef2-8cf6-5c9db2b89edb"
+        ]
+      },
+      {
+        "heading": "Workshop Metrics",
+        "chunk_ids": [
+          "23c04c0c-8557-4bdd-a683-edf9eb285fe7"
+        ]
+      },
+      {
+        "heading": "Page size and token lifetime parameters",
+        "chunk_ids": [
+          "3a4577fd-82f0-4671-9b59-bde2f4c658d7"
+        ]
+      },
+      {
+        "heading": "Renamed Fields and Migration Notes",
+        "chunk_ids": [
+          "5daef6ab-7b90-4f19-b5ae-62ab695a453a"
+        ]
+      },
+      {
+        "heading": "Production token lifetime",
+        "chunk_ids": [
+          "9bef5b37-e190-4928-97d3-aba46e2e435c"
+        ]
+      },
+      {
+        "heading": "v2 Endpoint Count",
+        "chunk_ids": [
+          "b4507a72-522e-41f5-81c7-dcc8da4dc7da"
+        ]
+      },
+      {
+        "heading": "Change Tracking (C1-C4)",
+        "chunk_ids": [
+          "b4507a72-522e-41f5-81c7-dcc8da4dc7da",
+          "40882db5-8fa3-4c66-a547-f61cebef12cf"
+        ]
+      },
+      {
+        "heading": "Deprecation Tracking (OI-006)",
+        "chunk_ids": [
+          "cd6d50dd-21de-4370-be34-db3af5b3a37e"
+        ]
+      },
+      {
+        "heading": "Change C5 deprecation timeline",
+        "chunk_ids": [
+          "aec54c5a-294a-429d-a4d6-9864865a2ddf"
+        ]
+      },
+      {
+        "heading": "Related Documents",
+        "chunk_ids": [
+          "aec54c5a-294a-429d-a4d6-9864865a2ddf"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d6-005-c001",
+      "doc_id": "d6-005",
+      "chunk_id": "4c2c4866-6e3d-43c7-91db-594e4ec6f332",
+      "claim_type": "fact",
+      "section": "Open Items and Post-GA Fixes",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "包含的工作表/部分之一",
+      "object": "Open Items and Post-GA Fixes",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c002",
+      "doc_id": "d6-005",
+      "chunk_id": "4c2c4866-6e3d-43c7-91db-594e4ec6f332",
+      "claim_type": "fact",
+      "section": "Open Items and Post-GA Fixes",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "内容性质",
+      "object": "虚构语料（fictional content），仅用于 RAG 评测（evaluation only）",
+      "confidence": "high",
+      "notes": "本批三个 chunk 均含此声明"
+    },
+    {
+      "claim_id": "d6-005-c003",
+      "doc_id": "d6-005",
+      "chunk_id": "4c2c4866-6e3d-43c7-91db-594e4ec6f332",
+      "claim_type": "fact",
+      "section": "Open Items and Post-GA Fixes",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "文档版本",
+      "object": "v2.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c004",
+      "doc_id": "d6-005",
+      "chunk_id": "579d8e8b-9e42-495e-963f-9ddb92b19df8",
+      "claim_type": "fact",
+      "section": "Reminder Email Schedule",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "包含的工作表/部分之一",
+      "object": "Reminder Email Schedule",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c005",
+      "doc_id": "d6-005",
+      "chunk_id": "5a42b270-c489-4958-b97f-b0ac778206d7",
+      "claim_type": "fact",
+      "section": "Pilot Migration Cohort",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "包含的工作表/部分之一",
+      "object": "Pilot Migration Cohort",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c006",
+      "doc_id": "d6-005",
+      "chunk_id": "b792f60f-c823-49da-9a32-f5abe8f9cc46",
+      "claim_type": "fact",
+      "section": "Summit Announcement Metrics",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "包含的工作表（其一）",
+      "object": "Summit Announcement Metrics",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c007",
+      "doc_id": "d6-005",
+      "chunk_id": "b792f60f-c823-49da-9a32-f5abe8f9cc46",
+      "claim_type": "other",
+      "section": "Summit Announcement Metrics",
+      "subject": "本工作簿",
+      "predicate": "语料性质",
+      "object": "虚构语料（fictional content），仅用于 RAG 评测（evaluation only）",
+      "confidence": "high",
+      "notes": "文档明示所有实体、日期与指标均为虚构"
+    },
+    {
+      "claim_id": "d6-005-c008",
+      "doc_id": "d6-005",
+      "chunk_id": "b792f60f-c823-49da-9a32-f5abe8f9cc46",
+      "claim_type": "fact",
+      "section": "Summit Announcement Metrics",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "文档版本",
+      "object": "v2.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c009",
+      "doc_id": "d6-005",
+      "chunk_id": "c9225234-54bc-4460-8e17-ef8e3cf1358f",
+      "claim_type": "fact",
+      "section": "Latency and Rate Limit Benchmarks",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "包含的工作表（其一）",
+      "object": "Latency and Rate Limit Benchmarks",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c010",
+      "doc_id": "d6-005",
+      "chunk_id": "fdfcaad9-1d8c-444f-8101-08d0db64faeb",
+      "claim_type": "fact",
+      "section": "Release Timeline",
+      "subject": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "predicate": "包含的工作表（其一）",
+      "object": "Release Timeline",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c011",
+      "doc_id": "d6-005",
+      "chunk_id": "0c1bedb5-8b93-4247-9b30-d368baa6d223",
+      "claim_type": "fact",
+      "section": "Summit Metrics",
+      "subject": "Summit Name",
+      "predicate": "峰会名称及地点",
+      "object": "Veldhavn Developer Summit, Convention Hall, fictional city of Veldhavn",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c012",
+      "doc_id": "d6-005",
+      "chunk_id": "0c1bedb5-8b93-4247-9b30-d368baa6d223",
+      "claim_type": "temporal",
+      "section": "Summit Metrics",
+      "subject": "Summit Date",
+      "predicate": "v2.0 迁移时间线公布日期",
+      "object": "2024-05-22",
+      "normalized": {
+        "value": "2024-05-22"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c013",
+      "doc_id": "d6-005",
+      "chunk_id": "0c1bedb5-8b93-4247-9b30-d368baa6d223",
+      "claim_type": "numeric",
+      "section": "Summit Metrics",
+      "subject": "Attendees",
+      "predicate": "峰会总参会人数",
+      "object": "640 attendees",
+      "normalized": {
+        "value": "640",
+        "unit": "attendees"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c014",
+      "doc_id": "d6-005",
+      "chunk_id": "0c1bedb5-8b93-4247-9b30-d368baa6d223",
+      "claim_type": "fact",
+      "section": "Summit Metrics",
+      "subject": "Keynote",
+      "predicate": "主题演讲名称及演讲者",
+      "object": "The Road to NimbusLedger v2.0, delivered with Principal API Architect Marta Kellwyn",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c015",
+      "doc_id": "d6-005",
+      "chunk_id": "0c1bedb5-8b93-4247-9b30-d368baa6d223",
+      "claim_type": "numeric",
+      "section": "Summit Metrics",
+      "subject": "Workshop: Migrating Pagination and Field Names",
+      "predicate": "研讨会席位数",
+      "object": "180 seats",
+      "normalized": {
+        "value": "180",
+        "unit": "seats"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c016",
+      "doc_id": "d6-005",
+      "chunk_id": "0e8b30e7-4d5e-43e4-b480-1cf7fc810c05",
+      "claim_type": "fact",
+      "section": "Workbook Details",
+      "subject": "NimbusGrid Technologies Ltd.",
+      "predicate": "运营的 API 服务及总部所在地",
+      "object": "operates the NimbusLedger Ledger Service API; Headquarters: fictional city of Veldhavn",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c017",
+      "doc_id": "d6-005",
+      "chunk_id": "0e8b30e7-4d5e-43e4-b480-1cf7fc810c05",
+      "claim_type": "temporal",
+      "section": "Workbook Details",
+      "subject": "NimbusLedger API v1.0 (Legacy NimbusLedger API)",
+      "predicate": "v1.0 正式发布（GA）日期",
+      "object": "2021-03-15",
+      "normalized": {
+        "value": "2021-03-15"
+      },
+      "confidence": "high",
+      "notes": "来源文档 d6-001"
+    },
+    {
+      "claim_id": "d6-005-c018",
+      "doc_id": "d6-005",
+      "chunk_id": "0e8b30e7-4d5e-43e4-b480-1cf7fc810c05",
+      "claim_type": "fact",
+      "section": "Workbook Details",
+      "subject": "Disclaimer",
+      "predicate": "免责声明内容",
+      "object": "Fictional corpus for RAG evaluation only. Not advice.",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c019",
+      "doc_id": "d6-005",
+      "chunk_id": "18e3edf4-9603-4936-ba2f-37fc27381c8e",
+      "claim_type": "numeric",
+      "section": "Pilot Cohort Migration Metrics",
+      "subject": "Cohort Size",
+      "predicate": "迁移试点集成商数量",
+      "object": "90 integrators",
+      "normalized": {
+        "value": "90",
+        "unit": "integrators"
+      },
+      "confidence": "high",
+      "notes": "来源文档 d6-003"
+    },
+    {
+      "claim_id": "d6-005-c020",
+      "doc_id": "d6-005",
+      "chunk_id": "18e3edf4-9603-4936-ba2f-37fc27381c8e",
+      "claim_type": "numeric",
+      "section": "Pilot Cohort Migration Metrics",
+      "subject": "Successful Migrations",
+      "predicate": "完成迁移至 NimbusLedger v2.0 的试点集成商数量",
+      "object": "85 integrators",
+      "normalized": {
+        "value": "85",
+        "unit": "integrators"
+      },
+      "confidence": "high",
+      "notes": "来源文档 d6-003"
+    },
+    {
+      "claim_id": "d6-005-c021",
+      "doc_id": "d6-005",
+      "chunk_id": "18e3edf4-9603-4936-ba2f-37fc27381c8e",
+      "claim_type": "numeric",
+      "section": "Pilot Cohort Migration Metrics",
+      "subject": "Failed Migrations",
+      "predicate": "迁移失败集成商数量",
+      "object": "5 integrators",
+      "normalized": {
+        "value": "5",
+        "unit": "integrators"
+      },
+      "confidence": "high",
+      "notes": "来源文档 d6-003"
+    },
+    {
+      "claim_id": "d6-005-c022",
+      "doc_id": "d6-005",
+      "chunk_id": "18e3edf4-9603-4936-ba2f-37fc27381c8e",
+      "claim_type": "numeric",
+      "section": "Pilot Cohort Migration Metrics",
+      "subject": "Integration Success Rate",
+      "predicate": "试点队列迁移后集成成功率（账面值）",
+      "object": "94.4 %",
+      "normalized": {
+        "value": "94.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "来源文档 d6-003"
+    },
+    {
+      "claim_id": "d6-005-c023",
+      "doc_id": "d6-005",
+      "chunk_id": "18e3edf4-9603-4936-ba2f-37fc27381c8e",
+      "claim_type": "numeric",
+      "section": "Pilot Cohort Migration Metrics",
+      "subject": "Median Migration Effort",
+      "predicate": "每个集成商的工程师工时中位数",
+      "object": "12 engineer-hours",
+      "normalized": {
+        "value": "12",
+        "unit": "engineer-hours"
+      },
+      "confidence": "high",
+      "notes": "来源文档 d6-003"
+    },
+    {
+      "claim_id": "d6-005-c024",
+      "doc_id": "d6-005",
+      "chunk_id": "4b286994-0901-4b49-8b9e-9a7125ffc689",
+      "claim_type": "fact",
+      "section": "Open Items",
+      "subject": "OI-001",
+      "predicate": "处理要求",
+      "object": "429 responses must honor the Retry-After header; guidance window documented in FAQ",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c025",
+      "doc_id": "d6-005",
+      "chunk_id": "4b286994-0901-4b49-8b9e-9a7125ffc689",
+      "claim_type": "numeric",
+      "section": "Open Items",
+      "subject": "OI-001",
+      "predicate": "Related Metric",
+      "object": "60 seconds",
+      "normalized": {
+        "value": "60",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c026",
+      "doc_id": "d6-005",
+      "chunk_id": "4b286994-0901-4b49-8b9e-9a7125ffc689",
+      "claim_type": "fact",
+      "section": "Open Items",
+      "subject": "OI-002",
+      "predicate": "错误语义澄清内容",
+      "object": "401 missing or invalid bearer token; 403 scope insufficient; 404 entry_id not found; 429 rate limit exceeded; 5xx safe to retry with backoff",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c027",
+      "doc_id": "d6-005",
+      "chunk_id": "bbb3b193-2d29-4391-8847-d9ca8298b497",
+      "claim_type": "temporal",
+      "section": "Deprecation Timeline",
+      "subject": "First Reminder",
+      "predicate": "日期",
+      "object": "2025-03-31",
+      "normalized": {
+        "value": "2025-03-31"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c028",
+      "doc_id": "d6-005",
+      "chunk_id": "bbb3b193-2d29-4391-8847-d9ca8298b497",
+      "claim_type": "temporal",
+      "section": "Deprecation Timeline",
+      "subject": "Final Reminder",
+      "predicate": "日期",
+      "object": "2025-06-16",
+      "normalized": {
+        "value": "2025-06-16"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c029",
+      "doc_id": "d6-005",
+      "chunk_id": "bbb3b193-2d29-4391-8847-d9ca8298b497",
+      "claim_type": "temporal",
+      "section": "Deprecation Timeline",
+      "subject": "Sunset",
+      "predicate": "NimbusLedger API v1.0 关闭日期",
+      "object": "2025-06-30",
+      "normalized": {
+        "value": "2025-06-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c030",
+      "doc_id": "d6-005",
+      "chunk_id": "bbb3b193-2d29-4391-8847-d9ca8298b497",
+      "claim_type": "fact",
+      "section": "Deprecation Timeline",
+      "subject": "First Reminder 与 Final Reminder",
+      "predicate": "负责人",
+      "object": "NimbusGrid developer notifications team",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c031",
+      "doc_id": "d6-005",
+      "chunk_id": "bbb3b193-2d29-4391-8847-d9ca8298b497",
+      "claim_type": "fact",
+      "section": "Deprecation Timeline",
+      "subject": "Sunset",
+      "predicate": "负责人",
+      "object": "NimbusGrid API Platform Team",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c032",
+      "doc_id": "d6-005",
+      "chunk_id": "e31bd486-cbe5-4679-9e59-dae2d04ebe18",
+      "claim_type": "numeric",
+      "section": "Benchmarks",
+      "subject": "NimbusLedger API v1.0 (GET /v1/entries) 的 p95 GET entries latency",
+      "predicate": "数值",
+      "object": "210 ms",
+      "normalized": {
+        "value": "210",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c033",
+      "doc_id": "d6-005",
+      "chunk_id": "e31bd486-cbe5-4679-9e59-dae2d04ebe18",
+      "claim_type": "numeric",
+      "section": "Benchmarks",
+      "subject": "NimbusLedger API v2.0 (GET /v2/entries) 的 p95 GET entries latency",
+      "predicate": "数值",
+      "object": "140 ms",
+      "normalized": {
+        "value": "140",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c034",
+      "doc_id": "d6-005",
+      "chunk_id": "e31bd486-cbe5-4679-9e59-dae2d04ebe18",
+      "claim_type": "numeric",
+      "section": "Benchmarks",
+      "subject": "p95 latency reduction（v1.0 到 v2.0）",
+      "predicate": "数值",
+      "object": "33.3%",
+      "normalized": {
+        "value": "33.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c035",
+      "doc_id": "d6-005",
+      "chunk_id": "e31bd486-cbe5-4679-9e59-dae2d04ebe18",
+      "claim_type": "numeric",
+      "section": "Benchmarks",
+      "subject": "NimbusLedger API v1.0 的 Rate limit per API key",
+      "predicate": "数值",
+      "object": "600 requests/minute",
+      "normalized": {
+        "value": "600",
+        "unit": "requests/minute"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c036",
+      "doc_id": "d6-005",
+      "chunk_id": "e31bd486-cbe5-4679-9e59-dae2d04ebe18",
+      "claim_type": "numeric",
+      "section": "Benchmarks",
+      "subject": "NimbusLedger API v2.0 的 Rate limit per API key",
+      "predicate": "数值",
+      "object": "1200 requests/minute",
+      "normalized": {
+        "value": "1200",
+        "unit": "requests/minute"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c037",
+      "doc_id": "d6-005",
+      "chunk_id": "e31bd486-cbe5-4679-9e59-dae2d04ebe18",
+      "claim_type": "numeric",
+      "section": "Benchmarks",
+      "subject": "Rate limit increase",
+      "predicate": "数值",
+      "object": "100%",
+      "normalized": {
+        "value": "100",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c038",
+      "doc_id": "d6-005",
+      "chunk_id": "0bac373e-6702-411e-bc13-8a80a4f2974f",
+      "claim_type": "temporal",
+      "subject": "NimbusLedger API v2.0",
+      "predicate": "GA 发布日期",
+      "object": "2024-06-10",
+      "normalized": {
+        "value": "2024-06-10"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c039",
+      "doc_id": "d6-005",
+      "chunk_id": "0bac373e-6702-411e-bc13-8a80a4f2974f",
+      "claim_type": "fact",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "弃用公告及响应头变更",
+      "object": "v1.0 于 v2.0 GA 时弃用；v1 响应中加入 Deprecation 和 Sunset 头（2024-06-10）",
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c040",
+      "doc_id": "d6-005",
+      "chunk_id": "0bac373e-6702-411e-bc13-8a80a4f2974f",
+      "claim_type": "temporal",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "Sunset（下线）日期",
+      "object": "2025-06-30",
+      "normalized": {
+        "value": "2025-06-30"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c041",
+      "doc_id": "d6-005",
+      "chunk_id": "0bac373e-6702-411e-bc13-8a80a4f2974f",
+      "claim_type": "fact",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "下线后退役的 base URL",
+      "object": "https://api.nimbusledger.example/v1",
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c042",
+      "doc_id": "d6-005",
+      "chunk_id": "0bac373e-6702-411e-bc13-8a80a4f2974f",
+      "claim_type": "numeric",
+      "subject": "Migration Window",
+      "predicate": "迁移窗口时长（自 v2.0 GA 2024-06-10 至 v1.0 sunset 2025-06-30）",
+      "object": "385 days",
+      "normalized": {
+        "value": "385",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c043",
+      "doc_id": "d6-005",
+      "chunk_id": "0c108f47-4c11-4ef2-8cf6-5c9db2b89edb",
+      "claim_type": "fact",
+      "subject": "OI-003",
+      "predicate": "沙箱与生产 v2 base URL 验证状态",
+      "object": "沙箱 base URL https://sandbox.api.nimbusledger.example/v2 和生产 base URL https://api.nimbusledger.example/v2 已验证，状态 Closed，版本 v2.0",
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c044",
+      "doc_id": "d6-005",
+      "chunk_id": "0c108f47-4c11-4ef2-8cf6-5c9db2b89edb",
+      "claim_type": "fact",
+      "subject": "OI-004",
+      "predicate": "提醒邮件时间表安排",
+      "object": "首次提醒 2025-03-31，最终提醒 2025-06-16，sunset 2025-06-30；状态 Closed",
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c045",
+      "doc_id": "d6-005",
+      "chunk_id": "0c108f47-4c11-4ef2-8cf6-5c9db2b89edb",
+      "claim_type": "fact",
+      "subject": "OI-005",
+      "predicate": "试点队列跟进情况",
+      "object": "跟进 5 个失败迁移的试点队列，典型原因是残留 snake_case 字段用法（如 amount_minor 而非 amountMinor）；状态 In Progress，涉及 5 个集成方",
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c046",
+      "doc_id": "d6-005",
+      "chunk_id": "23c04c0c-8557-4bdd-a683-edf9eb285fe7",
+      "claim_type": "numeric",
+      "subject": "Workshop Registrations",
+      "predicate": "迁移研讨会收到的报名数量",
+      "object": "176 registrations",
+      "normalized": {
+        "value": "176",
+        "unit": "registrations"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c047",
+      "doc_id": "d6-005",
+      "chunk_id": "23c04c0c-8557-4bdd-a683-edf9eb285fe7",
+      "claim_type": "numeric",
+      "subject": "Workshop Fill Rate",
+      "predicate": "研讨会报名率（176 registrations / 180 seats）",
+      "object": "97.8%",
+      "normalized": {
+        "value": "97.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c048",
+      "doc_id": "d6-005",
+      "chunk_id": "23c04c0c-8557-4bdd-a683-edf9eb285fe7",
+      "claim_type": "fact",
+      "subject": "Office Hours",
+      "predicate": "活动形式",
+      "object": "与 API Platform Team 的 Office Hours（n/a session）",
+      "confidence": "medium",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-005-c049",
+      "doc_id": "d6-005",
+      "chunk_id": "3a4577fd-82f0-4671-9b59-bde2f4c658d7",
+      "claim_type": "numeric",
+      "section": "Page size and token lifetime parameters",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "默认分页大小",
+      "object": "50 items",
+      "normalized": {
+        "value": "50",
+        "unit": "items"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c050",
+      "doc_id": "d6-005",
+      "chunk_id": "3a4577fd-82f0-4671-9b59-bde2f4c658d7",
+      "claim_type": "numeric",
+      "section": "Page size and token lifetime parameters",
+      "subject": "NimbusLedger API v2.0",
+      "predicate": "默认分页大小",
+      "object": "100 items",
+      "normalized": {
+        "value": "100",
+        "unit": "items"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c051",
+      "doc_id": "d6-005",
+      "chunk_id": "3a4577fd-82f0-4671-9b59-bde2f4c658d7",
+      "claim_type": "numeric",
+      "section": "Page size and token lifetime parameters",
+      "subject": "默认分页大小增幅（v1.0 到 v2.0）",
+      "predicate": "增长百分比",
+      "object": "(100-50)/50 = 100%",
+      "normalized": {
+        "value": "100",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c052",
+      "doc_id": "d6-005",
+      "chunk_id": "3a4577fd-82f0-4671-9b59-bde2f4c658d7",
+      "claim_type": "numeric",
+      "section": "Page size and token lifetime parameters",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "最大分页大小",
+      "object": "200 items",
+      "normalized": {
+        "value": "200",
+        "unit": "items"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c053",
+      "doc_id": "d6-005",
+      "chunk_id": "3a4577fd-82f0-4671-9b59-bde2f4c658d7",
+      "claim_type": "numeric",
+      "section": "Page size and token lifetime parameters",
+      "subject": "NimbusLedger API v2.0",
+      "predicate": "最大分页大小",
+      "object": "500 items",
+      "normalized": {
+        "value": "500",
+        "unit": "items"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c054",
+      "doc_id": "d6-005",
+      "chunk_id": "3a4577fd-82f0-4671-9b59-bde2f4c658d7",
+      "claim_type": "numeric",
+      "section": "Page size and token lifetime parameters",
+      "subject": "Migration Guide 请求示例（d6-003）中的分页大小",
+      "predicate": "示例分页大小",
+      "object": "250 items",
+      "normalized": {
+        "value": "250",
+        "unit": "items"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c055",
+      "doc_id": "d6-005",
+      "chunk_id": "3a4577fd-82f0-4671-9b59-bde2f4c658d7",
+      "claim_type": "numeric",
+      "section": "Page size and token lifetime parameters",
+      "subject": "NimbusLedger API v2.0 sandbox access token",
+      "predicate": "沙箱访问令牌有效期",
+      "object": "3600 seconds",
+      "normalized": {
+        "value": "3600",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c056",
+      "doc_id": "d6-005",
+      "chunk_id": "5daef6ab-7b90-4f19-b5ae-62ab695a453a",
+      "claim_type": "fact",
+      "section": "Renamed Fields and Migration Notes",
+      "subject": "Renamed Fields",
+      "predicate": "字段重命名内容",
+      "object": "amount_minor to amountMinor; account_id to accountId; currency_code to currencyCode; posted_at to postedAt",
+      "normalized": {
+        "value": "4",
+        "unit": "fields"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c057",
+      "doc_id": "d6-005",
+      "chunk_id": "5daef6ab-7b90-4f19-b5ae-62ab695a453a",
+      "claim_type": "procedure",
+      "section": "Renamed Fields and Migration Notes",
+      "subject": "Migration Notes",
+      "predicate": "高流量集成方迁移指引",
+      "object": "先从 X-Api-Key 切换到 OAuth2 bearer tokens，再更新字段名，再从 page-number 分页迁移到 cursor 分页",
+      "normalized": {
+        "value": "n/a",
+        "unit": "guidance"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c058",
+      "doc_id": "d6-005",
+      "chunk_id": "9bef5b37-e190-4928-97d3-aba46e2e435c",
+      "claim_type": "numeric",
+      "section": "Production token lifetime",
+      "subject": "NimbusLedger API v2.0 production access token",
+      "predicate": "生产环境访问令牌有效期",
+      "object": "7200 seconds",
+      "normalized": {
+        "value": "7200",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c059",
+      "doc_id": "d6-005",
+      "chunk_id": "9bef5b37-e190-4928-97d3-aba46e2e435c",
+      "claim_type": "numeric",
+      "section": "Production token lifetime",
+      "subject": "FAQ 示例中的 bearer token 字符串",
+      "predicate": "示例 bearer token 长度",
+      "object": "32 characters",
+      "normalized": {
+        "value": "32",
+        "unit": "characters"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c060",
+      "doc_id": "d6-005",
+      "chunk_id": "b4507a72-522e-41f5-81c7-dcc8da4dc7da",
+      "claim_type": "numeric",
+      "section": "v2 Endpoint Count",
+      "subject": "v2.0 API Reference Manual (d6-001)",
+      "predicate": "v2 端点数量",
+      "object": "5 endpoints",
+      "normalized": {
+        "value": "5",
+        "unit": "endpoints"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c061",
+      "doc_id": "d6-005",
+      "chunk_id": "b4507a72-522e-41f5-81c7-dcc8da4dc7da",
+      "claim_type": "fact",
+      "section": "v2 Endpoint Count",
+      "subject": "v2.0 API Reference Manual (d6-001)",
+      "predicate": "v2 端点清单",
+      "object": "POST /v2/entries, GET /v2/entries, GET /v2/entries/{entry_id}, POST /v2/balances/query, DELETE /v2/entries/{entry_id}",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c062",
+      "doc_id": "d6-005",
+      "chunk_id": "b4507a72-522e-41f5-81c7-dcc8da4dc7da",
+      "claim_type": "relation",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C1 authentication",
+      "predicate": "v1.0 认证方式",
+      "object": "Static API key in X-Api-Key header",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c063",
+      "doc_id": "d6-005",
+      "chunk_id": "b4507a72-522e-41f5-81c7-dcc8da4dc7da",
+      "claim_type": "relation",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C1 authentication",
+      "predicate": "v2.0 认证方式",
+      "object": "OAuth2 client-credentials bearer token in Authorization header",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c064",
+      "doc_id": "d6-005",
+      "chunk_id": "cd6d50dd-21de-4370-be34-db3af5b3a37e",
+      "claim_type": "fact",
+      "section": "Deprecation Tracking (OI-006)",
+      "subject": "OI-006",
+      "predicate": "内容",
+      "object": "Deprecation and Sunset headers verified on all Legacy NimbusLedger API responses",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c065",
+      "doc_id": "d6-005",
+      "chunk_id": "cd6d50dd-21de-4370-be34-db3af5b3a37e",
+      "claim_type": "fact",
+      "section": "Deprecation Tracking (OI-006)",
+      "subject": "OI-006",
+      "predicate": "状态",
+      "object": "Closed",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c066",
+      "doc_id": "d6-005",
+      "chunk_id": "cd6d50dd-21de-4370-be34-db3af5b3a37e",
+      "claim_type": "fact",
+      "section": "Deprecation Tracking (OI-006)",
+      "subject": "OI-006",
+      "predicate": "适用版本",
+      "object": "v1.0",
+      "confidence": "high",
+      "notes": "关联 d6-002"
+    },
+    {
+      "claim_id": "d6-005-c067",
+      "doc_id": "d6-005",
+      "chunk_id": "40882db5-8fa3-4c66-a547-f61cebef12cf",
+      "claim_type": "numeric",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C2 field naming",
+      "predicate": "重命名字段数量",
+      "object": "4 fields renamed",
+      "normalized": {
+        "value": "4",
+        "unit": "fields"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c068",
+      "doc_id": "d6-005",
+      "chunk_id": "40882db5-8fa3-4c66-a547-f61cebef12cf",
+      "claim_type": "relation",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C2 field naming",
+      "predicate": "v1.0 snake_case 字段",
+      "object": "amount_minor, account_id, currency_code, posted_at",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c069",
+      "doc_id": "d6-005",
+      "chunk_id": "40882db5-8fa3-4c66-a547-f61cebef12cf",
+      "claim_type": "relation",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C2 field naming",
+      "predicate": "v2.0 camelCase 字段",
+      "object": "amountMinor, accountId, currencyCode, postedAt",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c070",
+      "doc_id": "d6-005",
+      "chunk_id": "40882db5-8fa3-4c66-a547-f61cebef12cf",
+      "claim_type": "relation",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C3 pagination",
+      "predicate": "v1.0 分页方式",
+      "object": "page-number pagination, default page_size=50, max 200",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c071",
+      "doc_id": "d6-005",
+      "chunk_id": "40882db5-8fa3-4c66-a547-f61cebef12cf",
+      "claim_type": "relation",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C3 pagination",
+      "predicate": "v2.0 分页方式",
+      "object": "cursor pagination, default page_size=100, max 500",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c072",
+      "doc_id": "d6-005",
+      "chunk_id": "40882db5-8fa3-4c66-a547-f61cebef12cf",
+      "claim_type": "numeric",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C4 rate limit",
+      "predicate": "v1.0 限流",
+      "object": "600 requests per minute per API key",
+      "normalized": {
+        "value": "600",
+        "unit": "requests per minute per API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c073",
+      "doc_id": "d6-005",
+      "chunk_id": "40882db5-8fa3-4c66-a547-f61cebef12cf",
+      "claim_type": "numeric",
+      "section": "Change Tracking (C1-C4)",
+      "subject": "Change C4 rate limit",
+      "predicate": "v2.0 限流",
+      "object": "1200 requests per minute per API key",
+      "normalized": {
+        "value": "1200",
+        "unit": "requests per minute per API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c074",
+      "doc_id": "d6-005",
+      "chunk_id": "aec54c5a-294a-429d-a4d6-9864865a2ddf",
+      "claim_type": "temporal",
+      "section": "Change C5 deprecation timeline",
+      "subject": "Change C5（v1.0 to v2.0）",
+      "predicate": "v1.0 弃用日期",
+      "object": "v1.0 deprecated on 2024-06-10",
+      "normalized": {
+        "value": "2024-06-10",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c075",
+      "doc_id": "d6-005",
+      "chunk_id": "aec54c5a-294a-429d-a4d6-9864865a2ddf",
+      "claim_type": "temporal",
+      "section": "Change C5 deprecation timeline",
+      "subject": "Change C5（v1.0 to v2.0）",
+      "predicate": "v1.0 sunset 日期",
+      "object": "sunset on 2025-06-30",
+      "normalized": {
+        "value": "2025-06-30",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c076",
+      "doc_id": "d6-005",
+      "chunk_id": "aec54c5a-294a-429d-a4d6-9864865a2ddf",
+      "claim_type": "relation",
+      "section": "Change C5 deprecation timeline",
+      "subject": "Change C5 弃用前状态",
+      "predicate": "v1.0 原支持状态",
+      "object": "v1.0 supported with no sunset date",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c077",
+      "doc_id": "d6-005",
+      "chunk_id": "aec54c5a-294a-429d-a4d6-9864865a2ddf",
+      "claim_type": "relation",
+      "section": "Related Documents",
+      "subject": "d6-005 相关文档",
+      "predicate": "相关文档数量",
+      "object": "4 related docs",
+      "normalized": {
+        "value": "4",
+        "unit": "docs"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-005-c078",
+      "doc_id": "d6-005",
+      "chunk_id": "aec54c5a-294a-429d-a4d6-9864865a2ddf",
+      "claim_type": "fact",
+      "section": "Related Documents",
+      "subject": "d6-005 相关文档列表",
+      "predicate": "包含的相关文档",
+      "object": "d6-001 v2.0 API Reference Manual; d6-002 Legacy v1.0 Reference; d6-003 Migration Guide; d6-004 Developer FAQ",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

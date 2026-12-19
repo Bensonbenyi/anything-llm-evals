@@ -1,0 +1,583 @@
+{
+  "cluster_id": "D8-c1",
+  "domain": "D8",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "云栖智造园区运营有限公司",
+      "short_name": "云栖园区运营",
+      "english_name": "Yunqi Smart Manufacturing Park Operations Co., Ltd.",
+      "legal_name": "云栖智造园区运营有限公司",
+      "aliases": [
+        "园区运营方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职责": [
+          "园区招商与运营管理",
+          "政策申报服务窗口",
+          "物业服务与安防",
+          "入驻企业数据统计上报"
+        ],
+        "成立时间": "2021-03-18",
+        "总部": "云溪市临江区云智路 88 号",
+        "负责人": "陆明远（总经理）",
+        "服务流程要点": [
+          "企业入驻一站式登记：资质核验、场地分配、水电开通一次办结",
+          "政策申报代办：材料初审 3 个工作日、出具推荐意见",
+          "季度企业座谈会：收集诉求并上报区经研室"
+        ],
+        "联系方式": "service@yunqi-park.example"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "place",
+      "canonical_name": "云栖智造园",
+      "short_name": "云栖园区",
+      "english_name": "Yunqi Smart Manufacturing Park",
+      "legal_name": "",
+      "aliases": [
+        "云栖园"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "位置": "云溪市临江区云智路与栖凤大道交汇处",
+        "定位": [
+          "智能制造",
+          "工业互联网",
+          "机器人集成"
+        ],
+        "配套设施": [
+          "共享实验室",
+          "中试车间",
+          "人才公寓",
+          "云栖会展中心"
+        ],
+        "开园日期": "2024-09-26",
+        "功能分区": [
+          "研发孵化区：共享实验室与路演厅",
+          "生产制造区：标准化厂房与中试车间",
+          "综合服务区：政务窗口、人才公寓、餐饮配套"
+        ],
+        "建设阶段": [
+          "2022-05 园区奠基",
+          "2024-06 一期竣工",
+          "2024-09-26 正式开园"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "沈亦然",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "临江区区长"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "云溪市临江区区长",
+        "小传": "经济学博士，2019 年起主持临江区产业升级专班，主导云栖智造园政策起草与 2025 年修订",
+        "公开表态主题": [
+          "园区对区域产业链的补链作用",
+          "政策修订聚焦企业实际负担",
+          "三年产值目标与就业带动"
+        ],
+        "活动时间线": [
+          "2024-09-26 出席开园仪式并宣读原版扶持办法",
+          "2025-04-01 出席修订版政策宣贯会",
+          "2025 年度综述发布后接受媒体访谈"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "临江区经济发展与政策研究室",
+      "short_name": "区经研室",
+      "english_name": "Linjiang District Economic Development and Policy Research Office",
+      "legal_name": "临江区经济发展与政策研究室",
+      "aliases": [
+        "经研室"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职能": [
+          "产业政策起草与修订",
+          "园区经济数据年度综述",
+          "企业满意度调查"
+        ],
+        "报告编号体系": "LJ-JYS-2025-007",
+        "年度综述结构": [
+          "核心数据总览",
+          "产值与产业结构分析",
+          "入驻企业与就业分析",
+          "满意率调查方法说明（问卷覆盖全部入驻企业，回收率 92%）",
+          "政策实施效果评估",
+          "下一年展望"
+        ],
+        "修订工作要点": [
+          "2024-11 赴园区开展两轮企业座谈，收集诉求 46 条",
+          "2025-01 形成修订草案并公开征求意见",
+          "2025-02 联合法制部门完成条款合规审查",
+          "2025-04-01 修订版正式施行"
+        ],
+        "调查口径": "满意率按‘满意+基本满意’占有效问卷比例计算"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "云栖智造园入驻企业扶持办法",
+      "short_name": "扶持办法",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "扶持办法（2024 原版）",
+        "扶持办法（2025 修订版）"
+      ],
+      "version": "2025",
+      "attributes": {
+        "发布主体": "临江区人民政府",
+        "原版要点": [
+          "租金补贴按实付租金的 30% 补贴两年",
+          "首次入驻奖励每家一次性 50 万元",
+          "人才安家补贴上限每人 8 万元",
+          "申报窗口每年 3 月与 9 月集中受理"
+        ],
+        "修订版要点": [
+          "租金补贴提高至 35%，期限延长至三年",
+          "首次入驻奖励分两期拨付：首期 30 万元、验收达标后拨付余款 20 万元",
+          "新增研发投入补贴：年度研发投入的 5%，单个企业上限 100 万元",
+          "申报窗口改为全年受理、按季度集中评审"
+        ],
+        "生效日期": {
+          "原版": "2024-09-26",
+          "修订版": "2025-04-01"
+        },
+        "适用对象": [
+          "注册与纳税在云栖智造园内的企业",
+          "实际办公与生产场地在园区内",
+          "符合智能制造、工业互联网、机器人集成产业方向"
+        ],
+        "条款结构": [
+          "总则",
+          "租金与入驻补贴",
+          "研发与人才补贴",
+          "申报与拨付流程",
+          "监督与退出机制",
+          "附则"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "company",
+      "canonical_name": "溪云机器人科技有限公司",
+      "short_name": "溪云机器人",
+      "english_name": "Xiyun Robotics Technology Co., Ltd.",
+      "legal_name": "溪云机器人科技有限公司",
+      "aliases": [
+        "首批入驻企业代表"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "业务": [
+          "协作机器人整机",
+          "视觉分拣系统"
+        ],
+        "入驻时间": "2024-09-26（开园当日首批入驻）",
+        "受访高管": "首席运营官 顾清芜",
+        "引语主题": [
+          "补贴办法修订降低初创期现金流压力",
+          "共享实验室缩短中试周期",
+          "园区产业链配套带来的供应商就近采购便利"
+        ],
+        "发展阶段": [
+          "2022-05 公司成立",
+          "2023 年完成 A 轮融资",
+          "2024-09-26 入驻云栖园并租赁 2000 平方米厂房",
+          "2025 年协作机器人产品线量产"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "云栖智造园",
+      "predicate": "园区规划总面积",
+      "value": 2800,
+      "unit": "亩",
+      "source_doc": "d8-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "云栖智造园",
+      "predicate": "一期建成面积",
+      "value": 1200,
+      "unit": "亩",
+      "source_doc": "d8-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "云栖智造园",
+      "predicate": "开园日期",
+      "value": "2024-09-26",
+      "unit": "",
+      "source_doc": "d8-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "云栖智造园",
+      "predicate": "开园当日入驻企业数",
+      "value": 42,
+      "unit": "家",
+      "source_doc": "d8-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "云栖智造园",
+      "predicate": "开园当日签约投资总额",
+      "value": 68,
+      "unit": "亿元",
+      "source_doc": "d8-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "扶持办法",
+      "predicate": "原版租金补贴比例",
+      "value": 30,
+      "unit": "%",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "扶持办法",
+      "predicate": "修订版租金补贴比例",
+      "value": 35,
+      "unit": "%",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "扶持办法",
+      "predicate": "原版租金补贴期限",
+      "value": 2,
+      "unit": "年",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "扶持办法",
+      "predicate": "修订版租金补贴期限",
+      "value": 3,
+      "unit": "年",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "扶持办法",
+      "predicate": "原版首次入驻奖励",
+      "value": 50,
+      "unit": "万元",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "扶持办法",
+      "predicate": "修订版首次入驻奖励首期拨付",
+      "value": 30,
+      "unit": "万元",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "扶持办法",
+      "predicate": "修订版研发投入补贴比例",
+      "value": 5,
+      "unit": "%",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "扶持办法",
+      "predicate": "修订版研发投入补贴上限",
+      "value": 100,
+      "unit": "万元",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "扶持办法",
+      "predicate": "原版人才安家补贴上限",
+      "value": 8,
+      "unit": "万元",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "扶持办法",
+      "predicate": "修订版生效日期",
+      "value": "2025-04-01",
+      "unit": "",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "云栖智造园",
+      "predicate": "2024 年园区总产值",
+      "value": 21.5,
+      "unit": "亿元",
+      "source_doc": "d8-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "云栖智造园",
+      "predicate": "2025 年园区总产值",
+      "value": 28.3,
+      "unit": "亿元",
+      "source_doc": "d8-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "云栖智造园",
+      "predicate": "2025 年产值同比增长率",
+      "value": 31.6,
+      "unit": "%",
+      "source_doc": "d8-003",
+      "derived_from": "(28.3 - 21.5) / 21.5 * 100 = 31.6%"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "云栖智造园",
+      "predicate": "2025 年底入驻企业总数",
+      "value": 87,
+      "unit": "家",
+      "source_doc": "d8-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "云栖智造园",
+      "predicate": "2024 年底入驻企业总数",
+      "value": 58,
+      "unit": "家",
+      "source_doc": "d8-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "云栖智造园",
+      "predicate": "2025 年新增入驻企业数",
+      "value": 29,
+      "unit": "家",
+      "source_doc": "d8-003",
+      "derived_from": "87 - 58 = 29"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "云栖智造园",
+      "predicate": "2025 年园区就业人数",
+      "value": 6400,
+      "unit": "人",
+      "source_doc": "d8-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "云栖智造园",
+      "predicate": "2024 年园区就业人数",
+      "value": 4100,
+      "unit": "人",
+      "source_doc": "d8-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "云栖智造园",
+      "predicate": "2025 年就业净增人数",
+      "value": 2300,
+      "unit": "人",
+      "source_doc": "d8-003",
+      "derived_from": "6400 - 4100 = 2300"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "云栖智造园",
+      "predicate": "2025 年企业政策满意率",
+      "value": 91.2,
+      "unit": "%",
+      "source_doc": "d8-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "云栖智造园",
+      "predicate": "2024 年企业政策满意率",
+      "value": 84.5,
+      "unit": "%",
+      "source_doc": "d8-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "云栖智造园",
+      "predicate": "满意率提升幅度",
+      "value": 6.7,
+      "unit": "%",
+      "source_doc": "d8-003",
+      "derived_from": "91.2 - 84.5 = 6.7"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "云栖智造园",
+      "predicate": "智能制造企业占比（2025 年底）",
+      "value": 69.0,
+      "unit": "%",
+      "source_doc": "d8-003",
+      "derived_from": "(60 / 87) * 100 = 69.0%"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "扶持办法",
+      "predicate": "原版发布日期",
+      "value": "2024-09-26",
+      "unit": "",
+      "source_doc": "d8-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "溪云机器人科技有限公司",
+      "predicate": "2025 年研发投入",
+      "value": 1500,
+      "unit": "万元",
+      "source_doc": "d8-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "溪云机器人科技有限公司",
+      "predicate": "按修订版可获研发补贴金额",
+      "value": 75,
+      "unit": "万元",
+      "source_doc": "d8-004",
+      "derived_from": "1500 * 5% = 75 万元（低于 100 万元上限）"
+    },
+    {
+      "fact_id": "F32",
+      "subject": "溪云机器人科技有限公司",
+      "predicate": "2025 年中试周期缩短幅度",
+      "value": 40,
+      "unit": "%",
+      "source_doc": "d8-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "云栖智造园",
+      "predicate": "三年产值目标",
+      "value": 60,
+      "unit": "亿元",
+      "source_doc": "d8-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "云栖智造园",
+      "predicate": "人才公寓套数",
+      "value": 860,
+      "unit": "套",
+      "source_doc": "d8-005",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "租金补贴比例与期限",
+      "old_value": "按实付租金的 30% 补贴两年",
+      "new_value": "按实付租金的 35% 补贴三年"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "首次入驻奖励拨付方式",
+      "old_value": "一次性拨付 50 万元",
+      "new_value": "分两期拨付，首期 30 万元、验收达标后拨付余款 20 万元"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "新增研发投入补贴条款",
+      "old_value": "无该条款",
+      "new_value": "按年度研发投入的 5% 给予补贴，单个企业上限 100 万元"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "申报窗口安排",
+      "old_value": "每年 3 月与 9 月集中受理",
+      "new_value": "全年受理、按季度集中评审"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d8-001",
+      "format": "pdf",
+      "version": "2024",
+      "role": "opening_news_report"
+    },
+    {
+      "doc_id": "d8-002",
+      "format": "docx",
+      "version": "2025",
+      "role": "revised_policy_document"
+    },
+    {
+      "doc_id": "d8-003",
+      "format": "docx",
+      "version": "2025",
+      "role": "annual_review_report"
+    },
+    {
+      "doc_id": "d8-004",
+      "format": "md",
+      "version": "2025",
+      "role": "industry_blog_post"
+    },
+    {
+      "doc_id": "d8-005",
+      "format": "md",
+      "version": "2024",
+      "role": "original_policy_snapshot_blog"
+    }
+  ]
+}

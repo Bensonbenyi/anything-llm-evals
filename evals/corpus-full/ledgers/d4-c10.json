@@ -1,0 +1,552 @@
+{
+  "cluster_id": "D4-c10",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "沧屿大学系统效能实验室",
+      "short_name": "沧屿效能实验室",
+      "english_name": "Cangyu Systems Efficiency Laboratory",
+      "legal_name": "沧屿大学系统效能实验室",
+      "aliases": [
+        "CSEL",
+        "沧屿实验室"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "研究方向": [
+          "大模型推理系统优化",
+          "批处理调度",
+          "服务成本建模",
+          "性能评测方法"
+        ],
+        "机构要点": [
+          "设于沧屿大学信息学院",
+          "拥有8卡GPU推理集群'潮阁'",
+          "维护汛汀负载基准的官方发布",
+          "承诺评测数据与脚本开源"
+        ],
+        "本簇角色": "论文署名机构、基准维护方、复现协议发布方"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "work",
+      "canonical_name": "梯批：面向大模型推理的延迟优化与批处理调度方法",
+      "short_name": "梯批",
+      "english_name": "TierBatch: Latency-Oriented Inference Optimization and Batch Scheduling",
+      "legal_name": "",
+      "aliases": [
+        "TierBatch",
+        "梯批调度框架",
+        "梯批方法"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "核心组件": [
+          "动态批合并器（按到达率自适应窗口）",
+          "优先级分队列（交互流与离线流隔离）",
+          "连续批处理调度器（请求级进出批）",
+          "代价感知准入控制器"
+        ],
+        "三个设计原则": [
+          "交互请求优先保P50/P95",
+          "离线请求填满空闲算力",
+          "准入控制防止队列雪崩"
+        ],
+        "消融要点": [
+          "关闭动态批合并→P50升至36ms",
+          "关闭分队列→P95恶化至104ms",
+          "关闭准入控制→过载时段SLO达成率降至71.2%"
+        ],
+        "适用边界": [
+          "适用于自回归解码服务",
+          "对超短输出场景收益减弱",
+          "在突发流量下需预热线程"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "work",
+      "canonical_name": "汛汀负载基准",
+      "short_name": "汛汀",
+      "english_name": "Xunting Workload Benchmark",
+      "legal_name": "",
+      "aliases": [
+        "Xunting",
+        "汛汀请求集",
+        "汛汀负载集"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "构成": [
+          "生产式推理负载回放集",
+          "交互流（短输出、高到达率）与离线流（长输出、可延迟）两类轨迹",
+          "含突发流量段与夜间低谷段"
+        ],
+        "采集说明": [
+          "于沧屿大学推理集群采集",
+          "采集起止2025-03-03至2025-03-09",
+          "请求级字段：到达时间戳、输入长度、输出长度、SLO期限"
+        ],
+        "使用规则": [
+          "回放时间戳按原轨迹保持",
+          "评测指标：P50/P95延迟、吞吐、SLO达成率、每百万token成本"
+        ],
+        "发布渠道": "随论文以数据卡形式发布（d4-048）"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "商陆野",
+      "short_name": "",
+      "english_name": "Luye Shang",
+      "legal_name": "",
+      "aliases": [
+        "L. Shang",
+        "第一作者商陆野"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": [
+          "沧屿大学系统效能实验室博士生",
+          "研究方向为推理调度与性能评测",
+          "负责梯批系统设计与主实验"
+        ],
+        "分工": [
+          "第一作者",
+          "撰写论文正文与实验节",
+          "维护开源仓库"
+        ],
+        "联系方式": "shangluye@example.edu.cn"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "宿芸开",
+      "short_name": "",
+      "english_name": "Yunkai Su",
+      "legal_name": "",
+      "aliases": [
+        "Y. Su",
+        "通信作者宿芸开"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": [
+          "沧屿大学系统效能实验室研究员",
+          "长期从事服务成本建模与容量规划",
+          "指导成本测算方法"
+        ],
+        "分工": [
+          "通信作者",
+          "负责成本分析框架（d4-049）与复现协议审核（d4-050）"
+        ],
+        "联系方式": "suyunkai@example.edu.cn"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "product",
+      "canonical_name": "屿舟-13B",
+      "short_name": "屿舟",
+      "english_name": "Yuzhou-13B",
+      "legal_name": "",
+      "aliases": [
+        "屿舟模型",
+        "Yuzhou-13B推理服务"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "性质": "实验室自建的开源自回归解码模型，作为被调度与被评测的目标服务",
+        "服务要点": [
+          "部署于8卡GPU集群'潮阁'",
+          "提供交互与离线两类API流",
+          "输出长度由汛汀轨迹决定"
+        ],
+        "在本簇中的作用": "承载全部延迟、吞吐与成本实验的唯一目标模型，未做参数量方面的跨版本比较"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "屿舟-13B",
+      "predicate": "基线静态批处理下的P50延迟",
+      "value": 42,
+      "unit": "ms",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "屿舟-13B",
+      "predicate": "梯批方法下的P50延迟",
+      "value": 28,
+      "unit": "ms",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "屿舟-13B",
+      "predicate": "基线静态批处理下的P95延迟",
+      "value": 118,
+      "unit": "ms",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "屿舟-13B",
+      "predicate": "梯批方法下的P95延迟",
+      "value": 61,
+      "unit": "ms",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "梯批：面向大模型推理的延迟优化与批处理调度方法",
+      "predicate": "P50延迟相对下降幅度",
+      "value": 33.3,
+      "unit": "%",
+      "source_doc": "d4-046",
+      "derived_from": "(42 - 28) / 42 * 100 = 33.3%"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "梯批：面向大模型推理的延迟优化与批处理调度方法",
+      "predicate": "P95延迟相对下降幅度",
+      "value": 48.3,
+      "unit": "%",
+      "source_doc": "d4-046",
+      "derived_from": "(118 - 61) / 118 * 100 = 48.3%"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "屿舟-13B",
+      "predicate": "基线静态批处理下的吞吐",
+      "value": 950,
+      "unit": "req/s",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "屿舟-13B",
+      "predicate": "梯批方法下的吞吐",
+      "value": 1680,
+      "unit": "req/s",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "梯批：面向大模型推理的延迟优化与批处理调度方法",
+      "predicate": "吞吐相对提升幅度",
+      "value": 76.8,
+      "unit": "%",
+      "source_doc": "d4-046",
+      "derived_from": "(1680 - 950) / 950 * 100 = 76.8%"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "屿舟-13B",
+      "predicate": "基线静态批处理下的每百万token推理成本",
+      "value": 3.2,
+      "unit": "元",
+      "source_doc": "d4-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "屿舟-13B",
+      "predicate": "梯批方法下的每百万token推理成本",
+      "value": 1.9,
+      "unit": "元",
+      "source_doc": "d4-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "梯批：面向大模型推理的延迟优化与批处理调度方法",
+      "predicate": "单位推理成本相对下降幅度",
+      "value": 40.6,
+      "unit": "%",
+      "source_doc": "d4-049",
+      "derived_from": "(3.2 - 1.9) / 3.2 * 100 = 40.6%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "屿舟-13B",
+      "predicate": "基线静态批处理下的GPU平均利用率",
+      "value": 47.3,
+      "unit": "%",
+      "source_doc": "d4-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "屿舟-13B",
+      "predicate": "梯批方法下的GPU平均利用率",
+      "value": 81.5,
+      "unit": "%",
+      "source_doc": "d4-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "梯批：面向大模型推理的延迟优化与批处理调度方法",
+      "predicate": "GPU平均利用率相对提升幅度",
+      "value": 72.3,
+      "unit": "%",
+      "source_doc": "d4-047",
+      "derived_from": "(81.5 - 47.3) / 47.3 * 100 = 72.3%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "汛汀负载基准",
+      "predicate": "回放请求总数",
+      "value": 128400,
+      "unit": "条",
+      "source_doc": "d4-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "汛汀负载基准",
+      "predicate": "轨迹采集起始日期",
+      "value": "2025-03-03",
+      "unit": "",
+      "source_doc": "d4-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "汛汀负载基准",
+      "predicate": "轨迹采集结束日期",
+      "value": "2025-03-09",
+      "unit": "",
+      "source_doc": "d4-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "汛汀负载基准",
+      "predicate": "轨迹采集持续天数",
+      "value": 7,
+      "unit": "天",
+      "source_doc": "d4-048",
+      "derived_from": "2025-03-03 至 2025-03-09 = 7 天"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "汛汀负载基准",
+      "predicate": "交互流请求占比",
+      "value": 63.5,
+      "unit": "%",
+      "source_doc": "d4-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "屿舟-13B",
+      "predicate": "批大小为8时的P50延迟",
+      "value": 27,
+      "unit": "ms",
+      "source_doc": "d4-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "屿舟-13B",
+      "predicate": "批大小为32时的P50延迟",
+      "value": 52,
+      "unit": "ms",
+      "source_doc": "d4-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "屿舟-13B",
+      "predicate": "批大小为64时的P50延迟",
+      "value": 89,
+      "unit": "ms",
+      "source_doc": "d4-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "屿舟-13B",
+      "predicate": "批大小为32时达到的峰值吞吐",
+      "value": 1680,
+      "unit": "req/s",
+      "source_doc": "d4-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "屿舟-13B",
+      "predicate": "批大小为64时的吞吐",
+      "value": 1640,
+      "unit": "req/s",
+      "source_doc": "d4-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "屿舟-13B",
+      "predicate": "批大小由32增至64导致的吞吐回落幅度",
+      "value": 2.4,
+      "unit": "%",
+      "source_doc": "d4-047",
+      "derived_from": "(1680 - 1640) / 1680 * 100 = 2.4%"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "屿舟-13B",
+      "predicate": "消融关闭动态批合并后的P50延迟",
+      "value": 36,
+      "unit": "ms",
+      "source_doc": "d4-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "梯批：面向大模型推理的延迟优化与批处理调度方法",
+      "predicate": "动态批合并组件贡献的P50下降幅度",
+      "value": 22.2,
+      "unit": "%",
+      "source_doc": "d4-047",
+      "derived_from": "(36 - 28) / 36 * 100 = 22.2%"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "屿舟-13B",
+      "predicate": "交互流SLO延迟期限",
+      "value": 50,
+      "unit": "ms",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "屿舟-13B",
+      "predicate": "基线下交互流SLO达成率",
+      "value": 62.4,
+      "unit": "%",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "屿舟-13B",
+      "predicate": "梯批下交互流SLO达成率",
+      "value": 96.7,
+      "unit": "%",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "屿舟-13B",
+      "predicate": "梯批下交互流SLO达成率的绝对提升（百分点）",
+      "value": 34.3,
+      "unit": "个百分点",
+      "source_doc": "d4-046",
+      "derived_from": "96.7% - 62.4% = 34.3 个百分点"
+    },
+    {
+      "fact_id": "F33",
+      "subject": "屿舟-13B",
+      "predicate": "潮阁集群GPU卡数",
+      "value": 8,
+      "unit": "卡",
+      "source_doc": "d4-050",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "屿舟-13B",
+      "predicate": "模型参数量",
+      "value": 13.9,
+      "unit": "B",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "屿舟-13B",
+      "predicate": "月度推理成本节省额（按月均1.8万百万token计）",
+      "value": 23400,
+      "unit": "元",
+      "source_doc": "d4-049",
+      "derived_from": "(3.2 - 1.9) * 18000 = 23400 元"
+    },
+    {
+      "fact_id": "F36",
+      "subject": "梯批：面向大模型推理的延迟优化与批处理调度方法",
+      "predicate": "论文v1.0发布日期",
+      "value": "2025-09-02",
+      "unit": "",
+      "source_doc": "d4-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "汛汀负载基准",
+      "predicate": "离线流请求占比",
+      "value": 36.5,
+      "unit": "%",
+      "source_doc": "d4-048",
+      "derived_from": "100% - 63.5% = 36.5%"
+    },
+    {
+      "fact_id": "F38",
+      "subject": "汛汀负载基准",
+      "predicate": "突发流量段数量",
+      "value": 6,
+      "unit": "段",
+      "source_doc": "d4-048",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d4-046",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "research_paper"
+    },
+    {
+      "doc_id": "d4-047",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "technical_report"
+    },
+    {
+      "doc_id": "d4-048",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "dataset_documentation"
+    },
+    {
+      "doc_id": "d4-049",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "cost_analysis_report"
+    },
+    {
+      "doc_id": "d4-050",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "reproducibility_protocol"
+    }
+  ]
+}

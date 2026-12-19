@@ -1,0 +1,1879 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d4-002",
+    "title": "澈澜：稀疏与稠密检索融合重排方法（正式发表版 v2.0，修订衡屿评测集规模与主指标）",
+    "domain": "D4",
+    "sub_domain": "D4.1 信息检索与问答",
+    "format": "pdf",
+    "doc_version": "v2.0",
+    "summary": "本文提出三阶段融合重排框架澈澜（CheLan），并行执行稀疏召回（BM25 变体）与稠密召回（双塔编码器），候选池分数归一后自适应加权合并，再由轻量交叉编码器重排头部候选。v2.0 在扩充后的衡屿网页检索评测集上重跑实验，主指标提升并报告多种子方差，同时缩减重排候选池以降低延迟。",
+    "topics": [
+      "稀疏检索",
+      "稠密检索",
+      "融合重排",
+      "自适应加权",
+      "评测集修订",
+      "稀疏与稠密检索融合",
+      "重排候选池",
+      "衡屿评测集",
+      "多路召回融合",
+      "衡向量编码器 HengVec",
+      "自适应加权合并",
+      "交叉编码器重排",
+      "重排",
+      "Recall@10",
+      "nDCG@10",
+      "MRR@10",
+      "消融实验",
+      "评测集规模",
+      "错误分析",
+      "延迟与参数量",
+      "重排方法",
+      "检索评测指标",
+      "复现说明"
+    ],
+    "entities": [
+      {
+        "name": "澈澜",
+        "type": "product",
+        "aliases": [
+          "CheLan"
+        ]
+      },
+      {
+        "name": "澜屿大学信息检索实验室",
+        "type": "organization",
+        "aliases": [
+          "Lanyu Information Retrieval Laboratory"
+        ]
+      },
+      {
+        "name": "白沅祁",
+        "type": "person",
+        "aliases": [
+          "执笔作者"
+        ]
+      },
+      {
+        "name": "岑昭晏",
+        "type": "person",
+        "aliases": [
+          "通讯执笔人"
+        ]
+      },
+      {
+        "name": "衡屿网页检索评测集",
+        "type": "publication",
+        "aliases": [
+          "衡屿评测集"
+        ]
+      },
+      {
+        "name": "BM25 变体",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "双塔编码器",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "衡向量编码器",
+        "type": "product",
+        "aliases": [
+          "HengVec"
+        ]
+      },
+      {
+        "name": "衡屿",
+        "type": "term",
+        "aliases": [
+          "衡屿评测集",
+          "衡屿 v2.0"
+        ]
+      },
+      {
+        "name": "稠密基线（衡向量编码器）",
+        "type": "product",
+        "aliases": [
+          "衡向量编码器"
+        ]
+      },
+      {
+        "name": "衡屿评测集",
+        "type": "term",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "v1.0 预印本（文档 d4-001）",
+      "time_scope": "v2.0 正式发表版"
+    },
+    "sections": [
+      {
+        "heading": "摘要",
+        "chunk_ids": [
+          "6349c111-71aa-4f73-ac66-fbe74c1ccbbb"
+        ]
+      },
+      {
+        "heading": "1 引言（含修订动机）",
+        "chunk_ids": [
+          "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+          "b30ac22b-57c2-4c6c-bb2e-c5343872b306"
+        ]
+      },
+      {
+        "heading": "版本间指标可比性说明",
+        "chunk_ids": [
+          "8841287b-2b35-4fca-a2b0-b72b902d74f1"
+        ]
+      },
+      {
+        "heading": "2 相关工作",
+        "chunk_ids": [
+          "99d1e6fe-3054-4af8-8c12-2d83954c5e09",
+          "9cd015bb-c52c-4994-a21d-fa8f0fe7355e"
+        ]
+      },
+      {
+        "heading": "3 澈澜融合重排框架",
+        "chunk_ids": [
+          "9cd015bb-c52c-4994-a21d-fa8f0fe7355e"
+        ]
+      },
+      {
+        "heading": "阶段二：自适应加权合并",
+        "chunk_ids": [
+          "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1"
+        ]
+      },
+      {
+        "heading": "阶段三：轻量交叉编码器重排",
+        "chunk_ids": [
+          "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1"
+        ]
+      },
+      {
+        "heading": "4 主实验",
+        "chunk_ids": [
+          "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+          "f69e3ea4-be38-4022-bff2-0eda5e10b503",
+          "a0417d8d-c85d-4b42-9fc0-e9ab7108e501"
+        ]
+      },
+      {
+        "heading": "与 v1.0 结果的关系",
+        "chunk_ids": [
+          "0df922e2-d72d-4eec-90c7-72a674bfa026"
+        ]
+      },
+      {
+        "heading": "延迟",
+        "chunk_ids": [
+          "1b7565d8-f8f8-4419-85d7-231a878a0838"
+        ]
+      },
+      {
+        "heading": "5 消融实验与错误分析",
+        "chunk_ids": [
+          "1b7565d8-f8f8-4419-85d7-231a878a0838",
+          "05db1d38-cbe3-4174-aa91-d5d06d8db434"
+        ]
+      },
+      {
+        "heading": "6 结论与限制",
+        "chunk_ids": [
+          "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+          "a9a440a8-3778-46e8-802f-21d89f2f59dd"
+        ]
+      },
+      {
+        "heading": "附录 A v2.0 完整结果表与基线对比",
+        "chunk_ids": [
+          "a9a440a8-3778-46e8-802f-21d89f2f59dd",
+          "029d1c60-33b0-4511-83d1-f5d67a23e9c1"
+        ]
+      },
+      {
+        "heading": "评测结果",
+        "chunk_ids": [
+          "a0ff7054-8cd8-46c1-961e-f52554cfc123"
+        ]
+      },
+      {
+        "heading": "复现说明",
+        "chunk_ids": [
+          "a0ff7054-8cd8-46c1-961e-f52554cfc123"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d4-002-c001",
+      "doc_id": "d4-002",
+      "chunk_id": "6349c111-71aa-4f73-ac66-fbe74c1ccbbb",
+      "claim_type": "fact",
+      "section": "摘要",
+      "subject": "澈澜（CheLan）",
+      "predicate": "框架类型",
+      "object": "三阶段融合重排框架",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c002",
+      "doc_id": "d4-002",
+      "chunk_id": "6349c111-71aa-4f73-ac66-fbe74c1ccbbb",
+      "claim_type": "fact",
+      "section": "摘要",
+      "subject": "澈澜（CheLan）",
+      "predicate": "召回方式",
+      "object": "稀疏召回（BM25 变体）与稠密召回（双塔编码器）并行执行，候选池按分数归一后自适应加权合并",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c003",
+      "doc_id": "d4-002",
+      "chunk_id": "6349c111-71aa-4f73-ac66-fbe74c1ccbbb",
+      "claim_type": "fact",
+      "section": "摘要",
+      "subject": "澈澜（CheLan）的重排器",
+      "predicate": "重排方式",
+      "object": "由轻量交叉编码器对合并后的头部候选重排",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c004",
+      "doc_id": "d4-002",
+      "chunk_id": "6349c111-71aa-4f73-ac66-fbe74c1ccbbb",
+      "claim_type": "fact",
+      "section": "摘要",
+      "subject": "澈澜的自适应加权机制",
+      "predicate": "调节依据",
+      "object": "按查询长度与词面覆盖率动态调节稀疏/稠密权重：短查询偏稀疏、长查询偏稠密",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c005",
+      "doc_id": "d4-002",
+      "chunk_id": "6349c111-71aa-4f73-ac66-fbe74c1ccbbb",
+      "claim_type": "relation",
+      "section": "摘要",
+      "subject": "澈澜 v2.0（正式发表版）",
+      "predicate": "替代关系",
+      "object": "v1.0 预印本对应文档 d4-001；复现细节另见复现指南（d4-004），逐项数值见结果工作簿（d4-005），审稿往返澄清见 rebuttal 信（d4-003）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c006",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "fact",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜 v2.0 实验所用评测集",
+      "predicate": "评测集规模",
+      "object": "衡屿网页检索评测集 v2.0（260万文档、18000条查询）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c007",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜",
+      "predicate": "Recall@10",
+      "object": "0.447",
+      "normalized": {
+        "value": "0.447",
+        "unit": "无量纲"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c008",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜",
+      "predicate": "nDCG@10",
+      "object": "0.368",
+      "normalized": {
+        "value": "0.368",
+        "unit": "无量纲"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c009",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜",
+      "predicate": "MRR@10",
+      "object": "0.349",
+      "normalized": {
+        "value": "0.349",
+        "unit": "无量纲"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c010",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜",
+      "predicate": "相对稠密基线的 Recall@10 提升",
+      "object": "3.2 个百分点",
+      "normalized": {
+        "value": "3.2",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c011",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜 v2.0 相对 v1.0 的主指标 nDCG@10",
+      "predicate": "提升幅度",
+      "object": "0.9 个百分点",
+      "normalized": {
+        "value": "0.9",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c012",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "fact",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜 v2.0 的重排候选池",
+      "predicate": "候选池规模变化",
+      "object": "从 Top-100 缩减为 Top-60（60条）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c013",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜 v2.0 的端到端 p50 延迟",
+      "predicate": "延迟变化",
+      "object": "由 46ms 降至 38ms，降幅 17.4%",
+      "normalized": {
+        "value": "38",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c014",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜 v2.0 主实验",
+      "predicate": "随机种子数与 Recall@10 标准差",
+      "object": "5 个随机种子，Recall@10 标准差 0.003",
+      "normalized": {
+        "value": "0.003",
+        "unit": "标准差"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c015",
+      "doc_id": "d4-002",
+      "chunk_id": "7b9ca0c8-ddd2-4339-a98f-eea04a3db6cf",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜",
+      "predicate": "端到端总参数量",
+      "object": "450000000参数",
+      "normalized": {
+        "value": "450000000",
+        "unit": "参数"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c016",
+      "doc_id": "d4-002",
+      "chunk_id": "b30ac22b-57c2-4c6c-bb2e-c5343872b306",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "衡屿网页检索评测集 v1.0",
+      "predicate": "规模",
+      "object": "1800000篇文档、12000条查询",
+      "normalized": {
+        "value": "1800000",
+        "unit": "篇文档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c017",
+      "doc_id": "d4-002",
+      "chunk_id": "b30ac22b-57c2-4c6c-bb2e-c5343872b306",
+      "claim_type": "numeric",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜 v2.0 评测集扩充",
+      "predicate": "规模增长幅度",
+      "object": "文档规模增长 44.4%，查询规模增长 50.0%",
+      "normalized": {
+        "value": "44.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c018",
+      "doc_id": "d4-002",
+      "chunk_id": "b30ac22b-57c2-4c6c-bb2e-c5343872b306",
+      "claim_type": "fact",
+      "section": "1 引言（含修订动机）",
+      "subject": "澈澜 v2.0",
+      "predicate": "修订内容",
+      "object": "新增论坛与产品说明子域样本，重跑全部主实验与消融实验；改为 5 个随机种子重复实验并报告标准差；明确列出各组件参数量与总参数量",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c019",
+      "doc_id": "d4-002",
+      "chunk_id": "8841287b-2b35-4fca-a2b0-b72b902d74f1",
+      "claim_type": "numeric",
+      "section": "版本间指标可比性说明",
+      "subject": "澈澜 v1.0",
+      "predicate": "小规模测试集上的 Recall@10",
+      "object": "0.438",
+      "normalized": {
+        "value": "0.438",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c020",
+      "doc_id": "d4-002",
+      "chunk_id": "8841287b-2b35-4fca-a2b0-b72b902d74f1",
+      "claim_type": "numeric",
+      "section": "版本间指标可比性说明",
+      "subject": "澈澜 v1.0",
+      "predicate": "相对稠密基线的相对提升",
+      "object": "5.5%",
+      "normalized": {
+        "value": "5.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c021",
+      "doc_id": "d4-002",
+      "chunk_id": "8841287b-2b35-4fca-a2b0-b72b902d74f1",
+      "claim_type": "numeric",
+      "section": "版本间指标可比性说明",
+      "subject": "澈澜 v2.0",
+      "predicate": "重跑后的 Recall@10",
+      "object": "0.447",
+      "normalized": {
+        "value": "0.447",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c022",
+      "doc_id": "d4-002",
+      "chunk_id": "8841287b-2b35-4fca-a2b0-b72b902d74f1",
+      "claim_type": "fact",
+      "section": "版本间指标可比性说明",
+      "subject": "v1.0 与 v2.0 的 Recall@10 差异（0.438 与 0.447）",
+      "predicate": "是否可解读为方法本身的改进",
+      "object": "不可，因两次评测的测试集规模与查询分布不同",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c023",
+      "doc_id": "d4-002",
+      "chunk_id": "99d1e6fe-3054-4af8-8c12-2d83954c5e09",
+      "claim_type": "fact",
+      "section": "2 相关工作",
+      "subject": "澈澜的自适应加权",
+      "predicate": "权重决定信号",
+      "object": "查询长度与词面覆盖率这两个可在线计算的信号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c024",
+      "doc_id": "d4-002",
+      "chunk_id": "99d1e6fe-3054-4af8-8c12-2d83954c5e09",
+      "claim_type": "numeric",
+      "section": "2 相关工作",
+      "subject": "澈澜 v1.0",
+      "predicate": "重排候选池大小",
+      "object": "Top-100",
+      "normalized": {
+        "value": "100",
+        "unit": "条候选"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c025",
+      "doc_id": "d4-002",
+      "chunk_id": "99d1e6fe-3054-4af8-8c12-2d83954c5e09",
+      "claim_type": "numeric",
+      "section": "2 相关工作",
+      "subject": "澈澜 v2.0",
+      "predicate": "重排候选池大小",
+      "object": "Top-60",
+      "normalized": {
+        "value": "60",
+        "unit": "条候选"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c026",
+      "doc_id": "d4-002",
+      "chunk_id": "99d1e6fe-3054-4af8-8c12-2d83954c5e09",
+      "claim_type": "fact",
+      "section": "2 相关工作",
+      "subject": "澈澜多路召回融合方法的分类",
+      "predicate": "所属类别数与分类",
+      "object": "三类：基于分数归一的线性融合、基于倒数排名的融合、基于学习的融合权重",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c027",
+      "doc_id": "d4-002",
+      "chunk_id": "99d1e6fe-3054-4af8-8c12-2d83954c5e09",
+      "claim_type": "fact",
+      "section": "2 相关工作",
+      "subject": "交叉编码器重排的逐对计算开销",
+      "predicate": "随候选数的增长方式",
+      "object": "线性增长",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c028",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "fact",
+      "section": "2 相关工作",
+      "subject": "衡屿网页检索评测集",
+      "predicate": "覆盖的子域",
+      "object": "新闻、百科、论坛、产品说明四类子域",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c029",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "fact",
+      "section": "2 相关工作",
+      "subject": "衡屿网页检索评测集",
+      "predicate": "相关性标注方式",
+      "object": "三级相关性标注（相关/部分相关/不相关），双人标注、仲裁员裁决分歧",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c030",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "fact",
+      "section": "2 相关工作",
+      "subject": "衡屿网页检索评测集",
+      "predicate": "训练/验证/测试划分方式",
+      "object": "按查询 ID 哈希划分，训练集仅供调参、测试集封闭评测",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c031",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "fact",
+      "section": "3 澈澜融合重排框架",
+      "subject": "澈澜",
+      "predicate": "包含的阶段数",
+      "object": "三个阶段",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c032",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "fact",
+      "section": "3 澈澜融合重排框架",
+      "subject": "澈澜阶段一（并行召回）的稀疏路",
+      "predicate": "使用的检索器",
+      "object": "改进 BM25（伪相关反馈两轮）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c033",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "fact",
+      "section": "3 澈澜融合重排框架",
+      "subject": "澈澜阶段一（并行召回）的稠密路",
+      "predicate": "使用的编码器",
+      "object": "衡向量编码器（HengVec）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c034",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "numeric",
+      "section": "3 澈澜融合重排框架",
+      "subject": "衡向量编码器（HengVec）",
+      "predicate": "Transformer 层数",
+      "object": "12 层",
+      "normalized": {
+        "value": "12",
+        "unit": "层"
+      },
+      "confidence": "high",
+      "notes": "双塔结构"
+    },
+    {
+      "claim_id": "d4-002-c035",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "numeric",
+      "section": "3 澈澜融合重排框架",
+      "subject": "衡向量编码器（HengVec）",
+      "predicate": "输出向量维度",
+      "object": "768 维",
+      "normalized": {
+        "value": "768",
+        "unit": "维"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c036",
+      "doc_id": "d4-002",
+      "chunk_id": "9cd015bb-c52c-4994-a21d-fa8f0fe7355e",
+      "claim_type": "fact",
+      "section": "3 澈澜融合重排框架",
+      "subject": "衡向量编码器（HengVec）",
+      "predicate": "ANN 检索索引与训练协议",
+      "object": "HNSW 索引；对比学习加难负例挖掘",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c037",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "procedure",
+      "section": "阶段二：自适应加权合并",
+      "subject": "自适应加权合并",
+      "predicate": "分数处理方式",
+      "object": "两路候选分数先做 min-max 归一，再按查询长度与词面覆盖率计算稀疏与稠密权重",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c038",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "fact",
+      "section": "阶段二：自适应加权合并",
+      "subject": "稀疏与稠密权重",
+      "predicate": "取值形式",
+      "object": "连续函数而非离散开关",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c039",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "fact",
+      "section": "阶段二：自适应加权合并",
+      "subject": "权重计算",
+      "predicate": "延迟影响",
+      "object": "只依赖查询本身，可与查询解析同步完成，不增加额外延迟",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c040",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "numeric",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "澈澜 v2.0",
+      "predicate": "重排候选池规模",
+      "object": "Top-60（60条）",
+      "normalized": {
+        "value": "60",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": "取代 v1.0 的 Top-100"
+    },
+    {
+      "claim_id": "d4-002-c041",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "numeric",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "澈澜 v1.0",
+      "predicate": "重排候选池规模",
+      "object": "Top-100（100条）",
+      "normalized": {
+        "value": "100",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c042",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "numeric",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "澈澜 v2.0",
+      "predicate": "端到端 p50 延迟",
+      "object": "38ms",
+      "normalized": {
+        "value": "38",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c043",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "numeric",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "澈澜 v1.0",
+      "predicate": "端到端 p50 延迟",
+      "object": "46ms",
+      "normalized": {
+        "value": "46",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c044",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "numeric",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "缩减候选池后",
+      "predicate": "端到端 p50 延迟降幅",
+      "object": "17.4%",
+      "normalized": {
+        "value": "17.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c045",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "numeric",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "衡向量编码器",
+      "predicate": "参数量",
+      "object": "110000000参数",
+      "normalized": {
+        "value": "110000000",
+        "unit": "参数"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c046",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "numeric",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "重排交叉编码器",
+      "predicate": "参数量",
+      "object": "340000000参数",
+      "normalized": {
+        "value": "340000000",
+        "unit": "参数"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c047",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "numeric",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "澈澜",
+      "predicate": "端到端总参数量",
+      "object": "450000000参数",
+      "normalized": {
+        "value": "450000000",
+        "unit": "参数"
+      },
+      "confidence": "high",
+      "notes": "110000000 + 340000000 = 450000000"
+    },
+    {
+      "claim_id": "d4-002-c048",
+      "doc_id": "d4-002",
+      "chunk_id": "e38f1d1c-1837-4ae5-9b1e-9bb238a50aa1",
+      "claim_type": "fact",
+      "section": "阶段三：轻量交叉编码器重排",
+      "subject": "稀疏路",
+      "predicate": "参数量计入",
+      "object": "不含可训练参数，不计入参数量",
+      "confidence": "high",
+      "notes": "两轮伪相关反馈的统计量在索引阶段离线构建"
+    },
+    {
+      "claim_id": "d4-002-c049",
+      "doc_id": "d4-002",
+      "chunk_id": "f69e3ea4-be38-4022-bff2-0eda5e10b503",
+      "claim_type": "fact",
+      "section": "4 主实验",
+      "subject": "4 主实验",
+      "predicate": "执笔人",
+      "object": "白沅祁",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c050",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "衡屿网页检索评测集 v2.0",
+      "predicate": "文档规模",
+      "object": "260万文档",
+      "normalized": {
+        "value": "260万",
+        "unit": "文档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c051",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "衡屿网页检索评测集 v2.0",
+      "predicate": "查询数量",
+      "object": "18000条查询",
+      "normalized": {
+        "value": "18000",
+        "unit": "条查询"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c052",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "fact",
+      "section": "4 主实验",
+      "subject": "衡屿网页检索评测集 v2.0",
+      "predicate": "覆盖子域",
+      "object": "新闻、百科、论坛、产品说明四类子域",
+      "confidence": "high",
+      "notes": "按查询 ID 哈希划分，测试集封闭评测"
+    },
+    {
+      "claim_id": "d4-002-c053",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "fact",
+      "section": "4 主实验",
+      "subject": "衡屿 v2.0 评测指标",
+      "predicate": "评测指标",
+      "object": "Recall@10、nDCG@10、MRR@10",
+      "confidence": "high",
+      "notes": "三级相关性按标准折扣累积增益折算"
+    },
+    {
+      "claim_id": "d4-002-c054",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "澈澜 v2.0 主实验",
+      "predicate": "随机种子数量",
+      "object": "5个随机种子",
+      "normalized": {
+        "value": "5",
+        "unit": "个随机种子"
+      },
+      "confidence": "high",
+      "notes": "回应 v1.0 单种子结果、未报告方差的问题，报告均值与标准差"
+    },
+    {
+      "claim_id": "d4-002-c055",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "澈澜（本文）",
+      "predicate": "Recall@10",
+      "object": "0.447",
+      "normalized": {
+        "value": "0.447",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "衡屿 v2.0 测试集，5 种子均值"
+    },
+    {
+      "claim_id": "d4-002-c056",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "澈澜（本文）",
+      "predicate": "nDCG@10",
+      "object": "0.368",
+      "normalized": {
+        "value": "0.368",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "衡屿 v2.0 测试集，5 种子均值"
+    },
+    {
+      "claim_id": "d4-002-c057",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "澈澜（本文）",
+      "predicate": "MRR@10",
+      "object": "0.349",
+      "normalized": {
+        "value": "0.349",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "衡屿 v2.0 测试集，5 种子均值"
+    },
+    {
+      "claim_id": "d4-002-c058",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "稀疏基线（改进 BM25）",
+      "predicate": "Recall@10",
+      "object": "0.372",
+      "normalized": {
+        "value": "0.372",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c059",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "稠密基线（衡向量编码器）",
+      "predicate": "Recall@10",
+      "object": "0.415",
+      "normalized": {
+        "value": "0.415",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c060",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "numeric",
+      "section": "4 主实验",
+      "subject": "稠密基线（衡向量编码器）",
+      "predicate": "nDCG@10",
+      "object": "0.336",
+      "normalized": {
+        "value": "0.336",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c061",
+      "doc_id": "d4-002",
+      "chunk_id": "a0417d8d-c85d-4b42-9fc0-e9ab7108e501",
+      "claim_type": "fact",
+      "section": "4 主实验",
+      "subject": "澜屿大学信息检索实验室",
+      "predicate": "训练与评测环境",
+      "object": "全部训练与评测在自建集群上完成，训练使用 8 卡 GPU 训练集群，评测使用独立评测集群",
+      "confidence": "high",
+      "notes": "评测机 GPU 数量为 8张"
+    },
+    {
+      "claim_id": "d4-002-c062",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "numeric",
+      "section": "澈澜在三项指标上均为最优",
+      "subject": "澈澜",
+      "predicate": "Recall@10 相对稠密基线提升",
+      "object": "3.2 个百分点（0.447 − 0.415）",
+      "normalized": {
+        "value": "3.2",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c063",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "numeric",
+      "section": "澈澜在三项指标上均为最优",
+      "subject": "澈澜",
+      "predicate": "nDCG@10 相对稠密基线提升",
+      "object": "3.2 个百分点（0.368 − 0.336）",
+      "normalized": {
+        "value": "3.2",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c064",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "numeric",
+      "section": "澈澜在三项指标上均为最优",
+      "subject": "澈澜",
+      "predicate": "MRR@10 相对稠密基线提升",
+      "object": "3.1 个百分点（0.349 − 0.318）",
+      "normalized": {
+        "value": "3.1",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c065",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "numeric",
+      "section": "澈澜在三项指标上均为最优",
+      "subject": "澈澜 相对稀疏基线",
+      "predicate": "nDCG@10 差距",
+      "object": "6.7 个百分点",
+      "normalized": {
+        "value": "6.7",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c066",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "numeric",
+      "section": "澈澜在三项指标上均为最优",
+      "subject": "澈澜",
+      "predicate": "Recall@10 种子标准差",
+      "object": "0.003",
+      "normalized": {
+        "value": "0.003",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c067",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "numeric",
+      "section": "与 v1.0 结果的关系",
+      "subject": "澈澜 v1.0（小规模评测集）",
+      "predicate": "Recall@10",
+      "object": "0.438",
+      "normalized": {
+        "value": "0.438",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c068",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "numeric",
+      "section": "与 v1.0 结果的关系",
+      "subject": "澈澜 v2.0 重跑后",
+      "predicate": "三项指标（Recall@10、nDCG@10、MRR@10）",
+      "object": "0.447、0.368、0.349",
+      "normalized": {
+        "value": "0.447/0.368/0.349",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c069",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "numeric",
+      "section": "与 v1.0 结果的关系",
+      "subject": "澈澜 nDCG@10",
+      "predicate": "v2.0 相对 v1.0 提升",
+      "object": "0.9 个百分点（0.368 − 0.359）",
+      "normalized": {
+        "value": "0.9",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c070",
+      "doc_id": "d4-002",
+      "chunk_id": "0df922e2-d72d-4eec-90c7-72a674bfa026",
+      "claim_type": "fact",
+      "section": "与 v1.0 结果的关系",
+      "subject": "澈澜 v1.0 到 v2.0 指标变化",
+      "predicate": "主要原因",
+      "object": "评测集规模与查询分布的变化，不宜解读为方法改进",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c071",
+      "doc_id": "d4-002",
+      "chunk_id": "1b7565d8-f8f8-4419-85d7-231a878a0838",
+      "claim_type": "numeric",
+      "section": "延迟",
+      "subject": "澈澜 v2.0",
+      "predicate": "端到端 p50 延迟（重排 Top-60）",
+      "object": "38ms",
+      "normalized": {
+        "value": "38",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c072",
+      "doc_id": "d4-002",
+      "chunk_id": "1b7565d8-f8f8-4419-85d7-231a878a0838",
+      "claim_type": "numeric",
+      "section": "延迟",
+      "subject": "澈澜 v1.0",
+      "predicate": "端到端 p50 延迟（重排 Top-100）",
+      "object": "46ms",
+      "normalized": {
+        "value": "46",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c073",
+      "doc_id": "d4-002",
+      "chunk_id": "1b7565d8-f8f8-4419-85d7-231a878a0838",
+      "claim_type": "numeric",
+      "section": "延迟",
+      "subject": "澈澜 v2.0 相对 v1.0 的 p50 延迟",
+      "predicate": "降幅",
+      "object": "17.4%",
+      "normalized": {
+        "value": "17.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c074",
+      "doc_id": "d4-002",
+      "chunk_id": "1b7565d8-f8f8-4419-85d7-231a878a0838",
+      "claim_type": "fact",
+      "section": "延迟",
+      "subject": "澈澜 v2.0 延迟下降且主指标不降反升",
+      "predicate": "结论",
+      "object": "Top-60 的候选池设置在本评测集上已足够",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c075",
+      "doc_id": "d4-002",
+      "chunk_id": "1b7565d8-f8f8-4419-85d7-231a878a0838",
+      "claim_type": "numeric",
+      "section": "5 消融实验与错误分析",
+      "subject": "移除自适应加权（固定权重）后的澈澜",
+      "predicate": "nDCG@10",
+      "object": "0.352",
+      "normalized": {
+        "value": "0.352",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "Recall@10 该格本文未报告"
+    },
+    {
+      "claim_id": "d4-002-c076",
+      "doc_id": "d4-002",
+      "chunk_id": "1b7565d8-f8f8-4419-85d7-231a878a0838",
+      "claim_type": "numeric",
+      "section": "5 消融实验与错误分析",
+      "subject": "移除重排阶段后的澈澜",
+      "predicate": "Recall@10",
+      "object": "0.424",
+      "normalized": {
+        "value": "0.424",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "nDCG@10 该格本文未报告"
+    },
+    {
+      "claim_id": "d4-002-c077",
+      "doc_id": "d4-002",
+      "chunk_id": "1b7565d8-f8f8-4419-85d7-231a878a0838",
+      "claim_type": "numeric",
+      "section": "5 消融实验与错误分析",
+      "subject": "移除自适应加权（固定权重）",
+      "predicate": "nDCG@10 相对完整澈澜下降",
+      "object": "1.6 个百分点（0.368 − 0.352）",
+      "normalized": {
+        "value": "1.6",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c078",
+      "doc_id": "d4-002",
+      "chunk_id": "1b7565d8-f8f8-4419-85d7-231a878a0838",
+      "claim_type": "fact",
+      "section": "5 消融实验与错误分析",
+      "subject": "移除自适应加权后 nDCG@10 下降",
+      "predicate": "分组分析显示下降主要来源",
+      "object": "中等长度、词面覆盖率中等的查询",
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "05db1d38-cbe3-4174-aa91-d5d06d8db434"
+      ]
+    },
+    {
+      "claim_id": "d4-002-c079",
+      "doc_id": "d4-002",
+      "chunk_id": "05db1d38-cbe3-4174-aa91-d5d06d8db434",
+      "claim_type": "numeric",
+      "section": "5 消融实验与错误分析",
+      "subject": "移除重排阶段",
+      "predicate": "Recall@10 相对完整澈澜下降",
+      "object": "2.3 个百分点（0.447 − 0.424）",
+      "normalized": {
+        "value": "2.3",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c080",
+      "doc_id": "d4-002",
+      "chunk_id": "05db1d38-cbe3-4174-aa91-d5d06d8db434",
+      "claim_type": "fact",
+      "section": "5 消融实验与错误分析",
+      "subject": "重排阶段",
+      "predicate": "作用结论",
+      "object": "对候选集合的召回质量有实际贡献",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c081",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜（衡屿网页检索评测集 v2.0）",
+      "predicate": "Recall@10",
+      "object": "0.447",
+      "normalized": {
+        "value": "0.447",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c082",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜（衡屿网页检索评测集 v2.0）",
+      "predicate": "nDCG@10",
+      "object": "0.368",
+      "normalized": {
+        "value": "0.368",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c083",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜（衡屿网页检索评测集 v2.0）",
+      "predicate": "MRR@10",
+      "object": "0.349",
+      "normalized": {
+        "value": "0.349",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c084",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜相对稠密基线（衡屿 v2.0）",
+      "predicate": "Recall@10 提升幅度",
+      "object": "3.2 个百分点",
+      "normalized": {
+        "value": "3.2",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c085",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜（重排候选池缩减为 Top-60 后）",
+      "predicate": "p50 延迟",
+      "object": "38ms",
+      "normalized": {
+        "value": "38",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c086",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜 p50 延迟（38ms）较 v1.0（46ms）",
+      "predicate": "降低幅度",
+      "object": "17.4%",
+      "normalized": {
+        "value": "17.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c087",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜主实验（5 种子）Recall@10",
+      "predicate": "标准差",
+      "object": "0.003",
+      "normalized": {
+        "value": "0.003",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c088",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "relation",
+      "section": "6 结论与限制",
+      "subject": "澈澜",
+      "predicate": "优势最大的子域",
+      "object": "新闻与百科子域",
+      "confidence": "high",
+      "notes": "相对基线优势最大，两类子域查询表述规范、词面信号清晰"
+    },
+    {
+      "claim_id": "d4-002-c089",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "fact",
+      "section": "6 结论与限制",
+      "subject": "澈澜在论坛子域上",
+      "predicate": "优势表现",
+      "object": "优势收窄，主要错误模式是论坛帖子的口语化查询与稠密向量语义漂移的叠加",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c090",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "fact",
+      "section": "6 结论与限制",
+      "subject": "澈澜在产品说明子域中的表现",
+      "predicate": "错误抑制方式",
+      "object": "部分型号类查询依赖精确词面，稀疏路已能覆盖，稠密路在此类查询上的错误经自适应加权被有效抑制",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c091",
+      "doc_id": "d4-002",
+      "chunk_id": "92b2af18-d2fd-4ae9-9611-5611a98f1b4f",
+      "claim_type": "temporal",
+      "section": "6 结论与限制",
+      "subject": "澈澜",
+      "predicate": "执笔人",
+      "object": "岑昭晏",
+      "confidence": "high",
+      "notes": "结论与限制章节由岑昭晏执笔"
+    },
+    {
+      "claim_id": "d4-002-c092",
+      "doc_id": "d4-002",
+      "chunk_id": "a9a440a8-3778-46e8-802f-21d89f2f59dd",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜重排器参数量",
+      "predicate": "参数量",
+      "object": "340000000参数",
+      "normalized": {
+        "value": "340000000",
+        "unit": "参数"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c093",
+      "doc_id": "d4-002",
+      "chunk_id": "a9a440a8-3778-46e8-802f-21d89f2f59dd",
+      "claim_type": "numeric",
+      "section": "6 结论与限制",
+      "subject": "澈澜端到端总参数量",
+      "predicate": "参数量",
+      "object": "450000000参数",
+      "normalized": {
+        "value": "450000000",
+        "unit": "参数"
+      },
+      "confidence": "high",
+      "notes": "重排器参数量占端到端总参数量的主要部分"
+    },
+    {
+      "claim_id": "d4-002-c094",
+      "doc_id": "d4-002",
+      "chunk_id": "a9a440a8-3778-46e8-802f-21d89f2f59dd",
+      "claim_type": "numeric",
+      "section": "附录 A v2.0 完整结果表与基线对比",
+      "subject": "衡屿评测集规模（v2.0）",
+      "predicate": "文档数与查询数",
+      "object": "260万文档 / 18000条查询",
+      "normalized": {
+        "value": "260万文档 / 18000条查询",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c095",
+      "doc_id": "d4-002",
+      "chunk_id": "a9a440a8-3778-46e8-802f-21d89f2f59dd",
+      "claim_type": "numeric",
+      "section": "附录 A v2.0 完整结果表与基线对比",
+      "subject": "衡屿评测集规模（v1.0）",
+      "predicate": "文档数与查询数",
+      "object": "180万文档 / 12000条查询",
+      "normalized": {
+        "value": "180万文档 / 12000条查询",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c096",
+      "doc_id": "d4-002",
+      "chunk_id": "a9a440a8-3778-46e8-802f-21d89f2f59dd",
+      "claim_type": "numeric",
+      "section": "附录 A v2.0 完整结果表与基线对比",
+      "subject": "澈澜（衡屿 v1.0）",
+      "predicate": "Recall@10",
+      "object": "0.438",
+      "normalized": {
+        "value": "0.438",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "v1.0 → v2.0 修订对照表"
+    },
+    {
+      "claim_id": "d4-002-c097",
+      "doc_id": "d4-002",
+      "chunk_id": "a9a440a8-3778-46e8-802f-21d89f2f59dd",
+      "claim_type": "numeric",
+      "section": "附录 A v2.0 完整结果表与基线对比",
+      "subject": "澈澜（衡屿 v1.0）",
+      "predicate": "nDCG@10",
+      "object": "0.359",
+      "normalized": {
+        "value": "0.359",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "v1.0 → v2.0 修订对照表"
+    },
+    {
+      "claim_id": "d4-002-c098",
+      "doc_id": "d4-002",
+      "chunk_id": "a9a440a8-3778-46e8-802f-21d89f2f59dd",
+      "claim_type": "fact",
+      "section": "附录 A v2.0 完整结果表与基线对比",
+      "subject": "澈澜重排候选池（v1.0 → v2.0）",
+      "predicate": "候选池设置",
+      "object": "v1.0 为 Top-100（100条），v2.0 为 Top-60（60条）",
+      "confidence": "high",
+      "notes": "旧值与新值在同一对照表中成对呈现"
+    },
+    {
+      "claim_id": "d4-002-c099",
+      "doc_id": "d4-002",
+      "chunk_id": "029d1c60-33b0-4511-83d1-f5d67a23e9c1",
+      "claim_type": "numeric",
+      "section": "附录 A v2.0 完整结果表与基线对比",
+      "subject": "稀疏基线（改进 BM25，衡屿 v2.0）",
+      "predicate": "Recall@10",
+      "object": "0.372",
+      "normalized": {
+        "value": "0.372",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "表 A-3 基线对比"
+    },
+    {
+      "claim_id": "d4-002-c100",
+      "doc_id": "d4-002",
+      "chunk_id": "029d1c60-33b0-4511-83d1-f5d67a23e9c1",
+      "claim_type": "numeric",
+      "section": "附录 A v2.0 完整结果表与基线对比",
+      "subject": "稀疏基线（改进 BM25，衡屿 v2.0）",
+      "predicate": "nDCG@10",
+      "object": "0.301",
+      "normalized": {
+        "value": "0.301",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "表 A-3 基线对比"
+    },
+    {
+      "claim_id": "d4-002-c101",
+      "doc_id": "d4-002",
+      "chunk_id": "029d1c60-33b0-4511-83d1-f5d67a23e9c1",
+      "claim_type": "numeric",
+      "section": "附录 A v2.0 完整结果表与基线对比",
+      "subject": "稀疏基线（改进 BM25，衡屿 v2.0）",
+      "predicate": "MRR@10",
+      "object": "0.284",
+      "normalized": {
+        "value": "0.284",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "表 A-3 基线对比"
+    },
+    {
+      "claim_id": "d4-002-c102",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "评测结果",
+      "subject": "稠密基线（衡向量编码器，110000000参数）",
+      "predicate": "Recall@10",
+      "object": "0.415",
+      "normalized": {
+        "value": "0.415"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c103",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "评测结果",
+      "subject": "稠密基线（衡向量编码器，110000000参数）",
+      "predicate": "nDCG@10",
+      "object": "0.336",
+      "normalized": {
+        "value": "0.336"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c104",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "评测结果",
+      "subject": "稠密基线（衡向量编码器，110000000参数）",
+      "predicate": "MRR@10",
+      "object": "0.318",
+      "normalized": {
+        "value": "0.318"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c105",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "评测结果",
+      "subject": "稠密基线（衡向量编码器）",
+      "predicate": "参数量",
+      "object": "110000000参数",
+      "normalized": {
+        "value": "110000000",
+        "unit": "参数"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c106",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "评测结果",
+      "subject": "澈澜（450000000参数）",
+      "predicate": "Recall@10",
+      "object": "0.447",
+      "normalized": {
+        "value": "0.447"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c107",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "评测结果",
+      "subject": "澈澜（450000000参数）",
+      "predicate": "nDCG@10",
+      "object": "0.368",
+      "normalized": {
+        "value": "0.368"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c108",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "评测结果",
+      "subject": "澈澜（450000000参数）",
+      "predicate": "MRR@10",
+      "object": "0.349",
+      "normalized": {
+        "value": "0.349"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c109",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "评测结果",
+      "subject": "澈澜",
+      "predicate": "参数量",
+      "object": "450000000参数",
+      "normalized": {
+        "value": "450000000",
+        "unit": "参数"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c110",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "numeric",
+      "section": "复现说明",
+      "subject": "评测机 GPU 数量",
+      "predicate": "评测机 GPU 数量",
+      "object": "8张",
+      "normalized": {
+        "value": "8",
+        "unit": "张"
+      },
+      "confidence": "high",
+      "notes": "原文：评测机 GPU 数量为 8张，评测配置固定"
+    },
+    {
+      "claim_id": "d4-002-c111",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "fact",
+      "section": "复现说明",
+      "subject": "澈澜训练细节与超参数",
+      "predicate": "详见文档",
+      "object": "复现指南（d4-004）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c112",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "fact",
+      "section": "复现说明",
+      "subject": "澈澜逐项数值与多种子明细",
+      "predicate": "详见文档",
+      "object": "结果工作簿（d4-005）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c113",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "fact",
+      "section": "复现说明",
+      "subject": "与审稿人往返的口径澄清",
+      "predicate": "详见文档",
+      "object": "rebuttal 信（d4-003）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-002-c114",
+      "doc_id": "d4-002",
+      "chunk_id": "a0ff7054-8cd8-46c1-961e-f52554cfc123",
+      "claim_type": "fact",
+      "section": "复现说明",
+      "subject": "v1.0 预印本原文",
+      "predicate": "对应文档",
+      "object": "d4-001（仅供版本对照使用）",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

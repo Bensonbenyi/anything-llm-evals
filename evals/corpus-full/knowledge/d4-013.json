@@ -1,0 +1,1524 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d4-013",
+    "title": "衍证方法 v2.0 消融实验补充材料：完整消融、延迟与增益复算",
+    "domain": "D4",
+    "sub_domain": "D4.2 机器学习与数据系统",
+    "format": "md",
+    "doc_version": "v2.0",
+    "summary": "本文档是衍证方法 v2.0 的消融实验补充材料，覆盖参数量核算、延迟基准与增益复算。文中说明 v2.0 完整模型参数量为 386M，较 v1.0 的 340M 增加 13.5%，主要来自新增的剪枝打分头；延迟增幅（6.6%）低于参数量增幅，因图剪枝模块在推理阶段部分抵消了计算开销。附录结果基于环桥评测集 1,920 题与 480,000 篇文档库，复现细节见复现协议文档（d4-014）。",
+    "topics": [
+      "消融实验设计",
+      "衍证方法 v2.0",
+      "证据图构建",
+      "多跳问答",
+      "图剪枝模块",
+      "版本差异",
+      "消融实验",
+      "证据图排序器",
+      "图剪枝",
+      "实体链对齐",
+      "延迟基准",
+      "桥接链基线对比",
+      "增益复算",
+      "版本对照",
+      "Recall@2 提升",
+      "EM/F1 指标",
+      "跨版本可比性",
+      "参数量与延迟",
+      "参数量核算",
+      "剪枝打分头"
+    ],
+    "entities": [
+      {
+        "name": "衍证方法（Yanzheng）",
+        "type": "product",
+        "aliases": [
+          "衍证证据图框架",
+          "Yanzheng evidence-graph framework"
+        ]
+      },
+      {
+        "name": "《衍证：多跳问答证据图构建方法》",
+        "type": "publication",
+        "aliases": [
+          "Yanzheng: Evidence Graph Construction for Multi-Hop Question Answering"
+        ]
+      },
+      {
+        "name": "潮信大学智能问答实验室",
+        "type": "organization",
+        "aliases": [
+          "潮信问答实验室",
+          "Chaoxin Laboratory for Intelligent Question Answering"
+        ]
+      },
+      {
+        "name": "毛亦洲",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "贺澄川",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "毕叙衡",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "图剪枝模块",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "复现协议（d4-014）",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "衍证方法",
+        "type": "product",
+        "aliases": [
+          "衍证方法 v2.0"
+        ]
+      },
+      {
+        "name": "环桥多跳问答评测集",
+        "type": "publication",
+        "aliases": [
+          "环桥",
+          "Huanqiao Multi-Hop QA Benchmark"
+        ]
+      },
+      {
+        "name": "桥接链基线",
+        "type": "product",
+        "aliases": [
+          "BridgeChain Baseline",
+          "桥接链检索—链式推理基线"
+        ]
+      },
+      {
+        "name": "衍证方法 v2.0",
+        "type": "publication",
+        "aliases": [
+          "衍证方法",
+          "v2.0 正式版",
+          "完整模型"
+        ]
+      },
+      {
+        "name": "衍证方法 v1.0",
+        "type": "publication",
+        "aliases": [
+          "v1.0 预印本"
+        ]
+      },
+      {
+        "name": "桥接链基线 v1.3",
+        "type": "publication",
+        "aliases": [
+          "桥接链"
+        ]
+      },
+      {
+        "name": "跨文档跳数标注",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "潮信问答实验室",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "环桥评测集",
+        "type": "term",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-08-20",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "文档信息",
+        "chunk_ids": [
+          "1e0b1274-4aeb-420b-abe9-8e56cb24a63f"
+        ]
+      },
+      {
+        "heading": "1. 消融实验设计",
+        "chunk_ids": [
+          "1e0b1274-4aeb-420b-abe9-8e56cb24a63f",
+          "04d90fe3-3382-4a15-a864-723d3982a495",
+          "60640742-09a3-401d-ad5a-443107cb585b"
+        ]
+      },
+      {
+        "heading": "实验设置",
+        "chunk_ids": [
+          "150f303d-51f4-4610-865a-2b0716f7b43c"
+        ]
+      },
+      {
+        "heading": "2. 表 2：逐模块消融结果（EM）",
+        "chunk_ids": [
+          "150f303d-51f4-4610-865a-2b0716f7b43c",
+          "e3be7fc4-5458-4734-8a25-e9b30dbcad56"
+        ]
+      },
+      {
+        "heading": "结论分析",
+        "chunk_ids": [
+          "a9570d91-f96e-4c35-b155-d938795f42d2"
+        ]
+      },
+      {
+        "heading": "3. 表 3：延迟基准与剪枝开销",
+        "chunk_ids": [
+          "cbe42de4-c46d-4aa1-bc2b-ed2b43067f87"
+        ]
+      },
+      {
+        "heading": "4. EM 相对提升与百分点增益复算",
+        "chunk_ids": [
+          "110d7957-f773-4b05-8a52-eb67990bdc36",
+          "06896f96-bc29-44a3-9f38-1223f0aebea2"
+        ]
+      },
+      {
+        "heading": "5. 与 v1.0 消融的对照说明",
+        "chunk_ids": [
+          "9cda68ad-38be-4f71-85d2-349a0e819caa",
+          "916d45e0-5abd-4e2c-bc6d-95cd2ee6dd9b",
+          "b467cbf7-e022-4a9f-859a-8db34e3d70f9"
+        ]
+      },
+      {
+        "heading": "6. 参数量核算明细",
+        "chunk_ids": [
+          "b467cbf7-e022-4a9f-859a-8db34e3d70f9",
+          "cfcf1204-c6d4-41b8-b871-4edb32507783"
+        ]
+      },
+      {
+        "heading": "7. 常见问题与核查指引",
+        "chunk_ids": [
+          "016a8b91-d038-4a0a-bbef-3cc70122f937"
+        ]
+      },
+      {
+        "heading": "8. 结语与复现提示",
+        "chunk_ids": [
+          "7213e835-5905-4c7d-a102-1bb4ba177d88"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d4-013-c001",
+      "doc_id": "d4-013",
+      "chunk_id": "1e0b1274-4aeb-420b-abe9-8e56cb24a63f",
+      "claim_type": "temporal",
+      "section": "文档信息",
+      "subject": "衍证方法 v2.0 消融实验补充材料（d4-013）",
+      "predicate": "定稿日期",
+      "object": "2025-08-20",
+      "normalized": {
+        "value": "2025-08-20",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c002",
+      "doc_id": "d4-013",
+      "chunk_id": "1e0b1274-4aeb-420b-abe9-8e56cb24a63f",
+      "claim_type": "relation",
+      "section": "文档信息",
+      "subject": "衍证方法 v2.0 消融实验补充材料（d4-013）",
+      "predicate": "所属论文",
+      "object": "《衍证：多跳问答证据图构建方法》v2.0 正式版（英文题名：Yanzheng: Evidence Graph Construction for Multi-Hop Question Answering）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c003",
+      "doc_id": "d4-013",
+      "chunk_id": "1e0b1274-4aeb-420b-abe9-8e56cb24a63f",
+      "claim_type": "fact",
+      "section": "文档信息",
+      "subject": "《衍证：多跳问答证据图构建方法》v2.0 正式版",
+      "predicate": "完成机构",
+      "object": "潮信大学智能问答实验室（Chaoxin Laboratory for Intelligent Question Answering）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c004",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "relation",
+      "section": "1. 消融实验设计",
+      "subject": "本补充材料（d4-013）",
+      "predicate": "对应正文的表格",
+      "object": "表 2（消融）与表 3（延迟）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c005",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "relation",
+      "section": "1. 消融实验设计",
+      "subject": "消融实验的设计与执行",
+      "predicate": "负责人",
+      "object": "潮信问答实验室的毛亦洲",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c006",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "fact",
+      "section": "1. 消融实验设计",
+      "subject": "贺澄川",
+      "predicate": "承担的工作",
+      "object": "复核全部数值并完成增益复算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c007",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "fact",
+      "section": "1. 消融实验设计",
+      "subject": "毕叙衡",
+      "predicate": "确认的内容",
+      "object": "消融所用数据划分与主实验完全一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c008",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "fact",
+      "section": "1. 消融实验设计",
+      "subject": "全部消融实验",
+      "predicate": "实验完成地点",
+      "object": "潮信问答实验室自有集群",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c009",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "fact",
+      "section": "1. 消融实验设计",
+      "subject": "消融实验的代码与配置",
+      "predicate": "公开方式",
+      "object": "随论文附录公开，任何第三方均可按复现协议（d4-014）逐项重建",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c010",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "definition",
+      "section": "1. 消融实验设计",
+      "subject": "衍证方法（Yanzheng）v2.0",
+      "predicate": "方法定义",
+      "object": "面向多跳问答的证据图构建方法：先抽取候选证据句并链接为带实体—关系边的有向证据图，再由图推理模块产出答案与支撑路径",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c011",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "fact",
+      "section": "1. 消融实验设计",
+      "subject": "衍证方法 v2.0 端到端流水线",
+      "predicate": "输入与输出",
+      "object": "输入为问题与文档库，输出为答案、证据图与引用编号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c012",
+      "doc_id": "d4-013",
+      "chunk_id": "04d90fe3-3382-4a15-a864-723d3982a495",
+      "claim_type": "fact",
+      "section": "1. 消融实验设计",
+      "subject": "先构图后推理路线的选择",
+      "predicate": "方法论主张的提出者",
+      "object": "贺澄川团队",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c013",
+      "doc_id": "d4-013",
+      "chunk_id": "60640742-09a3-401d-ad5a-443107cb585b",
+      "claim_type": "numeric",
+      "section": "1. 消融实验设计",
+      "subject": "衍证方法 v2.0",
+      "predicate": "核心模块数量",
+      "object": "五个",
+      "normalized": {
+        "value": "5",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c014",
+      "doc_id": "d4-013",
+      "chunk_id": "60640742-09a3-401d-ad5a-443107cb585b",
+      "claim_type": "fact",
+      "section": "1. 消融实验设计",
+      "subject": "衍证方法 v2.0 的五个核心模块",
+      "predicate": "模块构成",
+      "object": "句级证据抽取器、实体链对齐模块、证据图排序器、图剪枝模块、图推理与答案聚合模块",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c015",
+      "doc_id": "d4-013",
+      "chunk_id": "60640742-09a3-401d-ad5a-443107cb585b",
+      "claim_type": "fact",
+      "section": "1. 消融实验设计",
+      "subject": "图剪枝模块",
+      "predicate": "版本属性与功能",
+      "object": "v2.0 新增，负责按分数截断候选边集",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c016",
+      "doc_id": "d4-013",
+      "chunk_id": "60640742-09a3-401d-ad5a-443107cb585b",
+      "claim_type": "relation",
+      "section": "1. 消融实验设计",
+      "subject": "v1.0",
+      "predicate": "与 v2.0 的关键差异",
+      "object": "v1.0 中无图剪枝模块，候选边集全量送入图推理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c017",
+      "doc_id": "d4-013",
+      "chunk_id": "150f303d-51f4-4610-865a-2b0716f7b43c",
+      "claim_type": "fact",
+      "section": "实验设置",
+      "subject": "环桥多跳问答评测集",
+      "predicate": "构成为",
+      "object": "问题—证据路径—答案三元组",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c018",
+      "doc_id": "d4-013",
+      "chunk_id": "150f303d-51f4-4610-865a-2b0716f7b43c",
+      "claim_type": "numeric",
+      "section": "实验设置",
+      "subject": "环桥评测集题量",
+      "predicate": "固定为",
+      "object": "1,920 题",
+      "normalized": {
+        "value": "1920",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c019",
+      "doc_id": "d4-013",
+      "chunk_id": "150f303d-51f4-4610-865a-2b0716f7b43c",
+      "claim_type": "numeric",
+      "section": "实验设置",
+      "subject": "文档库规模",
+      "predicate": "为",
+      "object": "480,000 篇",
+      "normalized": {
+        "value": "480000",
+        "unit": "篇"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c020",
+      "doc_id": "d4-013",
+      "chunk_id": "150f303d-51f4-4610-865a-2b0716f7b43c",
+      "claim_type": "numeric",
+      "section": "实验设置",
+      "subject": "v2.0 训练集规模",
+      "predicate": "为",
+      "object": "21,400 题",
+      "normalized": {
+        "value": "21400",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c021",
+      "doc_id": "d4-013",
+      "chunk_id": "150f303d-51f4-4610-865a-2b0716f7b43c",
+      "claim_type": "numeric",
+      "section": "实验设置",
+      "subject": "v1.0 训练集规模",
+      "predicate": "为",
+      "object": "12,800 题",
+      "normalized": {
+        "value": "12800",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c022",
+      "doc_id": "d4-013",
+      "chunk_id": "150f303d-51f4-4610-865a-2b0716f7b43c",
+      "claim_type": "numeric",
+      "section": "实验设置",
+      "subject": "v2.0 相较 v1.0 训练集扩充相对增幅",
+      "predicate": "为",
+      "object": "67.2%",
+      "normalized": {
+        "value": "67.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c023",
+      "doc_id": "d4-013",
+      "chunk_id": "150f303d-51f4-4610-865a-2b0716f7b43c",
+      "claim_type": "fact",
+      "section": "实验设置",
+      "subject": "消融实验与主实验每项配置",
+      "predicate": "运行随机种子数",
+      "object": "5 个随机种子下运行并取平均",
+      "normalized": {
+        "value": "5",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c024",
+      "doc_id": "d4-013",
+      "chunk_id": "150f303d-51f4-4610-865a-2b0716f7b43c",
+      "claim_type": "fact",
+      "section": "实验设置",
+      "subject": "桥接链基线",
+      "predicate": "版本为",
+      "object": "v1.3",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c025",
+      "doc_id": "d4-013",
+      "chunk_id": "e3be7fc4-5458-4734-8a25-e9b30dbcad56",
+      "claim_type": "numeric",
+      "section": "2. 表 2：逐模块消融结果（EM）",
+      "subject": "衍证方法 v2.0 完整模型",
+      "predicate": "EM",
+      "object": "45.0%",
+      "normalized": {
+        "value": "45.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c026",
+      "doc_id": "d4-013",
+      "chunk_id": "e3be7fc4-5458-4734-8a25-e9b30dbcad56",
+      "claim_type": "numeric",
+      "section": "2. 表 2：逐模块消融结果（EM）",
+      "subject": "去除图剪枝模块配置",
+      "predicate": "EM",
+      "object": "43.1%",
+      "normalized": {
+        "value": "43.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c027",
+      "doc_id": "d4-013",
+      "chunk_id": "e3be7fc4-5458-4734-8a25-e9b30dbcad56",
+      "claim_type": "numeric",
+      "section": "2. 表 2：逐模块消融结果（EM）",
+      "subject": "去除证据图排序器配置",
+      "predicate": "EM",
+      "object": "42.8%",
+      "normalized": {
+        "value": "42.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c028",
+      "doc_id": "d4-013",
+      "chunk_id": "e3be7fc4-5458-4734-8a25-e9b30dbcad56",
+      "claim_type": "numeric",
+      "section": "2. 表 2：逐模块消融结果（EM）",
+      "subject": "去除实体链对齐模块配置",
+      "predicate": "EM",
+      "object": "44.2%",
+      "normalized": {
+        "value": "44.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c029",
+      "doc_id": "d4-013",
+      "chunk_id": "a9570d91-f96e-4c35-b155-d938795f42d2",
+      "claim_type": "fact",
+      "section": "结论分析",
+      "subject": "证据图排序器",
+      "predicate": "对 EM 的影响",
+      "object": "影响最大，去除后 EM 降至 42.8%",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c030",
+      "doc_id": "d4-013",
+      "chunk_id": "a9570d91-f96e-4c35-b155-d938795f42d2",
+      "claim_type": "fact",
+      "section": "结论分析",
+      "subject": "v2.0 证据图排序器改动",
+      "predicate": "由",
+      "object": "双层改为三层打分",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c031",
+      "doc_id": "d4-013",
+      "chunk_id": "a9570d91-f96e-4c35-b155-d938795f42d2",
+      "claim_type": "fact",
+      "section": "结论分析",
+      "subject": "实体链对齐模块",
+      "predicate": "影响相对最小的幅度为",
+      "object": "下降 0.8 个百分点",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c032",
+      "doc_id": "d4-013",
+      "chunk_id": "a9570d91-f96e-4c35-b155-d938795f42d2",
+      "claim_type": "relation",
+      "section": "结论分析",
+      "subject": "贺澄川的公开观点",
+      "predicate": "内容为",
+      "object": "证据图比证据句列表更适合可核查的问答",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c033",
+      "doc_id": "d4-013",
+      "chunk_id": "cbe42de4-c46d-4aa1-bc2b-ed2b43067f87",
+      "claim_type": "numeric",
+      "section": "3. 表 3：延迟基准与剪枝开销",
+      "subject": "衍证方法 v2.0 完整模型",
+      "predicate": "消融中任何配置的 EM 上限（完整模型为最优）",
+      "object": "45.0%",
+      "normalized": {
+        "value": "45.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c034",
+      "doc_id": "d4-013",
+      "chunk_id": "cbe42de4-c46d-4aa1-bc2b-ed2b43067f87",
+      "claim_type": "numeric",
+      "section": "3. 表 3：延迟基准与剪枝开销",
+      "subject": "衍证方法 v2.0 完整模型",
+      "predicate": "端到端平均延迟",
+      "object": "546 ms",
+      "normalized": {
+        "value": "546",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c035",
+      "doc_id": "d4-013",
+      "chunk_id": "cbe42de4-c46d-4aa1-bc2b-ed2b43067f87",
+      "claim_type": "numeric",
+      "section": "3. 表 3：延迟基准与剪枝开销",
+      "subject": "去除图剪枝模块",
+      "predicate": "端到端平均延迟",
+      "object": "502 ms",
+      "normalized": {
+        "value": "502",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c036",
+      "doc_id": "d4-013",
+      "chunk_id": "cbe42de4-c46d-4aa1-bc2b-ed2b43067f87",
+      "claim_type": "numeric",
+      "section": "3. 表 3：延迟基准与剪枝开销",
+      "subject": "桥接链基线 v1.3",
+      "predicate": "端到端平均延迟",
+      "object": "388 ms",
+      "normalized": {
+        "value": "388",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c037",
+      "doc_id": "d4-013",
+      "chunk_id": "cbe42de4-c46d-4aa1-bc2b-ed2b43067f87",
+      "claim_type": "numeric",
+      "section": "3. 表 3：延迟基准与剪枝开销",
+      "subject": "去除图剪枝模块与完整模型（衍证方法 v2.0）的端到端平均延迟差值",
+      "predicate": "延迟差值",
+      "object": "44 ms",
+      "normalized": {
+        "value": "44",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": "原文算式：(546 - 502) = 44 ms"
+    },
+    {
+      "claim_id": "d4-013-c038",
+      "doc_id": "d4-013",
+      "chunk_id": "cbe42de4-c46d-4aa1-bc2b-ed2b43067f87",
+      "claim_type": "relation",
+      "section": "3. 表 3：延迟基准与剪枝开销",
+      "subject": "证据图规模与推理延迟",
+      "predicate": "关系",
+      "object": "呈近线性关系",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c039",
+      "doc_id": "d4-013",
+      "chunk_id": "110d7957-f773-4b05-8a52-eb67990bdc36",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "桥接链基线",
+      "predicate": "环桥评测集 EM",
+      "object": "38.9%",
+      "normalized": {
+        "value": "38.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c040",
+      "doc_id": "d4-013",
+      "chunk_id": "110d7957-f773-4b05-8a52-eb67990bdc36",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "桥接链基线",
+      "predicate": "环桥评测集 F1",
+      "object": "53.1%",
+      "normalized": {
+        "value": "53.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c041",
+      "doc_id": "d4-013",
+      "chunk_id": "110d7957-f773-4b05-8a52-eb67990bdc36",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "桥接链基线",
+      "predicate": "环桥评测集 Recall@2",
+      "object": "74.0%",
+      "normalized": {
+        "value": "74.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c042",
+      "doc_id": "d4-013",
+      "chunk_id": "110d7957-f773-4b05-8a52-eb67990bdc36",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法 v2.0",
+      "predicate": "环桥评测集 Recall@2",
+      "object": "83.7%",
+      "normalized": {
+        "value": "83.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c043",
+      "doc_id": "d4-013",
+      "chunk_id": "110d7957-f773-4b05-8a52-eb67990bdc36",
+      "claim_type": "fact",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "桥接链基线",
+      "predicate": "在环桥评测集 EM、F1、Recall@2 三项指标上相对衍证方法 v2.0 的表现",
+      "object": "三项指标均低于衍证方法 v2.0，尤其在跨文档跳数大于 3 的题目上差距最大",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c044",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法 v1.0 预印本",
+      "predicate": "EM",
+      "object": "41.2%",
+      "normalized": {
+        "value": "41.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c045",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法 v1.0 预印本",
+      "predicate": "端到端平均延迟",
+      "object": "512 ms",
+      "normalized": {
+        "value": "512",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c046",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法 v1.0 预印本",
+      "predicate": "模型参数量",
+      "object": "340M",
+      "normalized": {
+        "value": "340",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c047",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "temporal",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法 v1.0 预印本",
+      "predicate": "提交日期",
+      "object": "2025-03-12",
+      "normalized": {
+        "value": "2025-03-12",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c048",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法 v2.0 正式版",
+      "predicate": "模型参数量",
+      "object": "386M",
+      "normalized": {
+        "value": "386",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c049",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "temporal",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法 v2.0 正式版",
+      "predicate": "定稿日期",
+      "object": "2025-08-20",
+      "normalized": {
+        "value": "2025-08-20",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c050",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法从 v1.0 到 v2.0 的 EM 提升",
+      "predicate": "EM 百分点提升",
+      "object": "3.8 个百分点",
+      "normalized": {
+        "value": "3.8",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c051",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法从 v1.0 到 v2.0 的 EM 相对提升",
+      "predicate": "EM 相对提升",
+      "object": "9.2%",
+      "normalized": {
+        "value": "9.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c052",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法从 v1.0 到 v2.0 的 F1 提升",
+      "predicate": "F1 百分点提升",
+      "object": "3.6 个百分点",
+      "normalized": {
+        "value": "3.6",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c053",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法从 v1.0 到 v2.0 的 Recall@2 提升",
+      "predicate": "Recall@2 百分点提升",
+      "object": "5.2 个百分点",
+      "normalized": {
+        "value": "5.2",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c054",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法从 v1.0 到 v2.0 的参数量相对增幅",
+      "predicate": "参数量相对增幅",
+      "object": "13.5%",
+      "normalized": {
+        "value": "13.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c055",
+      "doc_id": "d4-013",
+      "chunk_id": "06896f96-bc29-44a3-9f38-1223f0aebea2",
+      "claim_type": "numeric",
+      "section": "4. EM 相对提升与百分点增益复算",
+      "subject": "衍证方法从 v1.0 到 v2.0 的延迟相对增幅",
+      "predicate": "端到端平均延迟相对增幅",
+      "object": "6.6%",
+      "normalized": {
+        "value": "6.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c056",
+      "doc_id": "d4-013",
+      "chunk_id": "9cda68ad-38be-4f71-85d2-349a0e819caa",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "Recall@2 的提升幅度",
+      "predicate": "数值",
+      "object": "5.2 个百分点",
+      "normalized": {
+        "value": "5.2",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c057",
+      "doc_id": "d4-013",
+      "chunk_id": "9cda68ad-38be-4f71-85d2-349a0e819caa",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "EM 的提升幅度",
+      "predicate": "数值",
+      "object": "3.8 个百分点",
+      "normalized": {
+        "value": "3.8",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c058",
+      "doc_id": "d4-013",
+      "chunk_id": "9cda68ad-38be-4f71-85d2-349a0e819caa",
+      "claim_type": "fact",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 训练数据加入跨文档跳数标注",
+      "predicate": "主要作用",
+      "object": "改善证据召回，再经由更完整的证据图转化为答案精度",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c059",
+      "doc_id": "d4-013",
+      "chunk_id": "916d45e0-5abd-4e2c-bc6d-95cd2ee6dd9b",
+      "claim_type": "fact",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v1.0 预印本的消融",
+      "predicate": "覆盖范围",
+      "object": "仅有初步消融，且因当时不存在图剪枝模块，消融只覆盖四个模块的组合",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c060",
+      "doc_id": "d4-013",
+      "chunk_id": "916d45e0-5abd-4e2c-bc6d-95cd2ee6dd9b",
+      "claim_type": "fact",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 的图剪枝模块",
+      "predicate": "相对 v1.0 的变化",
+      "object": "由无图剪枝模块、候选边集全量送入图推理，变为新增图剪枝模块、按排序分数截断候选边集后再送入图推理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c061",
+      "doc_id": "d4-013",
+      "chunk_id": "916d45e0-5abd-4e2c-bc6d-95cd2ee6dd9b",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 训练集规模",
+      "predicate": "题数",
+      "object": "21,400 题",
+      "normalized": {
+        "value": "21400",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": "由 12,800 题扩充而来"
+    },
+    {
+      "claim_id": "d4-013-c062",
+      "doc_id": "d4-013",
+      "chunk_id": "916d45e0-5abd-4e2c-bc6d-95cd2ee6dd9b",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 评测集规模",
+      "predicate": "题数",
+      "object": "1,920 题",
+      "normalized": {
+        "value": "1920",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": "保持不变"
+    },
+    {
+      "claim_id": "d4-013-c063",
+      "doc_id": "d4-013",
+      "chunk_id": "916d45e0-5abd-4e2c-bc6d-95cd2ee6dd9b",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 环桥评测集 EM / F1 / Recall@2",
+      "predicate": "数值",
+      "object": "45.0% / 60.4% / 83.7%",
+      "normalized": {
+        "value": "45.0/60.4/83.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "由 41.2% / 56.8% / 78.5% 提升"
+    },
+    {
+      "claim_id": "d4-013-c064",
+      "doc_id": "d4-013",
+      "chunk_id": "916d45e0-5abd-4e2c-bc6d-95cd2ee6dd9b",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 模型参数量",
+      "predicate": "参数量",
+      "object": "386M",
+      "normalized": {
+        "value": "386",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": "由 340M 增至 386M，系新增剪枝打分头所致"
+    },
+    {
+      "claim_id": "d4-013-c065",
+      "doc_id": "d4-013",
+      "chunk_id": "916d45e0-5abd-4e2c-bc6d-95cd2ee6dd9b",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 端到端平均延迟",
+      "predicate": "延迟",
+      "object": "546 ms",
+      "normalized": {
+        "value": "546",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": "由 512 ms 增至 546 ms"
+    },
+    {
+      "claim_id": "d4-013-c066",
+      "doc_id": "d4-013",
+      "chunk_id": "b467cbf7-e022-4a9f-859a-8db34e3d70f9",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 训练数据相对 v1.0 的扩充幅度",
+      "predicate": "扩充比例",
+      "object": "67.2%",
+      "normalized": {
+        "value": "67.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "12,800 题对 21,400 题"
+    },
+    {
+      "claim_id": "d4-013-c067",
+      "doc_id": "d4-013",
+      "chunk_id": "b467cbf7-e022-4a9f-859a-8db34e3d70f9",
+      "claim_type": "fact",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "版本间增益的合法引用",
+      "predicate": "范围",
+      "object": "仅 45.0% 对 41.2% 这一 EM 总量差异（提升 3.8 个百分点，相对提升 9.2%），其余逐模块数值只能在同一版本内部解释",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c068",
+      "doc_id": "d4-013",
+      "chunk_id": "b467cbf7-e022-4a9f-859a-8db34e3d70f9",
+      "claim_type": "numeric",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "EM 总量差异的相对提升",
+      "predicate": "相对提升幅度",
+      "object": "9.2%",
+      "normalized": {
+        "value": "9.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c069",
+      "doc_id": "d4-013",
+      "chunk_id": "b467cbf7-e022-4a9f-859a-8db34e3d70f9",
+      "claim_type": "fact",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "v2.0 全部参数",
+      "predicate": "训练方式",
+      "object": "经过重训并加入跨文档跳数标注",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c070",
+      "doc_id": "d4-013",
+      "chunk_id": "b467cbf7-e022-4a9f-859a-8db34e3d70f9",
+      "claim_type": "fact",
+      "section": "5. 与 v1.0 消融的对照说明",
+      "subject": "排序器打分层级",
+      "predicate": "版本差异",
+      "object": "v1.0 为双层，v2.0 为三层",
+      "confidence": "high",
+      "notes": "原文写“排序器打分层级不同（双层对三层）”，结合上下文为 v1.0 对 v2.0"
+    },
+    {
+      "claim_id": "d4-013-c071",
+      "doc_id": "d4-013",
+      "chunk_id": "cfcf1204-c6d4-41b8-b871-4edb32507783",
+      "claim_type": "numeric",
+      "section": "6. 参数量核算明细",
+      "subject": "衍证方法 v2.0 完整模型",
+      "predicate": "参数量",
+      "object": "386M",
+      "normalized": {
+        "value": "386",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c072",
+      "doc_id": "d4-013",
+      "chunk_id": "cfcf1204-c6d4-41b8-b871-4edb32507783",
+      "claim_type": "numeric",
+      "section": "6. 参数量核算明细",
+      "subject": "衍证方法 v1.0",
+      "predicate": "参数量",
+      "object": "340M",
+      "normalized": {
+        "value": "340",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c073",
+      "doc_id": "d4-013",
+      "chunk_id": "cfcf1204-c6d4-41b8-b871-4edb32507783",
+      "claim_type": "numeric",
+      "section": "6. 参数量核算明细",
+      "subject": "衍证方法 v2.0 相对 v1.0",
+      "predicate": "参数量相对增幅",
+      "object": "13.5%",
+      "normalized": {
+        "value": "13.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c074",
+      "doc_id": "d4-013",
+      "chunk_id": "cfcf1204-c6d4-41b8-b871-4edb32507783",
+      "claim_type": "relation",
+      "section": "6. 参数量核算明细",
+      "subject": "衍证方法 v2.0 相对 v1.0 新增参数",
+      "predicate": "主要来源",
+      "object": "新增的剪枝打分头",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c075",
+      "doc_id": "d4-013",
+      "chunk_id": "cfcf1204-c6d4-41b8-b871-4edb32507783",
+      "claim_type": "numeric",
+      "section": "6. 参数量核算明细",
+      "subject": "桥接链基线",
+      "predicate": "参数量",
+      "object": "290M",
+      "normalized": {
+        "value": "290",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c076",
+      "doc_id": "d4-013",
+      "chunk_id": "cfcf1204-c6d4-41b8-b871-4edb32507783",
+      "claim_type": "relation",
+      "section": "6. 参数量核算明细",
+      "subject": "衍证方法 v2.0 与桥接链基线",
+      "predicate": "EM、F1、Recall@2 三项指标对比",
+      "object": "衍证方法 v2.0 三项指标全部高于基线",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c077",
+      "doc_id": "d4-013",
+      "chunk_id": "016a8b91-d038-4a0a-bbef-3cc70122f937",
+      "claim_type": "numeric",
+      "section": "7. 常见问题与核查指引",
+      "subject": "衍证方法 v2.0",
+      "predicate": "延迟",
+      "object": "546 ms",
+      "normalized": {
+        "value": "546",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c078",
+      "doc_id": "d4-013",
+      "chunk_id": "016a8b91-d038-4a0a-bbef-3cc70122f937",
+      "claim_type": "numeric",
+      "section": "7. 常见问题与核查指引",
+      "subject": "衍证方法 v1.0",
+      "predicate": "延迟",
+      "object": "512 ms",
+      "normalized": {
+        "value": "512",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c079",
+      "doc_id": "d4-013",
+      "chunk_id": "016a8b91-d038-4a0a-bbef-3cc70122f937",
+      "claim_type": "numeric",
+      "section": "7. 常见问题与核查指引",
+      "subject": "衍证方法 v2.0 相对 v1.0",
+      "predicate": "延迟增幅",
+      "object": "6.6%",
+      "normalized": {
+        "value": "6.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c080",
+      "doc_id": "d4-013",
+      "chunk_id": "016a8b91-d038-4a0a-bbef-3cc70122f937",
+      "claim_type": "numeric",
+      "section": "7. 常见问题与核查指引",
+      "subject": "去除剪枝后的配置",
+      "predicate": "延迟",
+      "object": "502 ms",
+      "normalized": {
+        "value": "502",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c081",
+      "doc_id": "d4-013",
+      "chunk_id": "016a8b91-d038-4a0a-bbef-3cc70122f937",
+      "claim_type": "numeric",
+      "section": "7. 常见问题与核查指引",
+      "subject": "去除剪枝后",
+      "predicate": "EM 相对完整配置的下降幅度",
+      "object": "下降 1.9 个百分点至 43.1%",
+      "normalized": {
+        "value": "1.9",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c082",
+      "doc_id": "d4-013",
+      "chunk_id": "016a8b91-d038-4a0a-bbef-3cc70122f937",
+      "claim_type": "numeric",
+      "section": "7. 常见问题与核查指引",
+      "subject": "完整配置（衍证方法 v2.0）",
+      "predicate": "Recall@2",
+      "object": "83.7%",
+      "normalized": {
+        "value": "83.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c083",
+      "doc_id": "d4-013",
+      "chunk_id": "016a8b91-d038-4a0a-bbef-3cc70122f937",
+      "claim_type": "relation",
+      "section": "7. 常见问题与核查指引",
+      "subject": "完整配置",
+      "predicate": "部署与维护特性",
+      "object": "无需额外二次精调，也无需单独维护剪枝阈值的手工列表",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c084",
+      "doc_id": "d4-013",
+      "chunk_id": "016a8b91-d038-4a0a-bbef-3cc70122f937",
+      "claim_type": "temporal",
+      "section": "7. 常见问题与核查指引",
+      "subject": "本附录消融结果",
+      "predicate": "适用评测范围",
+      "object": "仅基于环桥评测集 1,920 题的固定划分与 480,000 篇文档库，不能直接外推到其他评测集",
+      "confidence": "high",
+      "notes": "划分规则与标注协议见复现协议文档（d4-014）"
+    },
+    {
+      "claim_id": "d4-013-c085",
+      "doc_id": "d4-013",
+      "chunk_id": "7213e835-5905-4c7d-a102-1bb4ba177d88",
+      "claim_type": "numeric",
+      "section": "7. 常见问题与核查指引",
+      "subject": "附录表 2",
+      "predicate": "三个下降幅度",
+      "object": "1.9、2.2、0.8 个百分点",
+      "normalized": {
+        "value": "1.9, 2.2, 0.8",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c086",
+      "doc_id": "d4-013",
+      "chunk_id": "7213e835-5905-4c7d-a102-1bb4ba177d88",
+      "claim_type": "numeric",
+      "section": "7. 常见问题与核查指引",
+      "subject": "主论文表 1 中桥接链基线",
+      "predicate": "EM / F1 / Recall@2 与延迟",
+      "object": "38.9% / 53.1% / 74.0% 与 388 ms",
+      "normalized": {
+        "value": "38.9%, 53.1%, 74.0%, 388",
+        "unit": "%, ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c087",
+      "doc_id": "d4-013",
+      "chunk_id": "7213e835-5905-4c7d-a102-1bb4ba177d88",
+      "claim_type": "relation",
+      "section": "8. 结语与复现提示",
+      "subject": "本附录数值有疑问时的核查顺序",
+      "predicate": "核查方式",
+      "object": "优先使用本材料给出的复算算式核对，再比对主实验表 1；凡本附录与正文不一致之处，以本附录的复算为准并请向潮信问答实验室反馈",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c088",
+      "doc_id": "d4-013",
+      "chunk_id": "7213e835-5905-4c7d-a102-1bb4ba177d88",
+      "claim_type": "fact",
+      "section": "8. 结语与复现提示",
+      "subject": "复现所需细节",
+      "predicate": "所在文档",
+      "object": "划分规则、评测集 1,920 题的构成、随机种子（5 个）与配置细节见复现协议文档（d4-014）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c089",
+      "doc_id": "d4-013",
+      "chunk_id": "7213e835-5905-4c7d-a102-1bb4ba177d88",
+      "claim_type": "relation",
+      "section": "8. 结语与复现提示",
+      "subject": "v1.0 预印本阶段的原始记录",
+      "predicate": "所在文档",
+      "object": "实验日志摘编（d4-015）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-013-c090",
+      "doc_id": "d4-013",
+      "chunk_id": "7213e835-5905-4c7d-a102-1bb4ba177d88",
+      "claim_type": "relation",
+      "section": "8. 结语与复现提示",
+      "subject": "主实验与总体结论",
+      "predicate": "所在文档",
+      "object": "预印本（d4-011）与正式版（d4-012）",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

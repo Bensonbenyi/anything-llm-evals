@@ -1,0 +1,1312 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d2-013",
+    "title": "两版合同变更谈判纪要暨修订备忘录（2024）",
+    "domain": "D2",
+    "sub_domain": "D2.3 合作与合规协议",
+    "format": "docx",
+    "doc_version": "2024",
+    "summary": "本备忘录记录峻储重工与澜仓装备（澜仓智运装备有限公司）就2024版设备采购合同达成的交付节点、验收与违约条款修订。2024版合同于2024-03-20签署，替代2023版合同（2023-09-15签署）作为履约依据，交付节点重新排布以支撑华东一号仓2024年6月底前投产目标。备忘录还确认设备价款、支付结构、验收节拍标准、质保安排等事项维持不变，并列出待办事项。",
+    "topics": [
+      "合同变更谈判",
+      "智能仓储设备采购",
+      "堆垛机交付逾期风险",
+      "华东一号仓投产",
+      "验收节拍",
+      "质保分级",
+      "违约金率",
+      "堆垛机技术论证",
+      "验收节拍考核",
+      "分级质保",
+      "逾期交付违约金",
+      "合同变更谈判纪要",
+      "交付节点修订",
+      "验收流程",
+      "违约金条款",
+      "设备价款与支付结构",
+      "质保安排",
+      "仲裁争议解决"
+    ],
+    "entities": [
+      {
+        "name": "澜仓智运装备有限公司",
+        "type": "organization",
+        "aliases": [
+          "澜仓装备",
+          "采购方",
+          "需方"
+        ]
+      },
+      {
+        "name": "峻储重工科技有限公司",
+        "type": "organization",
+        "aliases": [
+          "峻储重工",
+          "供货方",
+          "供方"
+        ]
+      },
+      {
+        "name": "TC-800型智能堆垛机",
+        "type": "product",
+        "aliases": [
+          "TC-800堆垛机",
+          "TC-800"
+        ]
+      },
+      {
+        "name": "澜仓华东一号智能仓",
+        "type": "location",
+        "aliases": [
+          "华东一号仓"
+        ]
+      },
+      {
+        "name": "周慕杭",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "顾一帆",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "林叙苏",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "韩知遥",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "陆亦舟",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "澜仓装备",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "峻储重工",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "华东一号仓",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "苏州峻储产业园",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "堆垛机",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "电控柜",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "伺服电机",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "苏州仲裁委员会",
+        "type": "organization",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2024"
+    },
+    "sections": [
+      {
+        "heading": "文档头部与编制说明",
+        "chunk_ids": [
+          "e58beb18-5ad1-4fe6-818d-3b5ae8296ddc"
+        ]
+      },
+      {
+        "heading": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+        "chunk_ids": [
+          "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+          "1f100116-30ec-44f1-8751-298cc255e391"
+        ]
+      },
+      {
+        "heading": "内部复核发现的不匹配合同条件",
+        "chunk_ids": [
+          "21409b05-80fd-48de-964d-02e6b7c81cb1"
+        ]
+      },
+      {
+        "heading": "二、验收节拍由55提升至60托盘/小时的技术论证",
+        "chunk_ids": [
+          "d0d85b27-8c5f-457e-b507-fa8ddd6c7996",
+          "adf4daa6-6508-494e-972a-0fb47b0c86a6"
+        ]
+      },
+      {
+        "heading": "验收节拍（续）",
+        "chunk_ids": [
+          "51cf2b82-6dd7-41dd-b007-c9d047dd1061"
+        ]
+      },
+      {
+        "heading": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+        "chunk_ids": [
+          "51cf2b82-6dd7-41dd-b007-c9d047dd1061",
+          "ab10d123-a4df-4cae-b2ca-7ad5eec22ed1"
+        ]
+      },
+      {
+        "heading": "四、违约金率由0.05%上调至0.08%的博弈过程",
+        "chunk_ids": [
+          "ab10d123-a4df-4cae-b2ca-7ad5eec22ed1",
+          "a6e45eb3-34f1-4ae4-af40-f0d6a08f69c2"
+        ]
+      },
+      {
+        "heading": "五、交付节点重新排布与投产目标对齐",
+        "chunk_ids": [
+          "03343e72-5744-43b5-92b0-21eb9ddc64ad"
+        ]
+      },
+      {
+        "heading": "六、双方确认事项清单与待办事项",
+        "chunk_ids": [
+          "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+          "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+          "05adaa12-9a21-4140-80fc-c120076b6f9c"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d2-013-c001",
+      "doc_id": "d2-013",
+      "chunk_id": "e58beb18-5ad1-4fe6-818d-3b5ae8296ddc",
+      "claim_type": "fact",
+      "section": "文档头部与编制说明",
+      "subject": "合同编号",
+      "predicate": "合同编号及版本",
+      "object": "LC-JC-2023-041（2023版）→ 2024版修订重签",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c002",
+      "doc_id": "d2-013",
+      "chunk_id": "e58beb18-5ad1-4fe6-818d-3b5ae8296ddc",
+      "claim_type": "fact",
+      "section": "文档头部与编制说明",
+      "subject": "澜仓智运装备有限公司",
+      "predicate": "法定代表人",
+      "object": "周慕杭",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c003",
+      "doc_id": "d2-013",
+      "chunk_id": "e58beb18-5ad1-4fe6-818d-3b5ae8296ddc",
+      "claim_type": "fact",
+      "section": "文档头部与编制说明",
+      "subject": "澜仓智运装备有限公司",
+      "predicate": "谈判代表",
+      "object": "采购部总监顾一帆",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c004",
+      "doc_id": "d2-013",
+      "chunk_id": "e58beb18-5ad1-4fe6-818d-3b5ae8296ddc",
+      "claim_type": "fact",
+      "section": "文档头部与编制说明",
+      "subject": "峻储重工科技有限公司",
+      "predicate": "法定代表人",
+      "object": "林叙苏",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c005",
+      "doc_id": "d2-013",
+      "chunk_id": "e58beb18-5ad1-4fe6-818d-3b5ae8296ddc",
+      "claim_type": "fact",
+      "section": "文档头部与编制说明",
+      "subject": "峻储重工科技有限公司",
+      "predicate": "谈判代表",
+      "object": "销售副总韩知遥",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c006",
+      "doc_id": "d2-013",
+      "chunk_id": "e58beb18-5ad1-4fe6-818d-3b5ae8296ddc",
+      "claim_type": "fact",
+      "section": "文档头部与编制说明",
+      "subject": "峻储重工科技有限公司",
+      "predicate": "技术负责人",
+      "object": "项目交付部总工程师陆亦舟",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c007",
+      "doc_id": "d2-013",
+      "chunk_id": "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+      "claim_type": "temporal",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "澜仓智运装备有限公司与峻储重工科技有限公司2023版《智能仓储设备采购与供货合同》",
+      "predicate": "签署日期",
+      "object": "2023年9月15日",
+      "normalized": {
+        "value": "2023-09-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c008",
+      "doc_id": "d2-013",
+      "chunk_id": "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+      "claim_type": "numeric",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "TC-800型智能堆垛机采购数量",
+      "predicate": "采购数量",
+      "object": "8台",
+      "normalized": {
+        "value": "8",
+        "unit": "台"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c009",
+      "doc_id": "d2-013",
+      "chunk_id": "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+      "claim_type": "numeric",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "单价",
+      "object": "460000元/台",
+      "normalized": {
+        "value": "460000",
+        "unit": "元/台"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c010",
+      "doc_id": "d2-013",
+      "chunk_id": "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+      "claim_type": "numeric",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "TC-800型智能堆垛机采购",
+      "predicate": "合同设备总价",
+      "object": "3680000元",
+      "normalized": {
+        "value": "3680000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c011",
+      "doc_id": "d2-013",
+      "chunk_id": "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+      "claim_type": "fact",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "澜仓华东一号智能仓",
+      "predicate": "所在位置",
+      "object": "浙江省嘉兴市南湖区智慧物流园内",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c012",
+      "doc_id": "d2-013",
+      "chunk_id": "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+      "claim_type": "numeric",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "澜仓华东一号智能仓",
+      "predicate": "巷道数量",
+      "object": "12条巷道",
+      "normalized": {
+        "value": "12",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c013",
+      "doc_id": "d2-013",
+      "chunk_id": "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+      "claim_type": "numeric",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "澜仓华东一号智能仓高位货架",
+      "predicate": "货位数量（约）",
+      "object": "约24000个货位",
+      "normalized": {
+        "value": "24000",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c014",
+      "doc_id": "d2-013",
+      "chunk_id": "d6d1ed2f-3023-44bb-916b-a52320d2b0f8",
+      "claim_type": "temporal",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "华东一号仓",
+      "predicate": "投产目标",
+      "object": "2024年6月底前完成全部设备验收并投产",
+      "normalized": {
+        "value": "2024-06-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c015",
+      "doc_id": "d2-013",
+      "chunk_id": "1f100116-30ec-44f1-8751-298cc255e391",
+      "claim_type": "temporal",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "2023版合同首批4台堆垛机交付",
+      "predicate": "约定交付期限",
+      "object": "2024-01-31前",
+      "normalized": {
+        "value": "2024-01-31"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c016",
+      "doc_id": "d2-013",
+      "chunk_id": "1f100116-30ec-44f1-8751-298cc255e391",
+      "claim_type": "temporal",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "2023版合同其余设备交付",
+      "predicate": "约定交付期限",
+      "object": "2024-03-31前",
+      "normalized": {
+        "value": "2024-03-31"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c017",
+      "doc_id": "d2-013",
+      "chunk_id": "1f100116-30ec-44f1-8751-298cc255e391",
+      "claim_type": "fact",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "峻储重工首批堆垛机交付",
+      "predicate": "逾期风险及预计最早发运时间",
+      "object": "存在明显逾期风险，预计最早可在2月中下旬发运",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c018",
+      "doc_id": "d2-013",
+      "chunk_id": "1f100116-30ec-44f1-8751-298cc255e391",
+      "claim_type": "procedure",
+      "section": "一、谈判背景：华东一号仓投产压力与首批逾期风险",
+      "subject": "堆垛机验收流程",
+      "predicate": "验收流程步骤",
+      "object": "到货开箱核验→安装调试→空载试运行→载荷验收→连续72小时节拍考核→签署验收单",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c019",
+      "doc_id": "d2-013",
+      "chunk_id": "21409b05-80fd-48de-964d-02e6b7c81cb1",
+      "claim_type": "numeric",
+      "section": "内部复核发现的不匹配合同条件",
+      "subject": "2023版合同",
+      "predicate": "验收节拍要求",
+      "object": "55托盘/小时",
+      "normalized": {
+        "value": "55",
+        "unit": "托盘/小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c020",
+      "doc_id": "d2-013",
+      "chunk_id": "21409b05-80fd-48de-964d-02e6b7c81cb1",
+      "claim_type": "numeric",
+      "section": "内部复核发现的不匹配合同条件",
+      "subject": "2023版合同",
+      "predicate": "整机质保期（自验收合格起）",
+      "object": "12个月",
+      "normalized": {
+        "value": "12",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": "未对核心部件单独设限"
+    },
+    {
+      "claim_id": "d2-013-c021",
+      "doc_id": "d2-013",
+      "chunk_id": "21409b05-80fd-48de-964d-02e6b7c81cb1",
+      "claim_type": "numeric",
+      "section": "内部复核发现的不匹配合同条件",
+      "subject": "2023版合同",
+      "predicate": "逾期交付日违约金率",
+      "object": "合同设备总价的0.05%/日",
+      "normalized": {
+        "value": "0.05",
+        "unit": "%/日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c022",
+      "doc_id": "d2-013",
+      "chunk_id": "21409b05-80fd-48de-964d-02e6b7c81cb1",
+      "claim_type": "temporal",
+      "section": "内部复核发现的不匹配合同条件",
+      "subject": "双方谈判",
+      "predicate": "谈判时间与地点",
+      "object": "2024年2月至3月间在苏州峻储产业园举行三轮谈判",
+      "normalized": {
+        "value": "2024-02至2024-03",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c023",
+      "doc_id": "d2-013",
+      "chunk_id": "21409b05-80fd-48de-964d-02e6b7c81cb1",
+      "claim_type": "temporal",
+      "section": "内部复核发现的不匹配合同条件",
+      "subject": "2024版合同",
+      "predicate": "签署日",
+      "object": "2024-03-20",
+      "normalized": {
+        "value": "2024-03-20",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": "以修订重签方式形成"
+    },
+    {
+      "claim_id": "d2-013-c024",
+      "doc_id": "d2-013",
+      "chunk_id": "21409b05-80fd-48de-964d-02e6b7c81cb1",
+      "claim_type": "fact",
+      "section": "内部复核发现的不匹配合同条件",
+      "subject": "2024版合同相对2023版的全部核心变更",
+      "predicate": "变更项",
+      "object": "验收节拍、质保分级、违约金率、交付进度四项",
+      "normalized": {
+        "value": "验收节拍、质保分级、违约金率、交付进度",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": "设备价款、支付结构、验收流程与争议解决方式等未列明条款保持不变"
+    },
+    {
+      "claim_id": "d2-013-c025",
+      "doc_id": "d2-013",
+      "chunk_id": "d0d85b27-8c5f-457e-b507-fa8ddd6c7996",
+      "claim_type": "numeric",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "华东一号仓",
+      "predicate": "巷道数量",
+      "object": "12条巷道",
+      "normalized": {
+        "value": "12",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c026",
+      "doc_id": "d2-013",
+      "chunk_id": "d0d85b27-8c5f-457e-b507-fa8ddd6c7996",
+      "claim_type": "numeric",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "澜仓装备要求的验收节拍（2024版）",
+      "predicate": "验收节拍",
+      "object": "60托盘/小时",
+      "normalized": {
+        "value": "60",
+        "unit": "托盘/小时"
+      },
+      "confidence": "high",
+      "notes": "较2023版提升9.1%"
+    },
+    {
+      "claim_id": "d2-013-c027",
+      "doc_id": "d2-013",
+      "chunk_id": "d0d85b27-8c5f-457e-b507-fa8ddd6c7996",
+      "claim_type": "numeric",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "验收节拍由55提升至60托盘/小时",
+      "predicate": "相对2023版的提升幅度",
+      "object": "9.1%",
+      "normalized": {
+        "value": "9.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "(60-55)/55×100=9.1%"
+    },
+    {
+      "claim_id": "d2-013-c028",
+      "doc_id": "d2-013",
+      "chunk_id": "adf4daa6-6508-494e-972a-0fb47b0c86a6",
+      "claim_type": "fact",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "额定载荷",
+      "object": "800千克",
+      "normalized": {
+        "value": "800",
+        "unit": "千克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c029",
+      "doc_id": "d2-013",
+      "chunk_id": "adf4daa6-6508-494e-972a-0fb47b0c86a6",
+      "claim_type": "numeric",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "额定起升高度",
+      "object": "13.5米",
+      "normalized": {
+        "value": "13.5",
+        "unit": "米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c030",
+      "doc_id": "d2-013",
+      "chunk_id": "adf4daa6-6508-494e-972a-0fb47b0c86a6",
+      "claim_type": "fact",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "结构与机构配置",
+      "object": "采用巷道式高层货架存取、双深位货叉与变频行走机构",
+      "normalized": {
+        "value": "巷道式高层货架存取、双深位货叉、变频行走机构",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c031",
+      "doc_id": "d2-013",
+      "chunk_id": "adf4daa6-6508-494e-972a-0fb47b0c86a6",
+      "claim_type": "procedure",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "稳定达到60托盘/小时",
+      "predicate": "需同步完成的三项调整",
+      "object": "变频行走曲线按巷道参数重新整定、货叉机构取放货时序压缩冗余动作并重新寻优、连续72小时节拍测试须在额定载荷托盘条件下进行",
+      "normalized": {
+        "value": "行走曲线整定、取放货时序寻优、72小时额定载荷测试",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": "由峻储重工项目总工程师陆亦舟出具技术论证意见"
+    },
+    {
+      "claim_id": "d2-013-c032",
+      "doc_id": "d2-013",
+      "chunk_id": "adf4daa6-6508-494e-972a-0fb47b0c86a6",
+      "claim_type": "numeric",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "验收考核节拍测试",
+      "predicate": "测试持续时间",
+      "object": "连续72小时",
+      "normalized": {
+        "value": "72",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c033",
+      "doc_id": "d2-013",
+      "chunk_id": "adf4daa6-6508-494e-972a-0fb47b0c86a6",
+      "claim_type": "fact",
+      "section": "二、验收节拍由55提升至60托盘/小时的技术论证",
+      "subject": "峻储重工项目总工程师陆亦舟",
+      "predicate": "角色",
+      "object": "代表供方出具书面技术论证意见",
+      "normalized": {
+        "value": "供方技术论证出具人",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c034",
+      "doc_id": "d2-013",
+      "chunk_id": "51cf2b82-6dd7-41dd-b007-c9d047dd1061",
+      "claim_type": "numeric",
+      "section": "验收节拍（续）",
+      "subject": "2024版合同验收节拍标准",
+      "predicate": "调整后取值",
+      "object": "60托盘/小时",
+      "normalized": {
+        "value": "60",
+        "unit": "托盘/小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c035",
+      "doc_id": "d2-013",
+      "chunk_id": "51cf2b82-6dd7-41dd-b007-c9d047dd1061",
+      "claim_type": "numeric",
+      "section": "验收节拍（续）",
+      "subject": "2024版合同验收节拍标准",
+      "predicate": "调整前取值",
+      "object": "55托盘/小时",
+      "normalized": {
+        "value": "55",
+        "unit": "托盘/小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c036",
+      "doc_id": "d2-013",
+      "chunk_id": "51cf2b82-6dd7-41dd-b007-c9d047dd1061",
+      "claim_type": "fact",
+      "section": "验收节拍（续）",
+      "subject": "2024版合同验收节拍考核方式",
+      "predicate": "考核方式",
+      "object": "连续72小时节拍考核",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c037",
+      "doc_id": "d2-013",
+      "chunk_id": "51cf2b82-6dd7-41dd-b007-c9d047dd1061",
+      "claim_type": "fact",
+      "section": "验收节拍（续）",
+      "subject": "节拍数据",
+      "predicate": "记录与效力",
+      "object": "由双方在场共同记录并写入验收单，作为验收款支付的前置条件之一",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c038",
+      "doc_id": "d2-013",
+      "chunk_id": "51cf2b82-6dd7-41dd-b007-c9d047dd1061",
+      "claim_type": "numeric",
+      "section": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+      "subject": "2023版合同整机质保期",
+      "predicate": "质保期限（自验收合格起）",
+      "object": "12个月",
+      "normalized": {
+        "value": "12",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c039",
+      "doc_id": "d2-013",
+      "chunk_id": "51cf2b82-6dd7-41dd-b007-c9d047dd1061",
+      "claim_type": "fact",
+      "section": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+      "subject": "澜仓装备",
+      "predicate": "谈判中指出的故障概率最高的部件",
+      "object": "电控柜与伺服电机两类核心部件（依据峻储重工自身提供的故障统计口径）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c040",
+      "doc_id": "d2-013",
+      "chunk_id": "51cf2b82-6dd7-41dd-b007-c9d047dd1061",
+      "claim_type": "numeric",
+      "section": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+      "subject": "设备总价",
+      "predicate": "采购规模",
+      "object": "3680000元",
+      "normalized": {
+        "value": "3680000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c041",
+      "doc_id": "d2-013",
+      "chunk_id": "ab10d123-a4df-4cae-b2ca-7ad5eec22ed1",
+      "claim_type": "numeric",
+      "section": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+      "subject": "峻储重工最初提出的让步方案",
+      "predicate": "整机质保延长期限",
+      "object": "18个月",
+      "normalized": {
+        "value": "18",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c042",
+      "doc_id": "d2-013",
+      "chunk_id": "ab10d123-a4df-4cae-b2ca-7ad5eec22ed1",
+      "claim_type": "numeric",
+      "section": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+      "subject": "2024版整机质保期",
+      "predicate": "质保期限（自验收合格起）",
+      "object": "24个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c043",
+      "doc_id": "d2-013",
+      "chunk_id": "ab10d123-a4df-4cae-b2ca-7ad5eec22ed1",
+      "claim_type": "numeric",
+      "section": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+      "subject": "2024版核心部件（电控柜、伺服电机）质保期",
+      "predicate": "质保期限",
+      "object": "36个月",
+      "normalized": {
+        "value": "36",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c044",
+      "doc_id": "d2-013",
+      "chunk_id": "ab10d123-a4df-4cae-b2ca-7ad5eec22ed1",
+      "claim_type": "fact",
+      "section": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+      "subject": "质保期内同一核心部件重复故障",
+      "predicate": "处理方式",
+      "object": "供方按违约情形处理，维修或更换后的部件质保期重新起算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c045",
+      "doc_id": "d2-013",
+      "chunk_id": "ab10d123-a4df-4cae-b2ca-7ad5eec22ed1",
+      "claim_type": "fact",
+      "section": "三、质保分级（整机24个月/核心部件36个月）的商业动因",
+      "subject": "分级质保安排",
+      "predicate": "写入文件与责任人",
+      "object": "写入2024版质保与售后条款及质保清单附件，由陆亦舟负责技术附件修订并提交双方会签",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c046",
+      "doc_id": "d2-013",
+      "chunk_id": "a6e45eb3-34f1-4ae4-af40-f0d6a08f69c2",
+      "claim_type": "numeric",
+      "section": "四、违约金率由0.05%上调至0.08%的博弈过程",
+      "subject": "2023版合同逾期交付违约金",
+      "predicate": "日违约金率",
+      "object": "0.05%/日",
+      "normalized": {
+        "value": "0.05",
+        "unit": "%/日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c047",
+      "doc_id": "d2-013",
+      "chunk_id": "a6e45eb3-34f1-4ae4-af40-f0d6a08f69c2",
+      "claim_type": "numeric",
+      "section": "四、违约金率由0.05%上调至0.08%的博弈过程",
+      "subject": "澜仓装备主张的逾期交付日违约金率",
+      "predicate": "上调幅度",
+      "object": "0.10%/日",
+      "normalized": {
+        "value": "0.10",
+        "unit": "%/日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c048",
+      "doc_id": "d2-013",
+      "chunk_id": "a6e45eb3-34f1-4ae4-af40-f0d6a08f69c2",
+      "claim_type": "numeric",
+      "section": "四、违约金率由0.05%上调至0.08%的博弈过程",
+      "subject": "2024版合同逾期交付违约金",
+      "predicate": "日违约金率（峻储重工同意上调后）",
+      "object": "0.08%/日",
+      "normalized": {
+        "value": "0.08",
+        "unit": "%/日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c049",
+      "doc_id": "d2-013",
+      "chunk_id": "a6e45eb3-34f1-4ae4-af40-f0d6a08f69c2",
+      "claim_type": "numeric",
+      "section": "四、违约金率由0.05%上调至0.08%的博弈过程",
+      "subject": "2024版违约金上限",
+      "predicate": "上限金额（合同设备总价的10%）",
+      "object": "368000元",
+      "normalized": {
+        "value": "368000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c050",
+      "doc_id": "d2-013",
+      "chunk_id": "a6e45eb3-34f1-4ae4-af40-f0d6a08f69c2",
+      "claim_type": "numeric",
+      "section": "四、违约金率由0.05%上调至0.08%的博弈过程",
+      "subject": "按0.08%口径逾期交付30天的违约金算例",
+      "predicate": "违约金金额",
+      "object": "88320元",
+      "normalized": {
+        "value": "88320",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "3680000×0.08%×30=88320元"
+    },
+    {
+      "claim_id": "d2-013-c051",
+      "doc_id": "d2-013",
+      "chunk_id": "a6e45eb3-34f1-4ae4-af40-f0d6a08f69c2",
+      "claim_type": "numeric",
+      "section": "四、违约金率由0.05%上调至0.08%的博弈过程",
+      "subject": "累计违约金触及368000元上限封顶的逾期天数",
+      "predicate": "逾期持续天数",
+      "object": "约125天",
+      "normalized": {
+        "value": "125",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c052",
+      "doc_id": "d2-013",
+      "chunk_id": "a6e45eb3-34f1-4ae4-af40-f0d6a08f69c2",
+      "claim_type": "fact",
+      "section": "四、违约金率由0.05%上调至0.08%的博弈过程",
+      "subject": "验收整改逾期的日违约金与根本违约解约赔偿结构",
+      "predicate": "沿用框架",
+      "object": "沿用2023版框架，仅日违约金率口径统一调整为0.08%/日",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c053",
+      "doc_id": "d2-013",
+      "chunk_id": "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+      "claim_type": "temporal",
+      "section": "五、交付节点重新排布与投产目标对齐",
+      "subject": "2024版合同首批设备交付截止日",
+      "predicate": "首批4台交付截止日",
+      "object": "2024-04-30",
+      "normalized": {
+        "value": "2024-04-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c054",
+      "doc_id": "d2-013",
+      "chunk_id": "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+      "claim_type": "temporal",
+      "section": "五、交付节点重新排布与投产目标对齐",
+      "subject": "2024版合同其余4台设备交付",
+      "predicate": "完成安装调试截止日",
+      "object": "2024-06-15",
+      "normalized": {
+        "value": "2024-06-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c055",
+      "doc_id": "d2-013",
+      "chunk_id": "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+      "claim_type": "temporal",
+      "section": "五、交付节点重新排布与投产目标对齐",
+      "subject": "2023版合同交付节点",
+      "predicate": "首批4台交付截止日",
+      "object": "2024-01-31",
+      "normalized": {
+        "value": "2024-01-31"
+      },
+      "confidence": "high",
+      "notes": "2024版合同生效起废止"
+    },
+    {
+      "claim_id": "d2-013-c056",
+      "doc_id": "d2-013",
+      "chunk_id": "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+      "claim_type": "temporal",
+      "section": "五、交付节点重新排布与投产目标对齐",
+      "subject": "2023版合同交付节点",
+      "predicate": "其余设备交付截止日",
+      "object": "2024-03-31",
+      "normalized": {
+        "value": "2024-03-31"
+      },
+      "confidence": "high",
+      "notes": "2024版合同生效起废止"
+    },
+    {
+      "claim_id": "d2-013-c057",
+      "doc_id": "d2-013",
+      "chunk_id": "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+      "claim_type": "temporal",
+      "section": "五、交付节点重新排布与投产目标对齐",
+      "subject": "2024版合同",
+      "predicate": "签署日",
+      "object": "2024-03-20",
+      "normalized": {
+        "value": "2024-03-20"
+      },
+      "confidence": "high",
+      "notes": "替代2023版合同（签署于2023-09-15）作为履约依据"
+    },
+    {
+      "claim_id": "d2-013-c058",
+      "doc_id": "d2-013",
+      "chunk_id": "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+      "claim_type": "temporal",
+      "section": "五、交付节点重新排布与投产目标对齐",
+      "subject": "2023版合同",
+      "predicate": "签署日",
+      "object": "2023-09-15",
+      "normalized": {
+        "value": "2023-09-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c059",
+      "doc_id": "d2-013",
+      "chunk_id": "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+      "claim_type": "numeric",
+      "section": "五、交付节点重新排布与投产目标对齐",
+      "subject": "2024版合同逾期交付首批设备违约金",
+      "predicate": "起算口径",
+      "object": "0.08%/日",
+      "normalized": {
+        "value": "0.08",
+        "unit": "%/日"
+      },
+      "confidence": "high",
+      "notes": "2024-04-30后仍逾期则起算"
+    },
+    {
+      "claim_id": "d2-013-c060",
+      "doc_id": "d2-013",
+      "chunk_id": "03343e72-5744-43b5-92b0-21eb9ddc64ad",
+      "claim_type": "numeric",
+      "section": "五、交付节点重新排布与投产目标对齐",
+      "subject": "2024版合同违约金上限",
+      "predicate": "金额上限",
+      "object": "368000元",
+      "normalized": {
+        "value": "368000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c061",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "单价",
+      "object": "460000元/台",
+      "normalized": {
+        "value": "460000",
+        "unit": "元/台"
+      },
+      "confidence": "high",
+      "notes": "8台，合同设备总价3680000元"
+    },
+    {
+      "claim_id": "d2-013-c062",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "TC-800型智能堆垛机合同",
+      "predicate": "设备总价",
+      "object": "3680000元",
+      "normalized": {
+        "value": "3680000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c063",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "2024版合同支付结构",
+      "predicate": "预付款比例与金额",
+      "object": "30%（1104000元）",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c064",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "2024版合同支付结构",
+      "predicate": "到货款比例与金额",
+      "object": "40%（1472000元）",
+      "normalized": {
+        "value": "40",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c065",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "2024版合同支付结构",
+      "predicate": "验收款比例与金额",
+      "object": "25%（920000元）",
+      "normalized": {
+        "value": "25",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c066",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "2024版合同支付结构",
+      "predicate": "质保金比例与金额",
+      "object": "5%（184000元）",
+      "normalized": {
+        "value": "5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c067",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "fact",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "验收节拍标准",
+      "predicate": "考核标准",
+      "object": "55托盘/小时→60托盘/小时",
+      "confidence": "high",
+      "notes": "考核为连续72小时节拍考核，数据由双方在场共同记录"
+    },
+    {
+      "claim_id": "d2-013-c068",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "整机质保期",
+      "predicate": "自验收合格起的质保期",
+      "object": "24个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c069",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "核心部件（电控柜、伺服电机）质保期",
+      "predicate": "质保期",
+      "object": "36个月",
+      "normalized": {
+        "value": "36",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c070",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "numeric",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "违约金上限",
+      "predicate": "占总价比例",
+      "object": "10%（368000元）",
+      "normalized": {
+        "value": "10",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c071",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "procedure",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "争议解决方式",
+      "predicate": "解决流程",
+      "object": "先协商，协商不成提交苏州仲裁委员会仲裁",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c072",
+      "doc_id": "d2-013",
+      "chunk_id": "5dd481d4-cd92-4f7f-a852-faf863f65c39",
+      "claim_type": "temporal",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "陆亦舟",
+      "predicate": "2024版技术附件（验收标准、质保清单）修订稿交付期限",
+      "object": "合同签署后5个工作日内",
+      "normalized": {
+        "value": "5",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c073",
+      "doc_id": "d2-013",
+      "chunk_id": "05adaa12-9a21-4140-80fc-c120076b6f9c",
+      "claim_type": "fact",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "澜仓装备",
+      "predicate": "确认事项",
+      "object": "华东一号仓现场条件（巷道、高位货架、供电与安全光幕联锁接口）满足安装调试进场要求",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c074",
+      "doc_id": "d2-013",
+      "chunk_id": "05adaa12-9a21-4140-80fc-c120076b6f9c",
+      "claim_type": "relation",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "验收款支付流程",
+      "predicate": "启动条件",
+      "object": "验收单签署后方启动",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-013-c075",
+      "doc_id": "d2-013",
+      "chunk_id": "05adaa12-9a21-4140-80fc-c120076b6f9c",
+      "claim_type": "definition",
+      "section": "六、双方确认事项清单与待办事项",
+      "subject": "本备忘录",
+      "predicate": "文件效力",
+      "object": "一式两份，双方各执一份，作为2024版合同谈判过程的留痕文件；如与2024版合同正文不一致，以合同正文为准",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

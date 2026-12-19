@@ -1,0 +1,442 @@
+{
+  "cluster_id": "D6-c8",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "VegaPay Ltd.",
+      "short_name": "VegaPay",
+      "english_name": "VegaPay Ltd.",
+      "legal_name": "VegaPay Ltd.",
+      "aliases": [
+        "vegapay.example"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "about": "Fictional payments infrastructure company providing sandbox and production payment APIs",
+        "support_email": "sandbox-support@vegapay.example",
+        "office_city": "Fictional city: Ashport Bay",
+        "services": [
+          "Sandbox Payment API",
+          "Test card issuance",
+          "Webhook signing service",
+          "Developer dashboard (fictional)"
+        ],
+        "rate_limit_policy": "Sandbox tier: 100 requests per minute per API key; burst allowance 20"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "api",
+      "canonical_name": "VegaPay Sandbox Payment API",
+      "short_name": "VegaPay API",
+      "english_name": "VegaPay Sandbox Payment API v1.4",
+      "legal_name": "",
+      "aliases": [
+        "vegapay-sandbox-api",
+        "v1.4"
+      ],
+      "version": "v1.4",
+      "attributes": {
+        "base_url": "https://sandbox.api.vegapay.example/v1",
+        "auth": "Bearer API key in Authorization header; keys prefixed sk_sandbox_",
+        "endpoints": {
+          "POST /v1/payments": "Create a payment charge; requires Idempotency-Key header",
+          "GET /v1/payments/{id}": "Retrieve payment status; returns pay_ prefixed id",
+          "POST /v1/refunds": "Create a full or partial refund; returns ref_ prefixed id",
+          "GET /v1/events": "List webhook events with cursor pagination; default page size 25",
+          "POST /v1/test-cards": "Issue a virtual test card for sandbox use"
+        },
+        "pagination": {
+          "default_page_size": 25,
+          "max_page_size": 100,
+          "cursor_param": "cursor",
+          "has_more_field": "has_more"
+        },
+        "idempotency": {
+          "header": "Idempotency-Key",
+          "key_ttl_hours": 24,
+          "replay_behavior": "Returns the original response with header Idempotent-Replay: true"
+        },
+        "signature_scheme": "HMAC-SHA256 over timestamp + '.' + body; header VegaPay-Signature: t=<unix_ts>,v1=<hex_digest>",
+        "error_semantics": {
+          "401": "Missing or invalid API key",
+          "403": "Key lacks scope for endpoint",
+          "404": "Unknown resource id",
+          "409": "Idempotency conflict",
+          "422": "Validation failure",
+          "429": "Rate limit exceeded",
+          "5xx": "VegaPay server-side fault; retry with backoff"
+        },
+        "max_request_body_kb": 64
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "VegaPay Test Card Set",
+      "short_name": "Test Cards",
+      "english_name": "VegaPay Sandbox Test Card Set v1.4",
+      "legal_name": "",
+      "aliases": [
+        "tst_4242",
+        "tst_9995",
+        "tst_0341"
+      ],
+      "version": "v1.4",
+      "attributes": {
+        "cards": [
+          {
+            "alias": "tst_4242",
+            "behavior": "Always succeeds",
+            "last4": "4242",
+            "network": "Fictional VegaCard"
+          },
+          {
+            "alias": "tst_9995",
+            "behavior": "Declined with code card_declined_insufficient_funds",
+            "last4": "9995",
+            "network": "Fictional VegaCard"
+          },
+          {
+            "alias": "tst_0341",
+            "behavior": "Succeeds after 3DS challenge simulation",
+            "last4": "0341",
+            "network": "Fictional VegaCard"
+          }
+        ],
+        "disclaimer": "All card numbers are fictional placeholders valid only in the VegaPay sandbox; they cannot transact anywhere else.",
+        "usage_shares": {
+          "tst_4242": "58.0%",
+          "tst_9995": "17.5%",
+          "tst_0341": "24.5%"
+        },
+        "tds_challenge_latency_seconds": 5
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "Dr. Imogen Hallworth",
+      "short_name": "Imogen Hallworth",
+      "english_name": "Imogen Hallworth",
+      "legal_name": "",
+      "aliases": [
+        "i.hallworth"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Principal API Architect at VegaPay Ltd.",
+        "contributions": [
+          "Authored the idempotency and webhook signature design notes",
+          "Maintains the error catalog taxonomy",
+          "Wrote the release notes for v1.4"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "Ashport Bay",
+      "short_name": "",
+      "english_name": "Ashport Bay",
+      "legal_name": "",
+      "aliases": [
+        "ashportbay"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Fictional headquarters city of VegaPay Ltd.",
+        "datacenter_region": "Region code asb-1 hosting the sandbox environment"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Sandbox rate limit per API key",
+      "value": 100,
+      "unit": "requests/minute",
+      "source_doc": "d6-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Burst allowance",
+      "value": 20,
+      "unit": "requests",
+      "source_doc": "d6-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Default page size for GET /v1/events",
+      "value": 25,
+      "unit": "records",
+      "source_doc": "d6-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Maximum page size",
+      "value": 100,
+      "unit": "records",
+      "source_doc": "d6-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Idempotency key TTL",
+      "value": 24,
+      "unit": "hours",
+      "source_doc": "d6-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "VegaPay Test Card Set",
+      "predicate": "Number of documented test cards",
+      "value": 3,
+      "unit": "",
+      "source_doc": "d6-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "VegaPay Test Card Set",
+      "predicate": "Simulated latency of tst_0341 3DS challenge",
+      "value": 5,
+      "unit": "seconds",
+      "source_doc": "d6-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Webhook signature timestamp tolerance",
+      "value": 300,
+      "unit": "seconds",
+      "source_doc": "d6-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Webhook retry schedule attempts",
+      "value": 5,
+      "unit": "attempts",
+      "source_doc": "d6-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Webhook retry backoff interval",
+      "value": 60,
+      "unit": "seconds",
+      "source_doc": "d6-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Total documented error codes in catalog",
+      "value": 18,
+      "unit": "codes",
+      "source_doc": "d6-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "4xx client error codes",
+      "value": 13,
+      "unit": "codes",
+      "source_doc": "d6-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "5xx server error codes",
+      "value": 5,
+      "unit": "codes",
+      "source_doc": "d6-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Share of client error codes in catalog",
+      "value": 72.2,
+      "unit": "%",
+      "source_doc": "d6-039",
+      "derived_from": "13 / 18 * 100 = 72.2%"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "API version v1.4 release date",
+      "value": "2025-03-10",
+      "unit": "",
+      "source_doc": "d6-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "v1.3 deprecation date",
+      "value": "2024-11-02",
+      "unit": "",
+      "source_doc": "d6-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "v1.3 support window between deprecation and v1.4 release",
+      "value": 129,
+      "unit": "days",
+      "source_doc": "d6-040",
+      "derived_from": "2025-03-10 - 2024-11-02 = 129 days"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "v1.4 end-of-support date",
+      "value": "2026-03-10",
+      "unit": "",
+      "source_doc": "d6-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Total support window for v1.4",
+      "value": 365,
+      "unit": "days",
+      "source_doc": "d6-040",
+      "derived_from": "2026-03-10 - 2025-03-10 = 365 days"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Sandbox monthly available uptime in v1.4 so far",
+      "value": 99.95,
+      "unit": "%",
+      "source_doc": "d6-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Sandbox payment create endpoint median latency",
+      "value": 180,
+      "unit": "ms",
+      "source_doc": "d6-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "VegaPay Ltd.",
+      "predicate": "Sandbox API keys issued since launch of v1.4",
+      "value": 12400,
+      "unit": "keys",
+      "source_doc": "d6-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "VegaPay Ltd.",
+      "predicate": "Average payments created per sandbox key per day",
+      "value": 42,
+      "unit": "payments",
+      "source_doc": "d6-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "VegaPay Ltd.",
+      "predicate": "Estimated daily sandbox payments",
+      "value": 520800,
+      "unit": "payments",
+      "source_doc": "d6-040",
+      "derived_from": "12400 * 42 = 520800"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "VegaPay Test Card Set",
+      "predicate": "Share of sandbox payments using tst_4242 success card",
+      "value": 58.0,
+      "unit": "%",
+      "source_doc": "d6-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "VegaPay Test Card Set",
+      "predicate": "Share of sandbox payments using tst_9995 decline card",
+      "value": 17.5,
+      "unit": "%",
+      "source_doc": "d6-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "VegaPay Test Card Set",
+      "predicate": "Share of sandbox payments using tst_0341 3DS card",
+      "value": 24.5,
+      "unit": "%",
+      "source_doc": "d6-037",
+      "derived_from": "100 - 58.0 - 17.5 = 24.5%"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "VegaPay Sandbox Payment API",
+      "predicate": "Maximum request body size",
+      "value": 64,
+      "unit": "KB",
+      "source_doc": "d6-036",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d6-036",
+      "format": "pdf",
+      "version": "v1.4",
+      "role": "api_reference"
+    },
+    {
+      "doc_id": "d6-037",
+      "format": "md",
+      "version": "v1.4",
+      "role": "developer_guide"
+    },
+    {
+      "doc_id": "d6-038",
+      "format": "md",
+      "version": "v1.4",
+      "role": "integration_cookbook"
+    },
+    {
+      "doc_id": "d6-039",
+      "format": "md",
+      "version": "v1.4",
+      "role": "error_code_catalog"
+    },
+    {
+      "doc_id": "d6-040",
+      "format": "md",
+      "version": "v1.4",
+      "role": "release_notes"
+    }
+  ]
+}

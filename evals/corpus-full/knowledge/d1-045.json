@@ -1,0 +1,956 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d1-045",
+    "title": "檀风 D3常见问题与保修条款（v1.6）",
+    "domain": "D1",
+    "sub_domain": "D1.1 大家电说明书",
+    "format": "md",
+    "doc_version": "v1.6",
+    "summary": "本文档是檀风 D3 家用压缩机除湿机（v1.6）的常见问题解答与保修条款合订文档，与使用说明书、参数对照表、保养计划表等文档配套使用。文档包含产品参数速查、常见问题解答、保修条款、安全提醒与相关文档索引等章节。",
+    "topics": [
+      "檀风 D3",
+      "家用压缩机除湿机",
+      "常见问题",
+      "保修条款",
+      "产品参数",
+      "除湿机使用",
+      "湿度设定",
+      "水箱与排水",
+      "滤网清洗",
+      "噪声排查",
+      "干衣模式",
+      "除湿机常见问题",
+      "日常保养",
+      "机器放置要求",
+      "版本差异",
+      "连续排水",
+      "电源要求",
+      "售后服务",
+      "使用安全注意事项",
+      "保修资格",
+      "相关文档索引",
+      "服务联系方式"
+    ],
+    "entities": [
+      {
+        "name": "檀风 D3",
+        "type": "product",
+        "aliases": [
+          "TF-D3H"
+        ]
+      },
+      {
+        "name": "檀风环境设备（虚构）有限公司",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "《檀风 D3 使用说明书》",
+        "type": "publication",
+        "aliases": [
+          "d1-041"
+        ]
+      },
+      {
+        "name": "《檀风 D3 参数对照表》",
+        "type": "publication",
+        "aliases": [
+          "d1-043"
+        ]
+      },
+      {
+        "name": "《檀风 D3 保养计划表》",
+        "type": "publication",
+        "aliases": [
+          "d1-044"
+        ]
+      },
+      {
+        "name": "AF-D3",
+        "type": "product",
+        "aliases": [
+          "原装复合滤网 AF-D3"
+        ]
+      },
+      {
+        "name": "檀风环境设备",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "R134a",
+        "type": "term",
+        "aliases": [
+          "冷媒 R134a"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-08",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.6"
+    },
+    "sections": [
+      {
+        "heading": "一、文档说明",
+        "chunk_ids": [
+          "ffb98507-311a-47f4-82fd-4faab25386fa"
+        ]
+      },
+      {
+        "heading": "二、产品参数速查",
+        "chunk_ids": [
+          "97d97779-98c5-49f4-bfc4-65d2d98b6385",
+          "249de2ab-a9ba-4d65-9e67-875b903376d9"
+        ]
+      },
+      {
+        "heading": "三、常见问题解答",
+        "chunk_ids": [
+          "249de2ab-a9ba-4d65-9e67-875b903376d9"
+        ]
+      },
+      {
+        "heading": "Q1：如何设定目标湿度？",
+        "chunk_ids": [
+          "6a9960f2-b68e-486e-a7dd-c0757a7925f7"
+        ]
+      },
+      {
+        "heading": "Q2：水箱多久需要倒一次水？",
+        "chunk_ids": [
+          "6a9960f2-b68e-486e-a7dd-c0757a7925f7"
+        ]
+      },
+      {
+        "heading": "Q3：机器搬运或倾斜后可以立即通电吗？",
+        "chunk_ids": [
+          "f9cc57ab-fe2d-4f01-acf1-cbc07098ad66"
+        ]
+      },
+      {
+        "heading": "Q4：进风滤网多久清洗一次？如何清洗？",
+        "chunk_ids": [
+          "f9cc57ab-fe2d-4f01-acf1-cbc07098ad66"
+        ]
+      },
+      {
+        "heading": "Q5：运行时噪声明显怎么办？",
+        "chunk_ids": [
+          "d70f92f1-cf5a-4bdc-a0a1-5a1872622f92"
+        ]
+      },
+      {
+        "heading": "Q6：可以使用干衣模式吗？",
+        "chunk_ids": [
+          "d70f92f1-cf5a-4bdc-a0a1-5a1872622f92"
+        ]
+      },
+      {
+        "heading": "Q7：机器可以自己拆开检修吗？",
+        "chunk_ids": [
+          "d70f92f1-cf5a-4bdc-a0a1-5a1872622f92"
+        ]
+      },
+      {
+        "heading": "Q8：日常保养有哪些项目？",
+        "chunk_ids": [
+          "9814fe7a-8bd7-4a8e-b243-cbcf02591720"
+        ]
+      },
+      {
+        "heading": "Q9：机器放置有什么要求？",
+        "chunk_ids": [
+          "9814fe7a-8bd7-4a8e-b243-cbcf02591720",
+          "a32be99c-85f8-43aa-944d-4eeae8df3579"
+        ]
+      },
+      {
+        "heading": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+        "chunk_ids": [
+          "a32be99c-85f8-43aa-944d-4eeae8df3579",
+          "79c78cc2-9791-4d13-8255-acf6564d7314"
+        ]
+      },
+      {
+        "heading": "Q11：保修卡丢失了怎么办？",
+        "chunk_ids": [
+          "79c78cc2-9791-4d13-8255-acf6564d7314"
+        ]
+      },
+      {
+        "heading": "Q13：连续排水应该怎么接？",
+        "chunk_ids": [
+          "fc3f0207-ba0e-41e2-8a64-8fe5aeeb2827"
+        ]
+      },
+      {
+        "heading": "Q14：使用时对电源有什么要求？",
+        "chunk_ids": [
+          "fc3f0207-ba0e-41e2-8a64-8fe5aeeb2827"
+        ]
+      },
+      {
+        "heading": "四、保修条款",
+        "chunk_ids": [
+          "fc3f0207-ba0e-41e2-8a64-8fe5aeeb2827",
+          "96c8427e-6cd8-4add-a6be-685d36782e28"
+        ]
+      },
+      {
+        "heading": "4.4 售后服务方式",
+        "chunk_ids": [
+          "47b65dcf-fd06-4e02-a888-b4919b8e0958"
+        ]
+      },
+      {
+        "heading": "4.5 服务联系信息",
+        "chunk_ids": [
+          "47b65dcf-fd06-4e02-a888-b4919b8e0958"
+        ]
+      },
+      {
+        "heading": "五、安全提醒汇总",
+        "chunk_ids": [
+          "47b65dcf-fd06-4e02-a888-b4919b8e0958"
+        ]
+      },
+      {
+        "heading": "六、相关文档索引",
+        "chunk_ids": [
+          "8fac5f11-f943-42ca-82f7-a208ce17fb17"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d1-045-c001",
+      "doc_id": "d1-045",
+      "chunk_id": "9814fe7a-8bd7-4a8e-b243-cbcf02591720",
+      "claim_type": "fact",
+      "section": "压缩机舱拆装说明",
+      "subject": "压缩机舱",
+      "predicate": "内含冷媒及充注量",
+      "object": "冷媒 R134a，充注量 0.18 kg",
+      "normalized": {
+        "value": "0.18",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c002",
+      "doc_id": "d1-045",
+      "chunk_id": "9814fe7a-8bd7-4a8e-b243-cbcf02591720",
+      "claim_type": "fact",
+      "section": "压缩机舱拆装说明",
+      "subject": "用户",
+      "predicate": "是否可以擅自拆卸压缩机舱",
+      "object": "不可以，擅自拆卸可能导致故障扩大并失去保修资格",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c003",
+      "doc_id": "d1-045",
+      "chunk_id": "9814fe7a-8bd7-4a8e-b243-cbcf02591720",
+      "claim_type": "fact",
+      "section": "压缩机舱拆装说明",
+      "subject": "保修期内非人为故障",
+      "predicate": "享受的服务",
+      "object": "免费维修，提供上门检修与寄修两种服务方式",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c004",
+      "doc_id": "d1-045",
+      "chunk_id": "9814fe7a-8bd7-4a8e-b243-cbcf02591720",
+      "claim_type": "procedure",
+      "section": "Q8：日常保养有哪些项目？",
+      "subject": "进风滤网",
+      "predicate": "清洗周期",
+      "object": "每两周（14 天）清洗，清水冲洗后阴干装回",
+      "normalized": {
+        "value": "14",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c005",
+      "doc_id": "d1-045",
+      "chunk_id": "9814fe7a-8bd7-4a8e-b243-cbcf02591720",
+      "claim_type": "procedure",
+      "section": "Q8：日常保养有哪些项目？",
+      "subject": "水箱",
+      "predicate": "保养周期",
+      "object": "每两周（14 天）倒空水箱并擦干，避免残留水渍产生异味",
+      "normalized": {
+        "value": "14",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c006",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "numeric",
+      "section": "Q9：机器放置有什么要求？",
+      "subject": "檀风 D3",
+      "predicate": "整机质量",
+      "object": "13.5 kg",
+      "normalized": {
+        "value": "13.5",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c007",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "numeric",
+      "section": "Q9：机器放置有什么要求？",
+      "subject": "檀风 D3",
+      "predicate": "外形尺寸",
+      "object": "350×280×600 mm",
+      "normalized": {
+        "value": "350×280×600",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c008",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "fact",
+      "section": "Q9：机器放置有什么要求？",
+      "subject": "檀风 D3",
+      "predicate": "底部配置",
+      "object": "万向脚轮，可在房间内方便移动",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c009",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "temporal",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.6",
+      "predicate": "发布日期",
+      "object": "2025-08",
+      "normalized": {
+        "value": "2025-08"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c010",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "temporal",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.5",
+      "predicate": "发布日期",
+      "object": "2024-05",
+      "normalized": {
+        "value": "2024-05"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c011",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "numeric",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.6 除湿量",
+      "predicate": "除湿量",
+      "object": "22 L/天",
+      "normalized": {
+        "value": "22",
+        "unit": "L/天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c012",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "numeric",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.5 除湿量",
+      "predicate": "除湿量",
+      "object": "18 L/天",
+      "normalized": {
+        "value": "18",
+        "unit": "L/天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c013",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "numeric",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.6 额定功率",
+      "predicate": "额定功率",
+      "object": "320 W",
+      "normalized": {
+        "value": "320",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c014",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "numeric",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.5 额定功率",
+      "predicate": "额定功率",
+      "object": "280 W",
+      "normalized": {
+        "value": "280",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c015",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "numeric",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.6 运行噪声",
+      "predicate": "运行噪声",
+      "object": "42 dB(A)",
+      "normalized": {
+        "value": "42",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c016",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "numeric",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.5 运行噪声",
+      "predicate": "运行噪声",
+      "object": "45 dB(A)",
+      "normalized": {
+        "value": "45",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c017",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "fact",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.6 适用面积",
+      "predicate": "适用面积",
+      "object": "40–80 平方米",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c018",
+      "doc_id": "d1-045",
+      "chunk_id": "a32be99c-85f8-43aa-944d-4eeae8df3579",
+      "claim_type": "fact",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.5 适用面积",
+      "predicate": "适用面积",
+      "object": "30–60 平方米",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c019",
+      "doc_id": "d1-045",
+      "chunk_id": "79c78cc2-9791-4d13-8255-acf6564d7314",
+      "claim_type": "fact",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "v1.6",
+      "predicate": "新增内容",
+      "object": "新增干衣模式，包装内新增保修卡；v1.5 包装内不含保修卡，也没有干衣模式",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c020",
+      "doc_id": "d1-045",
+      "chunk_id": "79c78cc2-9791-4d13-8255-acf6564d7314",
+      "claim_type": "fact",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "版本确认方式",
+      "predicate": "确认渠道",
+      "object": "机身铭牌、包装箱标识与保修卡",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c021",
+      "doc_id": "d1-045",
+      "chunk_id": "79c78cc2-9791-4d13-8255-acf6564d7314",
+      "claim_type": "numeric",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "两个版本的湿度设定范围",
+      "predicate": "湿度设定范围",
+      "object": "40–70 %",
+      "normalized": {
+        "value": "40–70",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c022",
+      "doc_id": "d1-045",
+      "chunk_id": "79c78cc2-9791-4d13-8255-acf6564d7314",
+      "claim_type": "numeric",
+      "section": "Q10：v1.6 与上一代有什么区别？我买的是哪一版？",
+      "subject": "两个版本的水箱容量",
+      "predicate": "水箱容量",
+      "object": "4.2 L",
+      "normalized": {
+        "value": "4.2",
+        "unit": "L"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c023",
+      "doc_id": "d1-045",
+      "chunk_id": "79c78cc2-9791-4d13-8255-acf6564d7314",
+      "claim_type": "fact",
+      "section": "Q11：保修卡丢失了怎么办？",
+      "subject": "售后服务热线",
+      "predicate": "号码",
+      "object": "400-800-0909",
+      "normalized": {
+        "value": "400-800-0909"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c024",
+      "doc_id": "d1-045",
+      "chunk_id": "79c78cc2-9791-4d13-8255-acf6564d7314",
+      "claim_type": "fact",
+      "section": "Q11：保修卡丢失了怎么办？",
+      "subject": "保修卡遗失处理",
+      "predicate": "处理方式",
+      "object": "联系售后服务热线 400-800-0909，提供购买凭证与机身信息，由售后人员协助核实",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c025",
+      "doc_id": "d1-045",
+      "chunk_id": "fc3f0207-ba0e-41e2-8a64-8fe5aeeb2827",
+      "claim_type": "fact",
+      "section": "常见问题",
+      "subject": "檀风 D3 除湿机停机的两个最常见原因",
+      "predicate": "常见停机原因",
+      "object": "满水停机与达到目标湿度",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c026",
+      "doc_id": "d1-045",
+      "chunk_id": "fc3f0207-ba0e-41e2-8a64-8fe5aeeb2827",
+      "claim_type": "procedure",
+      "section": "Q13：连续排水应该怎么接？",
+      "subject": "檀风 D3 连续排水接法",
+      "predicate": "排水软管安装要求",
+      "object": "软管全程保持向下倾斜，不得高于排水口，也不得弯折打折",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c027",
+      "doc_id": "d1-045",
+      "chunk_id": "fc3f0207-ba0e-41e2-8a64-8fe5aeeb2827",
+      "claim_type": "numeric",
+      "section": "Q13：连续排水应该怎么接？",
+      "subject": "排水管弯折检查",
+      "predicate": "定期巡查周期",
+      "object": "每季度",
+      "normalized": {
+        "value": "每季度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c028",
+      "doc_id": "d1-045",
+      "chunk_id": "fc3f0207-ba0e-41e2-8a64-8fe5aeeb2827",
+      "claim_type": "numeric",
+      "section": "Q14：使用时对电源有什么要求？",
+      "subject": "檀风 D3",
+      "predicate": "额定电压",
+      "object": "220 V",
+      "normalized": {
+        "value": "220",
+        "unit": "V"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c029",
+      "doc_id": "d1-045",
+      "chunk_id": "fc3f0207-ba0e-41e2-8a64-8fe5aeeb2827",
+      "claim_type": "fact",
+      "section": "Q14：使用时对电源有什么要求？",
+      "subject": "檀风 D3 电源插座使用",
+      "predicate": "电源要求",
+      "object": "请使用独立、可靠的电源插座，避免与其他大功率电器共用插排",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c030",
+      "doc_id": "d1-045",
+      "chunk_id": "96c8427e-6cd8-4add-a6be-685d36782e28",
+      "claim_type": "numeric",
+      "section": "4.1 保修期限",
+      "subject": "檀风 D3 整机",
+      "predicate": "保修期限",
+      "object": "2 年，自购买之日起计算",
+      "normalized": {
+        "value": "2",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c031",
+      "doc_id": "d1-045",
+      "chunk_id": "96c8427e-6cd8-4add-a6be-685d36782e28",
+      "claim_type": "numeric",
+      "section": "4.1 保修期限",
+      "subject": "檀风 D3 压缩机",
+      "predicate": "保修期限",
+      "object": "3 年，自购买之日起计算",
+      "normalized": {
+        "value": "3",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c032",
+      "doc_id": "d1-045",
+      "chunk_id": "96c8427e-6cd8-4add-a6be-685d36782e28",
+      "claim_type": "fact",
+      "section": "4.1 保修期限",
+      "subject": "檀风环境设备",
+      "predicate": "保修期内非人为故障处理",
+      "object": "提供免费维修",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c033",
+      "doc_id": "d1-045",
+      "chunk_id": "96c8427e-6cd8-4add-a6be-685d36782e28",
+      "claim_type": "fact",
+      "section": "4.2 保修范围",
+      "subject": "檀风 D3 保修范围",
+      "predicate": "免费保修范围",
+      "object": "因产品设计与制造原因引起的故障（如压缩机异常、控制面板失灵、除湿性能不达标等），维修使用原厂配件",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c034",
+      "doc_id": "d1-045",
+      "chunk_id": "96c8427e-6cd8-4add-a6be-685d36782e28",
+      "claim_type": "fact",
+      "section": "4.3 不属于免费保修的情形",
+      "subject": "檀风 D3",
+      "predicate": "不属于免费保修的情形",
+      "object": "未按要求使用保养、擅自拆卸压缩机舱或非授权改装、使用损耗及耗材自然磨损、不可抗力损坏、无有效购买凭证且超过整机 2 年保修期限",
+      "confidence": "high",
+      "notes": "上述情形仍可维修但费用由用户承担，维修前售后人员先行报价"
+    },
+    {
+      "claim_id": "d1-045-c035",
+      "doc_id": "d1-045",
+      "chunk_id": "96c8427e-6cd8-4add-a6be-685d36782e28",
+      "claim_type": "fact",
+      "section": "4.3 不属于免费保修的情形",
+      "subject": "檀风 D3 非免费保修情形下的机器",
+      "predicate": "维修费用承担方式",
+      "object": "仍可维修，但费用需由用户承担，维修前售后人员会先行报价",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c036",
+      "doc_id": "d1-045",
+      "chunk_id": "47b65dcf-fd06-4e02-a888-b4919b8e0958",
+      "claim_type": "fact",
+      "section": "4.4 售后服务方式",
+      "subject": "檀风环境设备",
+      "predicate": "保修期内服务方式",
+      "object": "提供上门检修与寄修两种服务，保修期内非人为故障免费维修",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c037",
+      "doc_id": "d1-045",
+      "chunk_id": "47b65dcf-fd06-4e02-a888-b4919b8e0958",
+      "claim_type": "fact",
+      "section": "4.4 售后服务方式",
+      "subject": "檀风 D3 超过保修期的产品",
+      "predicate": "维修处理方式",
+      "object": "可提供有偿维修，维修前售后人员会告知费用构成，经用户确认后实施",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c038",
+      "doc_id": "d1-045",
+      "chunk_id": "47b65dcf-fd06-4e02-a888-b4919b8e0958",
+      "claim_type": "fact",
+      "section": "4.5 服务联系信息",
+      "subject": "檀风环境设备（虚构）有限公司",
+      "predicate": "地址",
+      "object": "虚构市竹溪路 44 号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c039",
+      "doc_id": "d1-045",
+      "chunk_id": "47b65dcf-fd06-4e02-a888-b4919b8e0958",
+      "claim_type": "fact",
+      "section": "4.5 服务联系信息",
+      "subject": "檀风环境设备（虚构）有限公司",
+      "predicate": "服务热线",
+      "object": "400-800-0909",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c040",
+      "doc_id": "d1-045",
+      "chunk_id": "47b65dcf-fd06-4e02-a888-b4919b8e0958",
+      "claim_type": "temporal",
+      "section": "4.5 服务联系信息",
+      "subject": "檀风环境设备（虚构）有限公司",
+      "predicate": "服务时间",
+      "object": "每日 08:30 至 20:30",
+      "normalized": {
+        "value": "08:30-20:30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c041",
+      "doc_id": "d1-045",
+      "chunk_id": "47b65dcf-fd06-4e02-a888-b4919b8e0958",
+      "claim_type": "fact",
+      "section": "4.5 服务联系信息",
+      "subject": "檀风环境设备（虚构）有限公司",
+      "predicate": "官方网站",
+      "object": "tanfeng.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c042",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "procedure",
+      "section": "六、相关文档索引",
+      "subject": "机器倾斜后通电前静置时长",
+      "predicate": "要求静置时长",
+      "object": "两小时",
+      "normalized": {
+        "value": "2",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "原文：机器倾斜后需静置两小时再通电"
+    },
+    {
+      "claim_id": "d1-045-c043",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "procedure",
+      "section": "六、相关文档索引",
+      "subject": "檀风 D3",
+      "predicate": "倒水前的操作要求",
+      "object": "先关闭电源",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c044",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "procedure",
+      "section": "六、相关文档索引",
+      "subject": "檀风 D3",
+      "predicate": "禁止运行的环境条件",
+      "object": "密闭无通风环境长时间连续运行",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c045",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "fact",
+      "section": "六、相关文档索引",
+      "subject": "檀风 D3",
+      "predicate": "进出风口要求",
+      "object": "不得遮挡",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c046",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "fact",
+      "section": "六、相关文档索引",
+      "subject": "檀风 D3",
+      "predicate": "禁止擅自拆卸的部位",
+      "object": "压缩机舱",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c047",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "fact",
+      "section": "六、相关文档索引",
+      "subject": "违反安全事项造成的损坏",
+      "predicate": "是否在免费保修范围内",
+      "object": "不在免费保修范围内",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c048",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "relation",
+      "section": "六、相关文档索引",
+      "subject": "d1-041《檀风 D3 使用说明书》",
+      "predicate": "文档版本与格式",
+      "object": "v1.6，PDF",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c049",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "relation",
+      "section": "六、相关文档索引",
+      "subject": "d1-042《檀风 D3 上一代说明文档》",
+      "predicate": "文档版本与格式",
+      "object": "v1.5，DOCX",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c050",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "relation",
+      "section": "六、相关文档索引",
+      "subject": "d1-043《檀风 D3 参数对照表》",
+      "predicate": "文档版本与格式",
+      "object": "v1.6，XLSX",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c051",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "fact",
+      "section": "六、相关文档索引",
+      "subject": "檀风环境设备",
+      "predicate": "服务热线",
+      "object": "400-800-0909",
+      "normalized": {
+        "value": "4008000909"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c052",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "fact",
+      "section": "六、相关文档索引",
+      "subject": "檀风环境设备",
+      "predicate": "官方网站",
+      "object": "tanfeng.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-045-c053",
+      "doc_id": "d1-045",
+      "chunk_id": "8fac5f11-f943-42ca-82f7-a208ce17fb17",
+      "claim_type": "temporal",
+      "section": "六、相关文档索引",
+      "subject": "檀风环境设备",
+      "predicate": "服务时间",
+      "object": "每日 08:30 至 20:30",
+      "normalized": {
+        "value": "08:30-20:30",
+        "unit": "每日"
+      },
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "cluster_id": "D5-c3",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "《铁马渡》",
+      "short_name": "《铁马渡》",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "铁马渡"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "体裁": "虚构历史武侠长篇小说",
+        "背景年代": "架空的中原王朝末年，战乱与漕运并存",
+        "主线梗概": "马帮少主沈孤鸿押运军粮渡河，卷入庙堂与江湖的双面阴谋，最终在铁马渡口完成抉择",
+        "结构": "共二十四章，以渡口四季为叙事框架",
+        "修订范围": "主角年龄、籍贯、章节数量与部分章节标题"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "沈孤鸿",
+      "short_name": "沈孤鸿",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "鸿少爷",
+        "孤鸿"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "身份": "北地马帮少主，兼习刀法",
+        "v1.0设定": "时年二十九岁，籍贯雁回城",
+        "v2.0设定": "时年二十六岁，籍贯铁川镇",
+        "性格要点": [
+          "重诺但多疑",
+          "刀法刚猛而心性收敛",
+          "对漕运旧案怀有执念"
+        ],
+        "关键情节": [
+          "第三章雪夜接镖",
+          "第十一章渡口对峙",
+          "第二十四章焚约离岸"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "柳听澜",
+      "short_name": "听澜",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "柳先生"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "流落民间的史官之后，通晓漕运档案",
+        "作用": "为沈孤鸿解开二十年前的沉粮案",
+        "小传": "祖上因直笔获罪，隐姓埋名于渡口书肆",
+        "关键情节": [
+          "第五章书肆夜谈",
+          "第十九章献出残卷"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "贺九阙",
+      "short_name": "贺九阙",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "九阙刀"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "漕运衙门提点武官，暗中为夺粮势力效力",
+        "性格要点": [
+          "礼数周全而手段狠辣",
+          "自负刀法天下无对"
+        ],
+        "关键情节": [
+          "第十一章渡口对峙",
+          "第二十二章雪原决斗"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "铁马渡",
+      "short_name": "渡口",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "铁马渡口"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "设定": "北方大河上的古老官渡，因战马踏冰渡河的旧传说得名",
+        "功能": "全书核心场景，连接南粮北运与江湖押镖",
+        "传说": "百年前有铁甲马队踏碎河冰救城，渡口因此得名"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "穆青崖",
+      "short_name": "青崖",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "穆先生"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "小说作者，署名笔名",
+        "小传": "长期研习古代漕运与镖行史料，以架空历史笔法写作武侠",
+        "修订动机": "在作者手记中说明：为使人物时间线自洽，统一调整主角年龄与籍贯，并合并冗余章节"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《铁马渡》",
+      "predicate": "v2.0修订版章节数",
+      "value": 24,
+      "unit": "章",
+      "source_doc": "d5-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《铁马渡》",
+      "predicate": "v1.0初版章节数",
+      "value": 26,
+      "unit": "章",
+      "source_doc": "d5-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《铁马渡》",
+      "predicate": "修订版较初版减少章节数",
+      "value": 2,
+      "unit": "章",
+      "source_doc": "d5-015",
+      "derived_from": "(26 - 24) = 2"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《铁马渡》",
+      "predicate": "章节减少比例",
+      "value": 7.7,
+      "unit": "%",
+      "source_doc": "d5-015",
+      "derived_from": "(26 - 24) / 26 * 100 = 7.7%"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《铁马渡》",
+      "predicate": "v1.0初版字数",
+      "value": 418000,
+      "unit": "字",
+      "source_doc": "d5-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《铁马渡》",
+      "predicate": "v2.0修订版字数",
+      "value": 402600,
+      "unit": "字",
+      "source_doc": "d5-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《铁马渡》",
+      "predicate": "修订版较初版减少字数",
+      "value": 15400,
+      "unit": "字",
+      "source_doc": "d5-015",
+      "derived_from": "(418000 - 402600) = 15400"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《铁马渡》",
+      "predicate": "字数缩减比例",
+      "value": 3.7,
+      "unit": "%",
+      "source_doc": "d5-015",
+      "derived_from": "(418000 - 402600) / 418000 * 100 = 3.7%"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《铁马渡》",
+      "predicate": "v1.0初版完成日期",
+      "value": "2022-11-08",
+      "unit": "",
+      "source_doc": "d5-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《铁马渡》",
+      "predicate": "v2.0修订版完成日期",
+      "value": "2024-03-15",
+      "unit": "",
+      "source_doc": "d5-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《铁马渡》",
+      "predicate": "初版至修订版间隔天数",
+      "value": 493,
+      "unit": "天",
+      "source_doc": "d5-015",
+      "derived_from": "2022-11-08 至 2024-03-15 = 493 天"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "沈孤鸿",
+      "predicate": "v1.0初版设定年龄",
+      "value": 29,
+      "unit": "岁",
+      "source_doc": "d5-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "沈孤鸿",
+      "predicate": "v2.0修订版设定年龄",
+      "value": 26,
+      "unit": "岁",
+      "source_doc": "d5-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "沈孤鸿",
+      "predicate": "修订版较初版年龄下调",
+      "value": 3,
+      "unit": "岁",
+      "source_doc": "d5-015",
+      "derived_from": "(29 - 26) = 3"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《铁马渡》",
+      "predicate": "v1.0初版卷数",
+      "value": 4,
+      "unit": "卷",
+      "source_doc": "d5-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《铁马渡》",
+      "predicate": "v2.0修订版卷数",
+      "value": 3,
+      "unit": "卷",
+      "source_doc": "d5-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《铁马渡》",
+      "predicate": "修订版卷数减少",
+      "value": 1,
+      "unit": "卷",
+      "source_doc": "d5-015",
+      "derived_from": "(4 - 3) = 1"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《铁马渡》",
+      "predicate": "修订说明对照表条目数",
+      "value": 36,
+      "unit": "条",
+      "source_doc": "d5-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《铁马渡》",
+      "predicate": "对照表中涉及籍贯改动的条目数",
+      "value": 5,
+      "unit": "条",
+      "source_doc": "d5-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《铁马渡》",
+      "predicate": "对照表中涉及年龄改动的条目数",
+      "value": 7,
+      "unit": "条",
+      "source_doc": "d5-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《铁马渡》",
+      "predicate": "对照表中涉及章节调整的条目数",
+      "value": 24,
+      "unit": "条",
+      "source_doc": "d5-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《铁马渡》",
+      "predicate": "对照表三类条目合计",
+      "value": 36,
+      "unit": "条",
+      "source_doc": "d5-014",
+      "derived_from": "(5 + 7 + 24) = 36"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《铁马渡》",
+      "predicate": "初版单章平均字数",
+      "value": 16077,
+      "unit": "字",
+      "source_doc": "d5-015",
+      "derived_from": "418000 / 26 ≈ 16077"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《铁马渡》",
+      "predicate": "修订版单章平均字数",
+      "value": 16775,
+      "unit": "字",
+      "source_doc": "d5-015",
+      "derived_from": "402600 / 24 ≈ 16775"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《铁马渡》",
+      "predicate": "修订版单章平均字数增幅",
+      "value": 4.3,
+      "unit": "%",
+      "source_doc": "d5-015",
+      "derived_from": "(16775 - 16077) / 16077 * 100 ≈ 4.3%"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《铁马渡》",
+      "predicate": "作者手记修订记录条目数",
+      "value": 3,
+      "unit": "条",
+      "source_doc": "d5-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《铁马渡》",
+      "predicate": "修订版连载启动日期",
+      "value": "2024-04-02",
+      "unit": "",
+      "source_doc": "d5-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《铁马渡》",
+      "predicate": "修订版修订完成至连载启动间隔",
+      "value": 18,
+      "unit": "天",
+      "source_doc": "d5-013",
+      "derived_from": "2024-03-15 至 2024-04-02 = 18 天"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主角年龄",
+      "old_value": "沈孤鸿时年二十九岁",
+      "new_value": "沈孤鸿时年二十六岁"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主角籍贯",
+      "old_value": "沈孤鸿籍贯雁回城",
+      "new_value": "沈孤鸿籍贯铁川镇"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "章节数量",
+      "old_value": "全书共二十六章、分四卷",
+      "new_value": "全书共二十四章、分三卷"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "章节合并",
+      "old_value": "初版第九章《河祠夜雨》与第十章《灯下断简》独立成章",
+      "new_value": "修订版合并为第九章《河祠断简》"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "字数",
+      "old_value": "全书约418000字",
+      "new_value": "全书约402600字"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d5-011",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "old_manuscript_draft"
+    },
+    {
+      "doc_id": "d5-012",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "first_edition_full_text"
+    },
+    {
+      "doc_id": "d5-013",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "revised_edition_full_text"
+    },
+    {
+      "doc_id": "d5-014",
+      "format": "md",
+      "version": "v2.0",
+      "role": "revision_comparison_table"
+    },
+    {
+      "doc_id": "d5-015",
+      "format": "md",
+      "version": "v2.0",
+      "role": "author_revision_note"
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "cluster_id": "D3-c5",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "宁澜制药有限公司",
+      "short_name": "宁澜制药",
+      "english_name": "Ninglan Pharmaceutical Co., Ltd.",
+      "legal_name": "宁澜制药有限公司",
+      "aliases": [
+        "宁澜"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "成立背景": "2010年成立的呼吸治疗领域制药企业，总部位于泽川市杏林生物医药园",
+        "业务板块": [
+          "吸入制剂研发",
+          "干粉吸入装置制造",
+          "呼吸慢病用药安全监测"
+        ],
+        "质量体系": "通过药品GMP符合性检查，设有独立的药物警戒部门",
+        "联系方式": "pv@ninglan-pharma.example",
+        "药物警戒承诺": "对维持剂量修订设立六个月主动监测期"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "drug",
+      "canonical_name": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "short_name": "宁舒宁",
+      "english_name": "Aishacanterol Citrate Inhalation Powder",
+      "legal_name": "",
+      "aliases": [
+        "宁舒宁吸入粉雾剂",
+        "艾沙康特罗",
+        "批准文号：国药准字H20240112（虚构）"
+      ],
+      "version": "v1.1",
+      "attributes": {
+        "汉语拼音": "Juyuansuan Aishakanteluo Xiru Fenwuji",
+        "剂型": "吸入粉雾剂，供口部吸入使用",
+        "适应症": [
+          "成人及6岁以上儿童支气管哮喘的维持治疗",
+          "慢性阻塞性肺疾病的维持支气管舒张治疗"
+        ],
+        "禁忌": [
+          "对枸橼酸艾沙康特罗或任何辅料过敏者禁用",
+          "不用于急性哮喘发作的缓解"
+        ],
+        "相互作用要点": [
+          "避免与非选择性β受体阻滞剂合用",
+          "与排钾利尿剂合用需监测血钾",
+          "与单胺氧化酶抑制剂合用需间隔至少14天"
+        ],
+        "特殊人群": [
+          "孕妇仅在对母体获益明确大于风险时使用",
+          "6岁以下儿童安全性尚未确立",
+          "老年患者无需调整起始剂量但需监测心率"
+        ],
+        "常见不良反应": [
+          "心悸",
+          "咽喉刺激",
+          "轻度震颤",
+          "头痛"
+        ],
+        "用法要点": [
+          "仅供吸入给药，不可口服",
+          "v1.0维持剂量为每次240微克，每日两次",
+          "v1.1修订后维持剂量为每次180微克，每日两次"
+        ],
+        "声明": "本说明书内容不构成用药建议，具体用药请遵医嘱"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "NL-120干粉吸入器",
+      "short_name": "NL-120装置",
+      "english_name": "NL-120 Dry Powder Inhaler",
+      "legal_name": "",
+      "aliases": [
+        "NL-120",
+        "艾沙康特罗专用吸入装置"
+      ],
+      "version": "v1.1",
+      "attributes": {
+        "装置类型": "呼吸驱动的多剂量干粉吸入器",
+        "结构要点": [
+          "剂量碟计数窗",
+          "吸嘴防尘罩",
+          "剂量确认咔哒声提示"
+        ],
+        "v1.0规格": "单支60吸，配240微克剂量泡",
+        "v1.1规格": "单支120吸，配180微克剂量泡",
+        "使用要点": [
+          "装药前保持装置水平",
+          "深而有力的吸气以确保剂量递送",
+          "每次使用后漱口以减少咽喉刺激"
+        ],
+        "清洁与维护": "每周用干燥布擦拭吸嘴，禁止水洗"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "韩叙澄",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "韩叙澄医师",
+        "呼吸与危重症医学科副主任医师"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "执业机构": "泽川市杏林生物医药园配套教学医院呼吸与危重症医学科",
+        "专业方向": "支气管哮喘与慢阻肺的长期维持治疗、吸入装置依从性管理",
+        "小传": "从业14年，主持吸入剂患者教育项目，牵头本簇用药数据汇总表的处方与随访登记",
+        "章节梗概": [
+          "剂量修订前的处方习惯分析",
+          "修订后的剂量宣教要点",
+          "装置切换中的常见错误与纠正"
+        ],
+        "声明": "本文观点不构成用药建议"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "泽川市杏林生物医药园",
+      "short_name": "杏林生物医药园",
+      "english_name": "Xinglin Biopharmaceutical Park, Zechuan",
+      "legal_name": "",
+      "aliases": [
+        "杏林园区",
+        "泽川杏林园区"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "区位要点": [
+          "位于泽川市东南，配套教学医院一所",
+          "园区设有吸入制剂中试车间与药物警戒数据中心"
+        ],
+        "时间线": [
+          "2012年园区奠基",
+          "2016年宁澜制药中试车间投产",
+          "2024年艾沙康特罗获批上市",
+          "2025年剂量修订后园区数据中心启动六个月主动监测"
+        ],
+        "角色": "药品研发生产地与临床数据汇集地"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "初次批准日期",
+      "value": "2024-03-15",
+      "unit": "",
+      "source_doc": "d3-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "v1.1说明书修订日期",
+      "value": "2025-06-20",
+      "unit": "",
+      "source_doc": "d3-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "v1.0单次维持剂量",
+      "value": 240,
+      "unit": "μg",
+      "source_doc": "d3-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "v1.0每日最大剂量",
+      "value": 480,
+      "unit": "μg",
+      "source_doc": "d3-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "NL-120干粉吸入器",
+      "predicate": "v1.0单支装置吸数",
+      "value": 60,
+      "unit": "吸",
+      "source_doc": "d3-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "有效期",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d3-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "v1.1单次维持剂量",
+      "value": 180,
+      "unit": "μg",
+      "source_doc": "d3-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "v1.1每日最大剂量",
+      "value": 360,
+      "unit": "μg",
+      "source_doc": "d3-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "NL-120干粉吸入器",
+      "predicate": "v1.1单支装置吸数",
+      "value": 120,
+      "unit": "吸",
+      "source_doc": "d3-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "贮存温度下限",
+      "value": 5,
+      "unit": "℃",
+      "source_doc": "d3-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "贮存温度上限",
+      "value": 30,
+      "unit": "℃",
+      "source_doc": "d3-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "剂量下调幅度（每日两次方案）",
+      "value": 120,
+      "unit": "μg",
+      "source_doc": "d3-021",
+      "derived_from": "(240 - 180) * 2 = 120"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "剂量下调百分比（单次剂量）",
+      "value": 25.0,
+      "unit": "%",
+      "source_doc": "d3-021",
+      "derived_from": "(240 - 180) / 240 * 100 = 25.0%"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "iii期临床研究受试者总数",
+      "value": 486,
+      "unit": "例",
+      "source_doc": "d3-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "治疗组受试者数",
+      "value": 324,
+      "unit": "例",
+      "source_doc": "d3-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "安慰剂组受试者数",
+      "value": 162,
+      "unit": "例",
+      "source_doc": "d3-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "治疗组给药后FEV1谷值较基线变化",
+      "value": 0.21,
+      "unit": "L",
+      "source_doc": "d3-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "安慰剂组给药后FEV1谷值较基线变化",
+      "value": 0.09,
+      "unit": "L",
+      "source_doc": "d3-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "FEV1谷值改善绝对差值",
+      "value": 0.12,
+      "unit": "L",
+      "source_doc": "d3-024",
+      "derived_from": "(0.21 - 0.09) = 0.12"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "治疗组不良事件发生率",
+      "value": 14.5,
+      "unit": "%",
+      "source_doc": "d3-024",
+      "derived_from": "47 / 324 * 100 = 14.5%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "治疗组心率加快≥20次/分发生率",
+      "value": 2.8,
+      "unit": "%",
+      "source_doc": "d3-024",
+      "derived_from": "9 / 324 * 100 = 2.8%"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "报告期起",
+      "value": "2025-04-01",
+      "unit": "",
+      "source_doc": "d3-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "报告期止",
+      "value": "2025-06-30",
+      "unit": "",
+      "source_doc": "d3-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "报告期门诊处方量",
+      "value": 12680,
+      "unit": "张",
+      "source_doc": "d3-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "6–12岁儿童处方量",
+      "value": 2346,
+      "unit": "张",
+      "source_doc": "d3-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "儿童处方占比",
+      "value": 18.5,
+      "unit": "%",
+      "source_doc": "d3-025",
+      "derived_from": "2346 / 12680 * 100 = 18.5%"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "NL-120干粉吸入器",
+      "predicate": "报告期装置投诉数",
+      "value": 42,
+      "unit": "起",
+      "source_doc": "d3-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "NL-120干粉吸入器",
+      "predicate": "装置投诉占处方比例",
+      "value": 0.33,
+      "unit": "%",
+      "source_doc": "d3-025",
+      "derived_from": "42 / 12680 * 100 = 0.33%"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "儿童适用年龄下限",
+      "value": 6,
+      "unit": "岁",
+      "source_doc": "d3-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "儿童适用年龄上限（补充说明覆盖范围）",
+      "value": 12,
+      "unit": "岁",
+      "source_doc": "d3-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "儿童单次维持剂量",
+      "value": 180,
+      "unit": "μg",
+      "source_doc": "d3-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "儿童每日最大剂量",
+      "value": 360,
+      "unit": "μg",
+      "source_doc": "d3-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "枸橼酸艾沙康特罗吸入粉雾剂",
+      "predicate": "儿童用药随访时长",
+      "value": 24,
+      "unit": "周",
+      "source_doc": "d3-022",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "单次维持剂量",
+      "old_value": "每次240微克，每日两次",
+      "new_value": "每次180微克，每日两次"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "每日最大剂量",
+      "old_value": "480微克",
+      "new_value": "360微克"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "NL-120装置单支吸数",
+      "old_value": "60吸/支（240微克剂量泡）",
+      "new_value": "120吸/支（180微克剂量泡）"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "说明书修订日期",
+      "old_value": "2024-03-15",
+      "new_value": "2025-06-20"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d3-021",
+      "format": "pdf",
+      "version": "v1.1",
+      "role": "drug_label_revised"
+    },
+    {
+      "doc_id": "d3-022",
+      "format": "docx",
+      "version": "v1.1",
+      "role": "pediatric_supplement"
+    },
+    {
+      "doc_id": "d3-023",
+      "format": "md",
+      "version": "v1.0",
+      "role": "drug_label_draft"
+    },
+    {
+      "doc_id": "d3-024",
+      "format": "md",
+      "version": "v1.1",
+      "role": "clinical_paper"
+    },
+    {
+      "doc_id": "d3-025",
+      "format": "xlsx",
+      "version": "v1.1",
+      "role": "prescription_data_workbook"
+    }
+  ]
+}

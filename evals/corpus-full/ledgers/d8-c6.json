@@ -1,0 +1,570 @@
+{
+  "cluster_id": "D8-c6",
+  "domain": "D8",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "place",
+      "canonical_name": "南岬新能源产业园",
+      "short_name": "南岬园区",
+      "english_name": "Nanjiao New Energy Industrial Park",
+      "legal_name": "",
+      "aliases": [
+        "南岬新能源产业基地",
+        "南岬半岛园区"
+      ],
+      "version": "2025",
+      "attributes": {
+        "位置": "蓝屿市望海区南岬半岛，滨海临港产业带东段",
+        "功能分区要点": [
+          "一期核心制造区：储能系统与光伏组件制造",
+          "二期研发中试区：氢能与新型电池检测平台",
+          "三期配套生活区：人才公寓与邻里中心"
+        ],
+        "时间线": [
+          "2025-03-20 招商签约仪式在南岬园区展示中心举行",
+          "2025-05-10 首批签约项目集中开工",
+          "2025-06-18 园区一期正式开园",
+          "2025-09-30 二期研发中试区桩基完成"
+        ],
+        "引语主题": [
+          "管委会负责人谈招商策略",
+          "落地企业代表谈选址考量",
+          "专家学者谈产业集群效应"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "南岬半岛开发建设有限公司",
+      "short_name": "南岬半岛公司",
+      "english_name": "Nanjiao Peninsula Development & Construction Co., Ltd.",
+      "legal_name": "南岬半岛开发建设有限公司",
+      "aliases": [
+        "南岬半岛建设"
+      ],
+      "version": "2025",
+      "attributes": {
+        "角色": "园区投资建设与运营主体，由望海区国资平台控股",
+        "业务板块": [
+          "土地整备与基础设施",
+          "标准厂房招商与租赁",
+          "园区物业服务与能源管理",
+          "产业基金联动投资"
+        ],
+        "招商口径": "统一对外发布签约项目数、总投资额与达产产值三项核心指标",
+        "联系方式": "press@njpeninsula.example"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "company",
+      "canonical_name": "望海区投资促进局",
+      "short_name": "望海投促局",
+      "english_name": "Wanghai District Investment Promotion Bureau",
+      "legal_name": "望海区投资促进局",
+      "aliases": [
+        "望海区招商主管部门"
+      ],
+      "version": "2025",
+      "attributes": {
+        "职能": "制定招商政策、组织签约仪式、核验投资协议",
+        "政策条款要点": [
+          "对固定资产投资超5亿元的项目给予落户奖励",
+          "对达产当年新增就业超过500人的企业给予稳岗补贴",
+          "对研发中试平台建设给予最高30%配套支持"
+        ],
+        "审核流程": "项目接洽→联合评审→协议签署→开工督导→达产核验"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "蓝屿潮光储能科技有限公司",
+      "short_name": "潮光储能",
+      "english_name": "Lanyu Chaoguang Energy Storage Technology Co., Ltd.",
+      "legal_name": "蓝屿潮光储能科技有限公司",
+      "aliases": [
+        "潮光储能"
+      ],
+      "version": "2025",
+      "attributes": {
+        "行业": "电网侧储能系统集成，主打集装箱式液冷储能舱",
+        "选址考量": [
+          "临港降低设备运输成本",
+          "园区绿电直供降低运营能耗",
+          "二期检测平台就近服务"
+        ],
+        "项目布局": [
+          "一期核心制造区建设储能系统集成总装车间",
+          "配套建设电池 Pack 产线与整机测试区"
+        ],
+        "引语主题": "企业代表在签约仪式上谈产业集群配套优势与绿电成本"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "company",
+      "canonical_name": "海澄光伏装备制造有限公司",
+      "short_name": "海澄光伏",
+      "english_name": "Haicheng PV Equipment Manufacturing Co., Ltd.",
+      "legal_name": "海澄光伏装备制造有限公司",
+      "aliases": [
+        "海澄光伏装备"
+      ],
+      "version": "2025",
+      "attributes": {
+        "行业": "光伏组件自动化产线装备制造，涵盖层压机与光学检测设备",
+        "项目要点": [
+          "在一期核心制造区建设装备总装基地",
+          "带动上游伺服与光学检测供应商随迁落户"
+        ],
+        "供应商名单方向": [
+          "伺服驱动供应商",
+          "光学检测模组供应商",
+          "线束与机架加工供应商",
+          "工业软件集成商"
+        ],
+        "引语主题": "企业负责人谈以链招商、装备带动上游协同落位"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "魏澜舟",
+      "short_name": "魏澜舟",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "望海区投资促进局局长"
+      ],
+      "version": "2025",
+      "attributes": {
+        "小传": "望海区投资促进局局长，长期分管临港产业招商，主导南岬园区招商政策设计",
+        "引语主题": [
+          "签约项目结构解读",
+          "达产产值测算依据说明",
+          "后续二期招商方向"
+        ]
+      }
+    },
+    {
+      "entity_id": "E7",
+      "kind": "person",
+      "canonical_name": "江雨眠",
+      "short_name": "江雨眠",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "专栏作者",
+        "记者"
+      ],
+      "version": "2025",
+      "attributes": {
+        "小传": "'南岬产业观察'专栏作者，长期跟踪滨海临港产业带招商进展",
+        "作品": [
+          "开园报道",
+          "政策解读博客",
+          "年度招商综述"
+        ],
+        "博客栏目": "南岬产业观察"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "南岬新能源产业园",
+      "predicate": "签约项目数",
+      "value": 12,
+      "unit": "个",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "南岬新能源产业园",
+      "predicate": "签约项目总投资",
+      "value": 86,
+      "unit": "亿元",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "南岬新能源产业园",
+      "predicate": "全部项目达产后年产值",
+      "value": 150,
+      "unit": "亿元",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "南岬新能源产业园",
+      "predicate": "签约项目平均单项总投资",
+      "value": 7.17,
+      "unit": "亿元",
+      "source_doc": "d8-026",
+      "derived_from": "86 / 12 = 7.17亿元"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "南岬新能源产业园",
+      "predicate": "新能源制造类项目数",
+      "value": 7,
+      "unit": "个",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "南岬新能源产业园",
+      "predicate": "新能源制造类项目占比",
+      "value": 58.3,
+      "unit": "%",
+      "source_doc": "d8-026",
+      "derived_from": "7 / 12 * 100 = 58.3%"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "南岬新能源产业园",
+      "predicate": "签约项目预计新增就业岗位",
+      "value": 4800,
+      "unit": "个",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "南岬新能源产业园",
+      "predicate": "签约项目平均单项预计新增就业",
+      "value": 400,
+      "unit": "个",
+      "source_doc": "d8-026",
+      "derived_from": "4800 / 12 = 400"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "南岬新能源产业园",
+      "predicate": "签约仪式举行日期",
+      "value": "2025-03-20",
+      "unit": "",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "南岬新能源产业园",
+      "predicate": "园区一期开园日期",
+      "value": "2025-06-18",
+      "unit": "",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "南岬新能源产业园",
+      "predicate": "首批签约项目集中开工日期",
+      "value": "2025-05-10",
+      "unit": "",
+      "source_doc": "d8-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "南岬新能源产业园",
+      "predicate": "二期研发中试区桩基完成日期",
+      "value": "2025-09-30",
+      "unit": "",
+      "source_doc": "d8-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "南岬新能源产业园",
+      "predicate": "落户奖励门槛（固定资产投资）",
+      "value": 5,
+      "unit": "亿元",
+      "source_doc": "d8-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "望海区投资促进局",
+      "predicate": "稳岗补贴门槛（达产当年新增就业）",
+      "value": 500,
+      "unit": "人",
+      "source_doc": "d8-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "望海区投资促进局",
+      "predicate": "研发中试平台建设最高配套支持比例",
+      "value": 30,
+      "unit": "%",
+      "source_doc": "d8-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "南岬新能源产业园",
+      "predicate": "达产产值对总投资的倍数",
+      "value": 1.74,
+      "unit": "倍",
+      "source_doc": "d8-028",
+      "derived_from": "150 / 86 = 1.74"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "南岬新能源产业园",
+      "predicate": "签约仪式至开园间隔天数",
+      "value": 90,
+      "unit": "天",
+      "source_doc": "d8-026",
+      "derived_from": "2025-06-18 - 2025-03-20 = 90天"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "蓝屿潮光储能科技有限公司",
+      "predicate": "签约项目总投资",
+      "value": 18,
+      "unit": "亿元",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "蓝屿潮光储能科技有限公司",
+      "predicate": "占总投资比重",
+      "value": 20.9,
+      "unit": "%",
+      "source_doc": "d8-028",
+      "derived_from": "18 / 86 * 100 = 20.9%"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "蓝屿潮光储能科技有限公司",
+      "predicate": "预计新增就业岗位",
+      "value": 900,
+      "unit": "个",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "海澄光伏装备制造有限公司",
+      "predicate": "签约项目总投资",
+      "value": 12,
+      "unit": "亿元",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "海澄光伏装备制造有限公司",
+      "predicate": "占总投资比重",
+      "value": 14.0,
+      "unit": "%",
+      "source_doc": "d8-028",
+      "derived_from": "12 / 86 * 100 = 14.0%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "海澄光伏装备制造有限公司",
+      "predicate": "随迁落户上游供应商数",
+      "value": 4,
+      "unit": "家",
+      "source_doc": "d8-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "南岬新能源产业园",
+      "predicate": "年综合能耗中绿电占比目标",
+      "value": 65,
+      "unit": "%",
+      "source_doc": "d8-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "南岬新能源产业园",
+      "predicate": "标准厂房一期建成面积",
+      "value": 32,
+      "unit": "万平方米",
+      "source_doc": "d8-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "南岬新能源产业园",
+      "predicate": "一期已出租标准厂房面积",
+      "value": 27.2,
+      "unit": "万平方米",
+      "source_doc": "d8-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "南岬新能源产业园",
+      "predicate": "一期标准厂房出租率",
+      "value": 85.0,
+      "unit": "%",
+      "source_doc": "d8-030",
+      "derived_from": "27.2 / 32 * 100 = 85.0%"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "南岬新能源产业园",
+      "predicate": "年度招商项目按季度分布（一季度）",
+      "value": 8,
+      "unit": "个",
+      "source_doc": "d8-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "南岬新能源产业园",
+      "predicate": "年度招商项目按季度分布（二季度）",
+      "value": 4,
+      "unit": "个",
+      "source_doc": "d8-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "南岬新能源产业园",
+      "predicate": "一二季度签约项目合计",
+      "value": 12,
+      "unit": "个",
+      "source_doc": "d8-030",
+      "derived_from": "8 + 4 = 12"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "南岬新能源产业园",
+      "predicate": "入驻意向储备项目数",
+      "value": 9,
+      "unit": "个",
+      "source_doc": "d8-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "望海区投资促进局",
+      "predicate": "年度企业服务满意度调查满意率",
+      "value": 92.5,
+      "unit": "%",
+      "source_doc": "d8-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "南岬新能源产业园",
+      "predicate": "受访入驻及意向企业数",
+      "value": 40,
+      "unit": "家",
+      "source_doc": "d8-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "望海区投资促进局",
+      "predicate": "满意度调查中表示满意的企业数",
+      "value": 37,
+      "unit": "家",
+      "source_doc": "d8-030",
+      "derived_from": "40 * 92.5% ≈ 37家（37 / 40 * 100 = 92.5%）"
+    },
+    {
+      "fact_id": "F35",
+      "subject": "南岬新能源产业园",
+      "predicate": "园区规划总面积",
+      "value": 3.6,
+      "unit": "平方公里",
+      "source_doc": "d8-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "南岬新能源产业园",
+      "predicate": "一期核心制造区面积",
+      "value": 1.5,
+      "unit": "平方公里",
+      "source_doc": "d8-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "南岬新能源产业园",
+      "predicate": "一期占园区规划总面积比例",
+      "value": 41.7,
+      "unit": "%",
+      "source_doc": "d8-027",
+      "derived_from": "1.5 / 3.6 * 100 = 41.7%"
+    },
+    {
+      "fact_id": "F38",
+      "subject": "南岬新能源产业园",
+      "predicate": "每岗位对应达产产值",
+      "value": 312.5,
+      "unit": "万元/岗位",
+      "source_doc": "d8-028",
+      "derived_from": "1500000万元 / 4800人 = 312.5万元/岗位"
+    },
+    {
+      "fact_id": "F39",
+      "subject": "南岬新能源产业园",
+      "predicate": "开园报道发布日期",
+      "value": "2025-06-19",
+      "unit": "",
+      "source_doc": "d8-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F40",
+      "subject": "南岬新能源产业园",
+      "predicate": "年度综述发布日期",
+      "value": "2025-10-15",
+      "unit": "",
+      "source_doc": "d8-028",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d8-026",
+      "format": "pdf",
+      "version": "2025",
+      "role": "grand_opening_news_report"
+    },
+    {
+      "doc_id": "d8-027",
+      "format": "docx",
+      "version": "2025",
+      "role": "investment_policy_brief"
+    },
+    {
+      "doc_id": "d8-028",
+      "format": "md",
+      "version": "2025",
+      "role": "annual_review_article"
+    },
+    {
+      "doc_id": "d8-029",
+      "format": "md",
+      "version": "2025",
+      "role": "industry_commentary_blog"
+    },
+    {
+      "doc_id": "d8-030",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "investment_metrics_workbook"
+    }
+  ]
+}

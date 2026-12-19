@@ -1,0 +1,1411 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d3-009",
+    "title": "童安舒（布洛芬氨酚口服混悬液）儿童退热临床研究初版报告 v1.0",
+    "domain": "D3",
+    "sub_domain": "D3.2 非处方药与健康产品",
+    "format": "md",
+    "doc_version": "v1.0",
+    "summary": "本报告为童安舒（布洛芬氨酚口服混悬液）儿童退热临床研究的 v1.0 初版报告片段，涵盖伴随症状缓解情况、不良反应发生率汇总、安全性核对结论及研究局限性。报告指出不良反应发生率为 2.9%，并列出 1-3 岁剂量待复核、辅料因素未分层、脱水与持续呕吐情形未纳入、单臂设计等四项局限性。",
+    "topics": [
+      "儿童退热",
+      "布洛芬氨酚口服混悬液",
+      "临床研究",
+      "用药剂量与依从性",
+      "儿童退热临床研究",
+      "入组与排除标准",
+      "给药方案",
+      "药物生产与质量保障",
+      "童安舒",
+      "用药查询接口",
+      "退热起效时间",
+      "退热持续时长",
+      "体温下降幅度",
+      "不良反应发生率",
+      "伴随症状缓解",
+      "入组排除标准",
+      "研究局限性",
+      "1-3岁剂量复核",
+      "分年龄段给药方案",
+      "不构成用药建议声明"
+    ],
+    "entities": [
+      {
+        "name": "童安舒",
+        "type": "product",
+        "aliases": [
+          "布洛芬氨酚口服混悬液",
+          "Buluofen Anfen Koufu Hunxuye",
+          "Ibuprofen and Paracetamol Oral Suspension"
+        ]
+      },
+      {
+        "name": "清江医科大学附属儿童医院",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "云和制药有限公司",
+        "type": "organization",
+        "aliases": [
+          "Yunhe Pharmaceutical Co., Ltd."
+        ]
+      },
+      {
+        "name": "苏婉宁",
+        "type": "person",
+        "aliases": [
+          "苏主任"
+        ]
+      },
+      {
+        "name": "《儿科临床药理通讯》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "国药准字H20235588",
+        "type": "term",
+        "aliases": [
+          "批准文号"
+        ]
+      },
+      {
+        "name": "清江市临港生物医药产业园",
+        "type": "location",
+        "aliases": [
+          "临港园区"
+        ]
+      },
+      {
+        "name": "童安舒（布洛芬氨酚口服混悬液）",
+        "type": "product",
+        "aliases": [
+          "童安舒",
+          "TonganShu"
+        ]
+      },
+      {
+        "name": "云和制药",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "童安舒用药查询接口（TonganShu Dosage Query API）",
+        "type": "product",
+        "aliases": [
+          "/api/v1/dosage"
+        ]
+      },
+      {
+        "name": "苏婉宁主任",
+        "type": "person",
+        "aliases": [
+          "苏婉宁"
+        ]
+      },
+      {
+        "name": "儿童剂量桥接研究组",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "临港生物医药产业园",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "d3-006",
+        "type": "publication",
+        "aliases": [
+          "说明书 v1.1"
+        ]
+      },
+      {
+        "name": "d3-007",
+        "type": "publication",
+        "aliases": [
+          "儿童补充说明"
+        ]
+      },
+      {
+        "name": "d3-008",
+        "type": "publication",
+        "aliases": [
+          "修订摘要"
+        ]
+      },
+      {
+        "name": "d3-010",
+        "type": "publication",
+        "aliases": [
+          "剂量对照表"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.0"
+    },
+    "sections": [
+      {
+        "heading": "一、研究概述与背景",
+        "chunk_ids": [
+          "ee817f75-d3dd-4105-ac5e-0743b521ae6d",
+          "4ae2330d-fbe0-4a1e-a151-4e6a9fd23bc0",
+          "211d13c6-4fd6-4e74-a835-261b7c3f69a8"
+        ]
+      },
+      {
+        "heading": "一、研究药物生产与园区概况",
+        "chunk_ids": [
+          "cf1037c6-f6ff-41c3-b793-7bc364a93145"
+        ]
+      },
+      {
+        "heading": "二、研究设计与入组标准（480 例）",
+        "chunk_ids": [
+          "cf1037c6-f6ff-41c3-b793-7bc364a93145",
+          "48fd3f6e-7560-4d5f-a8b6-98e564023f95",
+          "5813a129-1114-4b5f-8693-28c2e1a2dd89"
+        ]
+      },
+      {
+        "heading": "2.1 入组标准",
+        "chunk_ids": [
+          "48fd3f6e-7560-4d5f-a8b6-98e564023f95"
+        ]
+      },
+      {
+        "heading": "2.2 排除标准",
+        "chunk_ids": [
+          "48fd3f6e-7560-4d5f-a8b6-98e564023f95"
+        ]
+      },
+      {
+        "heading": "2.3 给药方案",
+        "chunk_ids": [
+          "5813a129-1114-4b5f-8693-28c2e1a2dd89"
+        ]
+      },
+      {
+        "heading": "2.4 数据采集与辅助工具",
+        "chunk_ids": [
+          "5813a129-1114-4b5f-8693-28c2e1a2dd89",
+          "20f93cb3-78e0-4f20-8f47-5954129b048c"
+        ]
+      },
+      {
+        "heading": "三、退热起效与持续时间结果",
+        "chunk_ids": [
+          "f9054d10-c599-434a-899f-7085232c9211"
+        ]
+      },
+      {
+        "heading": "四、体温下降幅度分析",
+        "chunk_ids": [
+          "e29d43c1-29d7-4794-b178-b73ce3febc92"
+        ]
+      },
+      {
+        "heading": "五、不良反应发生率汇总",
+        "chunk_ids": [
+          "69e3279e-c36c-47fe-8be0-804b50c928eb"
+        ]
+      },
+      {
+        "heading": "安全性核对结论",
+        "chunk_ids": [
+          "3da1f5c1-ac09-45a1-b2f4-8c96f3be9724"
+        ]
+      },
+      {
+        "heading": "六、研究局限性",
+        "chunk_ids": [
+          "3da1f5c1-ac09-45a1-b2f4-8c96f3be9724",
+          "aa17718c-3d66-44c9-9e1e-ee1c527dce2f"
+        ]
+      },
+      {
+        "heading": "七、结论",
+        "chunk_ids": [
+          "7037435e-b0e2-4ec5-ac51-08118548737b"
+        ]
+      },
+      {
+        "heading": "不构成用药建议声明",
+        "chunk_ids": [
+          "7037435e-b0e2-4ec5-ac51-08118548737b",
+          "7d2ef26a-d73e-430a-81e4-1708be7966b8"
+        ]
+      },
+      {
+        "heading": "样本与随访限制",
+        "chunk_ids": [
+          "658bb34c-e832-450f-8483-e1b218844be2"
+        ]
+      },
+      {
+        "heading": "接口辅助数据尚未全面接入",
+        "chunk_ids": [
+          "658bb34c-e832-450f-8483-e1b218844be2"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d3-009-c001",
+      "doc_id": "d3-009",
+      "chunk_id": "ee817f75-d3dd-4105-ac5e-0743b521ae6d",
+      "claim_type": "fact",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）儿童退热临床研究初版报告",
+      "predicate": "编制单位",
+      "object": "清江医科大学附属儿童医院临床药理科",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c002",
+      "doc_id": "d3-009",
+      "chunk_id": "ee817f75-d3dd-4105-ac5e-0743b521ae6d",
+      "claim_type": "fact",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）儿童退热临床研究初版报告",
+      "predicate": "文档版本",
+      "object": "v1.0",
+      "normalized": {
+        "value": "v1.0",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c003",
+      "doc_id": "d3-009",
+      "chunk_id": "4ae2330d-fbe0-4a1e-a151-4e6a9fd23bc0",
+      "claim_type": "fact",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒儿童退热适应症临床研究初版报告",
+      "predicate": "主持开展人",
+      "object": "清江医科大学附属儿童医院临床药理科主任、儿科临床药理学家苏婉宁",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c004",
+      "doc_id": "d3-009",
+      "chunk_id": "4ae2330d-fbe0-4a1e-a151-4e6a9fd23bc0",
+      "claim_type": "relation",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒儿童退热适应症临床研究",
+      "predicate": "申办方",
+      "object": "云和制药有限公司（Yunhe Pharmaceutical Co., Ltd.）",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c005",
+      "doc_id": "d3-009",
+      "chunk_id": "4ae2330d-fbe0-4a1e-a151-4e6a9fd23bc0",
+      "claim_type": "fact",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（研究药物）",
+      "predicate": "取得批准文号日期",
+      "object": "2024-06-15",
+      "normalized": {
+        "value": "2024-06-15",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c006",
+      "doc_id": "d3-009",
+      "chunk_id": "4ae2330d-fbe0-4a1e-a151-4e6a9fd23bc0",
+      "claim_type": "fact",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（研究药物）",
+      "predicate": "批准文号",
+      "object": "国药准字H20235588",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c007",
+      "doc_id": "d3-009",
+      "chunk_id": "211d13c6-4fd6-4e74-a835-261b7c3f69a8",
+      "claim_type": "numeric",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "每毫升含布洛芬量",
+      "object": "20 毫克",
+      "normalized": {
+        "value": "20",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c008",
+      "doc_id": "d3-009",
+      "chunk_id": "211d13c6-4fd6-4e74-a835-261b7c3f69a8",
+      "claim_type": "numeric",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "每毫升含对乙酰氨基酚量",
+      "object": "32 毫克",
+      "normalized": {
+        "value": "32",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c009",
+      "doc_id": "d3-009",
+      "chunk_id": "211d13c6-4fd6-4e74-a835-261b7c3f69a8",
+      "claim_type": "numeric",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "每瓶容量",
+      "object": "100 毫升",
+      "normalized": {
+        "value": "100",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c010",
+      "doc_id": "d3-009",
+      "chunk_id": "211d13c6-4fd6-4e74-a835-261b7c3f69a8",
+      "claim_type": "fact",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "适用人群与适应症",
+      "object": "1 岁至 12 岁儿童因普通感冒或流行性感冒引起的发热，并可缓解轻至中度疼痛（头痛、咽痛、牙痛）",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c011",
+      "doc_id": "d3-009",
+      "chunk_id": "211d13c6-4fd6-4e74-a835-261b7c3f69a8",
+      "claim_type": "numeric",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒 v1.0 配方",
+      "predicate": "山梨醇含量",
+      "object": "每毫升 150 毫克",
+      "normalized": {
+        "value": "150",
+        "unit": "毫克/毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c012",
+      "doc_id": "d3-009",
+      "chunk_id": "211d13c6-4fd6-4e74-a835-261b7c3f69a8",
+      "claim_type": "fact",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒 v1.0 配方辅料",
+      "predicate": "辅料组成",
+      "object": "山梨醇、甘油、樱桃香精、人工着色剂日落黄与纯化水",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c013",
+      "doc_id": "d3-009",
+      "chunk_id": "211d13c6-4fd6-4e74-a835-261b7c3f69a8",
+      "claim_type": "numeric",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "有效期",
+      "object": "24 个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c014",
+      "doc_id": "d3-009",
+      "chunk_id": "211d13c6-4fd6-4e74-a835-261b7c3f69a8",
+      "claim_type": "procedure",
+      "section": "一、研究概述与背景",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "保存条件",
+      "object": "应密封、不超过 25 摄氏度保存，开封后 3 个月内使用",
+      "normalized": {
+        "value": "25",
+        "unit": "摄氏度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c015",
+      "doc_id": "d3-009",
+      "chunk_id": "cf1037c6-f6ff-41c3-b793-7bc364a93145",
+      "claim_type": "fact",
+      "section": "一、研究药物生产与园区概况",
+      "subject": "研究药物的全部批次",
+      "predicate": "灌装地点",
+      "object": "清江市临港生物医药产业园（临港园区）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c016",
+      "doc_id": "d3-009",
+      "chunk_id": "cf1037c6-f6ff-41c3-b793-7bc364a93145",
+      "claim_type": "fact",
+      "section": "一、研究药物生产与园区概况",
+      "subject": "临港园区的第三方检验中心",
+      "predicate": "承担职责",
+      "object": "药品放行检验",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c017",
+      "doc_id": "d3-009",
+      "chunk_id": "cf1037c6-f6ff-41c3-b793-7bc364a93145",
+      "claim_type": "fact",
+      "section": "一、研究药物生产与园区概况",
+      "subject": "云和制药有限公司",
+      "predicate": "药品生产许可证编号",
+      "object": "ZP-2019-04472",
+      "confidence": "high",
+      "notes": "原文注明编号虚构"
+    },
+    {
+      "claim_id": "d3-009-c018",
+      "doc_id": "d3-009",
+      "chunk_id": "cf1037c6-f6ff-41c3-b793-7bc364a93145",
+      "claim_type": "temporal",
+      "section": "一、研究药物生产与园区概况",
+      "subject": "临港园区建成儿童制剂专用车间并通过 GMP 符合性检查",
+      "predicate": "发生年份",
+      "object": "2022 年",
+      "normalized": {
+        "value": "2022",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c019",
+      "doc_id": "d3-009",
+      "chunk_id": "cf1037c6-f6ff-41c3-b793-7bc364a93145",
+      "claim_type": "numeric",
+      "section": "二、研究设计与入组标准（480 例）",
+      "subject": "本研究入组患儿数量",
+      "predicate": "入组例数",
+      "object": "480 例",
+      "normalized": {
+        "value": "480",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c020",
+      "doc_id": "d3-009",
+      "chunk_id": "cf1037c6-f6ff-41c3-b793-7bc364a93145",
+      "claim_type": "fact",
+      "section": "二、研究设计与入组标准（480 例）",
+      "subject": "本研究",
+      "predicate": "研究类型",
+      "object": "多中心、前瞻性、单臂观察性研究",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c021",
+      "doc_id": "d3-009",
+      "chunk_id": "cf1037c6-f6ff-41c3-b793-7bc364a93145",
+      "claim_type": "relation",
+      "section": "二、研究设计与入组标准（480 例）",
+      "subject": "本研究牵头单位",
+      "predicate": "单位名称",
+      "object": "清江医科大学附属儿童医院",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c022",
+      "doc_id": "d3-009",
+      "chunk_id": "48fd3f6e-7560-4d5f-a8b6-98e564023f95",
+      "claim_type": "fact",
+      "section": "2.1 入组标准",
+      "subject": "本研究入组年龄范围",
+      "predicate": "年龄区间",
+      "object": "1 岁至 12 岁（含边界）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c023",
+      "doc_id": "d3-009",
+      "chunk_id": "48fd3f6e-7560-4d5f-a8b6-98e564023f95",
+      "claim_type": "fact",
+      "section": "2.2 排除标准",
+      "subject": "入组前 4 小时内已使用其他退热药物的患儿",
+      "predicate": "处理方式",
+      "object": "排除，不入组",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c024",
+      "doc_id": "d3-009",
+      "chunk_id": "48fd3f6e-7560-4d5f-a8b6-98e564023f95",
+      "claim_type": "fact",
+      "section": "2.2 排除标准",
+      "subject": "脱水或持续呕吐患儿",
+      "predicate": "v1.0 方案中的处理",
+      "object": "未单独设层，亦暂不纳入，相关注意事项有待后续版本补充",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c025",
+      "doc_id": "d3-009",
+      "chunk_id": "5813a129-1114-4b5f-8693-28c2e1a2dd89",
+      "claim_type": "numeric",
+      "section": "2.3 给药方案",
+      "subject": "1-3 岁患儿单次给药剂量",
+      "predicate": "每次给药量",
+      "object": "3.0 毫升",
+      "normalized": {
+        "value": "3.0",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c026",
+      "doc_id": "d3-009",
+      "chunk_id": "5813a129-1114-4b5f-8693-28c2e1a2dd89",
+      "claim_type": "numeric",
+      "section": "2.3 给药方案",
+      "subject": "4-6 岁患儿单次给药剂量",
+      "predicate": "每次给药量",
+      "object": "5 毫升",
+      "normalized": {
+        "value": "5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c027",
+      "doc_id": "d3-009",
+      "chunk_id": "5813a129-1114-4b5f-8693-28c2e1a2dd89",
+      "claim_type": "numeric",
+      "section": "2.3 给药方案",
+      "subject": "7-9 岁患儿单次给药剂量",
+      "predicate": "每次给药量",
+      "object": "7.5 毫升",
+      "normalized": {
+        "value": "7.5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c028",
+      "doc_id": "d3-009",
+      "chunk_id": "5813a129-1114-4b5f-8693-28c2e1a2dd89",
+      "claim_type": "numeric",
+      "section": "2.3 给药方案",
+      "subject": "10-12 岁患儿单次给药剂量",
+      "predicate": "每次给药量",
+      "object": "10 毫升",
+      "normalized": {
+        "value": "10",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c029",
+      "doc_id": "d3-009",
+      "chunk_id": "5813a129-1114-4b5f-8693-28c2e1a2dd89",
+      "claim_type": "numeric",
+      "section": "2.3 给药方案",
+      "subject": "10-12 岁患儿每日剂量上限",
+      "predicate": "每日剂量上限",
+      "object": "40 毫升",
+      "normalized": {
+        "value": "40",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c030",
+      "doc_id": "d3-009",
+      "chunk_id": "20f93cb3-78e0-4f20-8f47-5954129b048c",
+      "claim_type": "fact",
+      "section": "2.4 数据采集与辅助工具",
+      "subject": "童安舒用药查询接口（TonganShu Dosage Query API）",
+      "predicate": "提供方",
+      "object": "云和制药",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c031",
+      "doc_id": "d3-009",
+      "chunk_id": "20f93cb3-78e0-4f20-8f47-5954129b048c",
+      "claim_type": "fact",
+      "section": "2.4 数据采集与辅助工具",
+      "subject": "童安舒用药查询接口",
+      "predicate": "接口路径",
+      "object": "/api/v1/dosage",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c032",
+      "doc_id": "d3-009",
+      "chunk_id": "20f93cb3-78e0-4f20-8f47-5954129b048c",
+      "claim_type": "fact",
+      "section": "2.4 数据采集与辅助工具",
+      "subject": "童安舒用药查询接口",
+      "predicate": "400 状态码含义",
+      "object": "参数缺失或月龄不在 1-12 岁范围内",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c033",
+      "doc_id": "d3-009",
+      "chunk_id": "20f93cb3-78e0-4f20-8f47-5954129b048c",
+      "claim_type": "fact",
+      "section": "2.4 数据采集与辅助工具",
+      "subject": "童安舒用药查询接口",
+      "predicate": "404 状态码含义",
+      "object": "无匹配年龄分段",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c034",
+      "doc_id": "d3-009",
+      "chunk_id": "20f93cb3-78e0-4f20-8f47-5954129b048c",
+      "claim_type": "numeric",
+      "section": "2.4 数据采集与辅助工具",
+      "subject": "童安舒用药查询接口",
+      "predicate": "每月查询上限",
+      "object": "50000 次",
+      "normalized": {
+        "value": "50000",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c035",
+      "doc_id": "d3-009",
+      "chunk_id": "20f93cb3-78e0-4f20-8f47-5954129b048c",
+      "claim_type": "numeric",
+      "section": "2.4 数据采集与辅助工具",
+      "subject": "童安舒用药查询接口",
+      "predicate": "平均响应时间",
+      "object": "120 毫秒",
+      "normalized": {
+        "value": "120",
+        "unit": "毫秒"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c036",
+      "doc_id": "d3-009",
+      "chunk_id": "f9054d10-c599-434a-899f-7085232c9211",
+      "claim_type": "numeric",
+      "section": "三、退热起效与持续时间结果",
+      "subject": "完成 24 小时随访的患儿",
+      "predicate": "退热起效时间中位数",
+      "object": "45 分钟",
+      "normalized": {
+        "value": "45",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c037",
+      "doc_id": "d3-009",
+      "chunk_id": "f9054d10-c599-434a-899f-7085232c9211",
+      "claim_type": "numeric",
+      "section": "三、退热起效与持续时间结果",
+      "subject": "完成 24 小时随访的患儿",
+      "predicate": "退热持续时长中位数",
+      "object": "6 小时",
+      "normalized": {
+        "value": "6",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c038",
+      "doc_id": "d3-009",
+      "chunk_id": "f9054d10-c599-434a-899f-7085232c9211",
+      "claim_type": "numeric",
+      "section": "三、退热起效与持续时间结果",
+      "subject": "1-3 岁组患儿",
+      "predicate": "每次给药剂量",
+      "object": "3.0 毫升",
+      "normalized": {
+        "value": "3.0",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c039",
+      "doc_id": "d3-009",
+      "chunk_id": "f9054d10-c599-434a-899f-7085232c9211",
+      "claim_type": "numeric",
+      "section": "三、退热起效与持续时间结果",
+      "subject": "4-6 岁组患儿",
+      "predicate": "每次给药剂量",
+      "object": "5 毫升",
+      "normalized": {
+        "value": "5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c040",
+      "doc_id": "d3-009",
+      "chunk_id": "f9054d10-c599-434a-899f-7085232c9211",
+      "claim_type": "numeric",
+      "section": "三、退热起效与持续时间结果",
+      "subject": "7-9 岁组患儿",
+      "predicate": "每次给药剂量",
+      "object": "7.5 毫升",
+      "normalized": {
+        "value": "7.5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c041",
+      "doc_id": "d3-009",
+      "chunk_id": "f9054d10-c599-434a-899f-7085232c9211",
+      "claim_type": "numeric",
+      "section": "三、退热起效与持续时间结果",
+      "subject": "10-12 岁组患儿",
+      "predicate": "每次给药剂量",
+      "object": "10 毫升",
+      "normalized": {
+        "value": "10",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c042",
+      "doc_id": "d3-009",
+      "chunk_id": "f9054d10-c599-434a-899f-7085232c9211",
+      "claim_type": "fact",
+      "section": "三、退热起效与持续时间结果",
+      "subject": "7-9 岁组给药间隔末期体温回升患儿",
+      "predicate": "处理框架",
+      "object": "8 小时最小间隔与 24 小时不超过 4 次",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c043",
+      "doc_id": "d3-009",
+      "chunk_id": "e29d43c1-29d7-4794-b178-b73ce3febc92",
+      "claim_type": "numeric",
+      "section": "四、体温下降幅度分析",
+      "subject": "480 例患儿",
+      "predicate": "体温平均下降幅度",
+      "object": "1.4 摄氏度",
+      "normalized": {
+        "value": "1.4",
+        "unit": "摄氏度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c044",
+      "doc_id": "d3-009",
+      "chunk_id": "e29d43c1-29d7-4794-b178-b73ce3febc92",
+      "claim_type": "fact",
+      "section": "四、体温下降幅度分析",
+      "subject": "1-3 岁分段",
+      "predicate": "平均下降幅度相对总体均值的表现",
+      "object": "略低于总体均值，且组内离散度较大",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c045",
+      "doc_id": "d3-009",
+      "chunk_id": "e29d43c1-29d7-4794-b178-b73ce3febc92",
+      "claim_type": "fact",
+      "section": "四、体温下降幅度分析",
+      "subject": "苏婉宁主任",
+      "predicate": "主张",
+      "object": "低月龄患儿退热用药需更加保守，应在医师指导下权衡使用，必要时结合体重核对单次剂量",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c046",
+      "doc_id": "d3-009",
+      "chunk_id": "69e3279e-c36c-47fe-8be0-804b50c928eb",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "每毫升布洛芬含量",
+      "object": "20 毫克",
+      "normalized": {
+        "value": "20",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c047",
+      "doc_id": "d3-009",
+      "chunk_id": "69e3279e-c36c-47fe-8be0-804b50c928eb",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "每毫升对乙酰氨基酚含量",
+      "object": "32 毫克",
+      "normalized": {
+        "value": "32",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c048",
+      "doc_id": "d3-009",
+      "chunk_id": "69e3279e-c36c-47fe-8be0-804b50c928eb",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "口感风味",
+      "object": "樱桃香精",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c049",
+      "doc_id": "d3-009",
+      "chunk_id": "69e3279e-c36c-47fe-8be0-804b50c928eb",
+      "claim_type": "numeric",
+      "section": "五、不良反应发生率汇总",
+      "subject": "童安舒儿童退热临床研究",
+      "predicate": "不良反应发生例数",
+      "object": "14 例",
+      "normalized": {
+        "value": "14",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c050",
+      "doc_id": "d3-009",
+      "chunk_id": "69e3279e-c36c-47fe-8be0-804b50c928eb",
+      "claim_type": "numeric",
+      "section": "五、不良反应发生率汇总",
+      "subject": "童安舒儿童退热临床研究",
+      "predicate": "不良反应发生率",
+      "object": "2.9%",
+      "normalized": {
+        "value": "2.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "原文计算式：14 / 480 × 100 = 2.9%"
+    },
+    {
+      "claim_id": "d3-009-c051",
+      "doc_id": "d3-009",
+      "chunk_id": "69e3279e-c36c-47fe-8be0-804b50c928eb",
+      "claim_type": "fact",
+      "section": "五、不良反应发生率汇总",
+      "subject": "童安舒儿童退热临床研究的不良反应",
+      "predicate": "主要不良反应类型",
+      "object": "偶见恶心、食欲下降为主，多为轻度、短暂，未导致脱落",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c052",
+      "doc_id": "d3-009",
+      "chunk_id": "69e3279e-c36c-47fe-8be0-804b50c928eb",
+      "claim_type": "fact",
+      "section": "五、不良反应发生率汇总",
+      "subject": "云和制药有限公司",
+      "predicate": "药物警戒邮箱",
+      "object": "pv@yunhe-pharma.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c053",
+      "doc_id": "d3-009",
+      "chunk_id": "69e3279e-c36c-47fe-8be0-804b50c928eb",
+      "claim_type": "fact",
+      "section": "五、不良反应发生率汇总",
+      "subject": "云和制药有限公司",
+      "predicate": "客服邮箱",
+      "object": "service@yunhe-pharma.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c054",
+      "doc_id": "d3-009",
+      "chunk_id": "3da1f5c1-ac09-45a1-b2f4-8c96f3be9724",
+      "claim_type": "fact",
+      "section": "安全性核对结论",
+      "subject": "童安舒儿童退热临床研究",
+      "predicate": "入组排除标准执行情况",
+      "object": "研究期间无严重肝肾功能不全、活动性消化道溃疡或过敏禁用情形的患儿入组；未观察到与其他含对乙酰氨基酚的复方制剂、其他非甾体抗炎药或抗凝药合用的病例",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c055",
+      "doc_id": "d3-009",
+      "chunk_id": "aa17718c-3d66-44c9-9e1e-ee1c527dce2f",
+      "claim_type": "numeric",
+      "section": "六、研究局限性",
+      "subject": "童安舒 v1.0 给药方案中 1-3 岁分段",
+      "predicate": "单次剂量",
+      "object": "每次 3.0 毫升",
+      "normalized": {
+        "value": "3.0",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c056",
+      "doc_id": "d3-009",
+      "chunk_id": "aa17718c-3d66-44c9-9e1e-ee1c527dce2f",
+      "claim_type": "fact",
+      "section": "六、研究局限性",
+      "subject": "1-3 岁分段剂量复核",
+      "predicate": "复核方向",
+      "object": "单次剂量下调至 2.5 毫升、每日上限相应调整为不超过 10 毫升的可能性；相关风险评估已提交苏婉宁主任牵头的儿童剂量桥接研究组",
+      "confidence": "high",
+      "notes": "v1.0 结论中 1-3 岁剂量数据仅供参考，实际使用须以最新版说明书为准"
+    },
+    {
+      "claim_id": "d3-009-c057",
+      "doc_id": "d3-009",
+      "chunk_id": "aa17718c-3d66-44c9-9e1e-ee1c527dce2f",
+      "claim_type": "fact",
+      "section": "六、研究局限性",
+      "subject": "童安舒 v1.0 配方",
+      "predicate": "辅料着色剂及分层情况",
+      "object": "含人工着色剂日落黄，本研究未对辅料着色剂的耐受性设独立观察层",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c058",
+      "doc_id": "d3-009",
+      "chunk_id": "aa17718c-3d66-44c9-9e1e-ee1c527dce2f",
+      "claim_type": "fact",
+      "section": "六、研究局限性",
+      "subject": "本研究",
+      "predicate": "研究设计类型",
+      "object": "单臂设计，无平行对照组",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c059",
+      "doc_id": "d3-009",
+      "chunk_id": "aa17718c-3d66-44c9-9e1e-ee1c527dce2f",
+      "claim_type": "numeric",
+      "section": "六、研究局限性",
+      "subject": "童安舒儿童退热临床研究",
+      "predicate": "退热起效时间中位数",
+      "object": "45 分钟",
+      "normalized": {
+        "value": "45",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": "单臂设计结果，只能作描述性解读"
+    },
+    {
+      "claim_id": "d3-009-c060",
+      "doc_id": "d3-009",
+      "chunk_id": "aa17718c-3d66-44c9-9e1e-ee1c527dce2f",
+      "claim_type": "numeric",
+      "section": "六、研究局限性",
+      "subject": "童安舒儿童退热临床研究",
+      "predicate": "退热持续时长中位数",
+      "object": "6 小时",
+      "normalized": {
+        "value": "6",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c061",
+      "doc_id": "d3-009",
+      "chunk_id": "aa17718c-3d66-44c9-9e1e-ee1c527dce2f",
+      "claim_type": "numeric",
+      "section": "六、研究局限性",
+      "subject": "童安舒儿童退热临床研究",
+      "predicate": "体温平均下降幅度",
+      "object": "1.4 摄氏度",
+      "normalized": {
+        "value": "1.4",
+        "unit": "摄氏度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c062",
+      "doc_id": "d3-009",
+      "chunk_id": "658bb34c-e832-450f-8483-e1b218844be2",
+      "claim_type": "numeric",
+      "section": "样本与随访限制",
+      "subject": "童安舒临床研究样本",
+      "predicate": "样本例数",
+      "object": "480 例",
+      "normalized": {
+        "value": "480",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c063",
+      "doc_id": "d3-009",
+      "chunk_id": "658bb34c-e832-450f-8483-e1b218844be2",
+      "claim_type": "fact",
+      "section": "样本与随访限制",
+      "subject": "童安舒临床研究样本来源",
+      "predicate": "主要来源机构",
+      "object": "清江医科大学附属儿童医院及园区协作点",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c064",
+      "doc_id": "d3-009",
+      "chunk_id": "658bb34c-e832-450f-8483-e1b218844be2",
+      "claim_type": "temporal",
+      "section": "样本与随访限制",
+      "subject": "童安舒临床研究随访窗口",
+      "predicate": "随访时长",
+      "object": "首次给药后 24 小时",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c065",
+      "doc_id": "d3-009",
+      "chunk_id": "658bb34c-e832-450f-8483-e1b218844be2",
+      "claim_type": "fact",
+      "section": "样本与随访限制",
+      "subject": "童安舒临床研究",
+      "predicate": "地域代表性",
+      "object": "480 例样本主要来自清江医科大学附属儿童医院及园区协作点，地域代表性有限；重复给药多日情形与长期安全性观察不足",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c066",
+      "doc_id": "d3-009",
+      "chunk_id": "658bb34c-e832-450f-8483-e1b218844be2",
+      "claim_type": "numeric",
+      "section": "接口辅助数据尚未全面接入",
+      "subject": "童安舒用药查询接口服务协议可用性目标",
+      "predicate": "可用性目标",
+      "object": "99.5%",
+      "normalized": {
+        "value": "99.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c067",
+      "doc_id": "d3-009",
+      "chunk_id": "658bb34c-e832-450f-8483-e1b218844be2",
+      "claim_type": "numeric",
+      "section": "接口辅助数据尚未全面接入",
+      "subject": "童安舒用药查询接口服务协议",
+      "predicate": "平均响应时间目标",
+      "object": "120 毫秒",
+      "normalized": {
+        "value": "120",
+        "unit": "毫秒"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c068",
+      "doc_id": "d3-009",
+      "chunk_id": "658bb34c-e832-450f-8483-e1b218844be2",
+      "claim_type": "numeric",
+      "section": "接口辅助数据尚未全面接入",
+      "subject": "童安舒用药查询接口服务协议",
+      "predicate": "每月查询次数上限",
+      "object": "50000 次",
+      "normalized": {
+        "value": "50000",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c069",
+      "doc_id": "d3-009",
+      "chunk_id": "658bb34c-e832-450f-8483-e1b218844be2",
+      "claim_type": "fact",
+      "section": "接口辅助数据尚未全面接入",
+      "subject": "童安舒用药查询接口",
+      "predicate": "本研究期间的用途",
+      "object": "仅用于核对参考，相关查询记录尚未纳入正式数据集",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c070",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "numeric",
+      "section": "七、结论",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "适用人群",
+      "object": "1 岁至 12 岁儿童普通感冒或流行性感冒引起的发热",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c071",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "numeric",
+      "section": "七、结论",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）儿童退热",
+      "predicate": "退热起效时间中位数",
+      "object": "45 分钟",
+      "normalized": {
+        "value": "45",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c072",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "numeric",
+      "section": "七、结论",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）儿童退热",
+      "predicate": "退热持续时长中位数",
+      "object": "6 小时",
+      "normalized": {
+        "value": "6",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c073",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "numeric",
+      "section": "七、结论",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）儿童退热",
+      "predicate": "体温平均下降幅度",
+      "object": "1.4 摄氏度",
+      "normalized": {
+        "value": "1.4",
+        "unit": "摄氏度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c074",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "numeric",
+      "section": "七、结论",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）儿童退热",
+      "predicate": "不良反应发生率",
+      "object": "2.9%",
+      "normalized": {
+        "value": "2.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c075",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "fact",
+      "section": "七、结论",
+      "subject": "童安舒分年龄段给药方案",
+      "predicate": "4-6 岁、7-9 岁、10-12 岁分段数据支持情况",
+      "object": "每次 5 毫升、7.5 毫升、10 毫升给药方案数据支持较为一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c076",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "fact",
+      "section": "七、结论",
+      "subject": "童安舒 1-3 岁分段给药方案",
+      "predicate": "数据状态",
+      "object": "每次 3.0 毫升方案数据有待复核，请以后续修订版本为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c077",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "numeric",
+      "section": "七、结论",
+      "subject": "童安舒每瓶装量",
+      "predicate": "装量",
+      "object": "100 毫升",
+      "normalized": {
+        "value": "100",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c078",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "numeric",
+      "section": "七、结论",
+      "subject": "童安舒产品",
+      "predicate": "有效期",
+      "object": "24 个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c079",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "numeric",
+      "section": "七、结论",
+      "subject": "童安舒产品",
+      "predicate": "开封后使用期限",
+      "object": "3 个月内使用",
+      "normalized": {
+        "value": "3",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c080",
+      "doc_id": "d3-009",
+      "chunk_id": "7037435e-b0e2-4ec5-ac51-08118548737b",
+      "claim_type": "relation",
+      "section": "七、结论",
+      "subject": "童安舒研究剂量参考与后续修订信息",
+      "predicate": "同簇文档",
+      "object": "d3-006（说明书 v1.1）、d3-007（儿童补充说明）、d3-008（修订摘要）、d3-010（剂量对照表）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-009-c081",
+      "doc_id": "d3-009",
+      "chunk_id": "7d2ef26a-d73e-430a-81e4-1708be7966b8",
+      "claim_type": "definition",
+      "section": "不构成用药建议声明",
+      "subject": "本报告内容",
+      "predicate": "性质声明",
+      "object": "虚构语料，仅用于 RAG 评测，不构成用药建议，亦不构成医疗建议",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

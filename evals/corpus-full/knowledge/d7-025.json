@@ -1,0 +1,1068 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d7-025",
+    "title": "岚桥软件 A 轮投资人常见问题解答（FAQ，v2.0 修订版口径，2025-09）",
+    "domain": "D7",
+    "sub_domain": "D7.3 成本与经营分析",
+    "format": "md",
+    "doc_version": "v2.0",
+    "summary": "本 FAQ 为岚桥软件 A 轮投资人常见问题解答（v2.0 修订版口径，2025-09），配套商业计划书 v2.0（岚计〔2025〕第021号）使用，财务口径与 v2.0 配套财务模型一致，若与 v1.0（岚计〔2025〕第018号）有差异以本 FAQ 及 v2.0 为准。文档解释了 v1.0→v2.0 修订原因与核心修订对照，并按七个部分回答投资人高频问题，包括市场规模、收入预测、融资额、研发占比、单位经济模型等。",
+    "topics": [
+      "投资人FAQ",
+      "v1.0到v2.0修订",
+      "低代码平台市场规模",
+      "收入预测",
+      "融资额与资金用途",
+      "研发占比",
+      "单位经济模型",
+      "低代码平台市场规模修订",
+      "岚帆平台产品定位",
+      "三年收入预测口径对比",
+      "付费客户数目标",
+      "客单价假设",
+      "客单价与席位订阅单价",
+      "A轮融资额与资金用途",
+      "储备金比例",
+      "研发投入占比",
+      "低代码平台产品壁垒",
+      "员工人数规划",
+      "综合毛利率",
+      "客户流失率",
+      "订阅收入占比",
+      "公司里程碑",
+      "信息披露声明"
+    ],
+    "entities": [
+      {
+        "name": "岚桥软件股份有限公司",
+        "type": "organization",
+        "aliases": [
+          "岚桥软件"
+        ]
+      },
+      {
+        "name": "商业计划书 v2.0",
+        "type": "publication",
+        "aliases": [
+          "岚计〔2025〕第021号"
+        ]
+      },
+      {
+        "name": "商业计划书 v1.0",
+        "type": "publication",
+        "aliases": [
+          "岚计〔2025〕第018号"
+        ]
+      },
+      {
+        "name": "闻嘉树",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "可视化建模引擎",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "岚桥软件",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "岚帆低代码开发平台",
+        "type": "product",
+        "aliases": [
+          "LanFan Low-Code Platform",
+          "岚帆平台"
+        ]
+      },
+      {
+        "name": "低代码平台",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "岚帆平台",
+        "type": "product",
+        "aliases": [
+          "岚帆低代码平台"
+        ]
+      },
+      {
+        "name": "鹭洲软件园",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "《岚桥软件商业计划书》v2.0",
+        "type": "publication",
+        "aliases": [
+          "商业计划书 v2.0"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-09",
+      "effective_date": "not-stated",
+      "supersedes": "v1.0",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "一、关于 v1.0→v2.0 修订原因的总说明",
+        "chunk_ids": [
+          "0c060fa0-d0fb-4ece-bd92-2fc97c2cf22e",
+          "f428df95-043f-4bca-8566-d9c03590c2c7",
+          "4ae568f7-0ffc-4b69-b05d-a86a33fc1cc1"
+        ]
+      },
+      {
+        "heading": "二、市场规模与渗透率测算问答",
+        "chunk_ids": [
+          "4ae568f7-0ffc-4b69-b05d-a86a33fc1cc1"
+        ]
+      },
+      {
+        "heading": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+        "chunk_ids": [
+          "6af5f88c-aad5-4bad-8ff9-282030199c18"
+        ]
+      },
+      {
+        "heading": "二、竞争与定位问答 / 三、收入预测与客户数假设问答",
+        "chunk_ids": [
+          "aacc546c-6232-4332-b4f6-3d0456615299"
+        ]
+      },
+      {
+        "heading": "三、收入预测与客户数假设问答（续）",
+        "chunk_ids": [
+          "3812c7f1-6008-45f5-83e3-186c86a1c8cc"
+        ]
+      },
+      {
+        "heading": "三、客单价与席位订阅问答（Q8）",
+        "chunk_ids": [
+          "039a3b80-7713-463a-be87-adb968e18d58"
+        ]
+      },
+      {
+        "heading": "四、融资额与资金用途分配问答（Q9、Q10、Q11）",
+        "chunk_ids": [
+          "039a3b80-7713-463a-be87-adb968e18d58",
+          "b958c59c-56e4-4c5e-a777-92f5ffd1ebc6"
+        ]
+      },
+      {
+        "heading": "五、研发占比与产品路线问答（Q12、Q13）",
+        "chunk_ids": [
+          "b958c59c-56e4-4c5e-a777-92f5ffd1ebc6",
+          "0988a3d5-d617-415e-8771-6b322d31875b"
+        ]
+      },
+      {
+        "heading": "公司概况（园区与人员规划）",
+        "chunk_ids": [
+          "190bf0bb-e7cc-4074-b30d-ef40457b1fca"
+        ]
+      },
+      {
+        "heading": "六、单位经济模型与流失率问答",
+        "chunk_ids": [
+          "13c70242-7f91-448c-941d-200d6e0e0b94",
+          "20a7514d-cb95-418f-9ca1-39b55916f1f4"
+        ]
+      },
+      {
+        "heading": "七、联系方式与信息披露声明",
+        "chunk_ids": [
+          "20a7514d-cb95-418f-9ca1-39b55916f1f4"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d7-025-c001",
+      "doc_id": "d7-025",
+      "chunk_id": "6af5f88c-aad5-4bad-8ff9-282030199c18",
+      "claim_type": "numeric",
+      "section": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+      "subject": "2026 年中国低代码平台市场规模（v1.0 口径）",
+      "predicate": "估计值",
+      "object": "182亿元",
+      "normalized": {
+        "value": "182",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c002",
+      "doc_id": "d7-025",
+      "chunk_id": "6af5f88c-aad5-4bad-8ff9-282030199c18",
+      "claim_type": "numeric",
+      "section": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+      "subject": "2026 年中国低代码平台市场规模（v2.0 口径）",
+      "predicate": "测算值",
+      "object": "215亿元",
+      "normalized": {
+        "value": "215",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c003",
+      "doc_id": "d7-025",
+      "chunk_id": "6af5f88c-aad5-4bad-8ff9-282030199c18",
+      "claim_type": "numeric",
+      "section": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+      "subject": "v2.0 对 2026 年市场规模的修订增幅",
+      "predicate": "上调幅度",
+      "object": "18.1%",
+      "normalized": {
+        "value": "18.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c004",
+      "doc_id": "d7-025",
+      "chunk_id": "6af5f88c-aad5-4bad-8ff9-282030199c18",
+      "claim_type": "fact",
+      "section": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+      "subject": "v1.0 市场规模测算",
+      "predicate": "渗透率估计特点",
+      "object": "采用早期行业报告口径，对渗透率的估计偏保守",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c005",
+      "doc_id": "d7-025",
+      "chunk_id": "6af5f88c-aad5-4bad-8ff9-282030199c18",
+      "claim_type": "definition",
+      "section": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+      "subject": "市场规模测算方法",
+      "predicate": "计算结构",
+      "object": "自下而上结构：目标客户数 × 渗透率 × 客单价",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c006",
+      "doc_id": "d7-025",
+      "chunk_id": "6af5f88c-aad5-4bad-8ff9-282030199c18",
+      "claim_type": "fact",
+      "section": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+      "subject": "岚帆低代码开发平台（LanFan Low-Code Platform）",
+      "predicate": "当前版本",
+      "object": "v3.2",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c007",
+      "doc_id": "d7-025",
+      "chunk_id": "6af5f88c-aad5-4bad-8ff9-282030199c18",
+      "claim_type": "fact",
+      "section": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+      "subject": "岚帆低代码开发平台（LanFan Low-Code Platform）",
+      "predicate": "目标客户",
+      "object": "面向中大型制造与金融企业数字化部门",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c008",
+      "doc_id": "d7-025",
+      "chunk_id": "6af5f88c-aad5-4bad-8ff9-282030199c18",
+      "claim_type": "fact",
+      "section": "市场规模与产品定位问答（含 v1.0/v2.0 口径修订）",
+      "subject": "岚帆低代码开发平台（LanFan Low-Code Platform）",
+      "predicate": "部署形态",
+      "object": "专有云与私有化部署并重",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c009",
+      "doc_id": "d7-025",
+      "chunk_id": "aacc546c-6232-4332-b4f6-3d0456615299",
+      "claim_type": "fact",
+      "section": "二、竞争与定位问答",
+      "subject": "岚桥软件不做轻量级市场的原因",
+      "predicate": "轻量级市场特点",
+      "object": "竞争充分、切换成本低、客单价有限，难以支撑专有云与私有化部署所需的交付体系",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c010",
+      "doc_id": "d7-025",
+      "chunk_id": "aacc546c-6232-4332-b4f6-3d0456615299",
+      "claim_type": "fact",
+      "section": "二、竞争与定位问答",
+      "subject": "岚桥软件的竞争要点",
+      "predicate": "包括",
+      "object": "可视化建模引擎完全自研并支持复杂流程编排；金融与制造行业标杆客户复购率高；生态伙伴联合交付模式有效降低获客成本",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c011",
+      "doc_id": "d7-025",
+      "chunk_id": "aacc546c-6232-4332-b4f6-3d0456615299",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答",
+      "subject": "三年收入预测（v1.0 口径）",
+      "predicate": "2026 年营业收入预测",
+      "object": "6000万元",
+      "normalized": {
+        "value": "6000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c012",
+      "doc_id": "d7-025",
+      "chunk_id": "aacc546c-6232-4332-b4f6-3d0456615299",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答",
+      "subject": "三年收入预测（v1.0 口径）",
+      "predicate": "2027 年营业收入预测",
+      "object": "13500万元",
+      "normalized": {
+        "value": "13500",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c013",
+      "doc_id": "d7-025",
+      "chunk_id": "aacc546c-6232-4332-b4f6-3d0456615299",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答",
+      "subject": "三年收入预测（v1.0 口径）",
+      "predicate": "2028 年营业收入预测",
+      "object": "26000万元",
+      "normalized": {
+        "value": "26000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c014",
+      "doc_id": "d7-025",
+      "chunk_id": "aacc546c-6232-4332-b4f6-3d0456615299",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答",
+      "subject": "三年收入预测（v1.0 口径）",
+      "predicate": "2026→2027 收入增长率",
+      "object": "125%",
+      "normalized": {
+        "value": "125",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c015",
+      "doc_id": "d7-025",
+      "chunk_id": "aacc546c-6232-4332-b4f6-3d0456615299",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答",
+      "subject": "三年收入预测（v1.0 口径）",
+      "predicate": "2027→2028 收入增长率",
+      "object": "92.6%",
+      "normalized": {
+        "value": "92.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c016",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "三年收入预测（v2.0 口径）",
+      "predicate": "2026 年营业收入预测",
+      "object": "6800万元",
+      "normalized": {
+        "value": "6800",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c017",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "三年收入预测（v2.0 口径）",
+      "predicate": "2027 年营业收入预测",
+      "object": "16200万元",
+      "normalized": {
+        "value": "16200",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c018",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "三年收入预测（v2.0 口径）",
+      "predicate": "2028 年营业收入预测",
+      "object": "31000万元",
+      "normalized": {
+        "value": "31000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c019",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "三年收入预测（v2.0 口径）",
+      "predicate": "2026→2027 收入增长率",
+      "object": "138.2%",
+      "normalized": {
+        "value": "138.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c020",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "三年收入预测（v2.0 口径）",
+      "predicate": "2027→2028 收入增长率",
+      "object": "91.4%",
+      "normalized": {
+        "value": "91.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c021",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "2028 年收入预测（v1.0 至 v2.0）",
+      "predicate": "修订幅度",
+      "object": "19.2%",
+      "normalized": {
+        "value": "19.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c022",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "2026 年付费客户数目标（v1.0 口径）",
+      "predicate": "目标值",
+      "object": "120家",
+      "normalized": {
+        "value": "120",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c023",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "2026 年付费客户数目标（v2.0 口径）",
+      "predicate": "目标值",
+      "object": "150家",
+      "normalized": {
+        "value": "150",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c024",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "numeric",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "2026 年预计平均客单价（v2.0 口径）",
+      "predicate": "数值",
+      "object": "45.3万元",
+      "normalized": {
+        "value": "45.3",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c025",
+      "doc_id": "d7-025",
+      "chunk_id": "3812c7f1-6008-45f5-83e3-186c86a1c8cc",
+      "claim_type": "fact",
+      "section": "三、收入预测与客户数假设问答（续）",
+      "subject": "v2.0 收入预测上调的驱动因素",
+      "predicate": "构成",
+      "object": "由客户数增长与订阅续费共同驱动，客单价假设并未上调，单位客户价值假设保持连续",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c026",
+      "doc_id": "d7-025",
+      "chunk_id": "039a3b80-7713-463a-be87-adb968e18d58",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "岚帆平台开发者席位订阅",
+      "predicate": "席位单价",
+      "object": "2.4万元/席/年",
+      "normalized": {
+        "value": "2.4",
+        "unit": "万元/席/年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c027",
+      "doc_id": "d7-025",
+      "chunk_id": "039a3b80-7713-463a-be87-adb968e18d58",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "岚帆平台客户级别",
+      "predicate": "平均客单价",
+      "object": "45.3万元",
+      "normalized": {
+        "value": "45.3",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "综合口径，由 PaaS 授权订阅、行业解决方案实施与交付、开发者生态与培训服务三块业务构成"
+    },
+    {
+      "claim_id": "d7-025-c028",
+      "doc_id": "d7-025",
+      "chunk_id": "039a3b80-7713-463a-be87-adb968e18d58",
+      "claim_type": "fact",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "客户平均客单价 45.3万元 与席位订阅单价",
+      "predicate": "口径关系",
+      "object": "两者口径不同，不应将 45.3万元 与席位单价直接相除推导席位数",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c029",
+      "doc_id": "d7-025",
+      "chunk_id": "039a3b80-7713-463a-be87-adb968e18d58",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "A轮融资额",
+      "predicate": "修订后融资金额",
+      "object": "12000万元",
+      "normalized": {
+        "value": "12000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "由 8000万元 提高至 12000万元"
+    },
+    {
+      "claim_id": "d7-025-c030",
+      "doc_id": "d7-025",
+      "chunk_id": "039a3b80-7713-463a-be87-adb968e18d58",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "A轮融资额",
+      "predicate": "融资额增加额",
+      "object": "4000万元",
+      "normalized": {
+        "value": "4000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "12000 - 8000 = 4000万元"
+    },
+    {
+      "claim_id": "d7-025-c031",
+      "doc_id": "d7-025",
+      "chunk_id": "039a3b80-7713-463a-be87-adb968e18d58",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "A轮融资额",
+      "predicate": "融资额增长率",
+      "object": "50%",
+      "normalized": {
+        "value": "50",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c032",
+      "doc_id": "d7-025",
+      "chunk_id": "039a3b80-7713-463a-be87-adb968e18d58",
+      "claim_type": "relation",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "闻嘉树",
+      "predicate": "担任角色",
+      "object": "对外路演主讲人与融资谈判负责人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c033",
+      "doc_id": "d7-025",
+      "chunk_id": "b958c59c-56e4-4c5e-a777-92f5ffd1ebc6",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "v2.0 口径下融资资金用途",
+      "predicate": "研发投入占比",
+      "object": "40%",
+      "normalized": {
+        "value": "40",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "资金用途分为研发投入、市场与生态投入、交付与运营投入、储备金四块，合计 100%"
+    },
+    {
+      "claim_id": "d7-025-c034",
+      "doc_id": "d7-025",
+      "chunk_id": "b958c59c-56e4-4c5e-a777-92f5ffd1ebc6",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "v2.0 口径下融资资金用途",
+      "predicate": "市场与生态投入占比",
+      "object": "30%",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c035",
+      "doc_id": "d7-025",
+      "chunk_id": "b958c59c-56e4-4c5e-a777-92f5ffd1ebc6",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "v2.0 口径下融资资金用途",
+      "predicate": "交付与运营投入占比",
+      "object": "20%",
+      "normalized": {
+        "value": "20",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c036",
+      "doc_id": "d7-025",
+      "chunk_id": "b958c59c-56e4-4c5e-a777-92f5ffd1ebc6",
+      "claim_type": "numeric",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "v2.0 口径下融资资金用途",
+      "predicate": "储备金占比",
+      "object": "10%",
+      "normalized": {
+        "value": "10",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c037",
+      "doc_id": "d7-025",
+      "chunk_id": "b958c59c-56e4-4c5e-a777-92f5ffd1ebc6",
+      "claim_type": "fact",
+      "section": "四、融资额与资金用途分配问答",
+      "subject": "10% 的储备金比例",
+      "predicate": "建立假设",
+      "object": "客户年流失率上限 8%、综合毛利率 74%",
+      "confidence": "high",
+      "notes": "现金流模型在客单价与流失率双变量敏感性分析下保持稳健"
+    },
+    {
+      "claim_id": "d7-025-c038",
+      "doc_id": "d7-025",
+      "chunk_id": "0988a3d5-d617-415e-8771-6b322d31875b",
+      "claim_type": "numeric",
+      "section": "五、研发占比与产品路线问答",
+      "subject": "研发投入占营收比例",
+      "predicate": "v2.0 口径下的比例",
+      "object": "45%",
+      "normalized": {
+        "value": "45",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "由 v1.0 的 38% 上调至 v2.0 的 45%"
+    },
+    {
+      "claim_id": "d7-025-c039",
+      "doc_id": "d7-025",
+      "chunk_id": "0988a3d5-d617-415e-8771-6b322d31875b",
+      "claim_type": "numeric",
+      "section": "五、研发占比与产品路线问答",
+      "subject": "研发投入占营收比例",
+      "predicate": "v1.0 口径下的比例",
+      "object": "38%",
+      "normalized": {
+        "value": "38",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c040",
+      "doc_id": "d7-025",
+      "chunk_id": "0988a3d5-d617-415e-8771-6b322d31875b",
+      "claim_type": "numeric",
+      "section": "五、研发占比与产品路线问答",
+      "subject": "岚帆平台",
+      "predicate": "单集群可支撑并发建模用户数",
+      "object": "8000人",
+      "normalized": {
+        "value": "8000",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": "核心模块包括表单建模、流程引擎、集成网关与权限中心四大块"
+    },
+    {
+      "claim_id": "d7-025-c041",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "numeric",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "岚桥软件 2028 年末员工总数规划（v2.0）",
+      "predicate": "规划员工总数",
+      "object": "210人",
+      "normalized": {
+        "value": "210",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c042",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "numeric",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "岚桥软件 2028 年末员工总数规划（v1.0）",
+      "predicate": "规划员工总数",
+      "object": "180人",
+      "normalized": {
+        "value": "180",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c043",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "fact",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "2028 年末员工规划增量",
+      "predicate": "主要投向",
+      "object": "引擎研发与生态交付岗位",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c044",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "temporal",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "成立日期",
+      "object": "2018-05-14",
+      "normalized": {
+        "value": "2018-05-14",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c045",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "fact",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "注册地与总部办公地",
+      "object": "均在鹭洲软件园，总部与研发中心均设于园区",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c046",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "fact",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "鹭洲软件园",
+      "predicate": "产业定位",
+      "object": "企业软件、云计算与人工智能应用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c047",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "fact",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "岚桥软件与鹭洲软件园",
+      "predicate": "共建",
+      "object": "低代码行业联合实验室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c048",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "fact",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "闻嘉树",
+      "predicate": "核心观点",
+      "object": "低代码不是取代程序员，而是重塑交付链路",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c049",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "numeric",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "闻嘉树",
+      "predicate": "年龄",
+      "object": "40 岁",
+      "normalized": {
+        "value": "40",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c050",
+      "doc_id": "d7-025",
+      "chunk_id": "190bf0bb-e7cc-4074-b30d-ef40457b1fca",
+      "claim_type": "fact",
+      "section": "公司概况（园区与人员规划）",
+      "subject": "闻嘉树",
+      "predicate": "职责",
+      "object": "负责公司战略、融资与核心客户关系",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c051",
+      "doc_id": "d7-025",
+      "chunk_id": "13c70242-7f91-448c-941d-200d6e0e0b94",
+      "claim_type": "numeric",
+      "section": "六、单位经济模型与流失率问答",
+      "subject": "综合毛利率（v2.0 预测）",
+      "predicate": "数值",
+      "object": "74%",
+      "normalized": {
+        "value": "74",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c052",
+      "doc_id": "d7-025",
+      "chunk_id": "13c70242-7f91-448c-941d-200d6e0e0b94",
+      "claim_type": "numeric",
+      "section": "六、单位经济模型与流失率问答",
+      "subject": "综合毛利率（v1.0 预测）",
+      "predicate": "数值",
+      "object": "72%",
+      "normalized": {
+        "value": "72",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c053",
+      "doc_id": "d7-025",
+      "chunk_id": "13c70242-7f91-448c-941d-200d6e0e0b94",
+      "claim_type": "numeric",
+      "section": "六、单位经济模型与流失率问答",
+      "subject": "v2.0 客户年流失率假设",
+      "predicate": "上限",
+      "object": "8%",
+      "normalized": {
+        "value": "8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c054",
+      "doc_id": "d7-025",
+      "chunk_id": "13c70242-7f91-448c-941d-200d6e0e0b94",
+      "claim_type": "fact",
+      "section": "六、单位经济模型与流失率问答",
+      "subject": "敏感性分析",
+      "predicate": "同时变动变量",
+      "object": "客单价与流失率两个变量",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c055",
+      "doc_id": "d7-025",
+      "chunk_id": "20a7514d-cb95-418f-9ca1-39b55916f1f4",
+      "claim_type": "temporal",
+      "section": "六、单位经济模型与流失率问答",
+      "subject": "岚桥软件商业计划书 v1.0",
+      "predicate": "发布日期",
+      "object": "2025-06-20",
+      "normalized": {
+        "value": "2025-06-20",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c056",
+      "doc_id": "d7-025",
+      "chunk_id": "20a7514d-cb95-418f-9ca1-39b55916f1f4",
+      "claim_type": "temporal",
+      "section": "六、单位经济模型与流失率问答",
+      "subject": "岚桥软件商业计划书 v2.0",
+      "predicate": "发布日期",
+      "object": "2025-09-15",
+      "normalized": {
+        "value": "2025-09-15",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c057",
+      "doc_id": "d7-025",
+      "chunk_id": "20a7514d-cb95-418f-9ca1-39b55916f1f4",
+      "claim_type": "temporal",
+      "section": "六、单位经济模型与流失率问答",
+      "subject": "岚帆平台",
+      "predicate": "首个商用版本发布年份",
+      "object": "2020 年",
+      "normalized": {
+        "value": "2020",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c058",
+      "doc_id": "d7-025",
+      "chunk_id": "20a7514d-cb95-418f-9ca1-39b55916f1f4",
+      "claim_type": "temporal",
+      "section": "六、单位经济模型与流失率问答",
+      "subject": "岚桥软件",
+      "predicate": "签约首批金融行业标杆客户年份",
+      "object": "2023 年",
+      "normalized": {
+        "value": "2023",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c059",
+      "doc_id": "d7-025",
+      "chunk_id": "20a7514d-cb95-418f-9ca1-39b55916f1f4",
+      "claim_type": "fact",
+      "section": "七、联系方式与信息披露声明",
+      "subject": "岚桥软件投资者关系",
+      "predicate": "邮箱",
+      "object": "ir@lanqiao.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-025-c060",
+      "doc_id": "d7-025",
+      "chunk_id": "20a7514d-cb95-418f-9ca1-39b55916f1f4",
+      "claim_type": "fact",
+      "section": "七、联系方式与信息披露声明",
+      "subject": "《岚桥软件商业计划书》v2.0",
+      "predicate": "编号",
+      "object": "岚计〔2025〕第021号",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

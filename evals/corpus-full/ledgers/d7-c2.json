@@ -1,0 +1,567 @@
+{
+  "cluster_id": "D7-c2",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "曜石新能源材料股份有限公司",
+      "short_name": "曜石新材",
+      "english_name": "Obsidian New Energy Materials Co., Ltd.",
+      "legal_name": "曜石新能源材料股份有限公司",
+      "aliases": [
+        "曜石新材",
+        "证券代码 688327",
+        "OBSD"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "公司简介": "虚构的A股科创板上市企业，主营锂离子电池正极材料、隔膜涂层材料与电池回收服务，总部位于临江市。",
+        "业务板块": [
+          "高镍正极材料（占收入主体）",
+          "隔膜涂层材料",
+          "电池回收与材料再生服务"
+        ],
+        "报告期": "2024-01-01 至 2024-12-31",
+        "上市信息": "2021-08-12 在科创板上市，总股本 400,000,000 股",
+        "治理要点": [
+          "董事会下设审计委员会",
+          "年度报告经第三届董事会第九次会议审议",
+          "会计师事务所：虚构的中衡诚联合会计师事务所"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "ONM-820 高镍正极材料",
+      "short_name": "ONM-820",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "ONM-820 型高镍三元正极"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "产品定位": "面向高能量密度动力电池的 8 系高镍三元正极材料，为公司第一大收入来源。",
+        "应用要点": [
+          "配套圆柱与软包电池",
+          "2024 年完成第二代表面包覆工艺导入",
+          "主要客户为头部动力电池厂商（虚构）"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "OCF-35 隔膜涂层材料",
+      "short_name": "OCF-35",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "OCF-35 型陶瓷涂层浆料"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "产品定位": "无机陶瓷隔膜涂层材料，提升隔膜耐热性与循环寿命，为公司第二大收入来源。",
+        "应用要点": [
+          "水性体系低排放",
+          "2024 年新增两条涂布配套产线",
+          "客户集中于隔膜与电池一体化厂商（虚构）"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "星洲新能源材料产业园",
+      "short_name": "星洲产业园",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "星洲基地"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "园区概况": "公司主要生产基地，位于虚构的临江市星洲新区，含正极材料车间、涂层材料车间与回收中试线。",
+        "关键节点": [
+          "2022-05-20 正极一期投产",
+          "2023-11-08 涂层二期投产",
+          "2024-09-15 回收中试线通过内部验收"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "沈砚清",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "董事长兼总经理"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "公司创始人，材料学博士，2016 年创立曜石新材前身曜石材料技术研究所，2021 年带领公司上市。",
+        "年报引语主题": [
+          "对 2024 年收入结构与研发投入的解读",
+          "对 2025 年产能与回收业务规划的展望"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "曜石新材 2024 年年度报告",
+      "short_name": "2024 年报",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "报告编号 NBR-2024-OBSD-002",
+        "v1.0 初版",
+        "v1.1 修订版"
+      ],
+      "version": "v1.1",
+      "attributes": {
+        "版本说明": "v1.0 于 2025-03-28 披露，v1.1 为修订版，修订营业收入、研发投入、资产负债率三项指标并同步更新附注与分部数据。",
+        "文档结构": [
+          "公司概况与治理",
+          "主要财务指标",
+          "经营情况讨论与分析",
+          "财务报表及附注",
+          "分部成本与毛利",
+          "2025 年度经营计划与预算"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年度营业收入（v1.0 初版）",
+      "value": 1020000000,
+      "unit": "元",
+      "source_doc": "d7-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年度营业收入（v1.1 修订版）",
+      "value": 1086000000,
+      "unit": "元",
+      "source_doc": "d7-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年度净利润",
+      "value": 92000000,
+      "unit": "元",
+      "source_doc": "d7-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年度研发投入（v1.0 初版）",
+      "value": 61200000,
+      "unit": "元",
+      "source_doc": "d7-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年度研发投入（v1.1 修订版）",
+      "value": 72500000,
+      "unit": "元",
+      "source_doc": "d7-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年末总资产",
+      "value": 2150000000,
+      "unit": "元",
+      "source_doc": "d7-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年末总负债（v1.0 口径）",
+      "value": 1044900000,
+      "unit": "元",
+      "source_doc": "d7-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年末总负债（v1.1 口径）",
+      "value": 995450000,
+      "unit": "元",
+      "source_doc": "d7-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年末资产负债率（v1.0）",
+      "value": 48.6,
+      "unit": "%",
+      "source_doc": "d7-006",
+      "derived_from": "(1044900000 / 2150000000) * 100 = 48.6%"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年末资产负债率（v1.1）",
+      "value": 46.3,
+      "unit": "%",
+      "source_doc": "d7-007",
+      "derived_from": "(995450000 / 2150000000) * 100 = 46.3%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "营业收入修订调增额",
+      "value": 66000000,
+      "unit": "元",
+      "source_doc": "d7-009",
+      "derived_from": "1086000000 - 1020000000 = 66000000"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "营业收入修订调整幅度",
+      "value": 6.47,
+      "unit": "%",
+      "source_doc": "d7-009",
+      "derived_from": "(1086000000 - 1020000000) / 1020000000 * 100 = 6.47%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "研发投入修订调增额",
+      "value": 11300000,
+      "unit": "元",
+      "source_doc": "d7-009",
+      "derived_from": "72500000 - 61200000 = 11300000"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "研发投入占营业收入比重（v1.0）",
+      "value": 6.0,
+      "unit": "%",
+      "source_doc": "d7-006",
+      "derived_from": "61200000 / 1020000000 * 100 = 6.0%"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "研发投入占营业收入比重（v1.1）",
+      "value": 6.68,
+      "unit": "%",
+      "source_doc": "d7-007",
+      "derived_from": "72500000 / 1086000000 * 100 = 6.68%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年度营业成本",
+      "value": 776490000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年度综合毛利率",
+      "value": 28.5,
+      "unit": "%",
+      "source_doc": "d7-008",
+      "derived_from": "(1086000000 - 776490000) / 1086000000 * 100 = 28.5%"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年度经营活动现金流量净额",
+      "value": 118000000,
+      "unit": "元",
+      "source_doc": "d7-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年基本每股收益",
+      "value": 0.23,
+      "unit": "元/股",
+      "source_doc": "d7-007",
+      "derived_from": "92000000 / 400000000 = 0.23"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年第一季度营业收入",
+      "value": 231000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年第二季度营业收入",
+      "value": 262000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年第三季度营业收入",
+      "value": 285000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年第四季度营业收入",
+      "value": 308000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "四季度营业收入合计校验",
+      "value": 1086000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": "231000000 + 262000000 + 285000000 + 308000000 = 1086000000"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "ONM-820 高镍正极材料板块收入",
+      "value": 612000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "OCF-35 隔膜涂层材料板块收入",
+      "value": 289000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "电池回收与材料再生服务板块收入",
+      "value": 185000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "三大板块收入合计校验",
+      "value": 1086000000,
+      "unit": "元",
+      "source_doc": "d7-008",
+      "derived_from": "612000000 + 289000000 + 185000000 = 1086000000"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "正极材料板块收入占比",
+      "value": 56.36,
+      "unit": "%",
+      "source_doc": "d7-008",
+      "derived_from": "612000000 / 1086000000 * 100 = 56.36%"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "隔膜涂层材料板块收入占比",
+      "value": 26.61,
+      "unit": "%",
+      "source_doc": "d7-008",
+      "derived_from": "289000000 / 1086000000 * 100 = 26.61%"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "回收服务板块收入占比",
+      "value": 17.04,
+      "unit": "%",
+      "source_doc": "d7-008",
+      "derived_from": "185000000 / 1086000000 * 100 = 17.04%"
+    },
+    {
+      "fact_id": "F32",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年末员工总数",
+      "value": 1240,
+      "unit": "人",
+      "source_doc": "d7-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2024年末研发人员数量",
+      "value": 186,
+      "unit": "人",
+      "source_doc": "d7-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "研发人员占员工总数比例",
+      "value": 15.0,
+      "unit": "%",
+      "source_doc": "d7-009",
+      "derived_from": "186 / 1240 * 100 = 15.0%"
+    },
+    {
+      "fact_id": "F35",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2025年度营业收入预算目标",
+      "value": 1250000000,
+      "unit": "元",
+      "source_doc": "d7-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2025年预算收入较2024年修订收入增长率",
+      "value": 15.1,
+      "unit": "%",
+      "source_doc": "d7-010",
+      "derived_from": "(1250000000 - 1086000000) / 1086000000 * 100 = 15.1%"
+    },
+    {
+      "fact_id": "F37",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2025年度研发投入预算",
+      "value": 88000000,
+      "unit": "元",
+      "source_doc": "d7-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "曜石新能源材料股份有限公司",
+      "predicate": "2025年研发预算较2024年修订研发投入增长率",
+      "value": 21.38,
+      "unit": "%",
+      "source_doc": "d7-010",
+      "derived_from": "(88000000 - 72500000) / 72500000 * 100 = 21.38%"
+    },
+    {
+      "fact_id": "F39",
+      "subject": "曜石新材 2024 年年度报告",
+      "predicate": "v1.0 初版披露日期",
+      "value": "2025-03-28",
+      "unit": "",
+      "source_doc": "d7-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F40",
+      "subject": "曜石新材 2024 年年度报告",
+      "predicate": "v1.1 修订版披露日期",
+      "value": "2025-04-18",
+      "unit": "",
+      "source_doc": "d7-009",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "2024年度营业收入",
+      "old_value": "1020000000 元",
+      "new_value": "1086000000 元"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "2024年度研发投入",
+      "old_value": "61200000 元",
+      "new_value": "72500000 元"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "2024年末资产负债率",
+      "old_value": "48.6%",
+      "new_value": "46.3%"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "报告披露日期",
+      "old_value": "2025-03-28",
+      "new_value": "2025-04-18"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d7-006",
+      "format": "xlsx",
+      "version": "v1.0",
+      "role": "initial_financial_statements"
+    },
+    {
+      "doc_id": "d7-007",
+      "format": "xlsx",
+      "version": "v1.1",
+      "role": "revised_financial_statements"
+    },
+    {
+      "doc_id": "d7-008",
+      "format": "xlsx",
+      "version": "v1.1",
+      "role": "segment_cost_worksheet"
+    },
+    {
+      "doc_id": "d7-009",
+      "format": "pdf",
+      "version": "v1.1",
+      "role": "annual_report_revised"
+    },
+    {
+      "doc_id": "d7-010",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "operating_analysis_and_budget"
+    }
+  ]
+}

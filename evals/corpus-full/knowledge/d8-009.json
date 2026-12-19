@@ -1,0 +1,1006 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-009",
+    "title": "星澜智造产业园2025年度产业综述：扶持资金增至8500万元、入驻企业达52家与产值就业目标",
+    "domain": "D8",
+    "sub_domain": "D8.1 地方与产业新闻",
+    "format": "md",
+    "doc_version": "2025",
+    "summary": "本文为星澜新城管理委员会发布的星澜智造产业园2025年度产业综述（虚构语料），回顾园区2024年4月开园以来的总体运行情况，介绍四大功能分区布局与产业生态培育工作，并阐述《星澜新城智能制造产业扶持办法》2025修订版的修订要点与资金安排。文中提及2024年度园区企业合计产值18.6亿元、带动就业4100人，扶持资金增至8500万元、入驻企业达52家等核心信息。",
+    "topics": [
+      "星澜智造产业园",
+      "产业扶持办法",
+      "2025年度产业综述",
+      "政策修订",
+      "园区运行数据",
+      "功能分区",
+      "产业扶持政策修订",
+      "设备购置补贴",
+      "扶持资金安排",
+      "入驻企业数据",
+      "产值与就业目标",
+      "扶持办法修订",
+      "企业申报与兑现",
+      "澜徽精工案例",
+      "扶持办法2025修订版",
+      "申报门槛下调",
+      "兑现周期压缩",
+      "工业软件首版次应用奖励"
+    ],
+    "entities": [
+      {
+        "name": "星澜智造产业园",
+        "type": "location",
+        "aliases": [
+          "星澜新城智能制造产业园",
+          "Xinglan Intelligent Manufacturing Park"
+        ]
+      },
+      {
+        "name": "星澜新城管理委员会",
+        "type": "organization",
+        "aliases": [
+          "星澜管委会"
+        ]
+      },
+      {
+        "name": "《星澜新城智能制造产业扶持办法》",
+        "type": "publication",
+        "aliases": [
+          "扶持办法",
+          "星澜智造扶持办法",
+          "扶持办法（2024版）",
+          "扶持办法（2025修订版）"
+        ]
+      },
+      {
+        "name": "陆知远",
+        "type": "person",
+        "aliases": [
+          "管委会产业发展局局长兼新闻发言人"
+        ]
+      },
+      {
+        "name": "精密装备制造区",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "工业软件与控制系统中试区",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "共享检测认证中心",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "企业孵化楼",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "管委会",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "澜徽精工装备有限公司",
+        "type": "organization",
+        "aliases": [
+          "澜徽精工",
+          "Lanhui Precision Equipment Co., Ltd."
+        ]
+      },
+      {
+        "name": "扶持办法",
+        "type": "publication",
+        "aliases": [
+          "扶持办法（2024版）",
+          "2025修订版"
+        ]
+      },
+      {
+        "name": "澜徽精工",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "星澜管委会",
+        "type": "organization",
+        "aliases": [
+          "星澜智造产业园管委会"
+        ]
+      },
+      {
+        "name": "扶持办法（2025修订版）",
+        "type": "publication",
+        "aliases": [
+          "2025修订版"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-03",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2025年度"
+    },
+    "sections": [
+      {
+        "heading": "一、年度总体情况",
+        "chunk_ids": [
+          "1a1a6d66-6f85-48fc-b76c-9ad1a02156ee"
+        ]
+      },
+      {
+        "heading": "二、政策修订要点与资金安排",
+        "chunk_ids": [
+          "92c1bd99-60ea-48da-b980-59c9ebc76428"
+        ]
+      },
+      {
+        "heading": "政策修订对比（设备购置补贴、申报门槛、兑现周期、新增条款）",
+        "chunk_ids": [
+          "b59d9656-e039-4607-a62a-fed5a806b2ea"
+        ]
+      },
+      {
+        "heading": "资金安排",
+        "chunk_ids": [
+          "43eea3bb-09d0-4e39-930d-30a35cdc0b49"
+        ]
+      },
+      {
+        "heading": "三、入驻企业与产值就业数据",
+        "chunk_ids": [
+          "498d0be2-e925-4d5d-8dd8-eab3fb70b225"
+        ]
+      },
+      {
+        "heading": "三（产值与就业目标解读，本批 chunk 起始部分）",
+        "chunk_ids": [
+          "93970040-cbd0-4f2b-8b30-779dea929484"
+        ]
+      },
+      {
+        "heading": "四、企业申报与兑现情况",
+        "chunk_ids": [
+          "93970040-cbd0-4f2b-8b30-779dea929484",
+          "86c30d5e-e154-4a70-87bc-25c4c4e0f132"
+        ]
+      },
+      {
+        "heading": "五、澜徽精工案例：补贴与设备更新",
+        "chunk_ids": [
+          "86c30d5e-e154-4a70-87bc-25c4c4e0f132",
+          "8278586b-ee64-4d93-bf84-480528fd7010"
+        ]
+      },
+      {
+        "heading": "六、2025年展望",
+        "chunk_ids": [
+          "443683cb-af15-496f-b2fe-bdc97415a081",
+          "add24adf-f870-4e00-8aeb-86aa64b7b6e1",
+          "c359a94b-efc2-41b1-9c48-c02b4028ba6c"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-009-c001",
+      "doc_id": "d8-009",
+      "chunk_id": "1a1a6d66-6f85-48fc-b76c-9ad1a02156ee",
+      "claim_type": "fact",
+      "section": "一、年度总体情况",
+      "subject": "星澜智造产业园",
+      "predicate": "发布单位",
+      "object": "星澜新城管理委员会",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c002",
+      "doc_id": "d8-009",
+      "chunk_id": "1a1a6d66-6f85-48fc-b76c-9ad1a02156ee",
+      "claim_type": "temporal",
+      "section": "一、年度总体情况",
+      "subject": "本综述（d8-009）",
+      "predicate": "发布时间",
+      "object": "2025年3月",
+      "normalized": {
+        "value": "2025-03"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c003",
+      "doc_id": "d8-009",
+      "chunk_id": "1a1a6d66-6f85-48fc-b76c-9ad1a02156ee",
+      "claim_type": "numeric",
+      "section": "一、年度总体情况",
+      "subject": "星澜智造产业园",
+      "predicate": "园区规划面积",
+      "object": "约3.2平方公里",
+      "normalized": {
+        "value": "3.2",
+        "unit": "平方公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c004",
+      "doc_id": "d8-009",
+      "chunk_id": "1a1a6d66-6f85-48fc-b76c-9ad1a02156ee",
+      "claim_type": "temporal",
+      "section": "一、年度总体情况",
+      "subject": "星澜智造产业园",
+      "predicate": "开园日期",
+      "object": "2024-04-18",
+      "normalized": {
+        "value": "2024-04-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c005",
+      "doc_id": "d8-009",
+      "chunk_id": "1a1a6d66-6f85-48fc-b76c-9ad1a02156ee",
+      "claim_type": "numeric",
+      "section": "一、年度总体情况",
+      "subject": "星澜智造产业园开园时首批入驻企业数",
+      "predicate": "入驻企业数量",
+      "object": "36家",
+      "normalized": {
+        "value": "36",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c006",
+      "doc_id": "d8-009",
+      "chunk_id": "1a1a6d66-6f85-48fc-b76c-9ad1a02156ee",
+      "claim_type": "fact",
+      "section": "一、年度总体情况",
+      "subject": "星澜智造产业园首批入驻企业",
+      "predicate": "涵盖主体类型",
+      "object": "高端装备整机厂、核心零部件供应商、工业软件开发企业与第三方检测机构四类主体",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c007",
+      "doc_id": "d8-009",
+      "chunk_id": "1a1a6d66-6f85-48fc-b76c-9ad1a02156ee",
+      "claim_type": "fact",
+      "section": "一、年度总体情况",
+      "subject": "星澜智造产业园",
+      "predicate": "开园当日安排",
+      "object": "星澜新城管理委员会同步发布园区首份产业扶持政策，实现\"开园即有政策、入驻即有支持\"",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c008",
+      "doc_id": "d8-009",
+      "chunk_id": "098366df-52ea-442d-bfdd-8e993ea89cd6",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "星澜智造产业园",
+      "predicate": "功能分区布局",
+      "object": "精密装备制造区、工业软件与控制系统中试区、共享检测认证中心、企业孵化楼四大功能分区",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c009",
+      "doc_id": "d8-009",
+      "chunk_id": "098366df-52ea-442d-bfdd-8e993ea89cd6",
+      "claim_type": "temporal",
+      "section": "n/a",
+      "subject": "星澜新城管理委员会",
+      "predicate": "成立日期",
+      "object": "2019年3月15日",
+      "normalized": {
+        "value": "2019-03-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c010",
+      "doc_id": "d8-009",
+      "chunk_id": "098366df-52ea-442d-bfdd-8e993ea89cd6",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "星澜新城管理委员会",
+      "predicate": "办公地点",
+      "object": "星澜智造产业园综合服务楼",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c011",
+      "doc_id": "d8-009",
+      "chunk_id": "098366df-52ea-442d-bfdd-8e993ea89cd6",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "星澜新城管理委员会产业发展局局长兼新闻发言人",
+      "predicate": "姓名",
+      "object": "陆知远",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c012",
+      "doc_id": "d8-009",
+      "chunk_id": "92c1bd99-60ea-48da-b980-59c9ebc76428",
+      "claim_type": "numeric",
+      "section": "二、政策修订要点与资金安排",
+      "subject": "2024年度园区企业合计产值",
+      "predicate": "产值",
+      "object": "18.6亿元",
+      "normalized": {
+        "value": "18.6",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c013",
+      "doc_id": "d8-009",
+      "chunk_id": "92c1bd99-60ea-48da-b980-59c9ebc76428",
+      "claim_type": "numeric",
+      "section": "二、政策修订要点与资金安排",
+      "subject": "2024年度园区带动就业",
+      "predicate": "就业人数",
+      "object": "4100人",
+      "normalized": {
+        "value": "4100",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c014",
+      "doc_id": "d8-009",
+      "chunk_id": "92c1bd99-60ea-48da-b980-59c9ebc76428",
+      "claim_type": "fact",
+      "section": "二、政策修订要点与资金安排",
+      "subject": "《星澜新城智能制造产业扶持办法》原版",
+      "predicate": "发布日期",
+      "object": "2024-04-18（与园区开园同日，即\"扶持办法（2024版）\"）",
+      "normalized": {
+        "value": "2024-04-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c015",
+      "doc_id": "d8-009",
+      "chunk_id": "92c1bd99-60ea-48da-b980-59c9ebc76428",
+      "claim_type": "temporal",
+      "section": "二、政策修订要点与资金安排",
+      "subject": "扶持办法（2025修订版）",
+      "predicate": "发布日期",
+      "object": "2025-03-10",
+      "normalized": {
+        "value": "2025-03-10"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c016",
+      "doc_id": "d8-009",
+      "chunk_id": "92c1bd99-60ea-48da-b980-59c9ebc76428",
+      "claim_type": "fact",
+      "section": "二、政策修订要点与资金安排",
+      "subject": "扶持办法的政策结构",
+      "predicate": "章节数与构成",
+      "object": "共六章：总则、支持范围与门槛、补贴标准与计算方式、申报与审核流程、资金兑现与监督、附则",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c017",
+      "doc_id": "d8-009",
+      "chunk_id": "b59d9656-e039-4607-a62a-fed5a806b2ea",
+      "claim_type": "numeric",
+      "section": "政策修订对比",
+      "subject": "设备购置补贴比例（2024版）",
+      "predicate": "补贴比例",
+      "object": "8%",
+      "normalized": {
+        "value": "8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c018",
+      "doc_id": "d8-009",
+      "chunk_id": "b59d9656-e039-4607-a62a-fed5a806b2ea",
+      "claim_type": "numeric",
+      "section": "政策修订对比",
+      "subject": "设备购置补贴比例（2025修订版）",
+      "predicate": "补贴比例",
+      "object": "12%",
+      "normalized": {
+        "value": "12",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "由8%提高至12%，提升4个百分点，相对提升幅度为50%"
+    },
+    {
+      "claim_id": "d8-009-c019",
+      "doc_id": "d8-009",
+      "chunk_id": "b59d9656-e039-4607-a62a-fed5a806b2ea",
+      "claim_type": "numeric",
+      "section": "政策修订对比",
+      "subject": "申报门槛（2024版）",
+      "predicate": "上年度产值要求",
+      "object": "不低于3000万元",
+      "normalized": {
+        "value": "3000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c020",
+      "doc_id": "d8-009",
+      "chunk_id": "b59d9656-e039-4607-a62a-fed5a806b2ea",
+      "claim_type": "numeric",
+      "section": "政策修订对比",
+      "subject": "申报门槛（2025修订版）",
+      "predicate": "上年度产值要求",
+      "object": "不低于2000万元",
+      "normalized": {
+        "value": "2000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c021",
+      "doc_id": "d8-009",
+      "chunk_id": "b59d9656-e039-4607-a62a-fed5a806b2ea",
+      "claim_type": "numeric",
+      "section": "政策修订对比",
+      "subject": "补贴资金兑现周期（2024版）",
+      "predicate": "兑现周期",
+      "object": "90个工作日",
+      "normalized": {
+        "value": "90",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c022",
+      "doc_id": "d8-009",
+      "chunk_id": "b59d9656-e039-4607-a62a-fed5a806b2ea",
+      "claim_type": "numeric",
+      "section": "政策修订对比",
+      "subject": "补贴资金兑现周期（2025修订版）",
+      "predicate": "兑现周期",
+      "object": "45个工作日",
+      "normalized": {
+        "value": "45",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": "由90个工作日压缩至45个工作日，压缩幅度为50%"
+    },
+    {
+      "claim_id": "d8-009-c023",
+      "doc_id": "d8-009",
+      "chunk_id": "b59d9656-e039-4607-a62a-fed5a806b2ea",
+      "claim_type": "numeric",
+      "section": "政策修订对比",
+      "subject": "2025修订版新增的工业软件首版次应用奖励",
+      "predicate": "单个项目奖励上限",
+      "object": "300万元",
+      "normalized": {
+        "value": "300",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "2024版中无此条款，2025修订版新增"
+    },
+    {
+      "claim_id": "d8-009-c024",
+      "doc_id": "d8-009",
+      "chunk_id": "43eea3bb-09d0-4e39-930d-30a35cdc0b49",
+      "claim_type": "numeric",
+      "section": "资金安排",
+      "subject": "2024年度扶持资金总盘子",
+      "predicate": "资金总额",
+      "object": "6000万元",
+      "normalized": {
+        "value": "6000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c025",
+      "doc_id": "d8-009",
+      "chunk_id": "43eea3bb-09d0-4e39-930d-30a35cdc0b49",
+      "claim_type": "numeric",
+      "section": "资金安排",
+      "subject": "2025年度扶持资金总盘子",
+      "predicate": "资金总额",
+      "object": "8500万元",
+      "normalized": {
+        "value": "8500",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "较2024年增加2500万元，增长率为41.7%"
+    },
+    {
+      "claim_id": "d8-009-c026",
+      "doc_id": "d8-009",
+      "chunk_id": "43eea3bb-09d0-4e39-930d-30a35cdc0b49",
+      "claim_type": "fact",
+      "section": "资金安排",
+      "subject": "陆知远",
+      "predicate": "关于政策修订出发点的表述",
+      "object": "对中小企业的倾斜",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c027",
+      "doc_id": "d8-009",
+      "chunk_id": "498d0be2-e925-4d5d-8dd8-eab3fb70b225",
+      "claim_type": "numeric",
+      "section": "三、入驻企业与产值就业数据",
+      "subject": "星澜智造产业园入驻企业总数（截至2025年3月修订通报发布时）",
+      "predicate": "入驻企业总数",
+      "object": "52家",
+      "normalized": {
+        "value": "52",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": "较开园时的36家新增16家，增长率约为44.4%"
+    },
+    {
+      "claim_id": "d8-009-c028",
+      "doc_id": "d8-009",
+      "chunk_id": "498d0be2-e925-4d5d-8dd8-eab3fb70b225",
+      "claim_type": "numeric",
+      "section": "三、入驻企业与产值就业数据",
+      "subject": "园区企业合计产值（2024年度）",
+      "predicate": "合计产值",
+      "object": "18.6亿元",
+      "normalized": {
+        "value": "18.6",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c029",
+      "doc_id": "d8-009",
+      "chunk_id": "498d0be2-e925-4d5d-8dd8-eab3fb70b225",
+      "claim_type": "numeric",
+      "section": "三、入驻企业与产值就业数据",
+      "subject": "园区企业合计产值目标（2025年度）",
+      "predicate": "产值目标",
+      "object": "24.0亿元",
+      "normalized": {
+        "value": "24.0",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": "目标增长率约为29.0%"
+    },
+    {
+      "claim_id": "d8-009-c030",
+      "doc_id": "d8-009",
+      "chunk_id": "498d0be2-e925-4d5d-8dd8-eab3fb70b225",
+      "claim_type": "numeric",
+      "section": "三、入驻企业与产值就业数据",
+      "subject": "园区带动就业（2024年度）",
+      "predicate": "带动就业人数",
+      "object": "4100人",
+      "normalized": {
+        "value": "4100",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c031",
+      "doc_id": "d8-009",
+      "chunk_id": "498d0be2-e925-4d5d-8dd8-eab3fb70b225",
+      "claim_type": "numeric",
+      "section": "三、入驻企业与产值就业数据",
+      "subject": "园区预期带动就业（2025年度）",
+      "predicate": "预期带动就业人数",
+      "object": "5300人",
+      "normalized": {
+        "value": "5300",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": "预期新增就业1200人"
+    },
+    {
+      "claim_id": "d8-009-c032",
+      "doc_id": "d8-009",
+      "chunk_id": "93970040-cbd0-4f2b-8b30-779dea929484",
+      "claim_type": "numeric",
+      "section": "三（产值与就业目标解读，本批 chunk 起始部分）",
+      "subject": "产值目标增长",
+      "predicate": "增长幅度",
+      "object": "29.0%",
+      "normalized": {
+        "value": "29.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c033",
+      "doc_id": "d8-009",
+      "chunk_id": "93970040-cbd0-4f2b-8b30-779dea929484",
+      "claim_type": "numeric",
+      "section": "三（产值与就业目标解读，本批 chunk 起始部分）",
+      "subject": "新增就业预期",
+      "predicate": "新增就业人数",
+      "object": "1200人",
+      "normalized": {
+        "value": "1200",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c034",
+      "doc_id": "d8-009",
+      "chunk_id": "93970040-cbd0-4f2b-8b30-779dea929484",
+      "claim_type": "numeric",
+      "section": "三（产值与就业目标解读，本批 chunk 起始部分）",
+      "subject": "新增入驻企业",
+      "predicate": "新增企业数量",
+      "object": "16家",
+      "normalized": {
+        "value": "16",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": "原文称新增的16家企业"
+    },
+    {
+      "claim_id": "d8-009-c035",
+      "doc_id": "d8-009",
+      "chunk_id": "93970040-cbd0-4f2b-8b30-779dea929484",
+      "claim_type": "fact",
+      "section": "三（产值与就业目标解读，本批 chunk 起始部分）",
+      "subject": "园区产业生态培育思路",
+      "predicate": "培育思路",
+      "object": "以政策引企业、以配套留企业、以链条强企业",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c036",
+      "doc_id": "d8-009",
+      "chunk_id": "93970040-cbd0-4f2b-8b30-779dea929484",
+      "claim_type": "numeric",
+      "section": "四、企业申报与兑现情况",
+      "subject": "2024年度扶持办法（2024版）申报",
+      "predicate": "申报通过企业数",
+      "object": "21家",
+      "normalized": {
+        "value": "21",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c037",
+      "doc_id": "d8-009",
+      "chunk_id": "93970040-cbd0-4f2b-8b30-779dea929484",
+      "claim_type": "numeric",
+      "section": "四、企业申报与兑现情况",
+      "subject": "2024年度申报通过率",
+      "predicate": "申报通过率",
+      "object": "约58.3%",
+      "normalized": {
+        "value": "58.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c038",
+      "doc_id": "d8-009",
+      "chunk_id": "93970040-cbd0-4f2b-8b30-779dea929484",
+      "claim_type": "numeric",
+      "section": "四、企业申报与兑现情况",
+      "subject": "扶持办法（2024版）申报门槛",
+      "predicate": "上年度产值申报门槛",
+      "object": "3000万元",
+      "normalized": {
+        "value": "3000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c039",
+      "doc_id": "d8-009",
+      "chunk_id": "93970040-cbd0-4f2b-8b30-779dea929484",
+      "claim_type": "numeric",
+      "section": "四、企业申报与兑现情况",
+      "subject": "扶持办法2025修订版申报门槛",
+      "predicate": "上年度产值申报门槛",
+      "object": "2000万元",
+      "normalized": {
+        "value": "2000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c040",
+      "doc_id": "d8-009",
+      "chunk_id": "86c30d5e-e154-4a70-87bc-25c4c4e0f132",
+      "claim_type": "numeric",
+      "section": "四、企业申报与兑现情况",
+      "subject": "2024年度企业对兑现服务的满意率",
+      "predicate": "满意率",
+      "object": "87.5%",
+      "normalized": {
+        "value": "87.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c041",
+      "doc_id": "d8-009",
+      "chunk_id": "86c30d5e-e154-4a70-87bc-25c4c4e0f132",
+      "claim_type": "numeric",
+      "section": "四、企业申报与兑现情况",
+      "subject": "2024版兑现周期",
+      "predicate": "兑现周期",
+      "object": "90个工作日",
+      "normalized": {
+        "value": "90",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c042",
+      "doc_id": "d8-009",
+      "chunk_id": "86c30d5e-e154-4a70-87bc-25c4c4e0f132",
+      "claim_type": "numeric",
+      "section": "四、企业申报与兑现情况",
+      "subject": "2025修订版兑现周期",
+      "predicate": "兑现周期",
+      "object": "45个工作日",
+      "normalized": {
+        "value": "45",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c043",
+      "doc_id": "d8-009",
+      "chunk_id": "86c30d5e-e154-4a70-87bc-25c4c4e0f132",
+      "claim_type": "fact",
+      "section": "五、澜徽精工案例：补贴与设备更新",
+      "subject": "澜徽精工装备有限公司",
+      "predicate": "业务板块",
+      "object": "五轴精密加工设备与自动化产线集成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c044",
+      "doc_id": "d8-009",
+      "chunk_id": "8278586b-ee64-4d93-bf84-480528fd7010",
+      "claim_type": "numeric",
+      "section": "五、澜徽精工案例：补贴与设备更新",
+      "subject": "澜徽精工2024年度购置设备金额",
+      "predicate": "购置设备金额",
+      "object": "1200万元",
+      "normalized": {
+        "value": "1200",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c045",
+      "doc_id": "d8-009",
+      "chunk_id": "8278586b-ee64-4d93-bf84-480528fd7010",
+      "claim_type": "numeric",
+      "section": "五、澜徽精工案例：补贴与设备更新",
+      "subject": "澜徽精工2024版设备购置补贴",
+      "predicate": "补贴比例",
+      "object": "8%",
+      "normalized": {
+        "value": "8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c046",
+      "doc_id": "d8-009",
+      "chunk_id": "8278586b-ee64-4d93-bf84-480528fd7010",
+      "claim_type": "numeric",
+      "section": "五、澜徽精工案例：补贴与设备更新",
+      "subject": "澜徽精工2024版设备购置补贴",
+      "predicate": "实际获得补贴金额",
+      "object": "96万元",
+      "normalized": {
+        "value": "96",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c047",
+      "doc_id": "d8-009",
+      "chunk_id": "8278586b-ee64-4d93-bf84-480528fd7010",
+      "claim_type": "numeric",
+      "section": "五、澜徽精工案例：补贴与设备更新",
+      "subject": "扶持办法2025修订版补贴比例",
+      "predicate": "补贴比例",
+      "object": "12%",
+      "normalized": {
+        "value": "12",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c048",
+      "doc_id": "d8-009",
+      "chunk_id": "8278586b-ee64-4d93-bf84-480528fd7010",
+      "claim_type": "numeric",
+      "section": "五、澜徽精工案例：补贴与设备更新",
+      "subject": "按2025修订版12%比例同口径测算",
+      "predicate": "1200万元设备购置可获补贴金额",
+      "object": "144万元",
+      "normalized": {
+        "value": "144",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c049",
+      "doc_id": "d8-009",
+      "chunk_id": "8278586b-ee64-4d93-bf84-480528fd7010",
+      "claim_type": "numeric",
+      "section": "五、澜徽精工案例：补贴与设备更新",
+      "subject": "澜徽精工新旧比例下补贴差额",
+      "predicate": "补贴差额",
+      "object": "48万元",
+      "normalized": {
+        "value": "48",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c050",
+      "doc_id": "d8-009",
+      "chunk_id": "443683cb-af15-496f-b2fe-bdc97415a081",
+      "claim_type": "fact",
+      "section": "六、2025年展望",
+      "subject": "澜徽精工的设备更新计划",
+      "predicate": "推进周期变化",
+      "object": "原本分两年推进的设备更新计划得以在一年内落地",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c051",
+      "doc_id": "d8-009",
+      "chunk_id": "443683cb-af15-496f-b2fe-bdc97415a081",
+      "claim_type": "fact",
+      "section": "六、2025年展望",
+      "subject": "澜徽精工的子公司",
+      "predicate": "与申报门槛下调的关系",
+      "object": "成为门槛下调的直接受益者，将围绕零部件加工环节的设备购置准备2025年度申报材料",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c052",
+      "doc_id": "d8-009",
+      "chunk_id": "add24adf-f870-4e00-8aeb-86aa64b7b6e1",
+      "claim_type": "numeric",
+      "section": "六、2025年展望",
+      "subject": "设备购置补贴比例",
+      "predicate": "由2024版提高至2025修订版",
+      "object": "由8%提高至12%",
+      "normalized": {
+        "value_old": "8%",
+        "value_new": "12%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c053",
+      "doc_id": "d8-009",
+      "chunk_id": "add24adf-f870-4e00-8aeb-86aa64b7b6e1",
+      "claim_type": "numeric",
+      "section": "六、2025年展望",
+      "subject": "申报门槛",
+      "predicate": "由2024版下调至2025修订版",
+      "object": "由3000万元下调至2000万元",
+      "normalized": {
+        "value_old": "3000万元",
+        "value_new": "2000万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-009-c054",
+      "doc_id": "d8-009",
+      "chunk_id": "add24adf-f870-4e00-8aeb-86aa64b7b6e1",
+      "claim_type": "temporal",
+      "section": "六、2025年展望",
+      "subject": "兑现周期",
+      "predicate": "由2024版压缩至2025修订版",
+      "object": "由90个工作日压缩至45个工作日",
+      "normalized": {
+        "value_old": "90个工作日",
+        "value_new": "45个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

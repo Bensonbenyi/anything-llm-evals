@@ -1,0 +1,284 @@
+{
+  "corpus_id": "corpus-robustness-32bb3efd4807",
+  "corpus": "corpus-robustness",
+  "corpus_version": "v1",
+  "created_at": "2026-12-18T04:11:46.644Z",
+  "id_recipe": "sha256(JSON.stringify({files_total_sha256, chunking, embedding, chunk_count})).slice(0,12); created_at is excluded so reruns with the same corpus and parameters stay stable",
+  "files_total_sha256": "c9852de86b4cb54a8a9e50185ca7a9611b20c8fd94c2d7b12565fca87cc4a5af",
+  "files": {
+    "count": 51,
+    "per_file": [
+      {
+        "id": "d1-042",
+        "path": "files/base/d1-042.docx",
+        "sha256": "27695857b364976fd56734a115f44e64496feabc1a0f8acbf9ab60f1ebf3d6ce"
+      },
+      {
+        "id": "d1-043",
+        "path": "files/base/d1-043.xlsx",
+        "sha256": "1e262e956d1b2ad1902a4c593f8e6b692ca777829b1a46c14c3e36f8c3875b5a"
+      },
+      {
+        "id": "d1-044",
+        "path": "files/base/d1-044.xlsx",
+        "sha256": "550d4d086c372c89153416904fd12575ad46fa03b5c236d86fa4c4c412d755af"
+      },
+      {
+        "id": "d2-001",
+        "path": "files/base/d2-001.xlsx",
+        "sha256": "b930bb80adada2e35f79deb13b399faf65db83448dd741083b29c26ae7ffc22a"
+      },
+      {
+        "id": "d2-002",
+        "path": "files/base/d2-002.pdf",
+        "sha256": "9c3c814b6f5bbccdda7f0b866b0d22c0cf79c3d36cad79550ae8dd3403cdad8d"
+      },
+      {
+        "id": "d2-003",
+        "path": "files/base/d2-003.docx",
+        "sha256": "168d7cec1b3c9d0357c0a3595d7a4f9362b35c87ae404066aa5f4494fa5cb51a"
+      },
+      {
+        "id": "d2-005",
+        "path": "files/base/d2-005.md",
+        "sha256": "d7ea5e5d32c4a904f8b52585408e99121b3f7b1f381865ddc0c80776615f9335"
+      },
+      {
+        "id": "d3-006",
+        "path": "files/base/d3-006.pdf",
+        "sha256": "e0c7901bded743adc0627ae6b8db003b6368a4a5d6a3c4fd19f1870118267688"
+      },
+      {
+        "id": "d3-009",
+        "path": "files/base/d3-009.md",
+        "sha256": "a07ec0b36cd86eff03447877192d5fb9ea6658e76c2fae79d4d67bf2b9fd39dc"
+      },
+      {
+        "id": "d3-010",
+        "path": "files/base/d3-010.xlsx",
+        "sha256": "9b433f9ac12c3d7ea63922b40b681d47fd27bfa396e2ddee7d23db15d1560f5d"
+      },
+      {
+        "id": "d3-011",
+        "path": "files/base/d3-011.pdf",
+        "sha256": "8d28abd3e59f2258e0beee671f76c8277f896328d1af01f54231b247fd43b22d"
+      },
+      {
+        "id": "d3-015",
+        "path": "files/base/d3-015.xlsx",
+        "sha256": "25e5ebdbb2dbedc2be3876f20b5d8b24d09bc4d0c9229cb150c170da785cb65b"
+      },
+      {
+        "id": "d4-005",
+        "path": "files/base/d4-005.xlsx",
+        "sha256": "c22c08bb4844cf83b43ed617e31332cc5e196bcd1e797223176bf6f6bb538960"
+      },
+      {
+        "id": "d4-010",
+        "path": "files/base/d4-010.xlsx",
+        "sha256": "864f6d07a9c8040584ce601704d576752ddc86269fcd46a47448b98853eed058"
+      },
+      {
+        "id": "d4-011",
+        "path": "files/base/d4-011.pdf",
+        "sha256": "4d5314a98c75a11bc465d80c79da6b4b5b0887afc14d3ce6577a05056950f0fe"
+      },
+      {
+        "id": "d4-013",
+        "path": "files/base/d4-013.md",
+        "sha256": "d2d23e0efd5c967a6cb760b7997d1a99bae2f7f31a0dedc2465f9d7ba8c371e0"
+      },
+      {
+        "id": "d4-018",
+        "path": "files/base/d4-018.md",
+        "sha256": "2cedd0725ffc97d4ff37a2a35baba82961da6c60985078e7d15bc841c7025caf"
+      },
+      {
+        "id": "d4-019",
+        "path": "files/base/d4-019.md",
+        "sha256": "85bcccb31b87ef0c03afd9a94187986e325f5b17ebc8984b0801b08b278f194f"
+      },
+      {
+        "id": "d5-001",
+        "path": "files/base/d5-001.pdf",
+        "sha256": "e01b88b1563b0c5a869e28ae58eeeb49d1d443b76909968215f74de746553f56"
+      },
+      {
+        "id": "d5-002",
+        "path": "files/base/d5-002.docx",
+        "sha256": "817d61eebba9b18dc239fc87fa4e7f7ab8d53b963458375a34f590740d9011e4"
+      },
+      {
+        "id": "d5-005",
+        "path": "files/base/d5-005.md",
+        "sha256": "afdc0d96690268caca31fc410b85280876df6195fef842d589b7c6b11c051d2e"
+      },
+      {
+        "id": "d5-011",
+        "path": "files/base/d5-011.pdf",
+        "sha256": "914c924c22cbb2b9a95d2288b0156aee70455b825616d46a62b44fb4a8e03626"
+      },
+      {
+        "id": "d5-014",
+        "path": "files/base/d5-014.md",
+        "sha256": "5cd69d475fb4702fa01ee8e5d2703a71b172538c13d0338599b3bc6cc542cbdd"
+      },
+      {
+        "id": "d6-002",
+        "path": "files/base/d6-002.pdf",
+        "sha256": "23cbab528a78b3fcccb41c735a0ee84db7fb7f624ab14b7f71adf6c89c2cff51"
+      },
+      {
+        "id": "d6-003",
+        "path": "files/base/d6-003.docx",
+        "sha256": "3ec3750133e0522e9578db8654362d761a138cad829b5b6f431522c5976aeab0"
+      },
+      {
+        "id": "d6-010",
+        "path": "files/base/d6-010.xlsx",
+        "sha256": "99485e4723a73de1c366a97e19a1d58ef4febb7e90e70397fe0949ab236be88d"
+      },
+      {
+        "id": "d6-016",
+        "path": "files/base/d6-016.pdf",
+        "sha256": "76982824f95afb53e801da969c6ed2715c5d925400aa4d3b9e7ef5a6fca8a062"
+      },
+      {
+        "id": "d6-018",
+        "path": "files/base/d6-018.md",
+        "sha256": "cabc99ce9308284b83eeec12e3876ecb608421a414c9b1b883329dad7cf964e0"
+      },
+      {
+        "id": "d7-004",
+        "path": "files/base/d7-004.pdf",
+        "sha256": "cfc5903720bdb8619954d4d2778246b0f5855b8322cf59c2a7c0819a7c9b2357"
+      },
+      {
+        "id": "d7-006",
+        "path": "files/base/d7-006.xlsx",
+        "sha256": "fbde20d9c9f74599ffa7ea626292237a3dfc145dc554a3026bfc654b79c8152b"
+      },
+      {
+        "id": "d7-009",
+        "path": "files/base/d7-009.pdf",
+        "sha256": "0bf4a5241bd0b8696739d20c6ae8f0e92a47d0b0542369687fc3da5e9847de77"
+      },
+      {
+        "id": "d7-023",
+        "path": "files/base/d7-023.docx",
+        "sha256": "3cfad0032660382b671fb001a37b4b982270fe7ff27d6a1bf86175e0b5ae2be9"
+      },
+      {
+        "id": "d7-025",
+        "path": "files/base/d7-025.md",
+        "sha256": "ba20d950208c16be703b3421657a013ebf46b05d28d3c67905f7a62203a43bc3"
+      },
+      {
+        "id": "d8-011",
+        "path": "files/base/d8-011.pdf",
+        "sha256": "ae94af4e8312da8c711e9da4e624c8dbd6e6b24358f867fa5e2c55bf1072ed4a"
+      },
+      {
+        "id": "d8-012",
+        "path": "files/base/d8-012.pdf",
+        "sha256": "9317341f85631faf220e0b4803de7427f953c3bf19bd4a0163a5fb1f6b9cb7f3"
+      },
+      {
+        "id": "d8-030",
+        "path": "files/base/d8-030.xlsx",
+        "sha256": "eb957e23f02c7a20d187556ef7ab8170babe6e5185cc9601587b429d0d9d170c"
+      },
+      {
+        "id": "d8-035",
+        "path": "files/base/d8-035.xlsx",
+        "sha256": "13b4c2d83a7fffec171d9ac23c80dba4cd74d547dfac1086acd551846e6c1815"
+      },
+      {
+        "id": "rov-conflict-01",
+        "path": "files/overlay/rov-conflict-01.md",
+        "sha256": "1efcfeeb5be9177fdace7ff72eb08103c2cfd11e6383dedc21b4cb80bc71ce51"
+      },
+      {
+        "id": "rov-conflict-02",
+        "path": "files/overlay/rov-conflict-02.md",
+        "sha256": "19debf57ef61e3eceb923db5d52e65a08dda813ca621f9cdb70fafcd04389630"
+      },
+      {
+        "id": "rov-conflict-03",
+        "path": "files/overlay/rov-conflict-03.md",
+        "sha256": "2bb9dac2503daa63b57ad17a29b43e9ecc6b483df0be623298336fe57e2a3ccd"
+      },
+      {
+        "id": "rov-conflict-04",
+        "path": "files/overlay/rov-conflict-04.md",
+        "sha256": "a451a3f2b512af5b732a8fc785ff0ed54e5aa535d6e7870e7858855e7b33902f"
+      },
+      {
+        "id": "rov-conflict-05",
+        "path": "files/overlay/rov-conflict-05.md",
+        "sha256": "b0566afd596165ce2daa32b1ca1bc9a3a229e64204e1c8546203578ea7d605f4"
+      },
+      {
+        "id": "rov-conflict-06",
+        "path": "files/overlay/rov-conflict-06.md",
+        "sha256": "2c2672aa86964c4b1263ed1413742fee0ea7bdc83aaa708e0b4325cf5110d165"
+      },
+      {
+        "id": "rov-conflict-07",
+        "path": "files/overlay/rov-conflict-07.md",
+        "sha256": "c0c95671fa59c6af8991477f0cb37c1545aad3a1094aa83a77aab739ac59bc54"
+      },
+      {
+        "id": "rov-conflict-08",
+        "path": "files/overlay/rov-conflict-08.md",
+        "sha256": "2d63630d31e704ad2bfeecdbccc663e1f553b9adea180ad6a0921f21cf2bbf29"
+      },
+      {
+        "id": "rov-distractor-01",
+        "path": "files/overlay/rov-distractor-01.md",
+        "sha256": "1c4af5684f2951c64111e033d07ae786a9f4a27b5d21a44f8448d205ca00f991"
+      },
+      {
+        "id": "rov-distractor-02",
+        "path": "files/overlay/rov-distractor-02.md",
+        "sha256": "b5a2fd83e807920022e857950a965eaa196610977454573654a876c904f487e8"
+      },
+      {
+        "id": "rov-distractor-03",
+        "path": "files/overlay/rov-distractor-03.md",
+        "sha256": "799c6664f72b1b49b7cd853e14bd97dc1de4f6f67c5259f45c0f9369032b3bc1"
+      },
+      {
+        "id": "rov-distractor-04",
+        "path": "files/overlay/rov-distractor-04.md",
+        "sha256": "02851c755a615e258238d41d11c71b6067b185b40a2cd77f3b3dd10581b57c0f"
+      },
+      {
+        "id": "rov-distractor-05",
+        "path": "files/overlay/rov-distractor-05.md",
+        "sha256": "fd3116e669485bec9fd4a6575088cbc499706e7d1421e5dcb191bf3b3514f960"
+      },
+      {
+        "id": "rov-distractor-06",
+        "path": "files/overlay/rov-distractor-06.md",
+        "sha256": "4b646949d90c36a4ec7e69321006275814f74bc7c044e660da5a46d50184132f"
+      }
+    ]
+  },
+  "chunking": {
+    "splitter": "server/utils/TextSplitter (splitText + determineMaxChunkSize)",
+    "chunk_size": 500,
+    "chunk_overlap": 20,
+    "source": "embeddingMaxChunkLength=500 for Xenova/bge-small-zh-v1.5; no system_settings override"
+  },
+  "embedding": {
+    "engine": "native",
+    "model": "Xenova/bge-small-zh-v1.5",
+    "dimensions": 512,
+    "query_prefix": "为这个句子生成表示以用于检索相关文章：",
+    "passage_prefix": ""
+  },
+  "chunk_count": 511,
+  "source_manifest": "evals/corpus-robustness/manifest.json",
+  "source_manifest_sha256": "1f20d6ab806f0970a842011ca80d70dc6320ec51cfd4bdca01f57318a3354aab"
+}

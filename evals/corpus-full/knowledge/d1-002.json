@@ -1,0 +1,965 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d1-002",
+    "title": "泠杉 L5壁挂式变频空调使用说明书（v2.0）",
+    "domain": "D1",
+    "sub_domain": "D1.1 大家电说明书",
+    "format": "pdf",
+    "doc_version": "v2.0",
+    "summary": "本说明书为泠杉 L5 壁挂式变频空调（型号 LS-L5A）的使用说明，本部分涵盖常见问题解答（滤网清洗、长期停用后再开机、应用绑定）以及保修与售后服务说明，包括整机与压缩机保修期限、遥控器保修、免费保修范围、售后响应时限、服务热线与公司信息。",
+    "topics": [
+      "泠杉 L5 壁挂式变频空调",
+      "适用型号与版本",
+      "安全须知",
+      "产品结构与配件",
+      "室内外机部件",
+      "随机附件清单",
+      "主要性能参数",
+      "基本运行操作",
+      "常用功能",
+      "使用注意事项",
+      "滤网清洗",
+      "自清洁功能",
+      "长期停用维护",
+      "常见问题排查",
+      "遥控器保养",
+      "保修说明",
+      "售后服务",
+      "常见问题",
+      "应用绑定"
+    ],
+    "entities": [
+      {
+        "name": "泠杉 L5 初代",
+        "type": "product",
+        "aliases": [
+          "LS-L5A",
+          "泠杉 L5"
+        ]
+      },
+      {
+        "name": "沂禾环境电器（虚构）有限公司",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "遥控器 RC-L5",
+        "type": "product",
+        "aliases": [
+          "RC-L5"
+        ]
+      },
+      {
+        "name": "R32",
+        "type": "term",
+        "aliases": [
+          "冷媒类型 R32"
+        ]
+      },
+      {
+        "name": "泠杉 L5壁挂式变频空调",
+        "type": "product",
+        "aliases": [
+          "LS-L5A"
+        ]
+      },
+      {
+        "name": "泠杉 L5",
+        "type": "product",
+        "aliases": [
+          "泠杉 L5 壁挂式变频空调"
+        ]
+      },
+      {
+        "name": "RC-L5",
+        "type": "product",
+        "aliases": [
+          "配套遥控器"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2024-04",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "封面与适用型号/版本",
+        "chunk_ids": [
+          "24f2605b-81b9-4730-b941-f687f5d60737"
+        ]
+      },
+      {
+        "heading": "安全须知",
+        "chunk_ids": [
+          "24f2605b-81b9-4730-b941-f687f5d60737",
+          "ff901157-514f-4654-a072-1ab1cc2e5071",
+          "ba0d1f23-f0c9-4ca6-ab22-69a6e8417800"
+        ]
+      },
+      {
+        "heading": "产品结构与配件",
+        "chunk_ids": [
+          "ba0d1f23-f0c9-4ca6-ab22-69a6e8417800"
+        ]
+      },
+      {
+        "heading": "室内机主要部件",
+        "chunk_ids": [
+          "7282616b-2d31-490b-99f3-3bdc28f242c0"
+        ]
+      },
+      {
+        "heading": "室外机主要部件",
+        "chunk_ids": [
+          "7282616b-2d31-490b-99f3-3bdc28f242c0"
+        ]
+      },
+      {
+        "heading": "随机附件清单",
+        "chunk_ids": [
+          "7282616b-2d31-490b-99f3-3bdc28f242c0"
+        ]
+      },
+      {
+        "heading": "主要性能参数（v2.0）",
+        "chunk_ids": [
+          "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7"
+        ]
+      },
+      {
+        "heading": "操作说明",
+        "chunk_ids": [
+          "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7",
+          "0bb313c7-1e4f-4e56-a5aa-57299550e1c9"
+        ]
+      },
+      {
+        "heading": "常用功能",
+        "chunk_ids": [
+          "0bb313c7-1e4f-4e56-a5aa-57299550e1c9"
+        ]
+      },
+      {
+        "heading": "使用注意事项",
+        "chunk_ids": [
+          "e15d4656-5586-4147-a6d4-1f3c69113de6"
+        ]
+      },
+      {
+        "heading": "日常维护",
+        "chunk_ids": [
+          "e15d4656-5586-4147-a6d4-1f3c69113de6",
+          "49604814-f9e1-4abf-843a-e4867edc3d34",
+          "886c528f-61b3-47e4-9c0f-679cff792144"
+        ]
+      },
+      {
+        "heading": "常见问题",
+        "chunk_ids": [
+          "886c528f-61b3-47e4-9c0f-679cff792144"
+        ]
+      },
+      {
+        "heading": "常见问题解答",
+        "chunk_ids": [
+          "ba37c314-2a1d-43fc-a9eb-7642dc83273c"
+        ]
+      },
+      {
+        "heading": "保修说明",
+        "chunk_ids": [
+          "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+          "b6625fa4-5de6-46ba-8a94-2409e4a92a21"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d1-002-c001",
+      "doc_id": "d1-002",
+      "chunk_id": "24f2605b-81b9-4730-b941-f687f5d60737",
+      "claim_type": "fact",
+      "section": "封面与适用型号/版本",
+      "subject": "泠杉 L5 初代（LS-L5A）说明书",
+      "predicate": "生产公司",
+      "object": "沂禾环境电器（虚构）有限公司",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c002",
+      "doc_id": "d1-002",
+      "chunk_id": "24f2605b-81b9-4730-b941-f687f5d60737",
+      "claim_type": "temporal",
+      "section": "封面与适用型号/版本",
+      "subject": "泠杉 L5 说明书（v2.0）",
+      "predicate": "发布日期",
+      "object": "2024-04",
+      "normalized": {
+        "value": "2024-04",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c003",
+      "doc_id": "d1-002",
+      "chunk_id": "24f2605b-81b9-4730-b941-f687f5d60737",
+      "claim_type": "fact",
+      "section": "封面与适用型号/版本",
+      "subject": "泠杉 L5 初代说明书",
+      "predicate": "文档版本",
+      "object": "v2.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c004",
+      "doc_id": "d1-002",
+      "chunk_id": "24f2605b-81b9-4730-b941-f687f5d60737",
+      "claim_type": "fact",
+      "section": "封面与适用型号/版本",
+      "subject": "泠杉 L5 初代",
+      "predicate": "产品型号",
+      "object": "LS-L5A",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c005",
+      "doc_id": "d1-002",
+      "chunk_id": "24f2605b-81b9-4730-b941-f687f5d60737",
+      "claim_type": "fact",
+      "section": "封面与适用型号/版本",
+      "subject": "同系列产品后续版本",
+      "predicate": "与本说明书的关系",
+      "object": "性能参数、功能细节与配件清单可能发生变化，请以对应版本的说明书为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c006",
+      "doc_id": "d1-002",
+      "chunk_id": "ff901157-514f-4654-a072-1ab1cc2e5071",
+      "claim_type": "fact",
+      "section": "安全须知",
+      "subject": "泠杉 L5 初代",
+      "predicate": "冷媒类型",
+      "object": "R32",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c007",
+      "doc_id": "d1-002",
+      "chunk_id": "ff901157-514f-4654-a072-1ab1cc2e5071",
+      "claim_type": "fact",
+      "section": "安全须知",
+      "subject": "泠杉 L5 初代",
+      "predicate": "童锁操作所用遥控器",
+      "object": "遥控器 RC-L5 的童锁组合键",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c008",
+      "doc_id": "d1-002",
+      "chunk_id": "ff901157-514f-4654-a072-1ab1cc2e5071",
+      "claim_type": "procedure",
+      "section": "安全须知",
+      "subject": "清洗、保养作业",
+      "predicate": "电源操作要求",
+      "object": "先关闭空调并拔下电源插头，待设备完全断电后再进行操作",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c009",
+      "doc_id": "d1-002",
+      "chunk_id": "ba0d1f23-f0c9-4ca6-ab22-69a6e8417800",
+      "claim_type": "fact",
+      "section": "产品结构与配件",
+      "subject": "泠杉 L5 初代",
+      "predicate": "产品类型",
+      "object": "壁挂式变频空调（旧版）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c010",
+      "doc_id": "d1-002",
+      "chunk_id": "ba0d1f23-f0c9-4ca6-ab22-69a6e8417800",
+      "claim_type": "numeric",
+      "section": "产品结构与配件",
+      "subject": "泠杉 L5 初代",
+      "predicate": "整机规格",
+      "object": "1.5 匹",
+      "normalized": {
+        "value": "1.5",
+        "unit": "匹"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c011",
+      "doc_id": "d1-002",
+      "chunk_id": "ba0d1f23-f0c9-4ca6-ab22-69a6e8417800",
+      "claim_type": "numeric",
+      "section": "产品结构与配件",
+      "subject": "泠杉 L5 初代",
+      "predicate": "建议适用面积",
+      "object": "17–26 平方米",
+      "normalized": {
+        "value": "17-26",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c012",
+      "doc_id": "d1-002",
+      "chunk_id": "ba0d1f23-f0c9-4ca6-ab22-69a6e8417800",
+      "claim_type": "fact",
+      "section": "产品结构与配件",
+      "subject": "泠杉 L5 初代",
+      "predicate": "主要特性",
+      "object": "全直流变频压缩机、双导风板送风、睡眠曲线、自清洁、电量统计、双频 Wi-Fi 联网功能",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c013",
+      "doc_id": "d1-002",
+      "chunk_id": "7282616b-2d31-490b-99f3-3bdc28f242c0",
+      "claim_type": "fact",
+      "section": "室外机主要部件",
+      "subject": "泠杉 L5壁挂式变频空调（LS-L5A）",
+      "predicate": "冷媒类型",
+      "object": "R32",
+      "normalized": {
+        "value": "R32"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c014",
+      "doc_id": "d1-002",
+      "chunk_id": "7282616b-2d31-490b-99f3-3bdc28f242c0",
+      "claim_type": "numeric",
+      "section": "室外机主要部件",
+      "subject": "泠杉 L5壁挂式变频空调（LS-L5A）",
+      "predicate": "冷媒充注量",
+      "object": "0.85 kg",
+      "normalized": {
+        "value": "0.85",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c015",
+      "doc_id": "d1-002",
+      "chunk_id": "7282616b-2d31-490b-99f3-3bdc28f242c0",
+      "claim_type": "fact",
+      "section": "随机附件清单",
+      "subject": "泠杉 L5壁挂式变频空调随机附件",
+      "predicate": "附件清单内容",
+      "object": "室内机一台；室外机一台；遥控器 RC-L5 一只（随机附带两节七号电池）；说明书一本；保修卡一张",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c016",
+      "doc_id": "d1-002",
+      "chunk_id": "7282616b-2d31-490b-99f3-3bdc28f242c0",
+      "claim_type": "fact",
+      "section": "室内机主要部件",
+      "subject": "遥控器 RC-L5",
+      "predicate": "配套遥控器功能",
+      "object": "液晶背光、一键睡眠、童锁组合键等功能",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c017",
+      "doc_id": "d1-002",
+      "chunk_id": "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7",
+      "claim_type": "fact",
+      "section": "主要性能参数（v2.0）",
+      "subject": "泠杉 L5壁挂式变频空调",
+      "predicate": "产品型号",
+      "object": "LS-L5A",
+      "normalized": {
+        "value": "LS-L5A"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c018",
+      "doc_id": "d1-002",
+      "chunk_id": "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7",
+      "claim_type": "numeric",
+      "section": "主要性能参数（v2.0）",
+      "subject": "泠杉 L5壁挂式变频空调（LS-L5A）",
+      "predicate": "额定制冷量",
+      "object": "3500 W",
+      "normalized": {
+        "value": "3500",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c019",
+      "doc_id": "d1-002",
+      "chunk_id": "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7",
+      "claim_type": "numeric",
+      "section": "主要性能参数（v2.0）",
+      "subject": "泠杉 L5壁挂式变频空调（LS-L5A）",
+      "predicate": "额定制热量",
+      "object": "4400 W",
+      "normalized": {
+        "value": "4400",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c020",
+      "doc_id": "d1-002",
+      "chunk_id": "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7",
+      "claim_type": "numeric",
+      "section": "主要性能参数（v2.0）",
+      "subject": "泠杉 L5壁挂式变频空调（LS-L5A）",
+      "predicate": "循环风量",
+      "object": "620 m³/h",
+      "normalized": {
+        "value": "620",
+        "unit": "m³/h"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c021",
+      "doc_id": "d1-002",
+      "chunk_id": "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7",
+      "claim_type": "numeric",
+      "section": "主要性能参数（v2.0）",
+      "subject": "泠杉 L5壁挂式变频空调（LS-L5A）",
+      "predicate": "制冷额定输入功率",
+      "object": "1020 W",
+      "normalized": {
+        "value": "1020",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c022",
+      "doc_id": "d1-002",
+      "chunk_id": "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7",
+      "claim_type": "numeric",
+      "section": "主要性能参数（v2.0）",
+      "subject": "泠杉 L5壁挂式变频空调（LS-L5A）",
+      "predicate": "额定电压",
+      "object": "220 V",
+      "normalized": {
+        "value": "220",
+        "unit": "V"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c023",
+      "doc_id": "d1-002",
+      "chunk_id": "d1ae5d87-e56a-4e96-87f9-c32e7e2d8ed7",
+      "claim_type": "numeric",
+      "section": "主要性能参数（v2.0）",
+      "subject": "泠杉 L5壁挂式变频空调（LS-L5A）",
+      "predicate": "全年能源消耗效率 APF",
+      "object": "4.62",
+      "normalized": {
+        "value": "4.62"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c024",
+      "doc_id": "d1-002",
+      "chunk_id": "0bb313c7-1e4f-4e56-a5aa-57299550e1c9",
+      "claim_type": "fact",
+      "section": "常用功能",
+      "subject": "泠杉 L5壁挂式变频空调睡眠模式",
+      "predicate": "退出睡眠曲线的方式",
+      "object": "再按一次一键睡眠按键或按模式键可退出",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c025",
+      "doc_id": "d1-002",
+      "chunk_id": "0bb313c7-1e4f-4e56-a5aa-57299550e1c9",
+      "claim_type": "numeric",
+      "section": "常用功能",
+      "subject": "泠杉 L5壁挂式变频空调自清洁功能",
+      "predicate": "自清洁最高温度",
+      "object": "56 °C",
+      "normalized": {
+        "value": "56",
+        "unit": "°C"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c026",
+      "doc_id": "d1-002",
+      "chunk_id": "0bb313c7-1e4f-4e56-a5aa-57299550e1c9",
+      "claim_type": "fact",
+      "section": "常用功能",
+      "subject": "泠杉 L5壁挂式变频空调双频 Wi-Fi 联网",
+      "predicate": "绑定设备的前提条件",
+      "object": "在手机应用中完成设备绑定，设备需连接家庭无线网络",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c027",
+      "doc_id": "d1-002",
+      "chunk_id": "0bb313c7-1e4f-4e56-a5aa-57299550e1c9",
+      "claim_type": "fact",
+      "section": "常用功能",
+      "subject": "泠杉 L5壁挂式变频空调童锁功能",
+      "predicate": "童锁的锁定与解除方式",
+      "object": "通过遥控器上的童锁组合键可锁定面板与遥控操作，解除童锁同样使用组合键",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c028",
+      "doc_id": "d1-002",
+      "chunk_id": "e15d4656-5586-4147-a6d4-1f3c69113de6",
+      "claim_type": "fact",
+      "section": "使用注意事项",
+      "subject": "制热模式下初次启动时的出风口",
+      "predicate": "延迟出风现象的性质",
+      "object": "防冷风设计的正常现象",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c029",
+      "doc_id": "d1-002",
+      "chunk_id": "e15d4656-5586-4147-a6d4-1f3c69113de6",
+      "claim_type": "fact",
+      "section": "使用注意事项",
+      "subject": "送风角度调节",
+      "predicate": "调节方式与禁止行为",
+      "object": "应使用遥控器控制，手动扳动导风板可能导致步进电机损坏",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c030",
+      "doc_id": "d1-002",
+      "chunk_id": "e15d4656-5586-4147-a6d4-1f3c69113de6",
+      "claim_type": "numeric",
+      "section": "日常维护",
+      "subject": "滤网",
+      "predicate": "常规清洗周期",
+      "object": "每两周清洗一次，即每 14 天一个常规清洗周期",
+      "normalized": {
+        "value": "14",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c031",
+      "doc_id": "d1-002",
+      "chunk_id": "e15d4656-5586-4147-a6d4-1f3c69113de6",
+      "claim_type": "procedure",
+      "section": "日常维护",
+      "subject": "滤网清洗方法",
+      "predicate": "冲洗方向与晾干要求",
+      "object": "用清水从内向外冲洗，使水流从滤网背面将积尘顶出，清洗后置于阴凉处晾干再装回",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c032",
+      "doc_id": "d1-002",
+      "chunk_id": "e15d4656-5586-4147-a6d4-1f3c69113de6",
+      "claim_type": "fact",
+      "section": "日常维护",
+      "subject": "滤网",
+      "predicate": "烘干禁止事项及原因",
+      "object": "严禁阳光下暴晒或热风烘干，滤网材质在高温下可能变形，变形后无法与格栅严密贴合",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c033",
+      "doc_id": "d1-002",
+      "chunk_id": "e15d4656-5586-4147-a6d4-1f3c69113de6",
+      "claim_type": "fact",
+      "section": "日常维护",
+      "subject": "自清洁功能",
+      "predicate": "作用",
+      "object": "定期运行自清洁功能，配合手动清洗滤网，可保持换热器清洁",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c034",
+      "doc_id": "d1-002",
+      "chunk_id": "e15d4656-5586-4147-a6d4-1f3c69113de6",
+      "claim_type": "numeric",
+      "section": "日常维护",
+      "subject": "自清洁过程",
+      "predicate": "最高温度",
+      "object": "最高温度可达 56 °C，属于正常现象，运行期间请勿中断电源",
+      "normalized": {
+        "value": "56",
+        "unit": "°C"
+      },
+      "support_chunk_ids": [
+        "49604814-f9e1-4abf-843a-e4867edc3d34"
+      ],
+      "confidence": "high",
+      "notes": "原句跨 chunk 6 与 chunk 7 连接处"
+    },
+    {
+      "claim_id": "d1-002-c035",
+      "doc_id": "d1-002",
+      "chunk_id": "49604814-f9e1-4abf-843a-e4867edc3d34",
+      "claim_type": "procedure",
+      "section": "日常维护",
+      "subject": "长期停用前处理",
+      "predicate": "操作步骤",
+      "object": "开启送风模式吹干内部，去除内部残余水分，防止换热器与风道霉变产生异味，吹干后再断电、装好防护",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c036",
+      "doc_id": "d1-002",
+      "chunk_id": "49604814-f9e1-4abf-843a-e4867edc3d34",
+      "claim_type": "procedure",
+      "section": "日常维护",
+      "subject": "室外机",
+      "predicate": "定期检查内容",
+      "object": "观察是否有异物覆盖、是否通风顺畅、支架是否松动，发现问题及时处理或联系售后",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c037",
+      "doc_id": "d1-002",
+      "chunk_id": "886c528f-61b3-47e4-9c0f-679cff792144",
+      "claim_type": "procedure",
+      "section": "日常维护",
+      "subject": "遥控器",
+      "predicate": "电池保养要求",
+      "object": "定期检查电池仓，发现电池鼓包或漏液应立即更换并清洁触点",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c038",
+      "doc_id": "d1-002",
+      "chunk_id": "886c528f-61b3-47e4-9c0f-679cff792144",
+      "claim_type": "fact",
+      "section": "常见问题",
+      "subject": "变频空调运行时的轻微水流声或咕噜声",
+      "predicate": "是否正常及原因",
+      "object": "属于正常现象，因冷媒在管路中流动产生",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c039",
+      "doc_id": "d1-002",
+      "chunk_id": "886c528f-61b3-47e4-9c0f-679cff792144",
+      "claim_type": "fact",
+      "section": "常见问题",
+      "subject": "自清洁运行时机器内的响声",
+      "predicate": "是否正常及原因",
+      "object": "属于正常现象，自清洁过程包括结霜与化霜阶段，会有轻微膨胀声与滴水声",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c040",
+      "doc_id": "d1-002",
+      "chunk_id": "886c528f-61b3-47e4-9c0f-679cff792144",
+      "claim_type": "fact",
+      "section": "常见问题",
+      "subject": "制冷效果不佳",
+      "predicate": "常见原因",
+      "object": "滤网积尘过多、设定温度不合理、门窗未关闭、房间热负荷过大或室外机通风受阻",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c041",
+      "doc_id": "d1-002",
+      "chunk_id": "886c528f-61b3-47e4-9c0f-679cff792144",
+      "claim_type": "fact",
+      "section": "常见问题",
+      "subject": "判断是否需要清洗滤网",
+      "predicate": "判断依据",
+      "object": "按每 14 天的常规周期安排清洗；若出风量明显减小或制冷速度变慢，应立即检查并清洗滤网",
+      "normalized": {
+        "value": "14",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c042",
+      "doc_id": "d1-002",
+      "chunk_id": "886c528f-61b3-47e4-9c0f-679cff792144",
+      "claim_type": "fact",
+      "section": "常见问题",
+      "subject": "遥控器按键无反应",
+      "predicate": "排查步骤",
+      "object": "先检查电池电量是否耗尽并更换新电池，确认遥控器对准室内机接收窗且接收窗未被遮挡；若遥控器曾跌落或进水造成内部损坏，联系售后更换配件",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c043",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "procedure",
+      "section": "常见问题解答",
+      "subject": "空调长时间停用后首次开机",
+      "predicate": "开机前的建议操作",
+      "object": "先检查电源线与插头是否完好，然后运行送风模式一段时间，确认无异味后再正常使用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c044",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "procedure",
+      "section": "常见问题解答",
+      "subject": "手机应用无法绑定设备",
+      "predicate": "处理方法",
+      "object": "确认空调已通电并处于待机状态，手机与设备连接同一网络环境，按应用内引导重新绑定，若仍失败可断电重启设备后再试",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c045",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "fact",
+      "section": "常见问题解答",
+      "subject": "制冷速度变慢",
+      "predicate": "建议处理措施",
+      "object": "立即检查并清洗滤网",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c046",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "fact",
+      "section": "保修说明",
+      "subject": "泠杉 L5（LS-L5A）",
+      "predicate": "整机保修期限",
+      "object": "3 年",
+      "normalized": {
+        "value": "3",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "自购买之日起计算"
+    },
+    {
+      "claim_id": "d1-002-c047",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "numeric",
+      "section": "保修说明",
+      "subject": "泠杉 L5（LS-L5A）压缩机",
+      "predicate": "保修期限",
+      "object": "5 年",
+      "normalized": {
+        "value": "5",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c048",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "fact",
+      "section": "保修说明",
+      "subject": "压缩机保修范围",
+      "predicate": "范围限定",
+      "object": "限于压缩机本体及其因自身质量原因引起的故障",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c049",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "numeric",
+      "section": "保修说明",
+      "subject": "配套遥控器 RC-L5",
+      "predicate": "保修期限",
+      "object": "1 年",
+      "normalized": {
+        "value": "1",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "电池等耗材不在保修范围内"
+    },
+    {
+      "claim_id": "d1-002-c050",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "fact",
+      "section": "保修说明",
+      "subject": "保修期内非人为故障",
+      "predicate": "是否免费维修",
+      "object": "因产品自身质量问题导致的非人为故障免费维修；人为损坏、不当使用、私自拆修或不可抗力造成的故障不在免费保修范围内",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c051",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "numeric",
+      "section": "保修说明",
+      "subject": "沂禾电器售后服务部门",
+      "predicate": "售后响应时限",
+      "object": "24 小时",
+      "normalized": {
+        "value": "24",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "接到用户报修后 24 小时内与用户取得联系并安排处理方案"
+    },
+    {
+      "claim_id": "d1-002-c052",
+      "doc_id": "d1-002",
+      "chunk_id": "ba37c314-2a1d-43fc-a9eb-7642dc83273c",
+      "claim_type": "fact",
+      "section": "保修说明",
+      "subject": "沂禾电器",
+      "predicate": "服务方式",
+      "object": "提供上门检修与寄修服务，保修期内非人为故障免费维修",
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "b6625fa4-5de6-46ba-8a94-2409e4a92a21"
+      ]
+    },
+    {
+      "claim_id": "d1-002-c053",
+      "doc_id": "d1-002",
+      "chunk_id": "b6625fa4-5de6-46ba-8a94-2409e4a92a21",
+      "claim_type": "fact",
+      "section": "保修说明",
+      "subject": "用户报修",
+      "predicate": "需提供的信息",
+      "object": "购买凭证与保修卡，并说明产品型号 LS-L5A 与故障现象",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c054",
+      "doc_id": "d1-002",
+      "chunk_id": "b6625fa4-5de6-46ba-8a94-2409e4a92a21",
+      "claim_type": "fact",
+      "section": "保修说明",
+      "subject": "沂禾电器",
+      "predicate": "服务热线",
+      "object": "400-800-0101",
+      "normalized": {
+        "value": "400-800-0101"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c055",
+      "doc_id": "d1-002",
+      "chunk_id": "b6625fa4-5de6-46ba-8a94-2409e4a92a21",
+      "claim_type": "temporal",
+      "section": "保修说明",
+      "subject": "沂禾电器服务热线",
+      "predicate": "服务时间",
+      "object": "每日 08:30 至 20:30",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c056",
+      "doc_id": "d1-002",
+      "chunk_id": "b6625fa4-5de6-46ba-8a94-2409e4a92a21",
+      "claim_type": "fact",
+      "section": "保修说明",
+      "subject": "沂禾电器",
+      "predicate": "公司地址",
+      "object": "虚构市澄江路 18 号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c057",
+      "doc_id": "d1-002",
+      "chunk_id": "b6625fa4-5de6-46ba-8a94-2409e4a92a21",
+      "claim_type": "fact",
+      "section": "保修说明",
+      "subject": "沂禾电器",
+      "predicate": "官方网站",
+      "object": "yihe.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-002-c058",
+      "doc_id": "d1-002",
+      "chunk_id": "b6625fa4-5de6-46ba-8a94-2409e4a92a21",
+      "claim_type": "relation",
+      "section": "保修说明",
+      "subject": "泠杉 L5 说明书 v2.1 及之后版本的性能参数变化与规格对照表",
+      "predicate": "查阅方式",
+      "object": "查阅同系列的对应版本说明书、安装与维护手册以及规格对照表文档",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

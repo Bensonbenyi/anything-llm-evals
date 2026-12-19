@@ -1,0 +1,477 @@
+{
+  "cluster_id": "D4-c8",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "《汐引：低资源领域下的检索模型适应方法》",
+      "short_name": "汐引论文",
+      "english_name": "TidePull: Retrieval Model Adaptation under Low-Resource Domains",
+      "legal_name": "",
+      "aliases": [
+        "tidepull",
+        "汐引方法论文",
+        "tidepull论文"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "研究问题": "目标域标注样本极少（百级至千级）时，通用检索模型迁移到专业领域的适应方法",
+        "核心思想要点": [
+          "用伪标签筛选机制从无标注领域语料中挑选高置信对",
+          "以参数高效适配层替代全量微调，冻结主干检索器",
+          "引入课程式样本调度，由易到难逐步加入伪标签样本",
+          "在埠潮基准的四个数据规模档位上与强基线对比"
+        ],
+        "论证结构": "引言提出低资源检索适应缺口→方法节给出三阶段训练流程→实验节报告四档数据规模结果→消融节验证各组件贡献→附录给出复算细节",
+        "发表信息": "投稿日期 2024-11-08，录用日期 2025-03-12，会议为虚构的《洲屿信息检索会议（ISCIR 2025）》"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "汐引",
+      "short_name": "汐引方法",
+      "english_name": "TidePull",
+      "legal_name": "",
+      "aliases": [
+        "tidepull方法",
+        "汐引框架"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "训练流程": [
+          "第一阶段：在源域通用检索数据上继续预训练适配层",
+          "第二阶段：用种子标注样本微调适配层与投影头",
+          "第三阶段：伪标签筛选后的领域语料课程式训练"
+        ],
+        "伪标签筛选规则": "双检索器一致性得分≥0.86 且与种子样本近邻数≥3 才入选",
+        "组件": [
+          "一致性筛选器",
+          "课程调度器",
+          "参数高效适配层"
+        ],
+        "适配层参数构成": "低秩投影矩阵与门控系数，附加参数量 82M，主干冻结",
+        "推理延迟": "单查询平均延迟 42 毫秒"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "埠潮基准",
+      "short_name": "埠潮",
+      "english_name": "BochaoBench",
+      "legal_name": "",
+      "aliases": [
+        "bochaobench",
+        "埠潮评测集",
+        "埠潮数据集"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "定位": "面向低资源领域适应的检索评测基准，覆盖两个虚构专业领域子集",
+        "数据构成": [
+          "潮汐工程领域：12000 条查询、210000 篇文档",
+          "海事法规领域：9000 条查询、140000 篇文档"
+        ],
+        "数据规模档位": "目标域标注样本按 100 / 500 / 1000 / 5000 四档划分",
+        "标注协议": "每条查询由两名标注员独立判级，分歧样本仲裁，标注一致性以 Kappa 报告",
+        "许可": "仅限学术研究使用，虚构许可编号 BC-2024-07"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "鹭洲大学低资源计算实验室",
+      "short_name": "鹭洲实验室",
+      "english_name": "Luzhou Lab for Low-Resource Computing",
+      "legal_name": "鹭洲大学低资源计算实验室",
+      "aliases": [
+        "lzc-lab",
+        "低资源计算实验室"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职能": "负责汐引方法研发、埠潮基准构建与论文撰写",
+        "隶属": "鹭洲大学计算机学院（虚构）",
+        "对外地址": "实验室主页 luzhou-lab.lzc.example",
+        "分工": "池砚秋负责方法设计与实验，蒲聿铭负责基准构建与统计复核"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "池砚秋",
+      "short_name": "",
+      "english_name": "Yanqiu Chi",
+      "legal_name": "",
+      "aliases": [
+        "第一作者池砚秋"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "鹭洲大学低资源计算实验室助理研究员，汐引论文第一作者",
+        "分工": "提出三阶段训练流程、主导全部对比与消融实验",
+        "引用主题": "对课程式调度的直觉解释与失败案例分析"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "蒲聿铭",
+      "short_name": "",
+      "english_name": "Yuming Pu",
+      "legal_name": "",
+      "aliases": [
+        "通讯作者蒲聿铭"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "鹭洲大学低资源计算实验室研究员，汐引论文通讯作者",
+        "分工": "埠潮基准数据构建、标注一致性检验、指标显著性复核",
+        "引用主题": "对标注协议与档位划分设计的说明"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "埠潮基准",
+      "predicate": "查询总数",
+      "value": 21000,
+      "unit": "条",
+      "source_doc": "d4-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "埠潮基准",
+      "predicate": "文档总数",
+      "value": 350000,
+      "unit": "篇",
+      "source_doc": "d4-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "埠潮基准",
+      "predicate": "潮汐工程领域查询数",
+      "value": 12000,
+      "unit": "条",
+      "source_doc": "d4-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "埠潮基准",
+      "predicate": "海事法规领域查询数",
+      "value": 9000,
+      "unit": "条",
+      "source_doc": "d4-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "汐引论文",
+      "predicate": "投稿日期",
+      "value": "2024-11-08",
+      "unit": "",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "汐引论文",
+      "predicate": "录用日期",
+      "value": "2025-03-12",
+      "unit": "",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "汐引",
+      "predicate": "附加适配层参数量",
+      "value": 82,
+      "unit": "M",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "汐引",
+      "predicate": "100 标注样本档 Recall@5",
+      "value": 46.8,
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "汐引",
+      "predicate": "500 标注样本档 Recall@5",
+      "value": 59.3,
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "汐引",
+      "predicate": "1000 标注样本档 Recall@5",
+      "value": 69.8,
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "汐引",
+      "predicate": "5000 标注样本档 Recall@5",
+      "value": 77.5,
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "汐引论文",
+      "predicate": "基线方法 100 标注样本档 Recall@5",
+      "value": 38.2,
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "汐引论文",
+      "predicate": "基线方法 500 标注样本档 Recall@5",
+      "value": 51.7,
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "汐引论文",
+      "predicate": "基线方法 1000 标注样本档 Recall@5",
+      "value": 62.4,
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "汐引论文",
+      "predicate": "基线方法 5000 标注样本档 Recall@5",
+      "value": 71.9,
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "汐引论文",
+      "predicate": "100 标注样本档 Recall@5 绝对提升",
+      "value": 8.6,
+      "unit": "个百分点",
+      "source_doc": "d4-036",
+      "derived_from": "46.8 - 38.2 = 8.6"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "汐引论文",
+      "predicate": "500 标注样本档 Recall@5 绝对提升",
+      "value": 7.6,
+      "unit": "个百分点",
+      "source_doc": "d4-036",
+      "derived_from": "59.3 - 51.7 = 7.6"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "汐引论文",
+      "predicate": "1000 标注样本档 Recall@5 绝对提升",
+      "value": 7.4,
+      "unit": "个百分点",
+      "source_doc": "d4-036",
+      "derived_from": "69.8 - 62.4 = 7.4"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "汐引论文",
+      "predicate": "5000 标注样本档 Recall@5 绝对提升",
+      "value": 5.6,
+      "unit": "个百分点",
+      "source_doc": "d4-036",
+      "derived_from": "77.5 - 71.9 = 5.6"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "汐引论文",
+      "predicate": "100 标注样本档 Recall@5 相对提升",
+      "value": 22.5,
+      "unit": "%",
+      "source_doc": "d4-037",
+      "derived_from": "(46.8 - 38.2) / 38.2 * 100 = 22.5%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "汐引论文",
+      "predicate": "100 标注样本档 nDCG@10（汐引 / 基线）",
+      "value": "32.1 / 24.5",
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "汐引论文",
+      "predicate": "100 标注样本档 nDCG@10 绝对提升",
+      "value": 7.6,
+      "unit": "个百分点",
+      "source_doc": "d4-036",
+      "derived_from": "32.1 - 24.5 = 7.6"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "汐引论文",
+      "predicate": "1000 标注样本档 nDCG@10（汐引 / 基线）",
+      "value": "53.6 / 47.2",
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "汐引论文",
+      "predicate": "1000 标注样本档 nDCG@10 绝对提升",
+      "value": 6.4,
+      "unit": "个百分点",
+      "source_doc": "d4-036",
+      "derived_from": "53.6 - 47.2 = 6.4"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "汐引论文",
+      "predicate": "5000 标注样本档 MRR@10（汐引 / 基线）",
+      "value": "66.4 / 61.8",
+      "unit": "%",
+      "source_doc": "d4-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "汐引论文",
+      "predicate": "5000 标注样本档 MRR@10 绝对提升",
+      "value": 4.6,
+      "unit": "个百分点",
+      "source_doc": "d4-036",
+      "derived_from": "66.4 - 61.8 = 4.6"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "汐引",
+      "predicate": "单查询平均推理延迟",
+      "value": 42,
+      "unit": "毫秒",
+      "source_doc": "d4-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "汐引论文",
+      "predicate": "基线单查询平均推理延迟",
+      "value": 39,
+      "unit": "毫秒",
+      "source_doc": "d4-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "汐引论文",
+      "predicate": "延迟相对增幅",
+      "value": 7.7,
+      "unit": "%",
+      "source_doc": "d4-037",
+      "derived_from": "(42 - 39) / 39 * 100 = 7.7%"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "汐引论文",
+      "predicate": "目标域无标注领域语料规模",
+      "value": 60000,
+      "unit": "篇",
+      "source_doc": "d4-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "汐引",
+      "predicate": "伪标签筛选阈值",
+      "value": 0.86,
+      "unit": "",
+      "source_doc": "d4-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "汐引",
+      "predicate": "消融：去除一致性筛选器后 100 标注样本档 Recall@5",
+      "value": 42.9,
+      "unit": "%",
+      "source_doc": "d4-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "汐引论文",
+      "predicate": "消融：去除一致性筛选器导致的 Recall@5 下降",
+      "value": 3.9,
+      "unit": "个百分点",
+      "source_doc": "d4-037",
+      "derived_from": "46.8 - 42.9 = 3.9"
+    },
+    {
+      "fact_id": "F34",
+      "subject": "埠潮基准",
+      "predicate": "标注 Kappa 一致性",
+      "value": 0.81,
+      "unit": "",
+      "source_doc": "d4-039",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d4-036",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "main_paper"
+    },
+    {
+      "doc_id": "d4-037",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "technical_appendix"
+    },
+    {
+      "doc_id": "d4-038",
+      "format": "md",
+      "version": "v1.0",
+      "role": "reproduction_guide"
+    },
+    {
+      "doc_id": "d4-039",
+      "format": "md",
+      "version": "v1.0",
+      "role": "dataset_card"
+    },
+    {
+      "doc_id": "d4-040",
+      "format": "md",
+      "version": "v1.0",
+      "role": "experiment_log"
+    }
+  ]
+}

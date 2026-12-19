@@ -1,0 +1,1211 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d3-015",
+    "title": "诺特拉唑肠溶胶囊不良反应监测汇总数据表（截至2025年第三季度，v1.0存档口径）",
+    "domain": "D3",
+    "sub_domain": "D3.2 非处方药与健康产品",
+    "format": "xlsx",
+    "doc_version": "v1.0",
+    "summary": "本表为诺特拉唑肠溶胶囊（商品名胃宁泰）的不良反应监测汇总数据，采用v1.0存档口径，监测期自2025-03-15上市起至2025-09-30第三季度末。数据涵盖累计用药人次、不良反应报告例数及发生率，并附药物相互作用表与特殊人群用药的修订前后对比信息。本内容为虚构语料，仅用于RAG评测，不构成用药建议。",
+    "topics": [
+      "诺特拉唑肠溶胶囊",
+      "不良反应监测",
+      "严重不良反应",
+      "报告例数与占比",
+      "用药合规提示",
+      "说明书修订数据关联",
+      "报告发生率",
+      "剂量修订",
+      "妊娠期禁用",
+      "说明书v2.0",
+      "药物相互作用",
+      "特殊人群用药",
+      "说明书版本修订",
+      "报告来源分布"
+    ],
+    "entities": [
+      {
+        "name": "诺特拉唑肠溶胶囊",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "YX-NZ-AE-2025-Q3",
+        "type": "publication",
+        "aliases": [
+          "2025年第三季度存档编号"
+        ]
+      },
+      {
+        "name": "云溪制药有限公司",
+        "type": "organization",
+        "aliases": [
+          "Yunxi Pharmaceutical Co., Ltd."
+        ]
+      },
+      {
+        "name": "诺特拉唑药物相互作用与剂量安全性评估报告",
+        "type": "publication",
+        "aliases": [
+          "YX-NZ-2025-014"
+        ]
+      },
+      {
+        "name": "说明书v2.0",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "氯吡格雷",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "酮康唑",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "伊曲康唑",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "含艾力沙坦产品",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "YX-NZ-2025-014",
+        "type": "publication",
+        "aliases": [
+          "评估报告YX-NZ-2025-014"
+        ]
+      },
+      {
+        "name": "云西制药（企业医学信息渠道）",
+        "type": "organization",
+        "aliases": [
+          "medinfo@yunxipharma.example"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-Q3",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "截至2025年第三季度"
+    },
+    "sections": [
+      {
+        "heading": "严重不良反应清单",
+        "chunk_ids": [
+          "06813d8f-92cb-4c17-8f86-33c9b8ee5af8"
+        ]
+      },
+      {
+        "heading": "数据局限性与说明",
+        "chunk_ids": [
+          "4cfb5fed-7a66-472c-9ece-f03e84e4c4b1"
+        ]
+      },
+      {
+        "heading": "各类不良反应报告例数与占比",
+        "chunk_ids": [
+          "4e6e55d5-68a0-4a55-b825-28bcc6d7dc1d"
+        ]
+      },
+      {
+        "heading": "监测范围与覆盖人次",
+        "chunk_ids": [
+          "6619c7f2-1519-4b92-bd86-37eca97f9a31"
+        ]
+      },
+      {
+        "heading": "用药合规提示",
+        "chunk_ids": [
+          "9becb2a9-c539-4f52-a604-5fad7cb38933"
+        ]
+      },
+      {
+        "heading": "与v2.0说明书修订的数据关联",
+        "chunk_ids": [
+          "dcacdd2f-a476-46cb-96aa-2bfc2c6adc26"
+        ]
+      },
+      {
+        "heading": "不良反应监测汇总数据表",
+        "chunk_ids": [
+          "490beda6-35a8-4228-a86d-52969e18b04d"
+        ]
+      },
+      {
+        "heading": "存档口径与监测说明",
+        "chunk_ids": [
+          "6e19b781-1cee-4265-a947-1891125b5b51"
+        ]
+      },
+      {
+        "heading": "v1.0与v2.0修订对照",
+        "chunk_ids": [
+          "71463089-8058-4512-a0c8-5bad33396083"
+        ]
+      },
+      {
+        "heading": "监测汇总数据表",
+        "chunk_ids": [
+          "f473b809-7f8a-4a6e-baef-632cb82b2d05"
+        ]
+      },
+      {
+        "heading": "不构成用药建议声明",
+        "chunk_ids": [
+          "1c224ab4-fd02-4252-a1bd-55d012b325c3"
+        ]
+      },
+      {
+        "heading": "药物相互作用表与特殊人群用药",
+        "chunk_ids": [
+          "f24a7d03-d7ea-4f32-ae88-f1815b592704"
+        ]
+      },
+      {
+        "heading": "报告来源分布",
+        "chunk_ids": [
+          "f85f88bf-c32f-4fa2-bb02-85f62a8af8e7"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d3-015-c001",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "numeric",
+      "section": "严重不良反应清单",
+      "subject": "严重不良反应合计",
+      "predicate": "报告例数",
+      "object": "6 例",
+      "normalized": {
+        "value": "6",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c002",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "numeric",
+      "section": "严重不良反应清单",
+      "subject": "严重不良反应合计",
+      "predicate": "占报告比例",
+      "object": "2.8%",
+      "normalized": {
+        "value": "2.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "占比计算方式：6除以214乘以100等于2.8%"
+    },
+    {
+      "claim_id": "d3-015-c003",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "fact",
+      "section": "严重不良反应清单",
+      "subject": "严重不良反应",
+      "predicate": "评估与处理状态",
+      "object": "均已按法规程序向监管部门上报，并完成或正在开展随访",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c004",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "numeric",
+      "section": "严重不良反应清单",
+      "subject": "严重过敏反应",
+      "predicate": "报告例数",
+      "object": "2 例",
+      "normalized": {
+        "value": "2",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c005",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "numeric",
+      "section": "严重不良反应清单",
+      "subject": "严重过敏反应",
+      "predicate": "占报告比例",
+      "object": "0.9%",
+      "normalized": {
+        "value": "0.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "2除以214乘以100约等于0.9%"
+    },
+    {
+      "claim_id": "d3-015-c006",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "fact",
+      "section": "严重不良反应清单",
+      "subject": "严重过敏反应",
+      "predicate": "评估与处理状态",
+      "object": "表现为速发型过敏，提示与药物或辅料过敏相关，为说明书v2.0过敏禁忌条款及新增妊娠期禁用条款的评估提供了安全性佐证",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c007",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "fact",
+      "section": "严重不良反应清单",
+      "subject": "严重肝功能异常",
+      "predicate": "评估与处理状态",
+      "object": "转氨酶显著升高，停药后随访恢复，未再激发",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c008",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "fact",
+      "section": "严重不良反应清单",
+      "subject": "严重心律相关事件",
+      "predicate": "评估与处理状态",
+      "object": "心电图改变个案，正在开展因果评估，暂未确立因果关系",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c009",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "fact",
+      "section": "严重不良反应清单",
+      "subject": "诺特拉唑肠溶肠溶胶囊不良反应监测汇总数据表",
+      "predicate": "数据性质声明",
+      "object": "虚构语料，所涉机构、药品、人物与数据均为虚构，仅用于RAG评测，不构成用药建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c010",
+      "doc_id": "d3-015",
+      "chunk_id": "06813d8f-92cb-4c17-8f86-33c9b8ee5af8",
+      "claim_type": "numeric",
+      "section": "严重不良反应清单",
+      "subject": "严重不良反应占比计算基数",
+      "predicate": "报告总数",
+      "object": "214 例",
+      "normalized": {
+        "value": "214",
+        "unit": "例"
+      },
+      "confidence": "medium",
+      "notes": "由占比计算方式“6除以214乘以100等于2.8%”推得的总报告数基数"
+    },
+    {
+      "claim_id": "d3-015-c011",
+      "doc_id": "d3-015",
+      "chunk_id": "6619c7f2-1519-4b92-bd86-37eca97f9a31",
+      "claim_type": "fact",
+      "section": "监测范围与覆盖人次",
+      "subject": "诺特拉唑肠溶胶囊不良反应监测汇总数据表",
+      "predicate": "数据截止时间与版本",
+      "object": "截至2025年第三季度，v1.0存档口径，编号YX-NZ-AE-2025-Q3",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c012",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "fact",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "服用方式要求",
+      "object": "必须晨起空腹整粒吞服，不得掰开、咀嚼或碾碎",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c013",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊（整粒吞服时）",
+      "predicate": "绝对生物利用度",
+      "object": "64%",
+      "normalized": {
+        "value": "64",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c014",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊（掰开服用时绝对生物利用度）",
+      "predicate": "下降幅度",
+      "object": "约55%",
+      "normalized": {
+        "value": "55",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "掰开服用会导致肠溶包衣破坏"
+    },
+    {
+      "claim_id": "d3-015-c015",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "血药浓度达峰时间",
+      "object": "3.5小时",
+      "normalized": {
+        "value": "3.5",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c016",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "消除半衰期",
+      "object": "1.8小时",
+      "normalized": {
+        "value": "1.8",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c017",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊（十二指肠溃疡）",
+      "predicate": "疗程",
+      "object": "4周",
+      "normalized": {
+        "value": "4",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c018",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊（反流性食管炎）",
+      "predicate": "最长疗程",
+      "object": "8周",
+      "normalized": {
+        "value": "8",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": "超疗程使用需重新评估"
+    },
+    {
+      "claim_id": "d3-015-c019",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊（成人）",
+      "predicate": "常用剂量",
+      "object": "每日一次10mg",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c020",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊（老年人）",
+      "predicate": "推荐每日剂量",
+      "object": "10mg",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c021",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "numeric",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊（12至17岁青少年）",
+      "predicate": "每日剂量上限",
+      "object": "10mg",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": "严禁超过每日最大剂量10mg使用"
+    },
+    {
+      "claim_id": "d3-015-c022",
+      "doc_id": "d3-015",
+      "chunk_id": "9becb2a9-c539-4f52-a604-5fad7cb38933",
+      "claim_type": "fact",
+      "section": "用药合规提示",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "给药频率依据",
+      "object": "每日一次给药即可维持有效抑酸",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c023",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "头痛",
+      "predicate": "不良反应报告例数",
+      "object": "68例",
+      "normalized": {
+        "value": "68",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c024",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "头痛",
+      "predicate": "占总报告比例",
+      "object": "31.8%",
+      "normalized": {
+        "value": "31.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "计算方式为68除以214乘以100等于31.8%"
+    },
+    {
+      "claim_id": "d3-015-c025",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "fact",
+      "section": "不良反应监测汇总数据表",
+      "subject": "头痛",
+      "predicate": "临床特征",
+      "object": "为监测期最常见不良反应，多发生于用药第一周，程度以轻度为主，多数无需停药可自行缓解",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c026",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "腹泻",
+      "predicate": "不良反应报告例数",
+      "object": "53例",
+      "normalized": {
+        "value": "53",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c027",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "腹泻",
+      "predicate": "占总报告比例",
+      "object": "24.8%",
+      "normalized": {
+        "value": "24.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "为次常见不良反应"
+    },
+    {
+      "claim_id": "d3-015-c028",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "恶心",
+      "predicate": "不良反应报告例数",
+      "object": "41例",
+      "normalized": {
+        "value": "41",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c029",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "恶心",
+      "predicate": "占总报告比例",
+      "object": "19.2%",
+      "normalized": {
+        "value": "19.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c030",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "腹痛",
+      "predicate": "不良反应报告例数",
+      "object": "29例",
+      "normalized": {
+        "value": "29",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c031",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "腹痛",
+      "predicate": "占总报告比例",
+      "object": "13.6%",
+      "normalized": {
+        "value": "13.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c032",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "其余不良反应合计",
+      "predicate": "报告例数",
+      "object": "23例",
+      "normalized": {
+        "value": "23",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": "由214例总报告中扣除头痛68例、腹泻53例、恶心41例、腹痛29例后合计"
+    },
+    {
+      "claim_id": "d3-015-c033",
+      "doc_id": "d3-015",
+      "chunk_id": "490beda6-35a8-4228-a86d-52969e18b04d",
+      "claim_type": "numeric",
+      "section": "不良反应监测汇总数据表",
+      "subject": "不良反应报告合计",
+      "predicate": "报告例数",
+      "object": "214例",
+      "normalized": {
+        "value": "214",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": "与Sheet1报告例数完全一致，数据闭环核验通过"
+    },
+    {
+      "claim_id": "d3-015-c034",
+      "doc_id": "d3-015",
+      "chunk_id": "6e19b781-1cee-4265-a947-1891125b5b51",
+      "claim_type": "fact",
+      "section": "存档口径与监测说明",
+      "subject": "本表（v1.0存档口径）",
+      "predicate": "编制时点关系",
+      "object": "编制于说明书v2.0（2025-10-20生效）之前，未纳入其生效后的任何新增报告",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c035",
+      "doc_id": "d3-015",
+      "chunk_id": "6e19b781-1cee-4265-a947-1891125b5b51",
+      "claim_type": "temporal",
+      "section": "存档口径与监测说明",
+      "subject": "监测期",
+      "predicate": "时间范围",
+      "object": "2025-03-15至2025-09-30",
+      "normalized": {
+        "value": "2025-03-15至2025-09-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c036",
+      "doc_id": "d3-015",
+      "chunk_id": "6e19b781-1cee-4265-a947-1891125b5b51",
+      "claim_type": "numeric",
+      "section": "存档口径与监测说明",
+      "subject": "监测期",
+      "predicate": "覆盖人次",
+      "object": "15600人次",
+      "normalized": {
+        "value": "15600",
+        "unit": "人次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c037",
+      "doc_id": "d3-015",
+      "chunk_id": "6e19b781-1cee-4265-a947-1891125b5b51",
+      "claim_type": "fact",
+      "section": "存档口径与监测说明",
+      "subject": "1.4%报告发生率",
+      "predicate": "发生率性质",
+      "object": "为自发报告体系下的报告发生率，受漏报、迟报与被动监测局限影响，不能据此推断真实不良反应发生率，也不能与其他药品的发生率直接比较",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c038",
+      "doc_id": "d3-015",
+      "chunk_id": "6e19b781-1cee-4265-a947-1891125b5b51",
+      "claim_type": "numeric",
+      "section": "存档口径与监测说明",
+      "subject": "严重不良反应",
+      "predicate": "报告例数",
+      "object": "共6例（占2.8%）",
+      "normalized": {
+        "value": "6",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": "均为个例评估，因果关系等级不一，其中部分尚未最终判定"
+    },
+    {
+      "claim_id": "d3-015-c039",
+      "doc_id": "d3-015",
+      "chunk_id": "6e19b781-1cee-4265-a947-1891125b5b51",
+      "claim_type": "fact",
+      "section": "存档口径与监测说明",
+      "subject": "妊娠期暴露数据",
+      "predicate": "数据归属",
+      "object": "由评估报告第四章专门分析，本表未单列，结论见说明书v2.0妊娠期禁用条款",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c040",
+      "doc_id": "d3-015",
+      "chunk_id": "6e19b781-1cee-4265-a947-1891125b5b51",
+      "claim_type": "fact",
+      "section": "存档口径与监测说明",
+      "subject": "云溪制药有限公司",
+      "predicate": "责任主体信息",
+      "object": "注册地为虚构清源市高新技术产业园，医学信息联系邮箱medinfo@yunxipharma.example",
+      "confidence": "high",
+      "notes": "英文别名Yunxi Pharmaceutical Co., Ltd."
+    },
+    {
+      "claim_id": "d3-015-c041",
+      "doc_id": "d3-015",
+      "chunk_id": "71463089-8058-4512-a0c8-5bad33396083",
+      "claim_type": "fact",
+      "section": "v1.0与v2.0修订对照",
+      "subject": "诺特拉唑每日最大剂量（v1.0）",
+      "predicate": "剂量内容",
+      "object": "20mg（每日一次，可用于重度反流性食管炎起始治疗）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c042",
+      "doc_id": "d3-015",
+      "chunk_id": "71463089-8058-4512-a0c8-5bad33396083",
+      "claim_type": "fact",
+      "section": "v1.0与v2.0修订对照",
+      "subject": "诺特拉唑每日最大剂量（v2.0）",
+      "predicate": "剂量内容",
+      "object": "10mg（每日一次，所有适应症统一剂量，不再推荐20mg）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c043",
+      "doc_id": "d3-015",
+      "chunk_id": "71463089-8058-4512-a0c8-5bad33396083",
+      "claim_type": "numeric",
+      "section": "v1.0与v2.0修订对照",
+      "subject": "每日最大剂量",
+      "predicate": "下调幅度",
+      "object": "50%",
+      "normalized": {
+        "value": "50",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "计算方式为20减去10再除以20乘以100等于50%"
+    },
+    {
+      "claim_id": "d3-015-c044",
+      "doc_id": "d3-015",
+      "chunk_id": "71463089-8058-4512-a0c8-5bad33396083",
+      "claim_type": "fact",
+      "section": "v1.0与v2.0修订对照",
+      "subject": "说明书v2.0禁忌条款",
+      "predicate": "修订内容",
+      "object": "在原对诺特拉唑或任一辅料过敏者禁用基础上新增妊娠期禁用条款",
+      "confidence": "high",
+      "notes": "妊娠期暴露数据分析支持禁用条款；严重过敏反应报告2例支持过敏禁忌维持"
+    },
+    {
+      "claim_id": "d3-015-c045",
+      "doc_id": "d3-015",
+      "chunk_id": "71463089-8058-4512-a0c8-5bad33396083",
+      "claim_type": "temporal",
+      "section": "v1.0与v2.0修订对照",
+      "subject": "诺特拉唑药物相互作用与剂量安全性评估报告（YX-NZ-2025-014）",
+      "predicate": "定稿日期",
+      "object": "2025-08-30",
+      "normalized": {
+        "value": "2025-08-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c046",
+      "doc_id": "d3-015",
+      "chunk_id": "71463089-8058-4512-a0c8-5bad33396083",
+      "claim_type": "temporal",
+      "section": "v1.0与v2.0修订对照",
+      "subject": "说明书v2.0",
+      "predicate": "修订生效日期",
+      "object": "2025-10-20",
+      "normalized": {
+        "value": "2025-10-20"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c047",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "fact",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "商品名",
+      "object": "胃宁泰",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c048",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "fact",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "上市许可持有人",
+      "object": "云溪制药有限公司",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c049",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "fact",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "批准文号",
+      "object": "国药准字H20250876",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c050",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "fact",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "药物分类",
+      "object": "胃酸抑制剂，质子泵抑制剂类，肠溶胶囊剂型",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c051",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "numeric",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "规格（每粒含诺特拉唑钠，以诺特拉唑计）",
+      "object": "10 mg",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c052",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "temporal",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "监测起始日期（药品上市许可获批日期，即上市首日）",
+      "object": "2025-03-15",
+      "normalized": {
+        "value": "2025-03-15",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c053",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "temporal",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊不良反应监测",
+      "predicate": "监测截止日期",
+      "object": "2025-09-30",
+      "normalized": {
+        "value": "2025-09-30",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c054",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "numeric",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊不良反应监测",
+      "predicate": "累计用药人次",
+      "object": "15600 人次",
+      "normalized": {
+        "value": "15600",
+        "unit": "人次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c055",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "numeric",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊不良反应监测",
+      "predicate": "不良反应报告例数",
+      "object": "214 例",
+      "normalized": {
+        "value": "214",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": "含严重与非严重报告，全部经医学复核后编码入库"
+    },
+    {
+      "claim_id": "d3-015-c056",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "numeric",
+      "section": "监测汇总数据表",
+      "subject": "诺特拉唑肠溶胶囊不良反应监测",
+      "predicate": "不良反应报告发生率",
+      "object": "1.4 %",
+      "normalized": {
+        "value": "1.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "计算式为214除以15600再乘以100"
+    },
+    {
+      "claim_id": "d3-015-c057",
+      "doc_id": "d3-015",
+      "chunk_id": "f473b809-7f8a-4a6e-baef-632cb82b2d05",
+      "claim_type": "fact",
+      "section": "监测汇总数据表",
+      "subject": "本表数据",
+      "predicate": "数据口径",
+      "object": "v1.0存档，编制于说明书v2.0（2025-10-20生效）之前",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c058",
+      "doc_id": "d3-015",
+      "chunk_id": "1c224ab4-fd02-4252-a1bd-55d012b325c3",
+      "claim_type": "fact",
+      "section": "不构成用药建议声明",
+      "subject": "本内容",
+      "predicate": "用途声明",
+      "object": "虚构语料，仅用于RAG评测，不构成用药建议、不构成医疗建议；临床用药决策请以最新版说明书及执业医师指导为准",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c059",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "fact",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "说明书v1.0药物相互作用表",
+      "predicate": "相互作用提示覆盖范围",
+      "object": "仅列出酮康唑、伊曲康唑等需胃酸吸收药物的相互作用提示",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c060",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "numeric",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "氯吡格雷与诺特拉唑合用",
+      "predicate": "氯吡格雷活性代谢物暴露量下降幅度",
+      "object": "约42%",
+      "normalized": {
+        "value": "42",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "开放交叉设计试验纳入36名受试者；不建议常规合用"
+    },
+    {
+      "claim_id": "d3-015-c061",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "numeric",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "氯吡格雷相互作用开放交叉设计试验",
+      "predicate": "纳入受试者人数",
+      "object": "36 名",
+      "normalized": {
+        "value": "36",
+        "unit": "名"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c062",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "fact",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "说明书v2.0新增相互作用条目",
+      "predicate": "新增内容",
+      "object": "氯吡格雷相互作用警示及含艾力沙坦产品避免合用条目",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c063",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "fact",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "老年人（诺特拉唑肠溶胶囊说明书）",
+      "predicate": "剂量调整",
+      "object": "无需剂量调整，老年人维持10mg推荐剂量",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c064",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "fact",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "儿童用药（说明书v1.0）",
+      "predicate": "安全性",
+      "object": "儿童用药安全性尚未确立",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c065",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "fact",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "12至17岁青少年（说明书v2.0）",
+      "predicate": "用药限定条款",
+      "object": "可使用，每日剂量上限10mg",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c066",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "temporal",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "说明书v1.0",
+      "predicate": "执行起始日期",
+      "object": "2025-03-15（自上市起执行）",
+      "normalized": {
+        "value": "2025-03-15",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c067",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "temporal",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "说明书v2.0",
+      "predicate": "生效日期",
+      "object": "2025-10-20",
+      "normalized": {
+        "value": "2025-10-20",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c068",
+      "doc_id": "d3-015",
+      "chunk_id": "f24a7d03-d7ea-4f32-ae88-f1815b592704",
+      "claim_type": "temporal",
+      "section": "药物相互作用表与特殊人群用药",
+      "subject": "评估报告YX-NZ-2025-014",
+      "predicate": "定稿日期",
+      "object": "2025-08-30",
+      "normalized": {
+        "value": "2025-08-30",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c069",
+      "doc_id": "d3-015",
+      "chunk_id": "f85f88bf-c32f-4fa2-bb02-85f62a8af8e7",
+      "claim_type": "fact",
+      "section": "报告来源分布",
+      "subject": "诺特拉唑肠溶胶囊不良反应报告来源分布",
+      "predicate": "主要构成",
+      "object": "自主上报为主",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c070",
+      "doc_id": "d3-015",
+      "chunk_id": "f85f88bf-c32f-4fa2-bb02-85f62a8af8e7",
+      "claim_type": "fact",
+      "section": "报告来源分布",
+      "subject": "诺特拉唑肠溶胶囊不良反应报告主渠道",
+      "predicate": "包括",
+      "object": "医疗机构、药店与患者直接上报",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-015-c071",
+      "doc_id": "d3-015",
+      "chunk_id": "f85f88bf-c32f-4fa2-bb02-85f62a8af8e7",
+      "claim_type": "numeric",
+      "section": "报告来源分布",
+      "subject": "企业医学信息渠道medinfo@yunxipharma.example接收的报告",
+      "predicate": "占比",
+      "object": "约三成",
+      "normalized": {
+        "value": "约30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "原文表述为“约三成”，normalized为估算百分比的近似值"
+    }
+  ]
+}

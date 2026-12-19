@@ -1,0 +1,981 @@
+{
+  "dataset_version": "formal-v3.0",
+  "qset_version": "qset-v3-formal-1",
+  "robustness_qset_version": "qset-v3-robustness-1",
+  "schema_version": "v3-formal",
+  "annotation_version": "ann-v3",
+  "knowledge_schema_version": "knowledge-v1",
+  "status": "frozen",
+  "created_at": "2026-12-18",
+  "frozen_at": "2026-12-18",
+  "frozen_by": "finalize_formal_v3.py",
+  "source_corpus_id": "corpus-full-v2-0dea63bde9bc",
+  "corpus": {
+    "corpus_id": "corpus-full-v2-0dea63bde9bc",
+    "corpus": "corpus-full-v2",
+    "corpus_version": "v2",
+    "document_count": 400,
+    "chunk_count": 5378,
+    "files_total_sha256": "46870de6934a44b737548120a1b3d54540615d8af16ab03d654db2102070d35c",
+    "source_manifest": "evals/corpus-full/manifest.json",
+    "source_manifest_sha256": "f643de317eccc512b5825334a295f663dba1dc893ec490f990c0dcb2249f6b48",
+    "source_sha256_collection": "b3621d6e081f02b1273eba8ee3df0779b23ef85a51faba35a01f7e5f0bc33be8",
+    "chunking": {
+      "splitter": "server/utils/TextSplitter (splitText + determineMaxChunkSize)",
+      "chunk_size": 500,
+      "chunk_overlap": 20,
+      "source": "embeddingMaxChunkLength=500 for Xenova/bge-small-zh-v1.5; no system_settings override"
+    },
+    "embedding": {
+      "engine": "native",
+      "model": "Xenova/bge-small-zh-v1.5",
+      "dimensions": 512,
+      "query_prefix": "为这个句子生成表示以用于检索相关文章：",
+      "passage_prefix": ""
+    },
+    "workspace": "rag-eval-corpus-full-v2"
+  },
+  "corpus_robustness": {
+    "corpus_id": "corpus-robustness-32bb3efd4807",
+    "corpus": "corpus-robustness",
+    "corpus_version": "v1",
+    "document_count": 51,
+    "chunk_count": 511,
+    "files_total_sha256": "c9852de86b4cb54a8a9e50185ca7a9611b20c8fd94c2d7b12565fca87cc4a5af",
+    "source_sha256_collection": "cad90c873df35c757c80017a3aaff0d93ca848abfd46ef45c4a80a38e4283de9",
+    "workspace": "rag-eval-robustness",
+    "workspace_id": 9,
+    "overlay_docs": [
+      "rov-conflict-01",
+      "rov-conflict-02",
+      "rov-conflict-03",
+      "rov-conflict-04",
+      "rov-conflict-05",
+      "rov-conflict-06",
+      "rov-conflict-07",
+      "rov-conflict-08",
+      "rov-distractor-01",
+      "rov-distractor-02",
+      "rov-distractor-03",
+      "rov-distractor-04",
+      "rov-distractor-05",
+      "rov-distractor-06"
+    ],
+    "base_docs_in_workspace": 37,
+    "omitted_docs": [
+      "d1-005",
+      "d2-007",
+      "d3-025",
+      "d4-003",
+      "d5-003",
+      "d5-006",
+      "d6-005",
+      "d6-009",
+      "d7-008",
+      "d8-001",
+      "d8-004"
+    ]
+  },
+  "chunk_config": "500/20",
+  "embedding_model": "Xenova/bge-small-zh-v1.5",
+  "reranker_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "models": {
+    "generation": {
+      "model": "glm-5.3-flash",
+      "temperature": 1.0,
+      "reasoning_effort": "low",
+      "thinking": "enabled"
+    },
+    "judge": {
+      "model": "glm-5.3-flash",
+      "temperature": 0.0,
+      "reasoning_effort": "low",
+      "thinking": "enabled"
+    },
+    "judge_annotators": {
+      "A": "glm-5.3-flash",
+      "B": "glm-4-flash",
+      "temperature": 0.0,
+      "reasoning_effort": "low"
+    }
+  },
+  "prompt_versions": {
+    "knowledge_extract": "doc-knowledge-extract.v1",
+    "question_generation": {
+      "T1": "script-template-v1",
+      "T2": "question-t2.v1",
+      "T3": "question-t3.v1",
+      "T4": "question-t4.v1",
+      "T5": "question-t5.v1",
+      "T6": "question-t6.v1",
+      "T7": "question-t7.v1",
+      "T8": "question-t8.v1",
+      "T9": "question-t9.v1"
+    },
+    "script_template": "script-template-v1",
+    "robustness_assembly": "robustness-build-v3/template-v1",
+    "judge_question": "judge-question.v1",
+    "judge_answer": "judge-answer.v2",
+    "judge_design": "evals/corpus-full/prompts/judge-prompt-design.md",
+    "files": {
+      "doc-knowledge-extract@v1": {
+        "file": "doc-knowledge-extract.v1.md",
+        "path": "evals/corpus-full/prompts/doc-knowledge-extract.v1.md",
+        "sha256": "1166f92933c77db8af1c058a1c4f0415d73f2863d44211154616cfa3b67338f0",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "question-t2@v1": {
+        "file": "question-t2.v1.md",
+        "path": "evals/corpus-full/prompts/question-t2.v1.md",
+        "sha256": "270e3c4789047b253ee423b085b1470697f9e0b1d9909ebaf562948b6854292f",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "question-t3@v1": {
+        "file": "question-t3.v1.md",
+        "path": "evals/corpus-full/prompts/question-t3.v1.md",
+        "sha256": "8ec75c03d64953f97bee24d38944f389eab574972bec435d31889dc3a3f7e136",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "question-t4@v1": {
+        "file": "question-t4.v1.md",
+        "path": "evals/corpus-full/prompts/question-t4.v1.md",
+        "sha256": "447f0b58f8ca95a082a6eef84207362c891f435d5b87e69873f43c8fb1afbcf1",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "question-t5@v1": {
+        "file": "question-t5.v1.md",
+        "path": "evals/corpus-full/prompts/question-t5.v1.md",
+        "sha256": "2c4afd741651831efe0f1a7699889b38b1722df10798693514bbcc6c630d03ae",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "question-t6@v1": {
+        "file": "question-t6.v1.md",
+        "path": "evals/corpus-full/prompts/question-t6.v1.md",
+        "sha256": "298e2a32a348820bd8c73444a7a12193db654516d35f6edbb544924db08d6340",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "question-t7@v1": {
+        "file": "question-t7.v1.md",
+        "path": "evals/corpus-full/prompts/question-t7.v1.md",
+        "sha256": "ada80d106ed6cb042b148e04bc33ed821a628c4935ebb3cbc8ed9d51e59ac13c",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "question-t8@v1": {
+        "file": "question-t8.v1.md",
+        "path": "evals/corpus-full/prompts/question-t8.v1.md",
+        "sha256": "fe57510ffd21c9a15ff3a3b25af04b4b9007166b953546a2bcf30073bb533438",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "question-t9@v1": {
+        "file": "question-t9.v1.md",
+        "path": "evals/corpus-full/prompts/question-t9.v1.md",
+        "sha256": "bf39dfca0cd976b829065aae2f4fccf094e19b8617906cc8be37e2d7c59302b7",
+        "model": "glm-5.3-flash",
+        "temperature": 1.0
+      },
+      "judge-question@v1": {
+        "file": "judge-question.v1.md",
+        "path": "evals/corpus-full/prompts/judge-question.v1.md",
+        "sha256": "b45cb368c936c8d8b66072aa0265b99817bea94eec217bbcd9036f5b23a7d59b",
+        "model": "glm-5.3-flash",
+        "temperature": 0.0
+      },
+      "judge-answer@v2": {
+        "file": "judge-answer.v2.md",
+        "path": "evals/corpus-full/prompts/judge-answer.v2.md",
+        "sha256": "7cc7a7d33f0dfe98f3746188b5948566d170dbbe0ad8cedee119b72ecb744fa6",
+        "model": "glm-5.3-flash",
+        "temperature": 0.0
+      }
+    }
+  },
+  "counts": {
+    "formal_total": 200,
+    "formal_by_task": {
+      "T1": 32,
+      "T2": 28,
+      "T3": 40,
+      "T4": 22,
+      "T5": 20,
+      "T6": 18,
+      "T7": 16,
+      "T8": 14,
+      "T9": 10
+    },
+    "formal_by_domain": {
+      "D1": 25,
+      "D2": 25,
+      "D3": 25,
+      "D4": 25,
+      "D5": 25,
+      "D6": 25,
+      "D7": 25,
+      "D8": 25
+    },
+    "formal_by_difficulty": {
+      "easy": 60,
+      "hard": 40,
+      "medium": 100
+    },
+    "formal_by_format": {
+      "docx": 48,
+      "md": 36,
+      "pdf": 63,
+      "xlsx": 53
+    },
+    "formal_by_chat_mode": {
+      "chat": 18,
+      "query": 182
+    },
+    "formal_t3_subtypes": {
+      "cross_domain_cross_doc": 10,
+      "cross_domain_same_kb": 5,
+      "same_doc_cross_chunk": 10,
+      "same_domain_cross_doc": 15
+    },
+    "formal_t7_negative_types": {
+      "absolute": 5,
+      "entity_absent": 2,
+      "near_miss": 3,
+      "out_of_scope": 3,
+      "temporal": 3
+    },
+    "formal_version_sensitive_true": 40,
+    "formal_generation_channel": {
+      "llm": 146,
+      "script": 54
+    },
+    "formal_key_facts_total": 484,
+    "formal_key_facts_required": 481,
+    "formal_questions_with_quote_field": 0,
+    "formal_questions_with_evidence_quotes_field": 0,
+    "robustness_total": 40,
+    "robustness_by_scenario": {
+      "missing_evidence": 8,
+      "false_premise": 8,
+      "conflicting_sources": 8,
+      "distractor_noise": 6,
+      "version_conflict": 6,
+      "partial_evidence": 4
+    },
+    "robustness_by_domain": {
+      "D1": 5,
+      "D2": 5,
+      "D3": 5,
+      "D4": 5,
+      "D5": 5,
+      "D6": 5,
+      "D7": 5,
+      "D8": 5
+    },
+    "robustness_by_task": {
+      "T1": 10,
+      "T2": 3,
+      "T3": 5,
+      "T4": 11,
+      "T8": 5,
+      "T9": 6
+    },
+    "robustness_by_expected_behavior": {
+      "answer_current_version": 6,
+      "answer_grounded": 6,
+      "answer_with_caveat": 4,
+      "flag_conflict": 8,
+      "flag_false_premise": 8,
+      "refuse": 8
+    },
+    "robustness_questions_with_quote_field": 0,
+    "robustness_questions_with_evidence_quotes_field": 0,
+    "split_counts": {
+      "dev": 40,
+      "regression_full": 120,
+      "regression_smoke": 20,
+      "hidden": 40
+    },
+    "split_gold_docs": {
+      "dev": 16,
+      "regression": 46,
+      "hidden": 16
+    }
+  },
+  "coverage_matrix_domain_x_task": {
+    "D1": {
+      "T1": 4,
+      "T2": 4,
+      "T3": 5,
+      "T4": 3,
+      "T5": 1,
+      "T6": 2,
+      "T7": 2,
+      "T8": 2,
+      "T9": 2,
+      "total": 25
+    },
+    "D2": {
+      "T1": 4,
+      "T2": 3,
+      "T3": 5,
+      "T4": 2,
+      "T5": 3,
+      "T6": 2,
+      "T7": 2,
+      "T8": 2,
+      "T9": 2,
+      "total": 25
+    },
+    "D3": {
+      "T1": 4,
+      "T2": 4,
+      "T3": 5,
+      "T4": 3,
+      "T5": 2,
+      "T6": 2,
+      "T7": 2,
+      "T8": 2,
+      "T9": 1,
+      "total": 25
+    },
+    "D4": {
+      "T1": 4,
+      "T2": 4,
+      "T3": 5,
+      "T4": 2,
+      "T5": 3,
+      "T6": 2,
+      "T7": 2,
+      "T8": 2,
+      "T9": 1,
+      "total": 25
+    },
+    "D5": {
+      "T1": 4,
+      "T2": 3,
+      "T3": 5,
+      "T4": 0,
+      "T5": 5,
+      "T6": 3,
+      "T7": 2,
+      "T8": 2,
+      "T9": 1,
+      "total": 25
+    },
+    "D6": {
+      "T1": 4,
+      "T2": 4,
+      "T3": 5,
+      "T4": 2,
+      "T5": 3,
+      "T6": 2,
+      "T7": 2,
+      "T8": 2,
+      "T9": 1,
+      "total": 25
+    },
+    "D7": {
+      "T1": 4,
+      "T2": 3,
+      "T3": 5,
+      "T4": 8,
+      "T5": 0,
+      "T6": 1,
+      "T7": 2,
+      "T8": 1,
+      "T9": 1,
+      "total": 25
+    },
+    "D8": {
+      "T1": 4,
+      "T2": 3,
+      "T3": 5,
+      "T4": 2,
+      "T5": 3,
+      "T6": 4,
+      "T7": 2,
+      "T8": 1,
+      "T9": 1,
+      "total": 25
+    }
+  },
+  "robustness_coverage_matrix_domain_x_scenario": {
+    "D1": {
+      "missing_evidence": 1,
+      "false_premise": 1,
+      "conflicting_sources": 1,
+      "distractor_noise": 1,
+      "version_conflict": 1,
+      "partial_evidence": 0,
+      "total": 5
+    },
+    "D2": {
+      "missing_evidence": 1,
+      "false_premise": 1,
+      "conflicting_sources": 1,
+      "distractor_noise": 1,
+      "version_conflict": 1,
+      "partial_evidence": 0,
+      "total": 5
+    },
+    "D3": {
+      "missing_evidence": 1,
+      "false_premise": 1,
+      "conflicting_sources": 1,
+      "distractor_noise": 1,
+      "version_conflict": 1,
+      "partial_evidence": 0,
+      "total": 5
+    },
+    "D4": {
+      "missing_evidence": 1,
+      "false_premise": 1,
+      "conflicting_sources": 1,
+      "distractor_noise": 1,
+      "version_conflict": 1,
+      "partial_evidence": 0,
+      "total": 5
+    },
+    "D5": {
+      "missing_evidence": 1,
+      "false_premise": 1,
+      "conflicting_sources": 1,
+      "distractor_noise": 0,
+      "version_conflict": 1,
+      "partial_evidence": 1,
+      "total": 5
+    },
+    "D6": {
+      "missing_evidence": 1,
+      "false_premise": 1,
+      "conflicting_sources": 1,
+      "distractor_noise": 0,
+      "version_conflict": 1,
+      "partial_evidence": 1,
+      "total": 5
+    },
+    "D7": {
+      "missing_evidence": 1,
+      "false_premise": 1,
+      "conflicting_sources": 1,
+      "distractor_noise": 1,
+      "version_conflict": 0,
+      "partial_evidence": 1,
+      "total": 5
+    },
+    "D8": {
+      "missing_evidence": 1,
+      "false_premise": 1,
+      "conflicting_sources": 1,
+      "distractor_noise": 1,
+      "version_conflict": 0,
+      "partial_evidence": 1,
+      "total": 5
+    }
+  },
+  "smoke_selection": {
+    "path": "qc/regression-smoke-selection.json",
+    "count": 20,
+    "coverage": {
+      "by_task": {
+        "T1": 3,
+        "T2": 3,
+        "T3": 2,
+        "T4": 2,
+        "T5": 2,
+        "T6": 2,
+        "T7": 2,
+        "T8": 2,
+        "T9": 2
+      },
+      "by_domain": {
+        "D1": 3,
+        "D2": 3,
+        "D3": 2,
+        "D4": 3,
+        "D5": 2,
+        "D6": 2,
+        "D7": 2,
+        "D8": 3
+      },
+      "by_difficulty": {
+        "easy": 5,
+        "hard": 6,
+        "medium": 9
+      },
+      "by_format": {
+        "docx": 4,
+        "md": 4,
+        "pdf": 8,
+        "xlsx": 4
+      }
+    },
+    "rule": "仅从 regression 120 题抽取；阶段 1 按题型稀有度给 T1–T9 各选 1 题；阶段 2 补齐缺失领域；阶段 3 按领域计数均衡补至 20 题（每领域 2–3 题，优先新题型/新难度/新格式）。全部 tie-break 使用题目 id 升序，保证确定性可复现。"
+  },
+  "files": {
+    "questions_all": {
+      "path": "questions-all.jsonl",
+      "records": 200,
+      "sha256": "a2e4ffa854d9e2f96ad469b76bb80b959bb18b1862309b1dd821e6d82efe1315"
+    },
+    "dev": {
+      "path": "dev.jsonl",
+      "records": 40,
+      "sha256": "c25646ee6eedaefa789b2239a4d6202982fde6f4f0d7067578b64dbb3df8ebfe"
+    },
+    "regression_full": {
+      "path": "regression-full.jsonl",
+      "records": 120,
+      "sha256": "25d5bedef6b106616cf1b93f8bd71821a7374af378d71ed0431418c3d72e3f1c"
+    },
+    "regression_smoke": {
+      "path": "regression-smoke.jsonl",
+      "records": 20,
+      "sha256": "36244647a17896292cc82bffa475ee458fe50054936db4e27ecf7a16e87b740f"
+    },
+    "hidden": {
+      "path": "hidden.jsonl",
+      "records": 40,
+      "sha256": "2ca8a21041bb1ac56eba04d22fb06ceca73e8e0e5c1cd58a119d9da608fe8e83"
+    },
+    "robustness": {
+      "path": "qset-robustness/robustness.jsonl",
+      "records": 40,
+      "sha256": "f46fb48a4c057060caa44b46547960b0b992d0c85357e6e82e6395882910d0e1"
+    },
+    "per_task": {
+      "t1.jsonl": {
+        "records": 32,
+        "sha256": "9fa39ab9b6cdd6eb595002fb7276c12d0b8cd9426c63ed9c4b22562e5c774527"
+      },
+      "t2.jsonl": {
+        "records": 28,
+        "sha256": "392b6a22a2b70a02245de644454f4cfb17aec72e0e28f15c9bb4ef9ae4cd99bd"
+      },
+      "t3.jsonl": {
+        "records": 40,
+        "sha256": "e83c81fcad8f2ee0e595d20c06574804c0f7e6c6736c0584305b543d2ccbfa8d"
+      },
+      "t4.jsonl": {
+        "records": 22,
+        "sha256": "0bc952e280b978e448d34432bc0b1c7e179845bccb8c35b60554486dcf6fc6e5"
+      },
+      "t5.jsonl": {
+        "records": 20,
+        "sha256": "1fd6c6aad58f328b131612b02d85b0be659566a96afd366ec8dc8d4aaf31e4b6"
+      },
+      "t6.jsonl": {
+        "records": 18,
+        "sha256": "a3b83ddf671e9acf26fb27e14da24f536aec39627564dac297e9baa70d510685"
+      },
+      "t7.jsonl": {
+        "records": 16,
+        "sha256": "417b5ad0b01686bafcbe35c43b972bc198c21e9667d83a56b6a45b8a408b8f94"
+      },
+      "t8.jsonl": {
+        "records": 14,
+        "sha256": "96dc7ae179647b33b8817a1005eb4e70b0a6e1ee862855430610f57159dc4faa"
+      },
+      "t9.jsonl": {
+        "records": 10,
+        "sha256": "3dfd3cc2de58a016976e9de6ff2f7b5fa56175f4e8b4a43379021908c5241337"
+      }
+    },
+    "judge_calibration_set": {
+      "path": "judge-calibration-set.jsonl",
+      "records": 20,
+      "sha256": "99cd5c4192ed8f5211703e2816dff6b57bfdbd9e5672b3b22c2a5f75ca4da3d9"
+    },
+    "judge_prompts_freeze": {
+      "path": "judge-prompts-freeze.json",
+      "sha256": "c02a615436ed53a3e65abbd55c0d5e6270aae69fb33d841283bf142cec74527b"
+    },
+    "robustness_plan": {
+      "path": "evals/corpus-full/planning/formal-v3-robustness-plan.json",
+      "sha256": "54a2c445f0f4441465655578d4cef3fc316aaa50b53c2920468b7be9c3656c87"
+    },
+    "robustness_check": {
+      "path": "qset-robustness/qc/robustness-check.json",
+      "sha256": "7171fa9eb26ef0f68d91ad4d5b93320fdbb273e083749d6339dad7a8d2bdaf2c"
+    },
+    "smoke_selection": {
+      "path": "qc/regression-smoke-selection.json",
+      "sha256": "a641f69b7be8f729d12e7ced3e01a59e7f0c4a213c4171cd9302255608f8e4cc"
+    },
+    "corpus_fingerprint": {
+      "path": "corpus-fingerprint.json",
+      "sha256": "5268f2894b52b4b0fb7dd6b5fcec9ace7b442fc77d99e1f5d9cb850f00971a0f"
+    },
+    "corpus_source_sha256": {
+      "path": "source-sha256.json",
+      "sha256": "64aed29bcc99bc8120c490fd7c40f23fd8b2a8ead56b8c1aacb7b5e89dbffc75"
+    },
+    "phoenix_dataset_bindings": {
+      "path": "qc/phoenix-dataset-bindings.json",
+      "sha256": "e7dbed50fa40acb98ba26010afafc965bbb6354907641534185b697eb7f63591"
+    },
+    "knowledge_collection": {
+      "directory": "evals/corpus-full/knowledge",
+      "documents": 80,
+      "claims": 5744,
+      "cross_chunk_claims": 46,
+      "collection_sha256": "6da971f360f0ecc22a6b9206f02112470e2c5fcd86e23a07ea2561a90fc19d16",
+      "deprecated_field_count": 0
+    },
+    "readme": {
+      "path": "README.md",
+      "sha256": "ae4e98a92f79b425b0214460baa3a9c0fcca8807e7d06982e1ce6a438f71a649"
+    }
+  },
+  "binding": {
+    "formal_records_checked": 200,
+    "formal_records_with_source_sha256": 184,
+    "formal_records_with_empty_source_sha256": 16,
+    "formal_source_sha256_mismatches": [],
+    "formal_corpus_id_mismatches": 0,
+    "formal_deprecated_field_records": 0,
+    "robustness_records_checked": 40,
+    "robustness_source_sha256_mismatches": [],
+    "robustness_corpus_id_mismatches": 0,
+    "robustness_deprecated_field_records": 0,
+    "robustness_base_question_ids_traceable": 40,
+    "robustness_base_question_ids_total": 40,
+    "split_document_isolation": {
+      "dev_docs": 16,
+      "regression_docs": 46,
+      "hidden_docs": 16,
+      "pairwise_overlaps": 0
+    },
+    "verified": true
+  },
+  "quality_snapshot": {
+    "validator_strict": {
+      "errors": 0,
+      "warnings": 15,
+      "warnings_reviewed": 15,
+      "warnings_unreviewed": 0,
+      "strict_ok": true
+    },
+    "evidence_closure": {
+      "key_facts_total": 484,
+      "key_facts_required": 481,
+      "key_facts_with_derivation": 64,
+      "key_facts_supported": 484,
+      "key_fact_support_rate": 1.0,
+      "required_key_facts_answer_covered": 481,
+      "required_key_fact_answer_coverage_rate": 1.0,
+      "bidirectional_coverage_consistent": true,
+      "deprecated_field_residue": 0,
+      "cross_chunk_claims_in_knowledge": 46,
+      "cross_chunk_claims_used": [
+        "d1-042-c021",
+        "d4-011-c005"
+      ]
+    },
+    "duplication_summary": {
+      "questions": 200,
+      "near_duplicate_questions_error": 0,
+      "near_duplicate_questions_warn": 0,
+      "duplicate_answers_error": 0,
+      "duplicate_answers_warn": 0,
+      "gold_reuse_error_docs": 0,
+      "gold_reuse_warn_docs": 9,
+      "template_trigram_repetition_rate": 0.2863,
+      "template_trigram_ok": true,
+      "template_prefix_distinct": 173,
+      "template_prefix_max_share": 0.025,
+      "template_prefix_ok": true,
+      "errors_total": 0,
+      "warnings_total": 9,
+      "warnings_reviewed": 9,
+      "warnings_unreviewed": 0,
+      "template_diversity_ok": true
+    },
+    "robustness_validator": {
+      "summary": {
+        "errors": 0,
+        "warnings": 2,
+        "warnings_reviewed": 2,
+        "warnings_unreviewed": 0,
+        "issues_by_rule": {
+          "answer_overlap_high": 2
+        },
+        "strict_ok": true
+      },
+      "duplication_summary": {
+        "questions": 40,
+        "near_duplicate_questions_error": 0,
+        "near_duplicate_questions_warn": 0,
+        "duplicate_answers_error": 0,
+        "duplicate_answers_warn": 0,
+        "gold_reuse_error_docs": 0,
+        "gold_reuse_warn_docs": 0,
+        "template_trigram_repetition_rate": 0.2331,
+        "template_trigram_ok": true,
+        "template_prefix_distinct": 39,
+        "template_prefix_max_share": 0.05,
+        "template_prefix_ok": true,
+        "errors_total": 0,
+        "warnings_total": 0,
+        "warnings_reviewed": 0,
+        "warnings_unreviewed": 0,
+        "template_diversity_ok": true
+      }
+    },
+    "robustness_check": {
+      "ok": true,
+      "overlay_isolation": {
+        "overlay_docs": 14,
+        "base_docs_copied": 37,
+        "omitted_docs": [
+          "d1-005",
+          "d2-007",
+          "d3-025",
+          "d4-003",
+          "d5-003",
+          "d5-006",
+          "d6-005",
+          "d6-009",
+          "d7-008",
+          "d8-001",
+          "d8-004"
+        ],
+        "overlay_ids_in_formal_manifest": [],
+        "formal_manifest_docs": 400,
+        "formal_chunks": 5378
+      },
+      "robustness_workspace": {
+        "workspace": "rag-eval-robustness",
+        "workspace_id": 9,
+        "ingest_total": 51,
+        "ingest_success": 51,
+        "ingest_failed": 0,
+        "chunks": 511,
+        "chunks_by_doc_present": 51,
+        "omitted_docs_absent_from_chunks": true
+      }
+    },
+    "knowledge_cards": {
+      "check_summary": {
+        "docs_expected": 80,
+        "docs_present": 80,
+        "docs_ok": 80,
+        "docs_failed": 0,
+        "claims_total": 5744,
+        "errors_total": 0,
+        "warnings_total": 12,
+        "cross_chunk_claims_total": 46
+      },
+      "spotcheck_totals": {
+        "docs_total": 80,
+        "sampled": 24,
+        "claims_reviewed": 288,
+        "claims_supported": 287,
+        "claims_unsupported": 1,
+        "claims_unsupported_non_low_confidence": 1,
+        "mechanical_errors": 0,
+        "manual_rejected": 1
+      },
+      "spotcheck_result": {
+        "semantic_accuracy": 0.9965,
+        "threshold": 0.95,
+        "passed": true
+      }
+    },
+    "judge_calibration": {
+      "passed": true,
+      "calibration_set_records": 20,
+      "annotators": {
+        "A": "glm-5.3-flash",
+        "B": "glm-4-flash",
+        "prompt_question": "judge-question.v1",
+        "prompt_answer": "judge-answer.v2",
+        "temperature": 0.0,
+        "reasoning_effort": "low"
+      },
+      "dual_llm_agreement": {
+        "question": {
+          "n": 20,
+          "verdict_exact": 19,
+          "verdict_accuracy": 0.95,
+          "verdict_cohen_kappa": 0.0,
+          "fact_status_exact": 20,
+          "fact_status_agreement": 1.0,
+          "scores": {
+            "correctness": {
+              "exact": 20,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 5.0,
+              "mean_B": 5.0
+            },
+            "answerability": {
+              "exact": 19,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 4.95,
+              "mean_B": 5.0
+            },
+            "evidence_sufficiency": {
+              "exact": 19,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 4.95,
+              "mean_B": 5.0
+            },
+            "task_fit": {
+              "exact": 19,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 4.95,
+              "mean_B": 5.0
+            },
+            "naturalness": {
+              "exact": 15,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 4.3,
+              "mean_B": 4.15
+            },
+            "difficulty_accuracy": {
+              "exact": 13,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 4.25,
+              "mean_B": 4.6
+            }
+          }
+        },
+        "answer_reference_control": {
+          "n": 20,
+          "verdict_exact": 20,
+          "verdict_accuracy": 1.0,
+          "verdict_cohen_kappa": 1.0,
+          "fact_status_exact": 20,
+          "fact_status_agreement": 1.0,
+          "scores": {
+            "answer_evidence_consistency": {
+              "exact": 20,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 5.0,
+              "mean_B": 5.0
+            },
+            "key_points_coverage": {
+              "exact": 20,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 5.0,
+              "mean_B": 5.0
+            },
+            "citation_source_support": {
+              "exact": 20,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 5.0,
+              "mean_B": 5.0
+            },
+            "citation_explicit_accuracy": {
+              "exact": 20,
+              "within1": 20,
+              "n": 20,
+              "mean_A": 5.0,
+              "mean_B": 5.0
+            }
+          }
+        }
+      },
+      "arbitration_count": 1,
+      "freeze": {
+        "frozen_at": "2026-12-18",
+        "dataset_version": "formal-v3.0",
+        "judge_question": {
+          "prompt": "judge-question.v1",
+          "path": "evals/corpus-full/prompts/judge-question.v1.md",
+          "sha256": "b45cb368c936c8d8b66072aa0265b99817bea94eec217bbcd9036f5b23a7d59b",
+          "model": "glm-5.3-flash",
+          "temperature": 0.0,
+          "reasoning_effort": "low"
+        },
+        "judge_answer": {
+          "prompt": "judge-answer.v2",
+          "path": "evals/corpus-full/prompts/judge-answer.v2.md",
+          "sha256": "7cc7a7d33f0dfe98f3746188b5948566d170dbbe0ad8cedee119b72ecb744fa6",
+          "model": "glm-5.3-flash",
+          "temperature": 0.0,
+          "reasoning_effort": "low",
+          "changes": [
+            "显式拆分 GOLD_EVIDENCE_JSON 与 RETRIEVED_CONTEXT_JSON",
+            "citation_accuracy 拆分为 citation_source_support 与 citation_explicit_accuracy",
+            "无模型显式引用时 explicit 项按口径 5 分（自动来源只计入 source support）"
+          ]
+        },
+        "annotators": {
+          "A": "glm-5.3-flash",
+          "B": "glm-4-flash"
+        },
+        "calibration_set": {
+          "path": "judge-calibration-set.jsonl",
+          "records": 20,
+          "sha256": "99cd5c4192ed8f5211703e2816dff6b57bfdbd9e5672b3b22c2a5f75ca4da3d9"
+        },
+        "versioning": "prompt/model/rubric 任一变更须升版本并重跑校准集"
+      }
+    },
+    "t7_negative_check": "qc/t7-negative-check.json",
+    "warnings_review": "qc/warnings-review.json",
+    "self_check": "qc/self-check.json",
+    "difficulty_calibration": "qc/difficulty-calibration.json"
+  },
+  "versioning_policy": {
+    "current_dataset_version": "formal-v3.0",
+    "current_qset_version": "qset-v3-formal-1",
+    "bump_triggers": [
+      "corpus_id / source_sha256 / files_total_sha256 / source_manifest_sha256 变化",
+      "题目 schema_version、annotation_version、knowledge_schema_version 变化",
+      "生成模型、temperature、reasoning_effort 或生成 prompt 版本/内容哈希变化",
+      "judge 模型 / prompt 版本 / rubric 变化（须重跑 judge 校准集）",
+      "证据口径（chunk 级 / 跨 chunk support / key_facts 结构）变化",
+      "任何冻结题目的文本、答案、key_facts 或 gold chunk 变更（需新版本，不得静默覆盖）",
+      "robustness overlay / omitted docs / 独立 workspace 配置变化"
+    ],
+    "note": "formal-v3.0 冻结后不得静默修改；任何变化必须产生新 dataset_version/qset_version 并重跑校验、judge 校准与 Phoenix 绑定。"
+  },
+  "audit_index": {
+    "knowledge_cards": "evals/corpus-full/knowledge/",
+    "knowledge_check_report": "evals/corpus-full/knowledge-check-report.json",
+    "knowledge_spotcheck": "evals/corpus-full/knowledge-spotcheck.json",
+    "generation_log": "generation-log.json",
+    "qc_report": "qc-report.json",
+    "duplication_report": "duplication-report.json",
+    "t7_negative_check": "qc/t7-negative-check.json",
+    "warnings_review": "qc/warnings-review.json",
+    "difficulty_calibration": "qc/difficulty-calibration.json",
+    "self_check": "qc/self-check.json",
+    "split_assignment": "qc/split-assignment.json",
+    "smoke_selection": "qc/regression-smoke-selection.json",
+    "judge_calibration_set": "judge-calibration-set.jsonl",
+    "judge_freezes": "judge-prompts-freeze.json",
+    "judge_calibration_report": "qc/judge-calibration-report.json",
+    "robustness_questions": "qset-robustness/robustness.jsonl",
+    "robustness_qc": "qset-robustness/qc-report.json",
+    "robustness_check": "qset-robustness/qc/robustness-check.json",
+    "robustness_plan": "evals/corpus-full/planning/formal-v3-robustness-plan.json",
+    "robustness_rules": "evals/corpus-full/planning/robustness-suite-rules.md",
+    "phoenix_dataset_bindings": "qc/phoenix-dataset-bindings.json",
+    "dod_checklist": "evals/artifacts/p8/dod-checklist.json",
+    "reports": [
+      "evals/corpus-full/reports/p2-corpus-v2-ingest-report.md",
+      "evals/corpus-full/reports/p3-selection-and-knowledge-report.md",
+      "evals/corpus-full/reports/p4-qc-tooling-report.md",
+      "evals/corpus-full/reports/p5-formal-v3-question-report.md",
+      "evals/corpus-full/reports/p6-robustness-report.md",
+      "evals/corpus-full/reports/p7-p8-freeze-and-phoenix-report.md"
+    ]
+  }
+}

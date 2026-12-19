@@ -1,0 +1,415 @@
+{
+  "cluster_id": "D8-c4",
+  "domain": "D8",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "澜洲国际食品博览会",
+      "short_name": "澜洲食博会",
+      "english_name": "Lanzhou International Food Expo (fictional)",
+      "legal_name": "",
+      "aliases": [
+        "第三届澜洲国际食品博览会",
+        "LIFE-2025"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "基本信息": "第三届，主题为'风味互联·食安未来'，会期5天，在澜洲国际会展中心举办",
+        "时间线": [
+          "2025-05-15 开幕式暨主论坛",
+          "2025-05-16 跨境食品采购对接会",
+          "2025-05-17 食品安全与标准化分论坛",
+          "2025-05-18 中小食品企业数字化转型沙龙",
+          "2025-05-19 闭幕式暨成果发布会"
+        ],
+        "展馆布局": "A馆休闲食品与烘焙、B馆乳品与饮品、C馆调味品与预制菜、D馆进口食品与跨境服务",
+        "统计口径说明": "初版数据为截至2025-05-19 12:00的现场统计；更新版数据为含线上平台结算与实名闸机复核的闭幕终值",
+        "亮点活动": [
+          "跨境采购对接会实行一对一预约制洽谈",
+          "食品安全分论坛发布团体标准倡议",
+          "数字化转型沙龙面向中小展商免费开放"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "澜洲国际会展集团有限公司",
+      "short_name": "澜洲会展",
+      "english_name": "Lanzhou International Exhibition Group Co., Ltd. (fictional)",
+      "legal_name": "澜洲国际会展集团有限公司",
+      "aliases": [
+        "主办方",
+        "展会运营方",
+        "组委会数据工作组挂靠单位"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职责": "场馆运营、招商招展、数据统计与成果发布",
+        "发布机制": "闭幕当日发布初版统计快报（v1.0），闭幕48小时内即2025-05-21发布修订版统计公报（v2.0）",
+        "数据工作组分工": "闸机组负责实名复核、结算组负责线上平台数据归集、复核组负责口径说明与差异核对",
+        "服务改进措施": "增设展商服务台、签约登记一码通、线上结算归集通道"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "company",
+      "canonical_name": "麦禾优选食品有限公司",
+      "short_name": "麦禾优选",
+      "english_name": "Mahe Select Foods Co., Ltd. (fictional)",
+      "legal_name": "麦禾优选食品有限公司",
+      "aliases": [
+        "参展企业代表",
+        "B馆明星展商"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "主营": "低糖烘焙与谷物饮品",
+        "参展历程": "第一届标摊试水、第二届双标摊扩大露出、第三届首次启用独立特装展位",
+        "本届成果": "现场签约两家跨境渠道商，一家东南亚商超渠道、一家跨境电商渠道",
+        "负责人观点主题": [
+          "中小企业如何借展会打开跨境渠道",
+          "低糖化产品趋势与配方迭代",
+          "对展会服务与数据透明的期待"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "顾思澜",
+      "short_name": "顾思澜",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "本簇系列报道记者",
+        "'澜洲食博会观察'专栏作者"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "地方产业新闻与博客双栖记者，从事产业报道多年",
+        "写作线": [
+          "开幕报道（初版快报口径）",
+          "闭幕综述（修订版公报口径）",
+          "参展企业专访博客",
+          "数据复盘博客"
+        ],
+        "采访对象": "组委会数据工作组成员、麦禾优选负责人、跨境渠道商代表",
+        "写作方法": "先记录初版数据再对照更新版口径，逐项复算增长率与占比"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "澜洲市",
+      "short_name": "",
+      "english_name": "Lanzhou City (fictional venue)",
+      "legal_name": "",
+      "aliases": [
+        "澜洲国际会展中心所在地",
+        "澜洲食博会举办地"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "城市定位": "区域性食品产业与会展节点城市（虚构），毗邻陆路跨境电商试验片区",
+        "会展设施": "澜洲国际会展中心含A/B/C/D四座标准展馆与多功能主论坛厅",
+        "配套政策背景": "澜洲市会展经济促进若干措施（2024年施行）提供展会补贴、通关便利与展城联动支持",
+        "展城联动计划": "以食博会为支点推动进口食品展销常态化、跨境渠道商年度回访机制"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "开幕日期",
+      "value": "2025-05-15",
+      "unit": "",
+      "source_doc": "d8-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "闭幕日期",
+      "value": "2025-05-19",
+      "unit": "",
+      "source_doc": "d8-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "会期天数",
+      "value": 5,
+      "unit": "天",
+      "source_doc": "d8-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "参展企业数（初版）",
+      "value": 680,
+      "unit": "家",
+      "source_doc": "d8-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "参展企业数（更新版）",
+      "value": 712,
+      "unit": "家",
+      "source_doc": "d8-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "参展企业数增量",
+      "value": 32,
+      "unit": "家",
+      "source_doc": "d8-017",
+      "derived_from": "(712 - 680) = 32"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "参展企业数增长率",
+      "value": 4.71,
+      "unit": "%",
+      "source_doc": "d8-020",
+      "derived_from": "(712 - 680) / 680 * 100 = 4.71%"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "总成交额（初版）",
+      "value": 86.5,
+      "unit": "亿元",
+      "source_doc": "d8-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "总成交额（更新版）",
+      "value": 92.3,
+      "unit": "亿元",
+      "source_doc": "d8-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "总成交额增量",
+      "value": 5.8,
+      "unit": "亿元",
+      "source_doc": "d8-017",
+      "derived_from": "(92.3 - 86.5) = 5.8"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "总成交额增长率",
+      "value": 6.71,
+      "unit": "%",
+      "source_doc": "d8-020",
+      "derived_from": "(92.3 - 86.5) / 86.5 * 100 = 6.71%"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "观众人数（初版）",
+      "value": 326000,
+      "unit": "人次",
+      "source_doc": "d8-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "观众人数（更新版）",
+      "value": 354000,
+      "unit": "人次",
+      "source_doc": "d8-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "观众人数增量",
+      "value": 28000,
+      "unit": "人次",
+      "source_doc": "d8-017",
+      "derived_from": "(354000 - 326000) = 28000"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "观众人数增长率",
+      "value": 8.59,
+      "unit": "%",
+      "source_doc": "d8-020",
+      "derived_from": "(354000 - 326000) / 326000 * 100 = 8.59%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "意向签约项目数（更新版）",
+      "value": 418,
+      "unit": "个",
+      "source_doc": "d8-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "境外及跨境展商占比",
+      "value": 23.6,
+      "unit": "%",
+      "source_doc": "d8-017",
+      "derived_from": "168 / 712 * 100 = 23.6%"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "境外及跨境展商数量",
+      "value": 168,
+      "unit": "家",
+      "source_doc": "d8-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "展商满意度",
+      "value": 96.2,
+      "unit": "%",
+      "source_doc": "d8-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "专业观众占比",
+      "value": 41.5,
+      "unit": "%",
+      "source_doc": "d8-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "麦禾优选食品有限公司",
+      "predicate": "现场签约金额",
+      "value": 12000000,
+      "unit": "元",
+      "source_doc": "d8-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "麦禾优选食品有限公司",
+      "predicate": "本届新增跨境渠道商数量",
+      "value": 2,
+      "unit": "家",
+      "source_doc": "d8-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "麦禾优选食品有限公司",
+      "predicate": "参展届数",
+      "value": 3,
+      "unit": "届",
+      "source_doc": "d8-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "修订版公报发布日期",
+      "value": "2025-05-21",
+      "unit": "",
+      "source_doc": "d8-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "澜洲国际食品博览会",
+      "predicate": "D馆进口食品与跨境服务展商数量",
+      "value": 186,
+      "unit": "家",
+      "source_doc": "d8-018",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "参展企业数",
+      "old_value": "680家",
+      "new_value": "712家（含线上平台补录32家）"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "总成交额",
+      "old_value": "86.5亿元（现场统计）",
+      "new_value": "92.3亿元（含线上平台结算）"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "观众人数",
+      "old_value": "32.6万人次",
+      "new_value": "35.4万人次（含实名闸机复核）"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "统计口径",
+      "old_value": "截至2025-05-19 12:00的现场统计",
+      "new_value": "闭幕终值，含线上平台结算与实名闸机复核"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d8-016",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "expo_opening_news_report_v1"
+    },
+    {
+      "doc_id": "d8-017",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "expo_closing_statistical_bulletin_v2"
+    },
+    {
+      "doc_id": "d8-018",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "policy_and_venue_feature"
+    },
+    {
+      "doc_id": "d8-019",
+      "format": "md",
+      "version": "v2.0",
+      "role": "exhibitor_interview_blog"
+    },
+    {
+      "doc_id": "d8-020",
+      "format": "md",
+      "version": "v2.0",
+      "role": "data_recap_blog"
+    }
+  ]
+}

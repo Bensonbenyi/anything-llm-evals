@@ -1,0 +1,1928 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d6-003",
+    "title": "Migrating from NimbusLedger API v1.0 to v2.0: Developer Migration Guide",
+    "domain": "D6",
+    "sub_domain": "D6.2 Developer Guides",
+    "format": "docx",
+    "doc_version": "v2.0",
+    "summary": "本文档是 NimbusGrid Technologies Ltd. Developer Platform Team 发布的开发者迁移指南，说明如何将集成从 NimbusLedger API v1.0（Legacy NimbusLedger API）迁移到 NimbusLedger API v2.0。文档介绍了 v2.0 平台暴露的 5 个端点及其用途，并提及迁移计划在 Veldhavn Developer Summit 上首次宣布的相关情况。",
+    "topics": [
+      "NimbusLedger API v2.0 迁移",
+      "API 端点",
+      "分页",
+      "Veldhavn Developer Summit",
+      "API 迁移",
+      "OAuth2 认证",
+      "camelCase 载荷",
+      "cursor 分页",
+      "v1.0 弃用时间线",
+      "弃用时间线",
+      "v1.0 sunset",
+      "Deprecation/Sunset 响应头",
+      "Bearer Token",
+      "OAuth2",
+      "认证",
+      "错误处理",
+      "字段重命名",
+      "camelCase",
+      "沙箱测试",
+      "游标分页",
+      "字段名清理",
+      "NimbusLedger API",
+      "速率限制",
+      "延迟优化",
+      "迁移检查清单",
+      "限流预算",
+      "试点迁移结果",
+      "切换验证与回滚",
+      "回滚窗口",
+      "限流测试",
+      "切换策略",
+      "参考文档指引"
+    ],
+    "entities": [
+      {
+        "name": "NimbusLedger API v2.0",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "NimbusLedger API v1.0",
+        "type": "product",
+        "aliases": [
+          "Legacy NimbusLedger API"
+        ]
+      },
+      {
+        "name": "NimbusGrid Technologies Ltd.",
+        "type": "organization",
+        "aliases": [
+          "Developer Platform Team"
+        ]
+      },
+      {
+        "name": "Veldhavn Developer Summit",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "NimbusLedger API",
+        "type": "product",
+        "aliases": [
+          "NimbusLedger API v1.0",
+          "NimbusLedger API v2.0"
+        ]
+      },
+      {
+        "name": "Marta Kellwyn",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "NimbusGrid developer console",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "X-Api-Key",
+        "type": "term",
+        "aliases": [
+          "Static API key"
+        ]
+      },
+      {
+        "name": "Bearer Token",
+        "type": "term",
+        "aliases": [
+          "OAuth2 client-credentials bearer token"
+        ]
+      },
+      {
+        "name": "NimbusLedger",
+        "type": "product",
+        "aliases": [
+          "NimbusLedger API"
+        ]
+      },
+      {
+        "name": "camelCase",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "snake_case",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "cursor pagination",
+        "type": "term",
+        "aliases": [
+          "游标分页"
+        ]
+      },
+      {
+        "name": "sandbox.api.nimbusledger.example",
+        "type": "location",
+        "aliases": [
+          "sandbox"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "v1.0",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "1. Overview",
+        "chunk_ids": [
+          "3613cd20-58af-4192-a54b-2ac7b6653617",
+          "80f01e9a-343c-4567-a434-252a874a119d",
+          "40b9625b-ed1a-4b4b-8db3-85cf652a800c"
+        ]
+      },
+      {
+        "heading": "2. Migration Timeline: v2 GA on 2024-06-10 to v1 Sunset on 2025-06-30",
+        "chunk_ids": [
+          "0796b26c-c6a0-484b-aa07-f070a097861e"
+        ]
+      },
+      {
+        "heading": "Deprecation timeline",
+        "chunk_ids": [
+          "ca43213c-cebd-4a69-bca8-7bd0e41d5dce",
+          "8142d18d-fafb-4499-a817-7bf1ba230281"
+        ]
+      },
+      {
+        "heading": "3. Switching from X-Api-Key to Bearer Tokens",
+        "chunk_ids": [
+          "db510813-0c58-4372-933a-7498b0371641",
+          "5f8e4f46-ddc7-47bf-b7f0-0addf8b9e672",
+          "ecc962d4-1550-4416-b767-81fb44e11397"
+        ]
+      },
+      {
+        "heading": "4. Renaming snake_case Fields to camelCase",
+        "chunk_ids": [
+          "34ab7b69-24bf-4abc-a488-3d1573aaa172",
+          "e0fb1794-cf69-4fa8-9d34-72aaf0dbd0b3",
+          "c06e1ad7-436f-48c8-9a6a-fb61b86259f6"
+        ]
+      },
+      {
+        "heading": "Replacing Page Numbers with Cursors",
+        "chunk_ids": [
+          "2a491ef7-675e-4701-a523-e409bf7906b3",
+          "a4f0ec50-2491-4f0c-9c66-2c8d7ebd04c7"
+        ]
+      },
+      {
+        "heading": "游标分页替代页码分页",
+        "chunk_ids": [
+          "054a56c5-28f2-418d-9eea-da382a5414ff"
+        ]
+      },
+      {
+        "heading": "6. Rate Limit and Latency Improvements in v2",
+        "chunk_ids": [
+          "054a56c5-28f2-418d-9eea-da382a5414ff",
+          "04c53291-847a-4b76-9d07-24ed8935c292",
+          "f0027e99-3dc2-45c4-9452-9b10ce20dc46"
+        ]
+      },
+      {
+        "heading": "7. Migration Checklist and Pilot Cohort Results",
+        "chunk_ids": [
+          "f0027e99-3dc2-45c4-9452-9b10ce20dc46"
+        ]
+      },
+      {
+        "heading": "Checklist",
+        "chunk_ids": [
+          "87d21414-73f8-449b-b56f-75e374a9b8c4"
+        ]
+      },
+      {
+        "heading": "Pilot cohort results",
+        "chunk_ids": [
+          "3cd9bae2-01a7-45ba-a70b-94ef10177250"
+        ]
+      },
+      {
+        "heading": "8. Cutover Verification and Rollback Windows",
+        "chunk_ids": [
+          "adba4f23-ddb0-4ff7-a4f7-10ad95e15eab"
+        ]
+      },
+      {
+        "heading": "Rollback and Sunset",
+        "chunk_ids": [
+          "b9700b48-5223-48de-9289-cd471a02e020",
+          "d9311d46-24a9-4013-ba2d-59b89cf9c80f"
+        ]
+      },
+      {
+        "heading": "参考文档指引",
+        "chunk_ids": [
+          "83376e65-94fa-4781-adbc-fb3a6bc61637"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d6-003-c001",
+      "doc_id": "d6-003",
+      "chunk_id": "3613cd20-58af-4192-a54b-2ac7b6653617",
+      "claim_type": "relation",
+      "section": "1. Overview",
+      "subject": "本文档（Document ID: d6-003）",
+      "predicate": "发布方",
+      "object": "NimbusGrid Technologies Ltd. — Developer Platform Team",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c002",
+      "doc_id": "d6-003",
+      "chunk_id": "3613cd20-58af-4192-a54b-2ac7b6653617",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "本文档",
+      "predicate": "对应 API 版本",
+      "object": "NimbusLedger API v2.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c003",
+      "doc_id": "d6-003",
+      "chunk_id": "3613cd20-58af-4192-a54b-2ac7b6653617",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "本文档",
+      "predicate": "支持联系方式",
+      "object": "api-support@nimbusgrid.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c004",
+      "doc_id": "d6-003",
+      "chunk_id": "80f01e9a-343c-4567-a434-252a874a119d",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "别称",
+      "object": "Legacy NimbusLedger API",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c005",
+      "doc_id": "d6-003",
+      "chunk_id": "80f01e9a-343c-4567-a434-252a874a119d",
+      "claim_type": "numeric",
+      "section": "1. Overview",
+      "subject": "NimbusLedger API v2.0 平台",
+      "predicate": "暴露的端点数量",
+      "object": "5 个端点",
+      "normalized": {
+        "value": "5",
+        "unit": "endpoints"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c006",
+      "doc_id": "d6-003",
+      "chunk_id": "80f01e9a-343c-4567-a434-252a874a119d",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "POST /v2/entries",
+      "predicate": "用途",
+      "object": "创建一条 ledger entry（create a ledger entry）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c007",
+      "doc_id": "d6-003",
+      "chunk_id": "80f01e9a-343c-4567-a434-252a874a119d",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "GET /v2/entries",
+      "predicate": "用途",
+      "object": "以 cursor pagination 方式列出 entries（list entries with cursor pagination）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c008",
+      "doc_id": "d6-003",
+      "chunk_id": "80f01e9a-343c-4567-a434-252a874a119d",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "GET /v2/entries/{entry_id}",
+      "predicate": "用途",
+      "object": "检索单条 entry（retrieve one entry）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c009",
+      "doc_id": "d6-003",
+      "chunk_id": "80f01e9a-343c-4567-a434-252a874a119d",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "POST /v2/balances/query",
+      "predicate": "用途",
+      "object": "查询账户余额（query account balances）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c010",
+      "doc_id": "d6-003",
+      "chunk_id": "80f01e9a-343c-4567-a434-252a874a119d",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "DELETE /v2/entries/{entry_id}",
+      "predicate": "用途",
+      "object": "作废一条 entry（void an entry）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c011",
+      "doc_id": "d6-003",
+      "chunk_id": "40b9625b-ed1a-4b4b-8db3-85cf652a800c",
+      "claim_type": "temporal",
+      "section": "1. Overview",
+      "subject": "迁移计划",
+      "predicate": "首次宣布时间与场合",
+      "object": "2024-05-22 在 Veldhavn Developer Summit 上首次宣布",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c012",
+      "doc_id": "d6-003",
+      "chunk_id": "40b9625b-ed1a-4b4b-8db3-85cf652a800c",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "Veldhavn Developer Summit",
+      "predicate": "举办地点",
+      "object": "Convention Hall（虚构城市 Veldhavn）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c013",
+      "doc_id": "d6-003",
+      "chunk_id": "40b9625b-ed1a-4b4b-8db3-85cf652a800c",
+      "claim_type": "numeric",
+      "section": "1. Overview",
+      "subject": "Veldhavn Developer Summit",
+      "predicate": "参会人数",
+      "object": "640 attendees",
+      "normalized": {
+        "value": "640",
+        "unit": "attendees"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c014",
+      "doc_id": "d6-003",
+      "chunk_id": "40b9625b-ed1a-4b4b-8db3-85cf652a800c",
+      "claim_type": "fact",
+      "section": "1. Overview",
+      "subject": "动手工作坊 Migrating Pagination and Field Names",
+      "predicate": "提供席位数与注册数",
+      "object": "180 席位，收到 176 registrations",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c015",
+      "doc_id": "d6-003",
+      "chunk_id": "40b9625b-ed1a-4b4b-8db3-85cf652a800c",
+      "claim_type": "numeric",
+      "section": "1. Overview",
+      "subject": "工作坊 Migrating Pagination and Field Names",
+      "predicate": "席位填充率",
+      "object": "97.8 %",
+      "normalized": {
+        "value": "97.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c016",
+      "doc_id": "d6-003",
+      "chunk_id": "5a753423-4373-4abb-a7e2-782b0f0740e4",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "NimbusGrid Technologies Ltd. 运营的沙箱环境 URL",
+      "predicate": "URL 地址",
+      "object": "https://sandbox.api.nimbusledger.example/v2",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c017",
+      "doc_id": "d6-003",
+      "chunk_id": "5a753423-4373-4abb-a7e2-782b0f0740e4",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "NimbusLedger API v2 生产环境 base URL",
+      "predicate": "URL 地址",
+      "object": "https://api.nimbusledger.example/v2",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c018",
+      "doc_id": "d6-003",
+      "chunk_id": "5a753423-4373-4abb-a7e2-782b0f0740e4",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "迁移期间开发者咨询的平台团队联系方式",
+      "predicate": "联系邮箱",
+      "object": "api-support@nimbusgrid.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c019",
+      "doc_id": "d6-003",
+      "chunk_id": "992b5969-d5c7-4c48-b9d9-a7e2f94c70c4",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "NimbusLedger API v2.0 的认证方式",
+      "predicate": "由静态 API 密钥变更为",
+      "object": "OAuth2 bearer tokens",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c020",
+      "doc_id": "d6-003",
+      "chunk_id": "992b5969-d5c7-4c48-b9d9-a7e2f94c70c4",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "NimbusLedger API v2.0 的载荷字段命名",
+      "predicate": "迁移为",
+      "object": "camelCase",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c021",
+      "doc_id": "d6-003",
+      "chunk_id": "992b5969-d5c7-4c48-b9d9-a7e2f94c70c4",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "NimbusLedger API v2.0 的分页方式",
+      "predicate": "由页码替换为",
+      "object": "cursors",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c022",
+      "doc_id": "d6-003",
+      "chunk_id": "992b5969-d5c7-4c48-b9d9-a7e2f94c70c4",
+      "claim_type": "relation",
+      "section": "n/a",
+      "subject": "Marta Kellwyn",
+      "predicate": "在 NimbusGrid 的职位及职责",
+      "object": "Principal API Architect，v2.0 设计负责人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c023",
+      "doc_id": "d6-003",
+      "chunk_id": "992b5969-d5c7-4c48-b9d9-a7e2f94c70c4",
+      "claim_type": "temporal",
+      "section": "n/a",
+      "subject": "Marta Kellwyn",
+      "predicate": "加入 NimbusGrid 的年份",
+      "object": "2019",
+      "normalized": {
+        "value": "2019"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c024",
+      "doc_id": "d6-003",
+      "chunk_id": "0796b26c-c6a0-484b-aa07-f070a097861e",
+      "claim_type": "temporal",
+      "section": "2. Migration Timeline: v2 GA on 2024-06-10 to v1 Sunset on 2025-06-30",
+      "subject": "NimbusLedger API v2.0",
+      "predicate": "GA 发布日期",
+      "object": "2024-06-10",
+      "normalized": {
+        "value": "2024-06-10"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c025",
+      "doc_id": "d6-003",
+      "chunk_id": "0796b26c-c6a0-484b-aa07-f070a097861e",
+      "claim_type": "temporal",
+      "section": "2. Migration Timeline: v2 GA on 2024-06-10 to v1 Sunset on 2025-06-30",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "关闭与下线日期",
+      "object": "2025-06-30",
+      "normalized": {
+        "value": "2025-06-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c026",
+      "doc_id": "d6-003",
+      "chunk_id": "0796b26c-c6a0-484b-aa07-f070a097861e",
+      "claim_type": "numeric",
+      "section": "2. Migration Timeline: v2 GA on 2024-06-10 to v1 Sunset on 2025-06-30",
+      "subject": "迁移窗口（v2 GA 至 v1 Sunset）",
+      "predicate": "时长",
+      "object": "385 天",
+      "normalized": {
+        "value": "385",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c027",
+      "doc_id": "d6-003",
+      "chunk_id": "0796b26c-c6a0-484b-aa07-f070a097861e",
+      "claim_type": "temporal",
+      "section": "2. Migration Timeline: v2 GA on 2024-06-10 to v1 Sunset on 2025-06-30",
+      "subject": "NimbusLedger API v1.0 弃用公告日期",
+      "predicate": "日期",
+      "object": "2024-06-10",
+      "normalized": {
+        "value": "2024-06-10"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c028",
+      "doc_id": "d6-003",
+      "chunk_id": "0796b26c-c6a0-484b-aa07-f070a097861e",
+      "claim_type": "temporal",
+      "section": "2. Migration Timeline: v2 GA on 2024-06-10 to v1 Sunset on 2025-06-30",
+      "subject": "NimbusLedger API v1.0",
+      "predicate": "GA 发布日期",
+      "object": "2021-03-15",
+      "normalized": {
+        "value": "2021-03-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c029",
+      "doc_id": "d6-003",
+      "chunk_id": "0796b26c-c6a0-484b-aa07-f070a097861e",
+      "claim_type": "temporal",
+      "section": "2. Migration Timeline: v2 GA on 2024-06-10 to v1 Sunset on 2025-06-30",
+      "subject": "Veldhavn Developer Summit announcement",
+      "predicate": "里程碑日期",
+      "object": "2024-05-22",
+      "normalized": {
+        "value": "2024-05-22"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c030",
+      "doc_id": "d6-003",
+      "chunk_id": "ca43213c-cebd-4a69-bca8-7bd0e41d5dce",
+      "claim_type": "temporal",
+      "subject": "v2.0 GA and v1.0 deprecation announcement",
+      "predicate": "发生日期",
+      "object": "2024-05-22",
+      "normalized": {
+        "value": "2024-05-22",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c031",
+      "doc_id": "d6-003",
+      "chunk_id": "ca43213c-cebd-4a69-bca8-7bd0e41d5dce",
+      "claim_type": "temporal",
+      "subject": "First reminder email before sunset",
+      "predicate": "发生日期",
+      "object": "2024-06-10",
+      "normalized": {
+        "value": "2024-06-10",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c032",
+      "doc_id": "d6-003",
+      "chunk_id": "ca43213c-cebd-4a69-bca8-7bd0e41d5dce",
+      "claim_type": "temporal",
+      "subject": "Final reminder email before sunset",
+      "predicate": "发生日期",
+      "object": "2025-03-31",
+      "normalized": {
+        "value": "2025-03-31",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c033",
+      "doc_id": "d6-003",
+      "chunk_id": "ca43213c-cebd-4a69-bca8-7bd0e41d5dce",
+      "claim_type": "temporal",
+      "subject": "v1.0 sunset",
+      "predicate": "发生日期",
+      "object": "2025-06-16",
+      "normalized": {
+        "value": "2025-06-16",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c034",
+      "doc_id": "d6-003",
+      "chunk_id": "8142d18d-fafb-4499-a817-7bf1ba230281",
+      "claim_type": "fact",
+      "subject": "v1 response",
+      "predicate": "包含的响应头",
+      "object": "Deprecation and Sunset headers",
+      "normalized": null,
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c035",
+      "doc_id": "d6-003",
+      "chunk_id": "8142d18d-fafb-4499-a817-7bf1ba230281",
+      "claim_type": "temporal",
+      "subject": "Sunset header",
+      "predicate": "携带的日期",
+      "object": "2025-06-30",
+      "normalized": {
+        "value": "2025-06-30",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c036",
+      "doc_id": "d6-003",
+      "chunk_id": "8142d18d-fafb-4499-a817-7bf1ba230281",
+      "claim_type": "fact",
+      "subject": "v1.0 in v1.0",
+      "predicate": "支持状态",
+      "object": "supported with no sunset date",
+      "normalized": null,
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c037",
+      "doc_id": "d6-003",
+      "chunk_id": "8142d18d-fafb-4499-a817-7bf1ba230281",
+      "claim_type": "temporal",
+      "subject": "v1.0 under v2.0",
+      "predicate": "弃用日期",
+      "object": "2024-06-10",
+      "normalized": {
+        "value": "2024-06-10",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c038",
+      "doc_id": "d6-003",
+      "chunk_id": "8142d18d-fafb-4499-a817-7bf1ba230281",
+      "claim_type": "temporal",
+      "subject": "v1.0 under v2.0",
+      "predicate": "sunset 日期",
+      "object": "2025-06-30",
+      "normalized": {
+        "value": "2025-06-30",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c039",
+      "doc_id": "d6-003",
+      "chunk_id": "8142d18d-fafb-4499-a817-7bf1ba230281",
+      "claim_type": "numeric",
+      "subject": "cutover window",
+      "predicate": "窗口长度",
+      "object": "385-day",
+      "normalized": {
+        "value": "385",
+        "unit": "day"
+      },
+      "confidence": "high",
+      "notes": "",
+      "section": "n/a"
+    },
+    {
+      "claim_id": "d6-003-c040",
+      "doc_id": "d6-003",
+      "chunk_id": "db510813-0c58-4372-933a-7498b0371641",
+      "claim_type": "relation",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "NimbusLedger API v1.0 认证方式",
+      "predicate": "使用的认证方式",
+      "object": "X-Api-Key header 中的 Static API key",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c041",
+      "doc_id": "d6-003",
+      "chunk_id": "db510813-0c58-4372-933a-7498b0371641",
+      "claim_type": "relation",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "NimbusLedger API v2.0 认证方式",
+      "predicate": "使用的认证方式",
+      "object": "Authorization header 中的 OAuth2 client-credentials bearer token",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c042",
+      "doc_id": "d6-003",
+      "chunk_id": "db510813-0c58-4372-933a-7498b0371641",
+      "claim_type": "procedure",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "迁移第一步",
+      "predicate": "操作内容",
+      "object": "在 NimbusGrid developer console 注册 OAuth2 client，并通过 client-credentials grant 请求 token",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c043",
+      "doc_id": "d6-003",
+      "chunk_id": "db510813-0c58-4372-933a-7498b0371641",
+      "claim_type": "procedure",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "迁移第二步",
+      "predicate": "操作内容",
+      "object": "将每个 X-Api-Key header 替换为携带 Bearer 加 token 的 Authorization header",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c044",
+      "doc_id": "d6-003",
+      "chunk_id": "5f8e4f46-ddc7-47bf-b7f0-0addf8b9e672",
+      "claim_type": "numeric",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "sandbox access token",
+      "predicate": "生命周期",
+      "object": "3600 seconds",
+      "normalized": {
+        "value": "3600",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c045",
+      "doc_id": "d6-003",
+      "chunk_id": "5f8e4f46-ddc7-47bf-b7f0-0addf8b9e672",
+      "claim_type": "numeric",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "production access token",
+      "predicate": "生命周期",
+      "object": "7200 seconds",
+      "normalized": {
+        "value": "7200",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c046",
+      "doc_id": "d6-003",
+      "chunk_id": "5f8e4f46-ddc7-47bf-b7f0-0addf8b9e672",
+      "claim_type": "numeric",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "示例中的 bearer token 字符串",
+      "predicate": "长度",
+      "object": "32 characters",
+      "normalized": {
+        "value": "32",
+        "unit": "characters"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c047",
+      "doc_id": "d6-003",
+      "chunk_id": "5f8e4f46-ddc7-47bf-b7f0-0addf8b9e672",
+      "claim_type": "fact",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "bearer tokens",
+      "predicate": "处理要求",
+      "object": "作为 secret 对待，绝不记录到日志",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c048",
+      "doc_id": "d6-003",
+      "chunk_id": "ecc962d4-1550-4416-b767-81fb44e11397",
+      "claim_type": "fact",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "API",
+      "predicate": "missing 或 invalid bearer token 时返回的状态码",
+      "object": "401",
+      "normalized": {
+        "value": "401"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c049",
+      "doc_id": "d6-003",
+      "chunk_id": "ecc962d4-1550-4416-b767-81fb44e11397",
+      "claim_type": "fact",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "API",
+      "predicate": "token 有效但 scope 不足时返回的状态码",
+      "object": "403",
+      "normalized": {
+        "value": "403"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c050",
+      "doc_id": "d6-003",
+      "chunk_id": "ecc962d4-1550-4416-b767-81fb44e11397",
+      "claim_type": "fact",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "bearer tokens",
+      "predicate": "相对于 static keys 的运维优势",
+      "object": "无需重新部署配置即可轮换（rotate）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c051",
+      "doc_id": "d6-003",
+      "chunk_id": "ecc962d4-1550-4416-b767-81fb44e11397",
+      "claim_type": "fact",
+      "section": "3. Switching from X-Api-Key to Bearer Tokens",
+      "subject": "bearer token 可轮换的优势",
+      "predicate": "反馈来源",
+      "object": "cohort run 期间试点集成者（pilot integrators）报告的主要运维优势之一",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c052",
+      "doc_id": "d6-003",
+      "chunk_id": "34ab7b69-24bf-4abc-a488-3d1573aaa172",
+      "claim_type": "fact",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "沙箱环境请求",
+      "predicate": "请求方法与端点",
+      "object": "POST /v2/entries",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c053",
+      "doc_id": "d6-003",
+      "chunk_id": "34ab7b69-24bf-4abc-a488-3d1573aaa172",
+      "claim_type": "numeric",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "沙箱示例请求中 amountMinor 字段",
+      "predicate": "取值",
+      "object": "12500",
+      "normalized": {
+        "value": "12500",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c054",
+      "doc_id": "d6-003",
+      "chunk_id": "34ab7b69-24bf-4abc-a488-3d1573aaa172",
+      "claim_type": "fact",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "沙箱示例请求中 accountId 与 currencyCode 字段",
+      "predicate": "取值",
+      "object": "acc-771 与 USD",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c055",
+      "doc_id": "d6-003",
+      "chunk_id": "34ab7b69-24bf-4abc-a488-3d1573aaa172",
+      "claim_type": "numeric",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "v2.0 payloads",
+      "predicate": "重命名字段数量",
+      "object": "4 个字段",
+      "normalized": {
+        "value": "4",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c056",
+      "doc_id": "d6-003",
+      "chunk_id": "34ab7b69-24bf-4abc-a488-3d1573aaa172",
+      "claim_type": "relation",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "amount_minor",
+      "predicate": "在 v2.0 中重命名为",
+      "object": "amountMinor",
+      "support_chunk_ids": [
+        "e0fb1794-cf69-4fa8-9d34-72aaf0dbd0b3"
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c057",
+      "doc_id": "d6-003",
+      "chunk_id": "e0fb1794-cf69-4fa8-9d34-72aaf0dbd0b3",
+      "claim_type": "relation",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "account_id",
+      "predicate": "在 v2.0 中重命名为",
+      "object": "accountId",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c058",
+      "doc_id": "d6-003",
+      "chunk_id": "e0fb1794-cf69-4fa8-9d34-72aaf0dbd0b3",
+      "claim_type": "relation",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "currency_code",
+      "predicate": "在 v2.0 中重命名为",
+      "object": "currencyCode",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c059",
+      "doc_id": "d6-003",
+      "chunk_id": "e0fb1794-cf69-4fa8-9d34-72aaf0dbd0b3",
+      "claim_type": "relation",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "posted_at",
+      "predicate": "在 v2.0 中重命名为",
+      "object": "postedAt",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c060",
+      "doc_id": "d6-003",
+      "chunk_id": "c06e1ad7-436f-48c8-9a6a-fb61b86259f6",
+      "claim_type": "fact",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "迁移操作",
+      "predicate": "需要更新的对象",
+      "object": "请求体、响应解析器以及任何持久化映射",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c061",
+      "doc_id": "d6-003",
+      "chunk_id": "c06e1ad7-436f-48c8-9a6a-fb61b86259f6",
+      "claim_type": "fact",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "Marta Kellwyn",
+      "predicate": "对 camelCase 命名原因的解释",
+      "object": "camelCase 符合大多数 SDK 消费者已使用的 JSON 约定，统一的命名方式消除了一整类序列化 bug",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c062",
+      "doc_id": "d6-003",
+      "chunk_id": "c06e1ad7-436f-48c8-9a6a-fb61b86259f6",
+      "claim_type": "fact",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "对 4 个旧字段名的机械查找替换",
+      "predicate": "通常效果",
+      "object": "通常足以完成迁移",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c063",
+      "doc_id": "d6-003",
+      "chunk_id": "c06e1ad7-436f-48c8-9a6a-fb61b86259f6",
+      "claim_type": "fact",
+      "section": "4. Renaming snake_case Fields to camelCase",
+      "subject": "高流量集成方",
+      "predicate": "额外需要更新的内容",
+      "object": "以旧字段为键的数据库列、队列负载和分析流水线",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c064",
+      "doc_id": "d6-003",
+      "chunk_id": "512017d2-b6b9-4bd9-8d27-76e486482c80",
+      "claim_type": "procedure",
+      "section": "not-stated",
+      "subject": "NimbusLedger API v1.0 迁移前的代码清理",
+      "predicate": "需要搜索并确认清零的旧字段名",
+      "object": "amount_minor, account_id, currency_code, posted_at",
+      "confidence": "high",
+      "notes": "要求在代码库中搜索这些旧字段名，并在 cutover review sign-off 前确认零残留。"
+    },
+    {
+      "claim_id": "d6-003-c065",
+      "doc_id": "d6-003",
+      "chunk_id": "2a491ef7-675e-4701-a523-e409bf7906b3",
+      "claim_type": "fact",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v1.0 的分页方式",
+      "predicate": "分页类型",
+      "object": "page-number pagination",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c066",
+      "doc_id": "d6-003",
+      "chunk_id": "2a491ef7-675e-4701-a523-e409bf7906b3",
+      "claim_type": "numeric",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v1.0 分页",
+      "predicate": "默认 page_size",
+      "object": "50",
+      "normalized": {
+        "value": "50"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c067",
+      "doc_id": "d6-003",
+      "chunk_id": "2a491ef7-675e-4701-a523-e409bf7906b3",
+      "claim_type": "numeric",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v1.0 分页",
+      "predicate": "page_size 上限",
+      "object": "200",
+      "normalized": {
+        "value": "200"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c068",
+      "doc_id": "d6-003",
+      "chunk_id": "2a491ef7-675e-4701-a523-e409bf7906b3",
+      "claim_type": "fact",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v2.0 的分页方式",
+      "predicate": "分页类型",
+      "object": "cursor pagination",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c069",
+      "doc_id": "d6-003",
+      "chunk_id": "2a491ef7-675e-4701-a523-e409bf7906b3",
+      "claim_type": "numeric",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v2.0 分页",
+      "predicate": "默认 page_size",
+      "object": "100",
+      "normalized": {
+        "value": "100"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c070",
+      "doc_id": "d6-003",
+      "chunk_id": "2a491ef7-675e-4701-a523-e409bf7906b3",
+      "claim_type": "numeric",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v2.0 分页",
+      "predicate": "page_size 上限",
+      "object": "500",
+      "normalized": {
+        "value": "500"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c071",
+      "doc_id": "d6-003",
+      "chunk_id": "2a491ef7-675e-4701-a523-e409bf7906b3",
+      "claim_type": "numeric",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v2.0 相对 v1.0 的默认 page_size 变化",
+      "predicate": "增幅",
+      "object": "100 %",
+      "normalized": {
+        "value": "100",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c072",
+      "doc_id": "d6-003",
+      "chunk_id": "a4f0ec50-2491-4f0c-9c66-2c8d7ebd04c7",
+      "claim_type": "procedure",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v2.0 列表迭代",
+      "predicate": "迭代方式",
+      "object": "移除 page 参数，使用每次列表响应返回的 next_cursor 值进行迭代",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c073",
+      "doc_id": "d6-003",
+      "chunk_id": "a4f0ec50-2491-4f0c-9c66-2c8d7ebd04c7",
+      "claim_type": "fact",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v2.0",
+      "predicate": "示例请求端点",
+      "object": "GET /v2/entries on https://api.nimbusledger.example/v2",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c074",
+      "doc_id": "d6-003",
+      "chunk_id": "a4f0ec50-2491-4f0c-9c66-2c8d7ebd04c7",
+      "claim_type": "numeric",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "NimbusLedger API v2.0 示例请求",
+      "predicate": "示例 page_size 取值",
+      "object": "250",
+      "normalized": {
+        "value": "250"
+      },
+      "confidence": "high",
+      "notes": "示例中以 page_size=250 每次获取最多 250 条，随后跟随返回的 next_cursor 直到为空。"
+    },
+    {
+      "claim_id": "d6-003-c075",
+      "doc_id": "d6-003",
+      "chunk_id": "a4f0ec50-2491-4f0c-9c66-2c8d7ebd04c7",
+      "claim_type": "fact",
+      "section": "Replacing Page Numbers with Cursors",
+      "subject": "游标分页结果稳定性",
+      "predicate": "稳定性原因",
+      "object": "游标编码位置而非绝对页索引，因此在调用之间有新条目写入时结果保持稳定",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c076",
+      "doc_id": "d6-003",
+      "chunk_id": "054a56c5-28f2-418d-9eea-da382a5414ff",
+      "claim_type": "relation",
+      "section": "游标分页替代页码分页",
+      "subject": "NimbusLedger API v2",
+      "predicate": "分页方式",
+      "object": "游标分页（cursor pagination）替代页码分页",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c077",
+      "doc_id": "d6-003",
+      "chunk_id": "054a56c5-28f2-418d-9eea-da382a5414ff",
+      "claim_type": "fact",
+      "section": "游标分页替代页码分页",
+      "subject": "页码分页",
+      "predicate": "缺陷",
+      "object": "行发生移动时页码会失效",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c078",
+      "doc_id": "d6-003",
+      "chunk_id": "054a56c5-28f2-418d-9eea-da382a5414ff",
+      "claim_type": "procedure",
+      "section": "游标分页替代页码分页",
+      "subject": "迁移期间",
+      "predicate": "并行运行要求",
+      "object": "保持两套客户端并行运行一个会计周期，并在停用旧路径前核对 v1 页码遍历与 v2 游标遍历的总数",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c079",
+      "doc_id": "d6-003",
+      "chunk_id": "04c53291-847a-4b76-9d07-24ed8935c292",
+      "claim_type": "numeric",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "NimbusLedger API v1（旧速率限制）",
+      "predicate": "每 API key 每分钟请求上限",
+      "object": "600 请求/分钟",
+      "normalized": {
+        "value": "600",
+        "unit": "requests per minute per API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c080",
+      "doc_id": "d6-003",
+      "chunk_id": "04c53291-847a-4b76-9d07-24ed8935c292",
+      "claim_type": "numeric",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "NimbusLedger API v2（新速率限制）",
+      "predicate": "每 API key 每分钟请求上限",
+      "object": "1200 请求/分钟（提升 100%）",
+      "normalized": {
+        "value": "1200",
+        "unit": "requests per minute per API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c081",
+      "doc_id": "d6-003",
+      "chunk_id": "04c53291-847a-4b76-9d07-24ed8935c292",
+      "claim_type": "fact",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "超出速率限制时的 API 响应",
+      "predicate": "返回状态码",
+      "object": "429",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c082",
+      "doc_id": "d6-003",
+      "chunk_id": "04c53291-847a-4b76-9d07-24ed8935c292",
+      "claim_type": "numeric",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "Retry-After header",
+      "predicate": "指导窗口取值",
+      "object": "60 秒",
+      "normalized": {
+        "value": "60",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c083",
+      "doc_id": "d6-003",
+      "chunk_id": "04c53291-847a-4b76-9d07-24ed8935c292",
+      "claim_type": "fact",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "服务端故障响应（5xx）",
+      "predicate": "处理方式",
+      "object": "可安全重试，使用指数退避",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c084",
+      "doc_id": "d6-003",
+      "chunk_id": "04c53291-847a-4b76-9d07-24ed8935c292",
+      "claim_type": "fact",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "404 响应",
+      "predicate": "含义与处理方式",
+      "object": "表示 entry_id 未找到，不应重试",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c085",
+      "doc_id": "d6-003",
+      "chunk_id": "f0027e99-3dc2-45c4-9452-9b10ce20dc46",
+      "claim_type": "numeric",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "GET /v2/entries",
+      "predicate": "p95 延迟",
+      "object": "140 ms",
+      "normalized": {
+        "value": "140",
+        "unit": "ms"
+      },
+      "support_chunk_ids": [
+        "04c53291-847a-4b76-9d07-24ed8935c292"
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c086",
+      "doc_id": "d6-003",
+      "chunk_id": "f0027e99-3dc2-45c4-9452-9b10ce20dc46",
+      "claim_type": "numeric",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "GET /v1/entries",
+      "predicate": "p95 延迟（旧值）",
+      "object": "210 ms",
+      "normalized": {
+        "value": "210",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c087",
+      "doc_id": "d6-003",
+      "chunk_id": "f0027e99-3dc2-45c4-9452-9b10ce20dc46",
+      "claim_type": "numeric",
+      "section": "6. Rate Limit and Latency Improvements in v2",
+      "subject": "GET /v2/entries 相对 GET /v1/entries 的延迟降幅",
+      "predicate": "百分比降低",
+      "object": "33.3%",
+      "normalized": {
+        "value": "33.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c088",
+      "doc_id": "d6-003",
+      "chunk_id": "f0027e99-3dc2-45c4-9452-9b10ce20dc46",
+      "claim_type": "procedure",
+      "section": "7. Migration Checklist and Pilot Cohort Results",
+      "subject": "迁移后负载测试",
+      "predicate": "建议",
+      "object": "针对新的 1200 请求/分钟预算重新运行负载测试，按旧 600 请求/分钟上限调优的批处理作业现在可以以两倍并发运行",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c089",
+      "doc_id": "d6-003",
+      "chunk_id": "f0027e99-3dc2-45c4-9452-9b10ce20dc46",
+      "claim_type": "fact",
+      "section": "7. Migration Checklist and Pilot Cohort Results",
+      "subject": "客户端侧监控",
+      "predicate": "建议",
+      "object": "监控客户端排队，避免翻倍的预算只是把限流转移到自己的 worker 上",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c090",
+      "doc_id": "d6-003",
+      "chunk_id": "87d21414-73f8-449b-b56f-75e374a9b8c4",
+      "claim_type": "procedure",
+      "section": "Checklist",
+      "subject": "迁移清单",
+      "predicate": "认证方式迁移要求",
+      "object": "将 Authorization 头中的 X-Api-Key 替换为 OAuth2 bearer tokens",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c091",
+      "doc_id": "d6-003",
+      "chunk_id": "87d21414-73f8-449b-b56f-75e374a9b8c4",
+      "claim_type": "fact",
+      "section": "Checklist",
+      "subject": "迁移清单",
+      "predicate": "需重命名为 camelCase 等价形式的 legacy 字段",
+      "object": "amountMinor, accountId, currencyCode, postedAt",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c092",
+      "doc_id": "d6-003",
+      "chunk_id": "87d21414-73f8-449b-b56f-75e374a9b8c4",
+      "claim_type": "procedure",
+      "section": "Checklist",
+      "subject": "迁移清单",
+      "predicate": "分页方式转换要求",
+      "object": "将页码分页转换为游标分页",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c093",
+      "doc_id": "d6-003",
+      "chunk_id": "87d21414-73f8-449b-b56f-75e374a9b8c4",
+      "claim_type": "numeric",
+      "section": "Checklist",
+      "subject": "游标分页",
+      "predicate": "默认 page_size",
+      "object": "100",
+      "normalized": {
+        "value": "100"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c094",
+      "doc_id": "d6-003",
+      "chunk_id": "87d21414-73f8-449b-b56f-75e374a9b8c4",
+      "claim_type": "numeric",
+      "section": "Checklist",
+      "subject": "游标分页",
+      "predicate": "page_size 上限",
+      "object": "500",
+      "normalized": {
+        "value": "500"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c095",
+      "doc_id": "d6-003",
+      "chunk_id": "87d21414-73f8-449b-b56f-75e374a9b8c4",
+      "claim_type": "numeric",
+      "section": "Checklist",
+      "subject": "新 API 限流预算",
+      "predicate": "请求速率上限",
+      "object": "1200 requests per minute",
+      "normalized": {
+        "value": "1200",
+        "unit": "requests per minute"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c096",
+      "doc_id": "d6-003",
+      "chunk_id": "87d21414-73f8-449b-b56f-75e374a9b8c4",
+      "claim_type": "fact",
+      "section": "Checklist",
+      "subject": "迁移清单",
+      "predicate": "需添加错误处理的响应码",
+      "object": "401, 403, 404, 429, 5xx",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c097",
+      "doc_id": "d6-003",
+      "chunk_id": "3cd9bae2-01a7-45ba-a70b-94ef10177250",
+      "claim_type": "numeric",
+      "section": "Pilot cohort results",
+      "subject": "迁移试点群体",
+      "predicate": "试点集成方数量",
+      "object": "90 integrators",
+      "normalized": {
+        "value": "90"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c098",
+      "doc_id": "d6-003",
+      "chunk_id": "3cd9bae2-01a7-45ba-a70b-94ef10177250",
+      "claim_type": "numeric",
+      "section": "Pilot cohort results",
+      "subject": "迁移试点群体",
+      "predicate": "成功完成迁移的集成方数量",
+      "object": "85 integrators",
+      "normalized": {
+        "value": "85"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c099",
+      "doc_id": "d6-003",
+      "chunk_id": "3cd9bae2-01a7-45ba-a70b-94ef10177250",
+      "claim_type": "numeric",
+      "section": "Pilot cohort results",
+      "subject": "迁移试点群体",
+      "predicate": "迁移后集成成功率",
+      "object": "94.4 %",
+      "normalized": {
+        "value": "94.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c100",
+      "doc_id": "d6-003",
+      "chunk_id": "3cd9bae2-01a7-45ba-a70b-94ef10177250",
+      "claim_type": "numeric",
+      "section": "Pilot cohort results",
+      "subject": "迁移试点群体",
+      "predicate": "每个集成方的迁移工作量中位数",
+      "object": "12 engineer-hours",
+      "normalized": {
+        "value": "12",
+        "unit": "engineer-hours"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c101",
+      "doc_id": "d6-003",
+      "chunk_id": "3cd9bae2-01a7-45ba-a70b-94ef10177250",
+      "claim_type": "fact",
+      "section": "Pilot cohort results",
+      "subject": "5 个失败集成方",
+      "predicate": "最常见失败原因",
+      "object": "计划任务中遗留的过期页码逻辑",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c102",
+      "doc_id": "d6-003",
+      "chunk_id": "3cd9bae2-01a7-45ba-a70b-94ef10177250",
+      "claim_type": "fact",
+      "section": "Pilot cohort results",
+      "subject": "5 个失败集成方",
+      "predicate": "第二常见失败原因",
+      "object": "在 3600 秒沙箱过期前缺少 token 刷新",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c103",
+      "doc_id": "d6-003",
+      "chunk_id": "adba4f23-ddb0-4ff7-a4f7-10ad95e15eab",
+      "claim_type": "fact",
+      "section": "8. Cutover Verification and Rollback Windows",
+      "subject": "切换验证",
+      "predicate": "验证顺序",
+      "object": "先在沙箱 https://sandbox.api.nimbusledger.example/v2 验证，再推广到生产环境",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c104",
+      "doc_id": "d6-003",
+      "chunk_id": "adba4f23-ddb0-4ff7-a4f7-10ad95e15eab",
+      "claim_type": "numeric",
+      "section": "8. Cutover Verification and Rollback Windows",
+      "subject": "沙箱 token",
+      "predicate": "token 有效期",
+      "object": "3600-second",
+      "normalized": {
+        "value": "3600",
+        "unit": "second"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c105",
+      "doc_id": "d6-003",
+      "chunk_id": "adba4f23-ddb0-4ff7-a4f7-10ad95e15eab",
+      "claim_type": "numeric",
+      "section": "8. Cutover Verification and Rollback Windows",
+      "subject": "生产环境 token",
+      "predicate": "token 有效期",
+      "object": "7200-second",
+      "normalized": {
+        "value": "7200",
+        "unit": "second"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c106",
+      "doc_id": "d6-003",
+      "chunk_id": "adba4f23-ddb0-4ff7-a4f7-10ad95e15eab",
+      "claim_type": "procedure",
+      "section": "8. Cutover Verification and Rollback Windows",
+      "subject": "切换验证",
+      "predicate": "分页验证方法",
+      "object": "运行完整的游标分页遍历，并与 sunset 前执行的 v1 页码遍历比较条目总数",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c107",
+      "doc_id": "d6-003",
+      "chunk_id": "a913e256-3084-4821-8244-af0ca8a2eb6a",
+      "claim_type": "numeric",
+      "section": "Rollback and Sunset",
+      "subject": "模拟 429 突发测试",
+      "predicate": "客户端应等待的 Retry-After 间隔",
+      "object": "60 seconds",
+      "normalized": {
+        "value": "60",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c108",
+      "doc_id": "d6-003",
+      "chunk_id": "a913e256-3084-4821-8244-af0ca8a2eb6a",
+      "claim_type": "fact",
+      "section": "Rollback and Sunset",
+      "subject": "测试条目撤销",
+      "predicate": "调用的接口",
+      "object": "DELETE /v2/entries/{entry_id}",
+      "normalized": {
+        "value": "DELETE /v2/entries/{entry_id}"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c109",
+      "doc_id": "d6-003",
+      "chunk_id": "a913e256-3084-4821-8244-af0ca8a2eb6a",
+      "claim_type": "fact",
+      "section": "Rollback and Sunset",
+      "subject": "余额核对",
+      "predicate": "使用的接口",
+      "object": "POST /v2/balances/query",
+      "normalized": {
+        "value": "POST /v2/balances/query"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c110",
+      "doc_id": "d6-003",
+      "chunk_id": "b9700b48-5223-48de-9289-cd471a02e020",
+      "claim_type": "temporal",
+      "section": "Rollback and Sunset",
+      "subject": "v1.0 sunset",
+      "predicate": "发生日期",
+      "object": "2025-06-30",
+      "normalized": {
+        "value": "2025-06-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c111",
+      "doc_id": "d6-003",
+      "chunk_id": "b9700b48-5223-48de-9289-cd471a02e020",
+      "claim_type": "fact",
+      "section": "Rollback and Sunset",
+      "subject": "回滚到 v1.0",
+      "predicate": "可用截止条件",
+      "object": "until 2025-06-30 if a defect appears",
+      "normalized": {
+        "value": "2025-06-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c112",
+      "doc_id": "d6-003",
+      "chunk_id": "b9700b48-5223-48de-9289-cd471a02e020",
+      "claim_type": "temporal",
+      "section": "Rollback and Sunset",
+      "subject": "第一次提醒邮件",
+      "predicate": "发送日期",
+      "object": "2025-03-31",
+      "normalized": {
+        "value": "2025-03-31"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c113",
+      "doc_id": "d6-003",
+      "chunk_id": "b9700b48-5223-48de-9289-cd471a02e020",
+      "claim_type": "temporal",
+      "section": "Rollback and Sunset",
+      "subject": "最终提醒邮件",
+      "predicate": "发送日期",
+      "object": "2025-06-16",
+      "normalized": {
+        "value": "2025-06-16"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c114",
+      "doc_id": "d6-003",
+      "chunk_id": "b9700b48-5223-48de-9289-cd471a02e020",
+      "claim_type": "fact",
+      "section": "Rollback and Sunset",
+      "subject": "错过提醒邮件的团队",
+      "predicate": "联系邮箱",
+      "object": "api-support@nimbusgrid.example",
+      "normalized": {
+        "value": "api-support@nimbusgrid.example"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c115",
+      "doc_id": "d6-003",
+      "chunk_id": "b9700b48-5223-48de-9289-cd471a02e020",
+      "claim_type": "relation",
+      "section": "Rollback and Sunset",
+      "subject": "Marta Kellwyn",
+      "predicate": "建议的切换对象",
+      "object": "high-volume integrators",
+      "normalized": {
+        "value": "high-volume integrators"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c116",
+      "doc_id": "d6-003",
+      "chunk_id": "b9700b48-5223-48de-9289-cd471a02e020",
+      "claim_type": "procedure",
+      "section": "Rollback and Sunset",
+      "subject": "Marta Kellwyn 的高流量集成商切换建议",
+      "predicate": "建议做法",
+      "object": "split the cutover by traffic percentage, move read paths first, then writes",
+      "normalized": {
+        "value": "split the cutover by traffic percentage, move read paths first, then writes"
+      },
+      "confidence": "high",
+      "notes": "跨 chunk：续句见 chunk d9311d46"
+    },
+    {
+      "claim_id": "d6-003-c117",
+      "doc_id": "d6-003",
+      "chunk_id": "b9700b48-5223-48de-9289-cd471a02e020",
+      "claim_type": "fact",
+      "section": "Rollback and Sunset",
+      "subject": "v1.0 在 2025-06-30 之后",
+      "predicate": "状态",
+      "object": "permanently disabled and rollback is no longer possible",
+      "normalized": {
+        "value": "permanently disabled"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c118",
+      "doc_id": "d6-003",
+      "chunk_id": "d9311d46-24a9-4013-ba2d-59b89cf9c80f",
+      "claim_type": "fact",
+      "section": "Rollback and Sunset",
+      "subject": "对账任务（reconciliation jobs）",
+      "predicate": "应保持运行的截止时点",
+      "object": "until the sunset date",
+      "normalized": {
+        "value": "until the sunset date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c119",
+      "doc_id": "d6-003",
+      "chunk_id": "83376e65-94fa-4781-adbc-fb3a6bc61637",
+      "claim_type": "relation",
+      "section": "参考文档指引",
+      "subject": "NimbusLedger API v2.0 参考手册",
+      "predicate": "文档标识",
+      "object": "d6-001",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c120",
+      "doc_id": "d6-003",
+      "chunk_id": "83376e65-94fa-4781-adbc-fb3a6bc61637",
+      "claim_type": "relation",
+      "section": "参考文档指引",
+      "subject": "NimbusLedger API legacy v1.0 参考",
+      "predicate": "文档标识",
+      "object": "d6-002",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c121",
+      "doc_id": "d6-003",
+      "chunk_id": "83376e65-94fa-4781-adbc-fb3a6bc61637",
+      "claim_type": "relation",
+      "section": "参考文档指引",
+      "subject": "开发者 FAQ",
+      "predicate": "文档标识",
+      "object": "d6-004",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c122",
+      "doc_id": "d6-003",
+      "chunk_id": "83376e65-94fa-4781-adbc-fb3a6bc61637",
+      "claim_type": "relation",
+      "section": "参考文档指引",
+      "subject": "发布说明跟踪器（release notes tracker）",
+      "predicate": "文档标识",
+      "object": "d6-005",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-003-c123",
+      "doc_id": "d6-003",
+      "chunk_id": "83376e65-94fa-4781-adbc-fb3a6bc61637",
+      "claim_type": "fact",
+      "section": "参考文档指引",
+      "subject": "本迁移指南",
+      "predicate": "端点级细节的查阅方式",
+      "object": "参见 NimbusLedger API v2.0 参考手册（d6-001）等参考文档",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

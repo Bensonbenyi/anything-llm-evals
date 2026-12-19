@@ -1,0 +1,1060 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d1-047",
+    "title": "朔野 G6便携式筋膜枪使用说明书（v2.2）",
+    "domain": "D1",
+    "sub_domain": "D1.2 小家电与个护",
+    "format": "docx",
+    "doc_version": "v2.2",
+    "summary": "本说明书介绍朔野 G6 便携式筋膜枪（v2.2，型号 SY-G6K）的参数、标配配件、部件功能与使用方法。文档涵盖产品技术参数（3 档力度、最高转速 3000 转/分钟、冲程深度 10 mm 等）、标配配件清单及其与 v2.3 版本的差异、按摩头套装 PH-G6 的选购信息、各部件名称功能、使用步骤与按摩头选择建议。",
+    "topics": [
+      "便携式筋膜枪",
+      "版本说明",
+      "安全须知",
+      "产品结构与配件",
+      "性能参数",
+      "产品参数",
+      "标配配件",
+      "按摩头套装 PH-G6",
+      "部件功能",
+      "使用步骤",
+      "按摩头选择",
+      "版本差异",
+      "充电说明",
+      "使用注意事项",
+      "日常维护",
+      "常见问题",
+      "保修说明",
+      "使用说明书",
+      "安全与维护要求",
+      "配套文档索引"
+    ],
+    "entities": [
+      {
+        "name": "朔野 G6",
+        "type": "product",
+        "aliases": [
+          "SY-G6K",
+          "Shuoye G6 Gen2",
+          "朔野 G6 便携式筋膜枪"
+        ]
+      },
+      {
+        "name": "朔野运动康复设备（虚构）有限公司",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "朔野 G6 便携式筋膜枪",
+        "type": "product",
+        "aliases": [
+          "朔野 G6",
+          "SY-G6K"
+        ]
+      },
+      {
+        "name": "按摩头套装 PH-G6",
+        "type": "product",
+        "aliases": [
+          "Massage Heads PH-G6"
+        ]
+      },
+      {
+        "name": "v2.3 版本",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "朔野 G6便携式筋膜枪",
+        "type": "product",
+        "aliases": [
+          "SY-G6K",
+          "G6系列"
+        ]
+      },
+      {
+        "name": "朔野康复",
+        "type": "organization",
+        "aliases": [
+          "朔野"
+        ]
+      },
+      {
+        "name": "朔野",
+        "type": "organization",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2024-12",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.2"
+    },
+    "sections": [
+      {
+        "heading": "一、封面与适用型号/版本",
+        "chunk_ids": [
+          "f6449f60-d89b-4e08-940a-dad07ec7918d"
+        ]
+      },
+      {
+        "heading": "二、安全须知",
+        "chunk_ids": [
+          "e8641709-f37c-47a5-ad74-185de277f68b",
+          "bdda2f98-460c-4f33-95e6-3d9669ebc12c"
+        ]
+      },
+      {
+        "heading": "三、产品结构与配件",
+        "chunk_ids": [
+          "bdda2f98-460c-4f33-95e6-3d9669ebc12c"
+        ]
+      },
+      {
+        "heading": "3.3 标配配件清单",
+        "chunk_ids": [
+          "4ab2b069-8945-4891-ac40-0ea4da624887",
+          "f7890d93-5aa7-498a-a151-af5b8ebe60be"
+        ]
+      },
+      {
+        "heading": "3.4 各部件名称与功能",
+        "chunk_ids": [
+          "f7890d93-5aa7-498a-a151-af5b8ebe60be"
+        ]
+      },
+      {
+        "heading": "四、操作说明 4.1 使用步骤",
+        "chunk_ids": [
+          "4d67015f-b8b2-488a-9bc3-5270a68ac278"
+        ]
+      },
+      {
+        "heading": "4.2 按摩头选择建议",
+        "chunk_ids": [
+          "4d67015f-b8b2-488a-9bc3-5270a68ac278"
+        ]
+      },
+      {
+        "heading": "4.3 充电说明",
+        "chunk_ids": [
+          "e4de2c37-c143-48c2-adb2-e0842952535b"
+        ]
+      },
+      {
+        "heading": "4.4 使用注意事项",
+        "chunk_ids": [
+          "e4de2c37-c143-48c2-adb2-e0842952535b"
+        ]
+      },
+      {
+        "heading": "五、日常维护",
+        "chunk_ids": [
+          "e4de2c37-c143-48c2-adb2-e0842952535b",
+          "4893e5bf-c00f-4a29-bc3c-72c7995917a1"
+        ]
+      },
+      {
+        "heading": "六、常见问题",
+        "chunk_ids": [
+          "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+          "8ea4b847-eff3-43d1-b686-44a3ac055403"
+        ]
+      },
+      {
+        "heading": "七、保修说明",
+        "chunk_ids": [
+          "8ea4b847-eff3-43d1-b686-44a3ac055403"
+        ]
+      },
+      {
+        "heading": "相关文档指引",
+        "chunk_ids": [
+          "1e172dbb-04fc-4c29-8114-e1aed1073fef"
+        ]
+      },
+      {
+        "heading": "结语",
+        "chunk_ids": [
+          "1e172dbb-04fc-4c29-8114-e1aed1073fef"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d1-047-c001",
+      "doc_id": "d1-047",
+      "chunk_id": "f6449f60-d89b-4e08-940a-dad07ec7918d",
+      "claim_type": "fact",
+      "section": "一、封面与适用型号/版本",
+      "subject": "朔野 G6 便携式筋膜枪 v2.2",
+      "predicate": "型号别名",
+      "object": "SY-G6K",
+      "normalized": {
+        "value": "SY-G6K"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c002",
+      "doc_id": "d1-047",
+      "chunk_id": "f6449f60-d89b-4e08-940a-dad07ec7918d",
+      "claim_type": "fact",
+      "section": "一、封面与适用型号/版本",
+      "subject": "朔野 G6 便携式筋膜枪 v2.2",
+      "predicate": "英文标识",
+      "object": "Shuoye G6 Gen2",
+      "normalized": {
+        "value": "Shuoye G6 Gen2"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c003",
+      "doc_id": "d1-047",
+      "chunk_id": "f6449f60-d89b-4e08-940a-dad07ec7918d",
+      "claim_type": "temporal",
+      "section": "一、封面与适用型号/版本",
+      "subject": "朔野 G6 便携式筋膜枪 v2.2",
+      "predicate": "发布时间",
+      "object": "2024-12",
+      "normalized": {
+        "value": "2024-12"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c004",
+      "doc_id": "d1-047",
+      "chunk_id": "f6449f60-d89b-4e08-940a-dad07ec7918d",
+      "claim_type": "fact",
+      "section": "一、封面与适用型号/版本",
+      "subject": "朔野 G6 便携式筋膜枪 v2.2",
+      "predicate": "编制单位",
+      "object": "朔野运动康复设备（虚构）有限公司",
+      "normalized": {
+        "value": "朔野运动康复设备（虚构）有限公司"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c005",
+      "doc_id": "d1-047",
+      "chunk_id": "f6449f60-d89b-4e08-940a-dad07ec7918d",
+      "claim_type": "relation",
+      "section": "一、封面与适用型号/版本",
+      "subject": "朔野 G6 v2.3 版本说明书",
+      "predicate": "文档编号",
+      "object": "d1-046",
+      "normalized": {
+        "value": "d1-046"
+      },
+      "confidence": "high",
+      "notes": "使用 v2.3 版本机型时应以该版本说明书为准"
+    },
+    {
+      "claim_id": "d1-047-c006",
+      "doc_id": "d1-047",
+      "chunk_id": "e8641709-f37c-47a5-ad74-185de277f68b",
+      "claim_type": "procedure",
+      "section": "二、安全须知",
+      "subject": "朔野 G6 按摩头",
+      "predicate": "禁止使用的身体部位",
+      "object": "头部与胸腹部",
+      "normalized": {
+        "value": "头部与胸腹部"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c007",
+      "doc_id": "d1-047",
+      "chunk_id": "e8641709-f37c-47a5-ad74-185de277f68b",
+      "claim_type": "procedure",
+      "section": "二、安全须知",
+      "subject": "朔野 G6",
+      "predicate": "清洁方式",
+      "object": "使用干布擦拭，禁止浸泡机身",
+      "normalized": {
+        "value": "使用干布擦拭，禁止浸泡机身"
+      },
+      "confidence": "high",
+      "notes": "机身不防水浸"
+    },
+    {
+      "claim_id": "d1-047-c008",
+      "doc_id": "d1-047",
+      "chunk_id": "e8641709-f37c-47a5-ad74-185de277f68b",
+      "claim_type": "fact",
+      "section": "二、安全须知",
+      "subject": "朔野 G6 违反安全须知导致的人为损坏",
+      "predicate": "保修状态",
+      "object": "不在保修范围之内",
+      "normalized": {
+        "value": "不在保修范围之内"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c009",
+      "doc_id": "d1-047",
+      "chunk_id": "bdda2f98-460c-4f33-95e6-3d9669ebc12c",
+      "claim_type": "numeric",
+      "section": "二、安全须知",
+      "subject": "朔野 G6",
+      "predicate": "单个部位连续使用时长上限",
+      "object": "不超过 10 分钟",
+      "normalized": {
+        "value": "10",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c010",
+      "doc_id": "d1-047",
+      "chunk_id": "bdda2f98-460c-4f33-95e6-3d9669ebc12c",
+      "claim_type": "fact",
+      "section": "三、产品结构与配件",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "驱动方式",
+      "object": "无刷电机驱动",
+      "normalized": {
+        "value": "无刷电机"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c011",
+      "doc_id": "d1-047",
+      "chunk_id": "bdda2f98-460c-4f33-95e6-3d9669ebc12c",
+      "claim_type": "fact",
+      "section": "三、产品结构与配件",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "充电接口",
+      "object": "Type-C",
+      "normalized": {
+        "value": "Type-C"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c012",
+      "doc_id": "d1-047",
+      "chunk_id": "bdda2f98-460c-4f33-95e6-3d9669ebc12c",
+      "claim_type": "numeric",
+      "section": "三、产品结构与配件",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "整机运行噪声",
+      "object": "约 45 dB(A)",
+      "normalized": {
+        "value": "45",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c013",
+      "doc_id": "d1-047",
+      "chunk_id": "bdda2f98-460c-4f33-95e6-3d9669ebc12c",
+      "claim_type": "numeric",
+      "section": "三、产品结构与配件",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "整机质量",
+      "object": "0.85 kg",
+      "normalized": {
+        "value": "0.85",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c014",
+      "doc_id": "d1-047",
+      "chunk_id": "bdda2f98-460c-4f33-95e6-3d9669ebc12c",
+      "claim_type": "fact",
+      "section": "三、产品结构与配件",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "外形尺寸",
+      "object": "185×88×52 mm",
+      "normalized": {
+        "value": "185×88×52",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c015",
+      "doc_id": "d1-047",
+      "chunk_id": "bdda2f98-460c-4f33-95e6-3d9669ebc12c",
+      "claim_type": "fact",
+      "section": "三、产品结构与配件",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "版本定位",
+      "object": "基础便携款，适合日常放松与运动后的轻度恢复需求",
+      "normalized": {
+        "value": "基础便携款"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c016",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "fact",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6 便携式筋膜枪",
+      "predicate": "产品版本",
+      "object": "v2.2（SY-G6K）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c017",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "fact",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6 便携式筋膜枪",
+      "predicate": "驱动方式",
+      "object": "无刷电机",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c018",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "numeric",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "力度档位",
+      "object": "3 档",
+      "normalized": {
+        "value": "3",
+        "unit": "档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c019",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "numeric",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "最高转速",
+      "object": "3000 转/分钟",
+      "normalized": {
+        "value": "3000",
+        "unit": "转/分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c020",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "numeric",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "冲程深度",
+      "object": "10 mm",
+      "normalized": {
+        "value": "10",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c021",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "numeric",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "堵转力",
+      "object": "30 kg",
+      "normalized": {
+        "value": "30",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c022",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "numeric",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "电池容量",
+      "object": "2400 mAh",
+      "normalized": {
+        "value": "2400",
+        "unit": "mAh"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c023",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "numeric",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "运行噪声",
+      "object": "45 dB(A)",
+      "normalized": {
+        "value": "45",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c024",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "fact",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "充电接口",
+      "object": "Type-C",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c025",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "numeric",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "整机质量",
+      "object": "0.85 kg",
+      "normalized": {
+        "value": "0.85",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c026",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "relation",
+      "section": "产品参数（v2.2）",
+      "subject": "朔野 G6 v2.3 版本",
+      "predicate": "力度档位、最高转速、冲程深度、堵转力",
+      "object": "5 档力度、最高转速 3200 转/分钟、冲程深度 12 mm、堵转力 35 kg",
+      "confidence": "high",
+      "notes": "文档提示请勿与 v2.2 参数混淆"
+    },
+    {
+      "claim_id": "d1-047-c027",
+      "doc_id": "d1-047",
+      "chunk_id": "4ab2b069-8945-4891-ac40-0ea4da624887",
+      "claim_type": "fact",
+      "section": "3.3 标配配件清单",
+      "subject": "朔野 G6（v2.2）标配配件",
+      "predicate": "包含物品",
+      "object": "筋膜枪主机一台、球形按摩头一个、扁平按摩头一个、充电线一条",
+      "support_chunk_ids": [
+        "f7890d93-5aa7-498a-a151-af5b8ebe60be"
+      ],
+      "confidence": "high",
+      "notes": "清单跨 chunk 3/4 边界"
+    },
+    {
+      "claim_id": "d1-047-c028",
+      "doc_id": "d1-047",
+      "chunk_id": "f7890d93-5aa7-498a-a151-af5b8ebe60be",
+      "claim_type": "relation",
+      "section": "3.3 标配配件清单",
+      "subject": "朔野 G6（v2.2）标配配件",
+      "predicate": "与 v2.3 版本配件差异",
+      "object": "不含圆柱按摩头、U 形按摩头和收纳包，仅附带两种头型",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c029",
+      "doc_id": "d1-047",
+      "chunk_id": "f7890d93-5aa7-498a-a151-af5b8ebe60be",
+      "claim_type": "fact",
+      "section": "3.3 标配配件清单",
+      "subject": "按摩头套装 PH-G6（Massage Heads PH-G6）",
+      "predicate": "包含内容",
+      "object": "球形头一个、扁平头一个、圆柱头一个、U 形头一个，共四类头型，采用食品级硅胶外层，支持快速插拔",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c030",
+      "doc_id": "d1-047",
+      "chunk_id": "f7890d93-5aa7-498a-a151-af5b8ebe60be",
+      "claim_type": "fact",
+      "section": "3.4 各部件名称与功能",
+      "subject": "档位键",
+      "predicate": "位置与功能",
+      "object": "位于机身侧面，短按可在 3 档力度之间循环切换",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c031",
+      "doc_id": "d1-047",
+      "chunk_id": "4d67015f-b8b2-488a-9bc3-5270a68ac278",
+      "claim_type": "procedure",
+      "section": "4.1 使用步骤",
+      "subject": "朔野 G6 使用步骤",
+      "predicate": "操作流程",
+      "object": "安装按摩头→长按电源键开机→短按档位键选择力度（初用建议最低档）→按摩头轻贴目标肌群缓慢移动→每个部位使用不超过 10 分钟→长按电源键关机并取下按摩头收纳",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c032",
+      "doc_id": "d1-047",
+      "chunk_id": "4d67015f-b8b2-488a-9bc3-5270a68ac278",
+      "claim_type": "fact",
+      "section": "4.2 按摩头选择建议",
+      "subject": "圆柱头与 U 形头",
+      "predicate": "来源与适用部位",
+      "object": "来自按摩头套装 PH-G6（需另购），分别适用于小范围肌群与跟腱等狭长部位周边的放松",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c033",
+      "doc_id": "d1-047",
+      "chunk_id": "e4de2c37-c143-48c2-adb2-e0842952535b",
+      "claim_type": "fact",
+      "section": "4.3 充电说明",
+      "subject": "本机（朔野 G6便携式筋膜枪）",
+      "predicate": "充电接口类型",
+      "object": "Type-C 充电接口",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c034",
+      "doc_id": "d1-047",
+      "chunk_id": "e4de2c37-c143-48c2-adb2-e0842952535b",
+      "claim_type": "numeric",
+      "section": "4.3 充电说明",
+      "subject": "本机（朔野 G6便携式筋膜枪）",
+      "predicate": "充电时长",
+      "object": "约 2.5 小时",
+      "normalized": {
+        "value": "2.5",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c035",
+      "doc_id": "d1-047",
+      "chunk_id": "e4de2c37-c143-48c2-adb2-e0842952535b",
+      "claim_type": "numeric",
+      "section": "4.3 充电说明",
+      "subject": "本机（朔野 G6便携式筋膜枪）",
+      "predicate": "充满电后续航时长",
+      "object": "约 6 小时",
+      "normalized": {
+        "value": "6",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "实际续航与所使用的档位和单次时长有关"
+    },
+    {
+      "claim_id": "d1-047-c036",
+      "doc_id": "d1-047",
+      "chunk_id": "e4de2c37-c143-48c2-adb2-e0842952535b",
+      "claim_type": "fact",
+      "section": "4.3 充电说明",
+      "subject": "本机（朔野 G6便携式筋膜枪）长期不使用时",
+      "predicate": "建议存放电量",
+      "object": "半电状态存放",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c037",
+      "doc_id": "d1-047",
+      "chunk_id": "e4de2c37-c143-48c2-adb2-e0842952535b",
+      "claim_type": "fact",
+      "section": "五、日常维护",
+      "subject": "按摩头接口检查",
+      "predicate": "检查频率",
+      "object": "每三个月检查一次按摩头接口是否松动",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c038",
+      "doc_id": "d1-047",
+      "chunk_id": "e4de2c37-c143-48c2-adb2-e0842952535b",
+      "claim_type": "fact",
+      "section": "4.4 使用注意事项",
+      "subject": "本机（朔野 G6便携式筋膜枪）",
+      "predicate": "自行拆解的后果",
+      "object": "自行拆解将影响保修权益",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c039",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "fact",
+      "section": "五、日常维护",
+      "subject": "替换按摩头（含按摩头套装 PH-G6 中的头型）",
+      "predicate": "硅胶外层破损时的处理要求",
+      "object": "应停止使用并更换新件，破损头型可能划伤皮肤",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c040",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "fact",
+      "section": "五、日常维护",
+      "subject": "本机（朔野 G6便携式筋膜枪）",
+      "predicate": "禁止事项",
+      "object": "禁止用水冲洗或浸泡机身；禁止使用腐蚀性清洁剂；禁止自行拆解维修",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c041",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "numeric",
+      "section": "六、常见问题",
+      "subject": "v2.2 版本（SY-G6K）",
+      "predicate": "力度档位数",
+      "object": "3 档力度",
+      "normalized": {
+        "value": "3",
+        "unit": "档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c042",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "numeric",
+      "section": "六、常见问题",
+      "subject": "v2.2 版本（SY-G6K）",
+      "predicate": "最高转速",
+      "object": "3000 转/分钟",
+      "normalized": {
+        "value": "3000",
+        "unit": "转/分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c043",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "numeric",
+      "section": "六、常见问题",
+      "subject": "v2.3 版本",
+      "predicate": "力度档位数",
+      "object": "5 档力度",
+      "normalized": {
+        "value": "5",
+        "unit": "档"
+      },
+      "confidence": "high",
+      "notes": "v2.3 版本升级为 5 档力度"
+    },
+    {
+      "claim_id": "d1-047-c044",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "numeric",
+      "section": "六、常见问题",
+      "subject": "v2.3 版本",
+      "predicate": "最高转速",
+      "object": "3200 转/分钟",
+      "normalized": {
+        "value": "3200",
+        "unit": "转/分钟"
+      },
+      "confidence": "high",
+      "notes": "最高转速从 3000 转/分钟提升至 3200 转/分钟"
+    },
+    {
+      "claim_id": "d1-047-c045",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "numeric",
+      "section": "六、常见问题",
+      "subject": "本机（朔野 G6便携式筋膜枪）",
+      "predicate": "电池容量",
+      "object": "2400 mAh",
+      "normalized": {
+        "value": "2400",
+        "unit": "mAh"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c046",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "numeric",
+      "section": "六、常见问题",
+      "subject": "v2.2 版本（SY-G6K）",
+      "predicate": "冲程",
+      "object": "10 mm",
+      "normalized": {
+        "value": "10",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c047",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "numeric",
+      "section": "六、常见问题",
+      "subject": "本机（朔野 G6便携式筋膜枪）",
+      "predicate": "堵转力",
+      "object": "30 kg",
+      "normalized": {
+        "value": "30",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": "日常使用中请避免长时间重压"
+    },
+    {
+      "claim_id": "d1-047-c048",
+      "doc_id": "d1-047",
+      "chunk_id": "4893e5bf-c00f-4a29-bc3c-72c7995917a1",
+      "claim_type": "fact",
+      "section": "六、常见问题",
+      "subject": "按摩头套装 PH-G6",
+      "predicate": "适用产品系列",
+      "object": "专为 G6 系列设计，支持快速插拔，插入后听到卡扣声即为安装到位",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c049",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "fact",
+      "section": "六、常见问题",
+      "subject": "本机（朔野 G6便携式筋膜枪）",
+      "predicate": "禁止使用部位",
+      "object": "禁止用于头部与胸腹部，颈部靠近脊柱与血管的区域不建议使用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c050",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "numeric",
+      "section": "六、常见问题",
+      "subject": "单个按摩部位",
+      "predicate": "单次按摩时长上限",
+      "object": "每个部位不超过 10 分钟",
+      "normalized": {
+        "value": "10",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c051",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "numeric",
+      "section": "七、保修说明",
+      "subject": "朔野 G6（v2.2）整机",
+      "predicate": "保修期限",
+      "object": "自购买之日起整机保修期限为 1 年",
+      "normalized": {
+        "value": "1",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c052",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "numeric",
+      "section": "七、保修说明",
+      "subject": "朔野 G6（v2.2）电机",
+      "predicate": "保修期限",
+      "object": "电机部分保修期限为 2 年",
+      "normalized": {
+        "value": "2",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c053",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "fact",
+      "section": "七、保修说明",
+      "subject": "朔野 G6（v2.2）保修服务",
+      "predicate": "保修范围",
+      "object": "保修期内因非人为故障导致的性能异常或损坏，提供免费维修服务",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c054",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "fact",
+      "section": "七、保修说明",
+      "subject": "朔野康复",
+      "predicate": "服务方式",
+      "object": "提供上门检修与寄修服务两种方式",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c055",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "fact",
+      "section": "七、保修说明",
+      "subject": "朔野 G6（v2.2）",
+      "predicate": "不属于免费保修范围的情形",
+      "object": "人为损坏、自行拆解、进液损坏、超过保修期限等情形",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c056",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "fact",
+      "section": "七、保修说明",
+      "subject": "朔野 G6（v2.2）售后服务",
+      "predicate": "服务热线",
+      "object": "400-800-1010",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c057",
+      "doc_id": "d1-047",
+      "chunk_id": "8ea4b847-eff3-43d1-b686-44a3ac055403",
+      "claim_type": "fact",
+      "section": "七、保修说明",
+      "subject": "朔野 G6（v2.2）售后服务",
+      "predicate": "服务时间",
+      "object": "每日 08:30 至 20:30",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c058",
+      "doc_id": "d1-047",
+      "chunk_id": "1e172dbb-04fc-4c29-8114-e1aed1073fef",
+      "claim_type": "relation",
+      "section": "相关文档指引",
+      "subject": "朔野 G6便携式筋膜枪说明书（v2.2）",
+      "predicate": "本机型与 v2.3 版本参数对照的参阅文档",
+      "object": "同系列的规格参数对照表文档（d1-048）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c059",
+      "doc_id": "d1-047",
+      "chunk_id": "1e172dbb-04fc-4c29-8114-e1aed1073fef",
+      "claim_type": "relation",
+      "section": "相关文档指引",
+      "subject": "朔野 G6便携式筋膜枪说明书（v2.2）",
+      "predicate": "使用与保养要求的表格化说明参阅文档",
+      "object": "保养与使用表格文档（d1-049）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c060",
+      "doc_id": "d1-047",
+      "chunk_id": "1e172dbb-04fc-4c29-8114-e1aed1073fef",
+      "claim_type": "relation",
+      "section": "相关文档指引",
+      "subject": "朔野 G6便携式筋膜枪说明书（v2.2）",
+      "predicate": "常见问题与保修条款完整版本的参阅文档",
+      "object": "FAQ 与保修说明文档（d1-050）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c061",
+      "doc_id": "d1-047",
+      "chunk_id": "1e172dbb-04fc-4c29-8114-e1aed1073fef",
+      "claim_type": "procedure",
+      "section": "结语",
+      "subject": "朔野 G6便携式筋膜枪用户",
+      "predicate": "使用要求",
+      "object": "遵守本说明书的全部安全与维护要求，正确使用与保养",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-047-c062",
+      "doc_id": "d1-047",
+      "chunk_id": "1e172dbb-04fc-4c29-8114-e1aed1073fef",
+      "claim_type": "fact",
+      "section": "结语",
+      "subject": "朔野 G6便携式筋膜枪",
+      "predicate": "产品定位",
+      "object": "服务于用户的日常放松与恢复",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

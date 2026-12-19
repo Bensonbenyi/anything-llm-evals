@@ -1,0 +1,97 @@
+{
+  "dataset_version": "formal-v3.0",
+  "checked_at": "2026-12-18",
+  "reviewer": "proxy-review",
+  "properties": {
+    "1_exact_quotas": {
+      "passed": true,
+      "total": 200,
+      "by_task": {
+        "T1": 32,
+        "T2": 28,
+        "T3": 40,
+        "T4": 22,
+        "T5": 20,
+        "T6": 18,
+        "T7": 16,
+        "T8": 14,
+        "T9": 10
+      },
+      "by_domain": {
+        "D1": 25,
+        "D2": 25,
+        "D3": 25,
+        "D4": 25,
+        "D5": 25,
+        "D6": 25,
+        "D7": 25,
+        "D8": 25
+      },
+      "by_difficulty": {
+        "easy": 60,
+        "medium": 100,
+        "hard": 40
+      },
+      "t3_subtypes": {
+        "same_doc_cross_chunk": 10,
+        "same_domain_cross_doc": 15,
+        "cross_domain_same_kb": 5,
+        "cross_domain_cross_doc": 10
+      },
+      "t7_negative_types": {
+        "absolute": 5,
+        "near_miss": 3,
+        "temporal": 3,
+        "entity_absent": 2,
+        "out_of_scope": 3
+      },
+      "split_questions": {
+        "dev": 40,
+        "regression": 120,
+        "hidden": 40
+      }
+    },
+    "2_evidence_closure": {
+      "passed": true,
+      "key_facts_total": 484,
+      "key_facts_required": 481,
+      "key_fact_support_rate": 1.0,
+      "required_key_fact_answer_coverage_rate": 1.0,
+      "bidirectional_coverage_consistent": true,
+      "deprecated_field_residue": 0
+    },
+    "3_validator_strict": {
+      "passed": true,
+      "errors": 0,
+      "warnings": 15,
+      "warnings_reviewed": 15,
+      "warnings_unreviewed": 0,
+      "duplication_errors": 0,
+      "duplication_warnings_unreviewed": 0
+    },
+    "4_duplication_template": {
+      "passed": true,
+      "near_duplicate_questions_error": 0,
+      "duplicate_answers_error": 0,
+      "template_trigram_repetition_rate": 0.2863,
+      "prefix_distinct": 173,
+      "prefix_max_share": 0.025
+    },
+    "5_t7_trace_and_near_miss": {
+      "passed": true,
+      "t7_questions": 16,
+      "t7_report_checks": 16,
+      "all_zero_hits": true,
+      "near_miss_confirmed": 3,
+      "near_miss_total": 3
+    },
+    "6_split_document_isolation": {
+      "passed": true,
+      "dev": 40,
+      "regression": 120,
+      "hidden": 40,
+      "split_doc_pools": "Dev 16 / Regression 48 / Hidden 16（每领域 2/6/2），三组 doc_id 互不重叠；题目 gold docs 均属于对应 split 文档池"
+    }
+  },
+  "all_passed": true
+}

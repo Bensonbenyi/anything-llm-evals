@@ -1,0 +1,427 @@
+{
+  "cluster_id": "D5-c8",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "person",
+      "canonical_name": "凌楚望",
+      "short_name": "凌先生",
+      "english_name": "Ling Chuwang",
+      "legal_name": "",
+      "aliases": [
+        "笔名'陌上禾'"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "1979年生于江淮平原的南塘圩村，幼年随祖父务农，后进城读中文系，业余写作散文二十年",
+        "笔名由来": "'陌上禾'取自田埂稻禾之意，集中所有篇目均署此笔名",
+        "写作习惯": "清晨五点起稿，手写于牛皮纸笔记本，再录入电脑",
+        "与本集关系": "《稻浪与炊烟》全部28篇散文的作者，其中19篇以南塘圩为背景",
+        "关键引语主题": "'炊烟散了，稻香还在。'"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "work",
+      "canonical_name": "《稻浪与炊烟》",
+      "short_name": "",
+      "english_name": "Rice Waves and Hearth Smoke",
+      "legal_name": "",
+      "aliases": [
+        "稻浪与炊烟"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "体裁": "乡土散文集，共28篇，按'春耕—夏管—秋收—冬藏'四季四辑编排",
+        "收录跨度": "收录2005年至2023年间创作的散文，首篇《秧水》为处女作",
+        "核心意象": "稻浪（劳作与丰收）、炊烟（家园与别离）两大意象贯穿全书",
+        " recurring人物": "陶守穗（陶阿公）在7篇中作为串场人物出现",
+        "出版信息": "2024-04-12由青圩书洲出版，32开平装，首印8000册"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "place",
+      "canonical_name": "南塘圩",
+      "short_name": "圩上",
+      "english_name": "Nantangwei",
+      "legal_name": "",
+      "aliases": [
+        "南塘圩村"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地理": "江淮平原腹地的圩区村落，海拔23米，三面环水一面接堤",
+        "生产": "稻田1450亩，主种晚粳稻，七月'双抢'是全年最忙时节",
+        "风物": "晒谷场、老水车、堤上白杨、村东头陶家的土灶为高频意象",
+        "在集内角色": "19篇散文的地理舞台，篇目主题集中于农事、节令与离乡"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "青圩书洲文化传媒有限公司",
+      "short_name": "青圩书洲",
+      "english_name": "Qingwei Shuzhou Culture Media Co., Ltd.",
+      "legal_name": "青圩书洲文化传媒有限公司",
+      "aliases": [
+        "青圩书洲出版社牌"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "业务板块": [
+          "原创文学出版",
+          "乡土文化丛书",
+          "数字阅读授权"
+        ],
+        "编辑团队": "责任编辑迟蔓青统筹，特邀顾问审读农事词汇",
+        "出版流程": "收稿—三轮审读—编辑加工45天—三审三校—付印",
+        "对本集安排": "列入'圩上人丛书'第3种，承担全部首印与发行"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "陶守穗",
+      "short_name": "陶阿公",
+      "english_name": "Tao Shousui",
+      "legal_name": "",
+      "aliases": [
+        "陶阿公",
+        "陶家阿公"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "1946年生于南塘圩，种了一辈子田，村中公认的看天老把式",
+        "在集内形象": "晒场上扬谷、灶前守火、堤上望水，是散文中乡土记忆的化身",
+        "出场篇目": "在7篇散文中以'陶阿公'身份出现，关键场景为教'我'看云识雨",
+        "关键引语主题": "'谷子低头是熟了，人低头是懂事了。'"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "《晒场记》",
+      "short_name": "",
+      "english_name": "Notes from the Threshing Ground",
+      "legal_name": "",
+      "aliases": [
+        "第四辑首篇",
+        "篇目编号A17"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "体裁": "回忆性乡土散文，约5600字，为全书中篇幅第二长的单篇",
+        "内容梗概": "记2005年秋收前后南塘圩晒场的劳作日常：抢晴、摊晒、扬场、收堆，以及陶阿公的言传身教",
+        "论证/抒情结构": "以一日时辰为线（黎明—正午—黄昏—夜露），末段升华至'晒场是村庄的客厅'",
+        "入选理由": "被作者自选为代序后附录的代表作，最能体现'稻浪'意象"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "出版日期",
+      "value": "2024-04-12",
+      "unit": "",
+      "source_doc": "d5-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "收录篇目总数",
+      "value": 28,
+      "unit": "篇",
+      "source_doc": "d5-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "全书字数",
+      "value": 152000,
+      "unit": "字",
+      "source_doc": "d5-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "全书页数",
+      "value": 296,
+      "unit": "页",
+      "source_doc": "d5-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "首印册数",
+      "value": 8000,
+      "unit": "册",
+      "source_doc": "d5-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "定价",
+      "value": 58,
+      "unit": "元",
+      "source_doc": "d5-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "版税率",
+      "value": 8,
+      "unit": "%",
+      "source_doc": "d5-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "收录年份跨度",
+      "value": 18,
+      "unit": "年",
+      "source_doc": "d5-037",
+      "derived_from": "(2023 - 2005) = 18"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "平均每篇字数",
+      "value": 5428.6,
+      "unit": "字",
+      "source_doc": "d5-039",
+      "derived_from": "152000 / 28 = 5428.6"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "以南塘圩为背景的篇目占比",
+      "value": 67.9,
+      "unit": "%",
+      "source_doc": "d5-036",
+      "derived_from": "19 / 28 * 100 = 67.9%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "首篇《秧水》创作年份",
+      "value": 2005,
+      "unit": "年",
+      "source_doc": "d5-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "末篇《堤上灯》创作年份",
+      "value": 2023,
+      "unit": "年",
+      "source_doc": "d5-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "凌楚望",
+      "predicate": "出生日期",
+      "value": "1979-02-17",
+      "unit": "",
+      "source_doc": "d5-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "全书定稿日期",
+      "value": "2023-11-20",
+      "unit": "",
+      "source_doc": "d5-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "陶守穗",
+      "predicate": "出生日期",
+      "value": "1946-09-03",
+      "unit": "",
+      "source_doc": "d5-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "首印版税稿酬",
+      "value": 37120,
+      "unit": "元",
+      "source_doc": "d5-039",
+      "derived_from": "8000 * 58 * 0.08 = 37120"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "南塘圩",
+      "predicate": "海拔",
+      "value": 23,
+      "unit": "米",
+      "source_doc": "d5-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "南塘圩",
+      "predicate": "稻田面积",
+      "value": 1450,
+      "unit": "亩",
+      "source_doc": "d5-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "南塘圩",
+      "predicate": "双抢日最高气温",
+      "value": 37,
+      "unit": "摄氏度",
+      "source_doc": "d5-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "以'炊烟'为核心意象的篇目占比",
+      "value": 42.9,
+      "unit": "%",
+      "source_doc": "d5-040",
+      "derived_from": "12 / 28 * 100 = 42.9%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "以'炊烟'为核心意象的篇目数",
+      "value": 12,
+      "unit": "篇",
+      "source_doc": "d5-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "每册印张数",
+      "value": 18.5,
+      "unit": "印张",
+      "source_doc": "d5-039",
+      "derived_from": "296 / 16 = 18.5"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "开本",
+      "value": 32,
+      "unit": "开",
+      "source_doc": "d5-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "编辑加工周期",
+      "value": 45,
+      "unit": "天",
+      "source_doc": "d5-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "首发式日期",
+      "value": "2024-04-26",
+      "unit": "",
+      "source_doc": "d5-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "年均创作篇数",
+      "value": 1.5,
+      "unit": "篇/年",
+      "source_doc": "d5-040",
+      "derived_from": "28 / 18 = 1.5"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "陶守穗出场篇目数",
+      "value": 7,
+      "unit": "篇",
+      "source_doc": "d5-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《晒场记》",
+      "predicate": "单篇字数",
+      "value": 5600,
+      "unit": "字",
+      "source_doc": "d5-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "凌楚望",
+      "predicate": "首发式签售活动场次",
+      "value": 6,
+      "unit": "场",
+      "source_doc": "d5-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《稻浪与炊烟》",
+      "predicate": "四辑各辑篇目数",
+      "value": 7,
+      "unit": "篇",
+      "source_doc": "d5-036",
+      "derived_from": "28 / 4 = 7"
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d5-036",
+      "format": "md",
+      "version": "v1.0",
+      "role": "table_of_contents"
+    },
+    {
+      "doc_id": "d5-037",
+      "format": "md",
+      "version": "v1.0",
+      "role": "author_preface"
+    },
+    {
+      "doc_id": "d5-038",
+      "format": "md",
+      "version": "v1.0",
+      "role": "essay_full_text"
+    },
+    {
+      "doc_id": "d5-039",
+      "format": "md",
+      "version": "v1.0",
+      "role": "editors_note"
+    },
+    {
+      "doc_id": "d5-040",
+      "format": "md",
+      "version": "v1.0",
+      "role": "book_review"
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "cluster_id": "D6-c5",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "Corvidale Analytics Ltd.",
+      "short_name": "Corvidale",
+      "english_name": "Corvidale Analytics Ltd.",
+      "legal_name": "Corvidale Analytics Ltd.",
+      "aliases": [
+        "Corvidale"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "profile": "Vendor operating the PulseMetrics observability platform; founded 2016, headquartered remotely distributed",
+        "business_units": [
+          "Metrics ingestion and storage service",
+          "Query and alerting service",
+          "Developer platform and SDK support"
+        ],
+        "support_channels": [
+          "support@corvidale.example",
+          "status portal at status.pulsemetrics.example",
+          "developer forum at forum.pulsemetrics.example"
+        ],
+        "api_governance": [
+          "Versioned API with minimum 12-month deprecation window",
+          "Rate limits enforced per API key with burst allowance",
+          "Changelog published with each minor release"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "api",
+      "canonical_name": "PulseMetrics Observability API",
+      "short_name": "PulseMetrics API",
+      "english_name": "PulseMetrics Observability API",
+      "legal_name": "",
+      "aliases": [
+        "pulsemetrics-api",
+        "PMAPI"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "purpose": "REST API for ingesting, querying and alerting on time-series metrics and traces",
+        "base_url_v1": "https://api.pulsemetrics.example/v1",
+        "base_url_v2": "https://api.pulsemetrics.example/v2",
+        "auth": "Bearer token via API key issued in the developer console",
+        "endpoints_v2": [
+          "GET /v2/metrics/query — query time series with step, window and aggregation params",
+          "POST /v2/metrics/ingest — batch ingestion up to 5000 points per request",
+          "GET /v2/series/{series_id} — fetch series metadata",
+          "GET /v2/alerts — list alert rules with cursor pagination",
+          "POST /v2/alerts/test — dry-run an alert rule against recent data"
+        ],
+        "renamed_fields_v2": [
+          "from_ts → start_time",
+          "to_ts → end_time",
+          "point_count → sample_count",
+          "retention → retention_days"
+        ],
+        "pagination": "cursor-based with limit (max 500) and next_cursor token; v1 used offset pagination",
+        "default_sampling_v2": "adaptive sampling ON by default; sampling_ratio defaults to 0.25",
+        "error_semantics": [
+          "401 Unauthorized — missing or invalid bearer token",
+          "403 Forbidden — valid token without scope for the resource",
+          "404 Not Found — unknown endpoint or series_id",
+          "429 Too Many Requests — rate limit exceeded, includes Retry-After header",
+          "500/503 — server-side failure or temporary unavailability"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "api",
+      "canonical_name": "PulseMetrics Observability API v1.0",
+      "short_name": "PulseMetrics API v1",
+      "english_name": "PulseMetrics Observability API v1.0",
+      "legal_name": "",
+      "aliases": [
+        "pulsemetrics-api-v1",
+        "PMAPI-v1"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "purpose": "Original API generation with offset pagination and fixed retention",
+        "base_url": "https://api.pulsemetrics.example/v1",
+        "endpoints_v1": [
+          "GET /v1/metrics/query — uses from_ts/to_ts params, no adaptive sampling",
+          "POST /v1/metrics/ingest — batch cap 2000 points per request",
+          "GET /v1/series — list endpoint (no per-series metadata fetch)"
+        ],
+        "pagination": "offset-based with limit (max 200)",
+        "retention": "fixed 30-day retention for all plans, not configurable",
+        "deprecation": [
+          "Deprecated on 2025-03-01",
+          "Sunset (traffic rejected) on 2026-03-01",
+          "After sunset v1 endpoints return 410 with deprecation notice body"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "Odessa Grimwald",
+      "short_name": "",
+      "english_name": "Odessa Grimwald",
+      "legal_name": "",
+      "aliases": [
+        "O. Grimwald"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Principal API Architect at Corvidale Analytics",
+        "contributions": [
+          "Authored the v2 migration guide",
+          "Designed cursor pagination scheme",
+          "Wrote the deprecation policy section"
+        ],
+        "quotes_theme": [
+          "On why adaptive sampling defaults reduce cost without losing alert fidelity",
+          "On the 12-month deprecation window and partner communication"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "Harborvale Datacenter Region",
+      "short_name": "Harborvale",
+      "english_name": "Harborvale Region",
+      "legal_name": "",
+      "aliases": [
+        "hbv-1",
+        "region hbv-1"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Primary hosting region for the PulseMetrics query and ingestion services",
+        "facts": [
+          "Multi-zone deployment across three availability zones",
+          "Query service SLA target 99.9% monthly availability",
+          "Rolling v2 cutover completed region-first on 2025-06-15"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "PulseMetrics Observability API v1.0",
+      "predicate": "Maximum batch ingestion points per request",
+      "value": 2000,
+      "unit": "points",
+      "source_doc": "d6-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Maximum batch ingestion points per request",
+      "value": 5000,
+      "unit": "points",
+      "source_doc": "d6-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Batch cap growth rate versus v1.0 (增幅)",
+      "value": 150,
+      "unit": "%",
+      "source_doc": "d6-022",
+      "derived_from": "(5000 - 2000) / 2000 * 100 = 150%"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "PulseMetrics Observability API v1.0",
+      "predicate": "Fixed data retention period",
+      "value": 30,
+      "unit": "days",
+      "source_doc": "d6-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Default retention_days for standard plan",
+      "value": 90,
+      "unit": "days",
+      "source_doc": "d6-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Retention increase over v1 default",
+      "value": 60,
+      "unit": "days",
+      "source_doc": "d6-022",
+      "derived_from": "90 - 30 = 60 days"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Default adaptive sampling_ratio",
+      "value": 0.25,
+      "unit": "",
+      "source_doc": "d6-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Effective data volume reduction at default sampling_ratio",
+      "value": 75,
+      "unit": "%",
+      "source_doc": "d6-023",
+      "derived_from": "(1 - 0.25) * 100 = 75%"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "PulseMetrics Observability API v1.0",
+      "predicate": "Maximum pagination limit per page",
+      "value": 200,
+      "unit": "items",
+      "source_doc": "d6-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Maximum pagination limit per page",
+      "value": 500,
+      "unit": "items",
+      "source_doc": "d6-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Pagination limit growth rate versus v1.0 (增幅)",
+      "value": 150,
+      "unit": "%",
+      "source_doc": "d6-022",
+      "derived_from": "(500 - 200) / 200 * 100 = 150%"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Sustained rate limit per API key",
+      "value": 600,
+      "unit": "requests/minute",
+      "source_doc": "d6-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Burst allowance per API key",
+      "value": 900,
+      "unit": "requests/minute",
+      "source_doc": "d6-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "PulseMetrics Observability API v1.0",
+      "predicate": "Sustained rate limit per API key",
+      "value": 300,
+      "unit": "requests/minute",
+      "source_doc": "d6-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Rate limit increase rate over v1 (增幅)",
+      "value": 100,
+      "unit": "%",
+      "source_doc": "d6-023",
+      "derived_from": "(600 - 300) / 300 * 100 = 100%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "PulseMetrics Observability API v1.0",
+      "predicate": "Deprecation announcement date",
+      "value": "2025-03-01",
+      "unit": "",
+      "source_doc": "d6-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "PulseMetrics Observability API v1.0",
+      "predicate": "Sunset date (v1 traffic rejected)",
+      "value": "2026-03-01",
+      "unit": "",
+      "source_doc": "d6-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "PulseMetrics Observability API v1.0",
+      "predicate": "Deprecation window length",
+      "value": 12,
+      "unit": "months",
+      "source_doc": "d6-024",
+      "derived_from": "2026-03-01 minus 2025-03-01 = 12 months"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "v2 general availability date",
+      "value": "2025-04-10",
+      "unit": "",
+      "source_doc": "d6-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "Harborvale Datacenter Region",
+      "predicate": "v2 regional cutover completion date",
+      "value": "2025-06-15",
+      "unit": "",
+      "source_doc": "d6-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "Harborvale Datacenter Region",
+      "predicate": "Query service monthly availability SLA target",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d6-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "Harborvale Datacenter Region",
+      "predicate": "Number of availability zones",
+      "value": 3,
+      "unit": "zones",
+      "source_doc": "d6-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "PulseMetrics Observability API v1.0",
+      "predicate": "Days from v1 deprecation to v2 general availability",
+      "value": 40,
+      "unit": "days",
+      "source_doc": "d6-024",
+      "derived_from": "2025-04-10 minus 2025-03-01 = 40 days"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Recommended max queries per second per key before 429 risk",
+      "value": 10,
+      "unit": "requests/second",
+      "source_doc": "d6-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Retry-After header value guidance on 429",
+      "value": 60,
+      "unit": "seconds",
+      "source_doc": "d6-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Maximum query window span per request",
+      "value": 7,
+      "unit": "days",
+      "source_doc": "d6-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "v1 sunset days after v2 GA",
+      "value": 325,
+      "unit": "days",
+      "source_doc": "d6-024",
+      "derived_from": "2026-03-01 minus 2025-04-10 = 325 days"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "Corvidale Analytics Ltd.",
+      "predicate": "Year founded",
+      "value": 2016,
+      "unit": "",
+      "source_doc": "d6-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Fraction of users still on v1 at 2025-09-01 checkpoint",
+      "value": 18,
+      "unit": "%",
+      "source_doc": "d6-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "PulseMetrics Observability API",
+      "predicate": "Users migrated to v2 at 2025-09-01 checkpoint",
+      "value": 82,
+      "unit": "%",
+      "source_doc": "d6-025",
+      "derived_from": "100 - 18 = 82%"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "Query parameters",
+      "old_value": "from_ts / to_ts timestamps with offset pagination (limit max 200)",
+      "new_value": "start_time / end_time with cursor pagination (limit max 500) and next_cursor token"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "Retention period",
+      "old_value": "Fixed 30-day retention for all plans, not configurable",
+      "new_value": "Configurable retention_days, 90 days by default on the standard plan"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "Sampling defaults",
+      "old_value": "No adaptive sampling; every ingested point stored and returned",
+      "new_value": "Adaptive sampling ON by default with sampling_ratio defaulting to 0.25"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "Rate limits",
+      "old_value": "300 requests/minute sustained per API key, no burst allowance",
+      "new_value": "600 requests/minute sustained with 900 requests/minute burst allowance per API key"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "Ingestion batch cap",
+      "old_value": "2000 points per ingest request",
+      "new_value": "5000 points per ingest request"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d6-021",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "legacy_api_reference"
+    },
+    {
+      "doc_id": "d6-022",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "api_reference"
+    },
+    {
+      "doc_id": "d6-023",
+      "format": "md",
+      "version": "v2.0",
+      "role": "migration_guide"
+    },
+    {
+      "doc_id": "d6-024",
+      "format": "md",
+      "version": "v2.0",
+      "role": "faq"
+    },
+    {
+      "doc_id": "d6-025",
+      "format": "md",
+      "version": "v2.0",
+      "role": "release_notes"
+    }
+  ]
+}

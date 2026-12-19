@@ -1,0 +1,1518 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d2-010",
+    "title": "澜枢协同平台v4.0许可管理API使用与弹性席位合规操作指南",
+    "domain": "D2",
+    "sub_domain": "D2.3 合作与合规协议",
+    "format": "md",
+    "doc_version": "v4.0",
+    "summary": "本指南是云衡数创软件有限公司面向澜枢协同平台v4.0订阅环境的许可管理API使用与弹性席位合规操作文档，配套协议编号YH-RG-2025-088。指南将合同层面的授权、超限与SLA承诺转化为可查询、可留痕、可审计的系统操作，并说明与旧版v3.0协议相比的实质修订及管理端操作流程调整。文档为虚构语料，仅用于RAG评测。",
+    "topics": [
+      "许可管理API",
+      "澜枢协同平台v4.0",
+      "弹性席位合规",
+      "API认证",
+      "协议修订",
+      "弹性席位",
+      "授权用户数上限",
+      "令牌管理",
+      "许可费用",
+      "合规操作",
+      "阶梯费率",
+      "SLA赔付",
+      "v4.0协议变化",
+      "SLA可用性算例与赔付",
+      "弹性席位合规开通",
+      "审批留痕与审计",
+      "费用复核",
+      "付款纪律与违约金",
+      "权限管理与令牌轮换",
+      "许可管理API错误码",
+      "续约与版本差异"
+    ],
+    "entities": [
+      {
+        "name": "澜枢协同平台",
+        "type": "product",
+        "aliases": [
+          "LumisCollab Platform",
+          "澜枢平台"
+        ]
+      },
+      {
+        "name": "澜枢平台许可管理API",
+        "type": "product",
+        "aliases": [
+          "LumisCollab License Management API",
+          "许可API"
+        ]
+      },
+      {
+        "name": "云衡数创软件有限公司",
+        "type": "organization",
+        "aliases": [
+          "云衡数创",
+          "许可方"
+        ]
+      },
+      {
+        "name": "星桥智造集团有限公司",
+        "type": "organization",
+        "aliases": [
+          "星桥智造",
+          "订阅采购方"
+        ]
+      },
+      {
+        "name": "《澜枢协同平台企业软件订阅许可协议》",
+        "type": "publication",
+        "aliases": [
+          "本协议",
+          "YH-RG-2025-088"
+        ]
+      },
+      {
+        "name": "温以宁",
+        "type": "person",
+        "aliases": [
+          "许可方签约代表"
+        ]
+      },
+      {
+        "name": "穆清扬",
+        "type": "person",
+        "aliases": [
+          "被许可方签约代表"
+        ]
+      },
+      {
+        "name": "云衡数创",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "星桥智造",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "弹性席位",
+        "type": "term",
+        "aliases": [
+          "月度弹性席位"
+        ]
+      },
+      {
+        "name": "/license/overage",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "/sla/report",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "杭州仲裁委员会（虚构表述）",
+        "type": "organization",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v4.0"
+    },
+    "sections": [
+      {
+        "heading": "1. 许可管理API概述与认证",
+        "chunk_ids": [
+          "2ed68bc9-8e7d-49ca-8bd3-02b7a3fd3a83",
+          "4cc70482-cae4-4c0d-bfff-fcdd34da39d6"
+        ]
+      },
+      {
+        "heading": "许可API管理端点与认证",
+        "chunk_ids": [
+          "dfea7b20-6abb-4889-a197-166f00ac2495"
+        ]
+      },
+      {
+        "heading": "2. /license/quota端点语义与示例",
+        "chunk_ids": [
+          "dfea7b20-6abb-4889-a197-166f00ac2495",
+          "9b7f8f73-75c4-482f-9313-afd3c2cdd7b0"
+        ]
+      },
+      {
+        "heading": "关于费用背景",
+        "chunk_ids": [
+          "26e03d09-e874-4a5c-8792-a9afa532553a"
+        ]
+      },
+      {
+        "heading": "3. /license/overage端点语义与月度申请上限",
+        "chunk_ids": [
+          "26e03d09-e874-4a5c-8792-a9afa532553a"
+        ]
+      },
+      {
+        "heading": "弹性席位与三档阶梯费率",
+        "chunk_ids": [
+          "f388ef36-9bcf-45fe-a713-538a3b31e9b0"
+        ]
+      },
+      {
+        "heading": "使用限制",
+        "chunk_ids": [
+          "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3"
+        ]
+      },
+      {
+        "heading": "4. /sla/report端点语义与月度报告解读",
+        "chunk_ids": [
+          "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3"
+        ]
+      },
+      {
+        "heading": "v4.0协议SLA月度可用性承诺与赔付规则",
+        "chunk_ids": [
+          "67b8f463-285a-4e8b-a66c-9d84dfd1b00f"
+        ]
+      },
+      {
+        "heading": "SLA可用性算例（第4节相关内容）",
+        "chunk_ids": [
+          "0e3caf87-1853-47c5-bc81-070d309c6881"
+        ]
+      },
+      {
+        "heading": "5. 弹性席位开通的合规与审计要求",
+        "chunk_ids": [
+          "0e3caf87-1853-47c5-bc81-070d309c6881",
+          "7fc4b610-335b-43b5-8457-99f30d6369d0",
+          "e23edc47-c38f-4870-afca-2947366a8b97"
+        ]
+      },
+      {
+        "heading": "6. 常见错误码与处理流程",
+        "chunk_ids": [
+          "e23edc47-c38f-4870-afca-2947366a8b97",
+          "176e114c-ccc4-4fb9-a258-b2bf6783aaf9"
+        ]
+      },
+      {
+        "heading": "7. 续约与版本差异速查",
+        "chunk_ids": [
+          "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+          "a571c8ff-346d-47d5-a756-e74d2b0c630b"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d2-010-c001",
+      "doc_id": "d2-010",
+      "chunk_id": "2ed68bc9-8e7d-49ca-8bd3-02b7a3fd3a83",
+      "claim_type": "fact",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "澜枢协同平台v4.0许可管理API使用与弹性席位合规操作指南",
+      "predicate": "文档编号",
+      "object": "YH-RG-2025-088-GUIDE",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c002",
+      "doc_id": "d2-010",
+      "chunk_id": "2ed68bc9-8e7d-49ca-8bd3-02b7a3fd3a83",
+      "claim_type": "fact",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "澜枢协同平台v4.0许可管理API使用与弹性席位合规操作指南",
+      "predicate": "发布方",
+      "object": "云衡数创软件有限公司",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c003",
+      "doc_id": "d2-010",
+      "chunk_id": "4cc70482-cae4-4c0d-bfff-fcdd34da39d6",
+      "claim_type": "definition",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "澜枢平台许可管理API",
+      "predicate": "面向对象",
+      "object": "《澜枢协同平台企业软件订阅许可协议》（v4.0版，协议编号YH-RG-2025-088）的被许可方",
+      "confidence": "high",
+      "notes": "许可API英文全称LumisCollab License Management API"
+    },
+    {
+      "claim_id": "d2-010-c004",
+      "doc_id": "d2-010",
+      "chunk_id": "4cc70482-cae4-4c0d-bfff-fcdd34da39d6",
+      "claim_type": "temporal",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》（v4.0版）",
+      "predicate": "签署日期",
+      "object": "2025-05-20",
+      "normalized": {
+        "value": "2025-05-20"
+      },
+      "confidence": "high",
+      "notes": "由许可方签约代表温以宁与被许可方签约代表穆清扬签署"
+    },
+    {
+      "claim_id": "d2-010-c005",
+      "doc_id": "d2-010",
+      "chunk_id": "4cc70482-cae4-4c0d-bfff-fcdd34da39d6",
+      "claim_type": "temporal",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》（v4.0版）",
+      "predicate": "生效日期",
+      "object": "2025-07-01",
+      "normalized": {
+        "value": "2025-07-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c006",
+      "doc_id": "d2-010",
+      "chunk_id": "4cc70482-cae4-4c0d-bfff-fcdd34da39d6",
+      "claim_type": "numeric",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》（v4.0版）服务期",
+      "predicate": "服务期时长",
+      "object": "24个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": "至2027-06-30届满"
+    },
+    {
+      "claim_id": "d2-010-c007",
+      "doc_id": "d2-010",
+      "chunk_id": "4cc70482-cae4-4c0d-bfff-fcdd34da39d6",
+      "claim_type": "temporal",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "《澜枢协同平台企业软件订阅许可协议》（v4.0版）服务期",
+      "predicate": "届满日期",
+      "object": "2027-06-30",
+      "normalized": {
+        "value": "2027-06-30"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c008",
+      "doc_id": "d2-010",
+      "chunk_id": "4cc70482-cae4-4c0d-bfff-fcdd34da39d6",
+      "claim_type": "fact",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "星桥智造集团有限公司",
+      "predicate": "注册地",
+      "object": "苏州市高新区星桥科创大道9号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c009",
+      "doc_id": "d2-010",
+      "chunk_id": "4cc70482-cae4-4c0d-bfff-fcdd34da39d6",
+      "claim_type": "fact",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "澜枢平台许可管理API（许可API）",
+      "predicate": "设计目标",
+      "object": "把合同层面的授权、超限与SLA承诺转化为可查询、可留痕、可审计的系统操作，使双方在日常协作中有统一的口径",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c010",
+      "doc_id": "d2-010",
+      "chunk_id": "e29e2fc5-c1c5-4077-9c57-2c6e920c3261",
+      "claim_type": "fact",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "本指南",
+      "predicate": "适用范围",
+      "object": "澜枢协同平台（LumisCollab Platform）v4.0版本的订阅环境",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c011",
+      "doc_id": "d2-010",
+      "chunk_id": "e29e2fc5-c1c5-4077-9c57-2c6e920c3261",
+      "claim_type": "temporal",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "旧版澜枢协同平台协议v3.0（协议编号YH-RG-2023-061）",
+      "predicate": "签署日期",
+      "object": "2023-06-15",
+      "normalized": {
+        "value": "2023-06-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c012",
+      "doc_id": "d2-010",
+      "chunk_id": "e29e2fc5-c1c5-4077-9c57-2c6e920c3261",
+      "claim_type": "temporal",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "旧版澜枢协同平台协议v3.0（协议编号YH-RG-2023-061）",
+      "predicate": "生效日期",
+      "object": "2023-07-01",
+      "normalized": {
+        "value": "2023-07-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c013",
+      "doc_id": "d2-010",
+      "chunk_id": "e29e2fc5-c1c5-4077-9c57-2c6e920c3261",
+      "claim_type": "numeric",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "旧版澜枢协同平台协议v3.0（协议编号YH-RG-2023-061）服务期",
+      "predicate": "服务期时长",
+      "object": "24个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": "至2025-06-30届满"
+    },
+    {
+      "claim_id": "d2-010-c014",
+      "doc_id": "d2-010",
+      "chunk_id": "e29e2fc5-c1c5-4077-9c57-2c6e920c3261",
+      "claim_type": "fact",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "澜枢协同平台v4.0协议相对于旧版v3.0协议",
+      "predicate": "实质修订方面",
+      "object": "授权规模、费用结构、弹性超限、SLA赔付与续约条款",
+      "confidence": "high",
+      "notes": "管理端操作流程也随之调整"
+    },
+    {
+      "claim_id": "d2-010-c015",
+      "doc_id": "d2-010",
+      "chunk_id": "e29e2fc5-c1c5-4077-9c57-2c6e920c3261",
+      "claim_type": "procedure",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "管理员使用许可API之前",
+      "predicate": "应完成的操作",
+      "object": "先通读本指南第5节的合规与审计要求，并确认所在租户已完成v4.0版本的功能升级",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c016",
+      "doc_id": "d2-010",
+      "chunk_id": "e29e2fc5-c1c5-4077-9c57-2c6e920c3261",
+      "claim_type": "fact",
+      "section": "1. 许可管理API概述与认证",
+      "subject": "仍停留在旧版本配置的租户使用许可API部分端点",
+      "predicate": "返回结果口径",
+      "object": "可能与新版协议口径不一致，此时应以升级完成后的数据为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c017",
+      "doc_id": "d2-010",
+      "chunk_id": "dfea7b20-6abb-4889-a197-166f00ac2495",
+      "claim_type": "fact",
+      "section": "许可API管理端点与认证",
+      "subject": "许可API",
+      "predicate": "提供的管理端点数量",
+      "object": "三个",
+      "confidence": "high",
+      "notes": "三个端点为/license/quota、/license/overage与/sla/report"
+    },
+    {
+      "claim_id": "d2-010-c018",
+      "doc_id": "d2-010",
+      "chunk_id": "dfea7b20-6abb-4889-a197-166f00ac2495",
+      "claim_type": "fact",
+      "section": "许可API管理端点与认证",
+      "subject": "租户级访问令牌",
+      "predicate": "签发方与签发时机",
+      "object": "由云衡数创在订阅开通时统一签发",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c019",
+      "doc_id": "d2-010",
+      "chunk_id": "dfea7b20-6abb-4889-a197-166f00ac2495",
+      "claim_type": "fact",
+      "section": "许可API管理端点与认证",
+      "subject": "许可API认证失败",
+      "predicate": "返回状态码",
+      "object": "401",
+      "normalized": {
+        "value": "401"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c020",
+      "doc_id": "d2-010",
+      "chunk_id": "dfea7b20-6abb-4889-a197-166f00ac2495",
+      "claim_type": "fact",
+      "section": "许可API管理端点与认证",
+      "subject": "令牌有效但不具备端点管理权限的调用",
+      "predicate": "返回状态码",
+      "object": "403",
+      "normalized": {
+        "value": "403"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c021",
+      "doc_id": "d2-010",
+      "chunk_id": "dfea7b20-6abb-4889-a197-166f00ac2495",
+      "claim_type": "procedure",
+      "section": "许可API管理端点与认证",
+      "subject": "被许可方令牌管理",
+      "predicate": "建议指定管理员人数与轮换合规安排",
+      "object": "指定两名管理员分别保管令牌，并将令牌轮换纳入季度合规检查事项",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c022",
+      "doc_id": "d2-010",
+      "chunk_id": "dfea7b20-6abb-4889-a197-166f00ac2495",
+      "claim_type": "procedure",
+      "section": "许可API管理端点与认证",
+      "subject": "许可API三个端点的调用频率",
+      "predicate": "轮询间隔要求",
+      "object": "不建议以低于一分钟的间隔连续拉取",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c023",
+      "doc_id": "d2-010",
+      "chunk_id": "dfea7b20-6abb-4889-a197-166f00ac2495",
+      "claim_type": "numeric",
+      "section": "2. /license/quota端点语义与示例",
+      "subject": "澜枢协同平台v4.0协议",
+      "predicate": "单租户授权用户数上限",
+      "object": "1200个",
+      "normalized": {
+        "value": "1200",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c024",
+      "doc_id": "d2-010",
+      "chunk_id": "dfea7b20-6abb-4889-a197-166f00ac2495",
+      "claim_type": "numeric",
+      "section": "2. /license/quota端点语义与示例",
+      "subject": "澜枢协同平台v3.0协议",
+      "predicate": "单租户授权用户数上限",
+      "object": "800个",
+      "normalized": {
+        "value": "800",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c025",
+      "doc_id": "d2-010",
+      "chunk_id": "9b7f8f73-75c4-482f-9313-afd3c2cdd7b0",
+      "claim_type": "fact",
+      "section": "2. /license/quota端点语义与示例",
+      "subject": "/license/quota端点",
+      "predicate": "请求方式与返回状态码",
+      "object": "GET方式请求，正常返回200，异常返回401或403",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c026",
+      "doc_id": "d2-010",
+      "chunk_id": "9b7f8f73-75c4-482f-9313-afd3c2cdd7b0",
+      "claim_type": "fact",
+      "section": "2. /license/quota端点语义与示例",
+      "subject": "星桥智造典型场景的/license/quota返回",
+      "predicate": "当前已启用授权用户数、上限与剩余席位",
+      "object": "当前已启用授权用户1170，上限1200，剩余席位30",
+      "confidence": "high",
+      "notes": "示意性返回数据"
+    },
+    {
+      "claim_id": "d2-010-c027",
+      "doc_id": "d2-010",
+      "chunk_id": "9b7f8f73-75c4-482f-9313-afd3c2cdd7b0",
+      "claim_type": "procedure",
+      "section": "2. /license/quota端点语义与示例",
+      "subject": "管理员",
+      "predicate": "/license/quota查询频率与扩容规划阈值",
+      "object": "每周至少查询一次，剩余席位低于20时提前规划扩容",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c028",
+      "doc_id": "d2-010",
+      "chunk_id": "26e03d09-e874-4a5c-8792-a9afa532553a",
+      "claim_type": "numeric",
+      "section": "关于费用背景",
+      "subject": "澜枢协同平台v4.0",
+      "predicate": "年度许可费",
+      "object": "1440000元",
+      "normalized": {
+        "value": "1440000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c029",
+      "doc_id": "d2-010",
+      "chunk_id": "26e03d09-e874-4a5c-8792-a9afa532553a",
+      "claim_type": "numeric",
+      "section": "关于费用背景",
+      "subject": "澜枢协同平台v3.0",
+      "predicate": "年度许可费",
+      "object": "960000元",
+      "normalized": {
+        "value": "960000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c030",
+      "doc_id": "d2-010",
+      "chunk_id": "26e03d09-e874-4a5c-8792-a9afa532553a",
+      "claim_type": "numeric",
+      "section": "关于费用背景",
+      "subject": "澜枢协同平台席位年单价",
+      "predicate": "v4.0与v3.0的单席位年单价",
+      "object": "1200元/席位/年",
+      "normalized": {
+        "value": "1200",
+        "unit": "元/席位/年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c031",
+      "doc_id": "d2-010",
+      "chunk_id": "26e03d09-e874-4a5c-8792-a9afa532553a",
+      "claim_type": "numeric",
+      "section": "关于费用背景",
+      "subject": "授权用户数上限与年费由v3.0提升至v4.0",
+      "predicate": "增幅",
+      "object": "50.0%",
+      "normalized": {
+        "value": "50.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "上限由800个提升至1200个，年费由960000元升至1440000元，均为增幅50.0%"
+    },
+    {
+      "claim_id": "d2-010-c032",
+      "doc_id": "d2-010",
+      "chunk_id": "26e03d09-e874-4a5c-8792-a9afa532553a",
+      "claim_type": "numeric",
+      "section": "关于费用背景",
+      "subject": "星桥智造本服务期两年总许可费",
+      "predicate": "总金额",
+      "object": "2880000元",
+      "normalized": {
+        "value": "2880000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "按穆清扬在续约谈判中提出的诉求锁定同折扣率"
+    },
+    {
+      "claim_id": "d2-010-c033",
+      "doc_id": "d2-010",
+      "chunk_id": "26e03d09-e874-4a5c-8792-a9afa532553a",
+      "claim_type": "fact",
+      "section": "3. /license/overage端点语义与月度申请上限",
+      "subject": "/license/overage端点",
+      "predicate": "功能与返回状态码",
+      "object": "POST为超出授权数的临时用户开通月度弹性席位，返回201、402或429",
+      "confidence": "high",
+      "notes": "402表示超限额度未付清，429表示当月弹性席位申请超过上限"
+    },
+    {
+      "claim_id": "d2-010-c034",
+      "doc_id": "d2-010",
+      "chunk_id": "26e03d09-e874-4a5c-8792-a9afa532553a",
+      "claim_type": "numeric",
+      "section": "3. /license/overage端点语义与月度申请上限",
+      "subject": "/license/overage端点",
+      "predicate": "当月弹性席位申请上限次数",
+      "object": "3次",
+      "normalized": {
+        "value": "3",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": "超过上限3次返回429"
+    },
+    {
+      "claim_id": "d2-010-c035",
+      "doc_id": "d2-010",
+      "chunk_id": "f388ef36-9bcf-45fe-a713-538a3b31e9b0",
+      "claim_type": "relation",
+      "section": "弹性席位与三档阶梯费率",
+      "subject": "澜枢协同平台v4.0协议",
+      "predicate": "对v3.0超限用户须补购固定年费席位机制的处理方式",
+      "object": "改为月度弹性席位与三档阶梯费率",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c036",
+      "doc_id": "d2-010",
+      "chunk_id": "f388ef36-9bcf-45fe-a713-538a3b31e9b0",
+      "claim_type": "relation",
+      "section": "弹性席位与三档阶梯费率",
+      "subject": "澜枢协同平台v3.0协议",
+      "predicate": "超限用户补购机制",
+      "object": "须补购固定年费席位，1500元/席位/年",
+      "normalized": {
+        "value": "1500",
+        "unit": "元/席位/年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c037",
+      "doc_id": "d2-010",
+      "chunk_id": "f388ef36-9bcf-45fe-a713-538a3b31e9b0",
+      "claim_type": "numeric",
+      "section": "弹性席位与三档阶梯费率",
+      "subject": "v4.0弹性席位第一档（1-50席）",
+      "predicate": "月费率",
+      "object": "150 元/席位/月",
+      "normalized": {
+        "value": "150",
+        "unit": "元/席位/月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c038",
+      "doc_id": "d2-010",
+      "chunk_id": "f388ef36-9bcf-45fe-a713-538a3b31e9b0",
+      "claim_type": "numeric",
+      "section": "弹性席位与三档阶梯费率",
+      "subject": "v4.0弹性席位第二档（51-100席）",
+      "predicate": "月费率",
+      "object": "130 元/席位/月",
+      "normalized": {
+        "value": "130",
+        "unit": "元/席位/月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c039",
+      "doc_id": "d2-010",
+      "chunk_id": "f388ef36-9bcf-45fe-a713-538a3b31e9b0",
+      "claim_type": "numeric",
+      "section": "弹性席位与三档阶梯费率",
+      "subject": "v4.0弹性席位第三档（101席及以上）",
+      "predicate": "月费率",
+      "object": "110 元/席位/月",
+      "normalized": {
+        "value": "110",
+        "unit": "元/席位/月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c040",
+      "doc_id": "d2-010",
+      "chunk_id": "f388ef36-9bcf-45fe-a713-538a3b31e9b0",
+      "claim_type": "numeric",
+      "section": "弹性席位与三档阶梯费率",
+      "subject": "算例一（临时开通40席全部落入第一档）",
+      "predicate": "当月超限费用",
+      "object": "40 × 150 = 6000元",
+      "normalized": {
+        "value": "6000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c041",
+      "doc_id": "d2-010",
+      "chunk_id": "f388ef36-9bcf-45fe-a713-538a3b31e9b0",
+      "claim_type": "numeric",
+      "section": "弹性席位与三档阶梯费率",
+      "subject": "算例二（临时开通120席按整档计价规则全部落入第三档）",
+      "predicate": "当月超限费用",
+      "object": "120 × 110 = 13200元",
+      "normalized": {
+        "value": "13200",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c042",
+      "doc_id": "d2-010",
+      "chunk_id": "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3",
+      "claim_type": "numeric",
+      "section": "使用限制",
+      "subject": "当月弹性席位申请次数上限",
+      "predicate": "上限次数",
+      "object": "3次",
+      "normalized": {
+        "value": "3",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c043",
+      "doc_id": "d2-010",
+      "chunk_id": "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3",
+      "claim_type": "fact",
+      "section": "使用限制",
+      "subject": "当月弹性席位申请次数超过3次后的返回结果",
+      "predicate": "行为",
+      "object": "返回429，本月不再受理新的开通申请",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c044",
+      "doc_id": "d2-010",
+      "chunk_id": "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3",
+      "claim_type": "fact",
+      "section": "使用限制",
+      "subject": "此前账单存在未付清超限额度时",
+      "predicate": "端点行为",
+      "object": "返回402并冻结后续开通，直至款项付清",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c045",
+      "doc_id": "d2-010",
+      "chunk_id": "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3",
+      "claim_type": "fact",
+      "section": "使用限制",
+      "subject": "弹性席位开通成功后的有效期",
+      "predicate": "有效期规则",
+      "object": "默认当月有效，次月如需继续使用须重新申请并重新计费，不得默认延续",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c046",
+      "doc_id": "d2-010",
+      "chunk_id": "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3",
+      "claim_type": "fact",
+      "section": "4. /sla/report端点语义与月度报告解读",
+      "subject": "/sla/report端点",
+      "predicate": "用途",
+      "object": "用于GET拉取月度可用性与故障分钟数报告，返回200、404或503",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c047",
+      "doc_id": "d2-010",
+      "chunk_id": "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3",
+      "claim_type": "definition",
+      "section": "4. /sla/report端点语义与月度报告解读",
+      "subject": "/sla/report返回404的含义",
+      "predicate": "语义",
+      "object": "所查月份报告尚未生成或不存在",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c048",
+      "doc_id": "d2-010",
+      "chunk_id": "b63ec0a6-8ee0-4193-81d6-5e0188b82dc3",
+      "claim_type": "definition",
+      "section": "4. /sla/report端点语义与月度报告解读",
+      "subject": "/sla/report返回503的含义",
+      "predicate": "语义与应对",
+      "object": "表示SLA统计服务不可用，此时应以云衡数创事后补发的正式月报为准，不得以端点之外的数据自行估算赔付",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c049",
+      "doc_id": "d2-010",
+      "chunk_id": "67b8f463-285a-4e8b-a66c-9d84dfd1b00f",
+      "claim_type": "numeric",
+      "section": "v4.0协议SLA月度可用性承诺与赔付规则",
+      "subject": "v4.0协议SLA月度可用性承诺",
+      "predicate": "三档承诺值",
+      "object": "第一档99.5%、第二档99.9%、第三档99.95%",
+      "normalized": {
+        "value": "99.5/99.9/99.95",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c050",
+      "doc_id": "d2-010",
+      "chunk_id": "67b8f463-285a-4e8b-a66c-9d84dfd1b00f",
+      "claim_type": "numeric",
+      "section": "v4.0协议SLA月度可用性承诺与赔付规则",
+      "subject": "月度可用性处于99.5%-99.9%区间档的赔付比例",
+      "predicate": "赔付比例",
+      "object": "按当月许可费的10%赔付",
+      "normalized": {
+        "value": "10",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "v3.0与v4.0该规则保持一致"
+    },
+    {
+      "claim_id": "d2-010-c051",
+      "doc_id": "d2-010",
+      "chunk_id": "67b8f463-285a-4e8b-a66c-9d84dfd1b00f",
+      "claim_type": "numeric",
+      "section": "v4.0协议SLA月度可用性承诺与赔付规则",
+      "subject": "月度可用性低于99.5%的赔付比例",
+      "predicate": "赔付比例",
+      "object": "按当月许可费的25%赔付",
+      "normalized": {
+        "value": "25",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "v3.0与v4.0该规则保持一致"
+    },
+    {
+      "claim_id": "d2-010-c052",
+      "doc_id": "d2-010",
+      "chunk_id": "67b8f463-285a-4e8b-a66c-9d84dfd1b00f",
+      "claim_type": "numeric",
+      "section": "v4.0协议SLA月度可用性承诺与赔付规则",
+      "subject": "月度SLA赔付上限（v4.0）",
+      "predicate": "赔付上限",
+      "object": "当月许可费的30%",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "由v3.0的当月许可费的20%提高至v4.0的30%"
+    },
+    {
+      "claim_id": "d2-010-c053",
+      "doc_id": "d2-010",
+      "chunk_id": "67b8f463-285a-4e8b-a66c-9d84dfd1b00f",
+      "claim_type": "numeric",
+      "section": "v4.0协议SLA月度可用性承诺与赔付规则",
+      "subject": "月度SLA赔付上限（v3.0）",
+      "predicate": "赔付上限",
+      "object": "当月许可费的20%",
+      "normalized": {
+        "value": "20",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c054",
+      "doc_id": "d2-010",
+      "chunk_id": "67b8f463-285a-4e8b-a66c-9d84dfd1b00f",
+      "claim_type": "fact",
+      "section": "v4.0协议SLA月度可用性承诺与赔付规则",
+      "subject": "月度SLA赔付上限由20%提高至30%的让步方",
+      "predicate": "同意人",
+      "object": "温以宁在最终轮谈判中同意作出的让步，也是星桥智造接受年费上涨的重要交换条件之一",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c055",
+      "doc_id": "d2-010",
+      "chunk_id": "0e3caf87-1853-47c5-bc81-070d309c6881",
+      "claim_type": "numeric",
+      "section": "SLA可用性算例（第4节相关内容）",
+      "subject": "月度自然分钟数（按30天计）",
+      "predicate": "数值",
+      "object": "43200分钟",
+      "normalized": {
+        "value": "43200",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": "计算方式为30 × 24 × 60"
+    },
+    {
+      "claim_id": "d2-010-c056",
+      "doc_id": "d2-010",
+      "chunk_id": "0e3caf87-1853-47c5-bc81-070d309c6881",
+      "claim_type": "numeric",
+      "section": "SLA可用性算例（第4节相关内容）",
+      "subject": "月度中断时长43.2分钟时的月度可用性",
+      "predicate": "可用性百分比",
+      "object": "99.9%",
+      "normalized": {
+        "value": "99.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "落在99.5%-99.9%档"
+    },
+    {
+      "claim_id": "d2-010-c057",
+      "doc_id": "d2-010",
+      "chunk_id": "0e3caf87-1853-47c5-bc81-070d309c6881",
+      "claim_type": "numeric",
+      "section": "SLA可用性算例（第4节相关内容）",
+      "subject": "v4.0单月许可费（年费折算）",
+      "predicate": "金额",
+      "object": "120000元",
+      "normalized": {
+        "value": "120000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "由1440000 / 12计算得出"
+    },
+    {
+      "claim_id": "d2-010-c058",
+      "doc_id": "d2-010",
+      "chunk_id": "0e3caf87-1853-47c5-bc81-070d309c6881",
+      "claim_type": "numeric",
+      "section": "SLA可用性算例（第4节相关内容）",
+      "subject": "示例月度SLA赔付金额",
+      "predicate": "金额",
+      "object": "12000元",
+      "normalized": {
+        "value": "12000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "120000 × 10%，未超过36000元的月度赔付上限，可全额支付"
+    },
+    {
+      "claim_id": "d2-010-c059",
+      "doc_id": "d2-010",
+      "chunk_id": "0e3caf87-1853-47c5-bc81-070d309c6881",
+      "claim_type": "numeric",
+      "section": "SLA可用性算例（第4节相关内容）",
+      "subject": "v4.0月度赔付上限比例",
+      "predicate": "月度许可费占比",
+      "object": "30%",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "对应120000 × 30% = 36000元"
+    },
+    {
+      "claim_id": "d2-010-c060",
+      "doc_id": "d2-010",
+      "chunk_id": "0e3caf87-1853-47c5-bc81-070d309c6881",
+      "claim_type": "numeric",
+      "section": "SLA可用性算例（第4节相关内容）",
+      "subject": "v3.0单月许可费（年费折算）",
+      "predicate": "金额",
+      "object": "80000元",
+      "normalized": {
+        "value": "80000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "由960000 / 12计算得出"
+    },
+    {
+      "claim_id": "d2-010-c061",
+      "doc_id": "d2-010",
+      "chunk_id": "0e3caf87-1853-47c5-bc81-070d309c6881",
+      "claim_type": "procedure",
+      "section": "SLA可用性算例（第4节相关内容）",
+      "subject": "管理员",
+      "predicate": "SLA数据口径不一致时的处理方式",
+      "object": "应在当月内向云衡数创提出书面异议",
+      "confidence": "high",
+      "notes": "应核对中断分钟数与可用性百分比换算关系，并与/sla/report返回的原始数据交叉验证"
+    },
+    {
+      "claim_id": "d2-010-c062",
+      "doc_id": "d2-010",
+      "chunk_id": "7fc4b610-335b-43b5-8457-99f30d6369d0",
+      "claim_type": "numeric",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "弹性席位使用规模稳定超过的阈值",
+      "predicate": "连续超过该席位数时星桥智造信息化部门应启动正式扩编评估",
+      "object": "50席",
+      "normalized": {
+        "value": "50",
+        "unit": "席"
+      },
+      "confidence": "high",
+      "notes": "连续三个月稳定超过50席时触发"
+    },
+    {
+      "claim_id": "d2-010-c063",
+      "doc_id": "d2-010",
+      "chunk_id": "7fc4b610-335b-43b5-8457-99f30d6369d0",
+      "claim_type": "numeric",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "/license/overage申请次数上限",
+      "predicate": "次数",
+      "object": "3次",
+      "normalized": {
+        "value": "3",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": "管理员不得通过反复开关席位规避计费或拆分租户绕开3次上限"
+    },
+    {
+      "claim_id": "d2-010-c064",
+      "doc_id": "d2-010",
+      "chunk_id": "7fc4b610-335b-43b5-8457-99f30d6369d0",
+      "claim_type": "numeric",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "弹性席位40席",
+      "predicate": "对应月费金额",
+      "object": "6000元",
+      "normalized": {
+        "value": "6000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "费用复核示例"
+    },
+    {
+      "claim_id": "d2-010-c065",
+      "doc_id": "d2-010",
+      "chunk_id": "7fc4b610-335b-43b5-8457-99f30d6369d0",
+      "claim_type": "numeric",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "弹性席位120席",
+      "predicate": "对应月费金额",
+      "object": "13200元",
+      "normalized": {
+        "value": "13200",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "费用复核示例"
+    },
+    {
+      "claim_id": "d2-010-c066",
+      "doc_id": "d2-010",
+      "chunk_id": "7fc4b610-335b-43b5-8457-99f30d6369d0",
+      "claim_type": "procedure",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "弹性席位开通",
+      "predicate": "开通依据",
+      "object": "必须对应本协议'弹性超限席位条款'的约定，仅用于临时性、季节性的人员扩充，不得作为长期扩编手段",
+      "confidence": "high",
+      "notes": "复核时应核对档位区间、席位数与月费率三项要素，档位计价错误应在账期结束前提出异议，逾期视为确认无误"
+    },
+    {
+      "claim_id": "d2-010-c067",
+      "doc_id": "d2-010",
+      "chunk_id": "e23edc47-c38f-4870-afca-2947366a8b97",
+      "claim_type": "relation",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "SLA可用性数据争议",
+      "predicate": "争议解决方式",
+      "object": "按本协议约定提交杭州仲裁委员会（虚构表述），适用中华人民共和国法律",
+      "confidence": "high",
+      "notes": "涉及赔付主张的月份应导出/sla/report原始返回并归档保存"
+    },
+    {
+      "claim_id": "d2-010-c068",
+      "doc_id": "d2-010",
+      "chunk_id": "e23edc47-c38f-4870-afca-2947366a8b97",
+      "claim_type": "numeric",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "被许可方逾期付款违约金费率",
+      "predicate": "日费率",
+      "object": "0.05%/日",
+      "normalized": {
+        "value": "0.05",
+        "unit": "%/日"
+      },
+      "confidence": "high",
+      "notes": "按逾期金额计付"
+    },
+    {
+      "claim_id": "d2-010-c069",
+      "doc_id": "d2-010",
+      "chunk_id": "e23edc47-c38f-4870-afca-2947366a8b97",
+      "claim_type": "fact",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "存在未付清超限额度时的/license/overage",
+      "predicate": "返回状态",
+      "object": "持续返回402",
+      "confidence": "high",
+      "notes": "财务应至少在每月账期截止日前一周完成内部付款审批"
+    },
+    {
+      "claim_id": "d2-010-c070",
+      "doc_id": "d2-010",
+      "chunk_id": "e23edc47-c38f-4870-afca-2947366a8b97",
+      "claim_type": "temporal",
+      "section": "5. 弹性席位开通的合规与审计要求",
+      "subject": "人员岗位变动时的令牌轮换与权限回收",
+      "predicate": "完成时限",
+      "object": "三个工作日内",
+      "confidence": "high",
+      "notes": "由合规专员复核，管理端令牌不得转交外包人员或非授权岗位使用"
+    },
+    {
+      "claim_id": "d2-010-c071",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "fact",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码401",
+      "predicate": "含义",
+      "object": "认证失败",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c072",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "fact",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码401",
+      "predicate": "处理流程",
+      "object": "检查令牌是否过期或已被轮换，重新获取令牌后重试",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c073",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "fact",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码403",
+      "predicate": "处理流程",
+      "object": "联系云衡数创客户成功团队调整管理员角色权限",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c074",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "fact",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码429",
+      "predicate": "含义",
+      "object": "当月弹性席位申请超过上限3次",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c075",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "fact",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码429",
+      "predicate": "处理流程",
+      "object": "本月不再受理新申请，转入下月或启动正式扩编评估",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c076",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "fact",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码503",
+      "predicate": "含义",
+      "object": "SLA统计服务不可用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c077",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "fact",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码503",
+      "predicate": "处理流程",
+      "object": "等待服务恢复或向云衡数创索取正式月报，勿自行估算赔付",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c078",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "relation",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码401与403",
+      "predicate": "问题类别",
+      "object": "权限类问题，应由管理员自行处理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c079",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "relation",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "错误码402与429",
+      "predicate": "问题类别",
+      "object": "额度与次数限制类问题，处理时需财务与信息化部门协同",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c080",
+      "doc_id": "d2-010",
+      "chunk_id": "176e114c-ccc4-4fb9-a258-b2bf6783aaf9",
+      "claim_type": "procedure",
+      "section": "6. 常见错误码与处理流程",
+      "subject": "管理员",
+      "predicate": "错误处理完成后的台账要求",
+      "object": "在运维台账中记录错误码、发生时间、原因与处置结果，形成完整闭环",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c081",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "numeric",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v3.0授权用户数上限",
+      "predicate": "取值",
+      "object": "800个",
+      "normalized": {
+        "value": "800",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "v3.0至v4.0修订中的旧值"
+    },
+    {
+      "claim_id": "d2-010-c082",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "numeric",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v4.0授权用户数上限",
+      "predicate": "取值",
+      "object": "1200个",
+      "normalized": {
+        "value": "1200",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c083",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "numeric",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v3.0年度许可费",
+      "predicate": "取值",
+      "object": "960000元（单价1200元/席位/年）",
+      "normalized": {
+        "value": "960000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c084",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "numeric",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v4.0年度许可费",
+      "predicate": "取值",
+      "object": "1440000元（单价1200元/席位/年）",
+      "normalized": {
+        "value": "1440000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c085",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "fact",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v4.0超限使用条款",
+      "predicate": "内容",
+      "object": "月度弹性席位，三档阶梯费率：150/130/110元每席位每月",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c086",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "fact",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v3.0超限使用条款",
+      "predicate": "内容",
+      "object": "超限用户须补购固定年费席位，1500元/席位/年",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c087",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "numeric",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v3.0 SLA月度赔付上限",
+      "predicate": "取值",
+      "object": "当月许可费的20%",
+      "normalized": {
+        "value": "20",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c088",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "numeric",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v4.0 SLA月度赔付上限",
+      "predicate": "取值",
+      "object": "当月许可费的30%",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c089",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "fact",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v3.0续约提前通知期",
+      "predicate": "要求",
+      "object": "提前30天书面通知、无折扣锁定条款",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c090",
+      "doc_id": "d2-010",
+      "chunk_id": "f13db5cc-5a42-4831-a32f-9094ce8f3466",
+      "claim_type": "fact",
+      "section": "7. 续约与版本差异速查",
+      "subject": "v4.0续约提前通知期",
+      "predicate": "要求",
+      "object": "提前60天书面通知、续约锁定单价1200元/席位/年",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c091",
+      "doc_id": "d2-010",
+      "chunk_id": "a571c8ff-346d-47d5-a756-e74d2b0c630b",
+      "claim_type": "procedure",
+      "section": "7. 续约与版本差异速查",
+      "subject": "管理员",
+      "predicate": "临近服务期届满时的续约要求",
+      "object": "至少提前60天完成续约评估并向云衡数创发出书面通知，以免错过通知窗口而丧失折扣锁定资格",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c092",
+      "doc_id": "d2-010",
+      "chunk_id": "a571c8ff-346d-47d5-a756-e74d2b0c630b",
+      "claim_type": "procedure",
+      "section": "7. 续约与版本差异速查",
+      "subject": "续约评估",
+      "predicate": "汇总内容",
+      "object": "本服务期内的席位使用峰值、弹性席位月度费用合计与SLA赔付记录",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d2-010-c093",
+      "doc_id": "d2-010",
+      "chunk_id": "a571c8ff-346d-47d5-a756-e74d2b0c630b",
+      "claim_type": "relation",
+      "section": "7. 续约与版本差异速查",
+      "subject": "本指南与《澜枢协同平台企业软件订阅许可协议》正文表述不一致时",
+      "predicate": "效力优先级",
+      "object": "以协议正文为准",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

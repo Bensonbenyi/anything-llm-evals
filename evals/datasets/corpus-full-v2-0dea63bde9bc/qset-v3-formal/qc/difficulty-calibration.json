@@ -1,0 +1,73 @@
+{
+  "dataset_version": "formal-v3.0",
+  "reviewed_at": "2026-12-18",
+  "reviewer": "proxy-review",
+  "method": "四维 rubric 代理复核（证据跨度/推理步骤/干扰强度/结构复杂度），仅作有据调整，不按题型映射",
+  "target_distribution": {
+    "easy": 60,
+    "medium": 100,
+    "hard": 40
+  },
+  "changes": [
+    {
+      "question_id": "v3-t5-d2-0004",
+      "task": "T5",
+      "domain": "D2",
+      "old": "easy",
+      "new": "medium",
+      "reason": "证据跨度=3 chunk（T5 多要点摘要），5 条 key_facts 覆盖编制方/工商信息/合作期限，按“多段信息整合”2 档升 Medium",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    },
+    {
+      "question_id": "v3-t6-d1-0001",
+      "task": "T6",
+      "domain": "D1",
+      "old": "easy",
+      "new": "medium",
+      "reason": "证据跨度=3 chunk，末轮依赖 history 且包含型号+版本参数差异+额定电压多要点整合，按“多段信息整合”2 档升 Medium",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    },
+    {
+      "question_id": "v3-t4-d2-0004",
+      "task": "T4",
+      "domain": "D2",
+      "old": "easy",
+      "new": "medium",
+      "reason": "跨两张月度赔付表取数并做差值计算（证据跨度=2 chunk、推理 2 步），按表格多值计算 2 档升 Medium",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    },
+    {
+      "question_id": "v3-t3-d6-0028",
+      "task": "T3",
+      "domain": "D6",
+      "old": "medium",
+      "new": "hard",
+      "reason": "证据跨度=5 chunk / 2 文档 / 6 key_facts，跨两套 API 版本对做认证方式变更对比（版本裁定+多跳≥3 步、版本干扰 3 档），升 Hard",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    },
+    {
+      "question_id": "v3-t3-d7-0033",
+      "task": "T3",
+      "domain": "D7",
+      "old": "medium",
+      "new": "hard",
+      "reason": "证据跨度=5 chunk / 2 文档 / 5 key_facts，跨两家公司年报取数、比较规模差异并计算占比（推理≥3 步），升 Hard",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    },
+    {
+      "question_id": "v3-t3-d3-0015",
+      "task": "T3",
+      "domain": "D3",
+      "old": "medium",
+      "new": "hard",
+      "reason": "证据跨度=4 chunk / 2 文档 / 6 key_facts，跨药品说明书与论文实验做版本相关多跳计算与区分（版本干扰+推理≥3 步），升 Hard",
+      "reviewer": "proxy-review",
+      "reviewed_at": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,1190 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-004",
+    "title": "一家机器人公司眼中的云栖智造园：溪云机器人入驻一年记（2025）",
+    "domain": "D8",
+    "sub_domain": "D8.3 科技文化博客",
+    "format": "md",
+    "doc_version": "2025",
+    "summary": "本文以溪云机器人科技有限公司视角回顾入驻云栖智造园一年的经历，涵盖2024年9月26日园区开园与首批入驻情况、开园当日《云栖智造园入驻企业扶持办法》（2024原版）的核心条款，以及共享实验室帮助公司2025年中试周期缩短40%、协作机器人产品线实现量产等内容。文中人物受访为首席运营官顾清芜。",
+    "topics": [
+      "云栖智造园",
+      "溪云机器人",
+      "入驻扶持办法",
+      "共享实验室",
+      "中试周期",
+      "协作机器人量产",
+      "云栖智造园入驻企业扶持办法",
+      "政策修订",
+      "租金补贴",
+      "研发投入补贴",
+      "园区运营服务",
+      "园区服务体验",
+      "政策申报代办",
+      "季度企业座谈会",
+      "园区年度数据",
+      "人才公寓",
+      "产业生态",
+      "研发补贴",
+      "入驻服务机制"
+    ],
+    "entities": [
+      {
+        "name": "溪云机器人科技有限公司",
+        "type": "organization",
+        "aliases": [
+          "溪云机器人"
+        ]
+      },
+      {
+        "name": "云栖智造园",
+        "type": "location",
+        "aliases": [
+          "云栖园"
+        ]
+      },
+      {
+        "name": "临江区人民政府",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "顾清芜",
+        "type": "person",
+        "aliases": [
+          "首席运营官"
+        ]
+      },
+      {
+        "name": "沈亦然",
+        "type": "person",
+        "aliases": [
+          "临江区区长"
+        ]
+      },
+      {
+        "name": "《云栖智造园入驻企业扶持办法》（2024 原版）",
+        "type": "publication",
+        "aliases": [
+          "扶持办法"
+        ]
+      },
+      {
+        "name": "协作机器人",
+        "type": "product",
+        "aliases": [
+          "协作机器人产品线"
+        ]
+      },
+      {
+        "name": "溪云机器人",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "临江区经济发展与政策研究室",
+        "type": "organization",
+        "aliases": [
+          "区经研室"
+        ]
+      },
+      {
+        "name": "《云栖智造园入驻企业扶持办法》",
+        "type": "publication",
+        "aliases": [
+          "扶持办法"
+        ]
+      },
+      {
+        "name": "云栖智造园区运营有限公司",
+        "type": "organization",
+        "aliases": [
+          "云栖园区运营"
+        ]
+      },
+      {
+        "name": "陆明远",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "区经研室",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "年度综述",
+        "type": "publication",
+        "aliases": [
+          "报告编号 LJ-JYS-2025-007"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2024-2025"
+    },
+    "sections": [
+      {
+        "heading": "一、入驻云栖园的起点：2024 年开园日",
+        "chunk_ids": [
+          "0c6c1b93-aa38-4d3b-92aa-e503caf083b5"
+        ]
+      },
+      {
+        "heading": "二、共享实验室如何压缩中试周期",
+        "chunk_ids": [
+          "5b6d80d5-8584-419c-909f-df093ee3d586",
+          "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e"
+        ]
+      },
+      {
+        "heading": "政策修订（扶持办法修订版）",
+        "chunk_ids": [
+          "5c7f391e-f96c-4bd6-8889-7c6ae9bfa151",
+          "f5a76a30-c658-4b34-860d-de62168fdaf8",
+          "a679a4e2-bbff-45ba-9887-77c7459f872f"
+        ]
+      },
+      {
+        "heading": "四、与园区运营公司的服务打交道",
+        "chunk_ids": [
+          "a679a4e2-bbff-45ba-9887-77c7459f872f"
+        ]
+      },
+      {
+        "heading": "五、园区里的人和产业生态",
+        "chunk_ids": [
+          "4bf4209e-f489-45d3-a802-7df4415a3d59",
+          "f08ee565-dfdb-491e-bf8d-f7c3a7f4e880"
+        ]
+      },
+      {
+        "heading": "六、写给考虑入驻的同行：三点观察",
+        "chunk_ids": [
+          "f08ee565-dfdb-491e-bf8d-f7c3a7f4e880"
+        ]
+      },
+      {
+        "heading": "看政策要看修订节奏",
+        "chunk_ids": [
+          "59c978ad-d579-4997-b7e8-550926f26678"
+        ]
+      },
+      {
+        "heading": "算综合成本，不要只算租金",
+        "chunk_ids": [
+          "59c978ad-d579-4997-b7e8-550926f26678"
+        ]
+      },
+      {
+        "heading": "主动使用服务机制",
+        "chunk_ids": [
+          "59c978ad-d579-4997-b7e8-550926f26678"
+        ]
+      },
+      {
+        "heading": "入驻一年总结",
+        "chunk_ids": [
+          "5d46e286-f25d-4c3f-97fe-81827bd63799"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-004-c001",
+      "doc_id": "d8-004",
+      "chunk_id": "0c6c1b93-aa38-4d3b-92aa-e503caf083b5",
+      "claim_type": "temporal",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "云栖智造园",
+      "predicate": "正式开园日期",
+      "object": "2024 年 9 月 26 日",
+      "normalized": {
+        "value": "2024-09-26"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c002",
+      "doc_id": "d8-004",
+      "chunk_id": "0c6c1b93-aa38-4d3b-92aa-e503caf083b5",
+      "claim_type": "relation",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "云栖智造园",
+      "predicate": "所在位置",
+      "object": "云溪市临江区云智路与栖凤大道交汇处",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c003",
+      "doc_id": "d8-004",
+      "chunk_id": "0c6c1b93-aa38-4d3b-92aa-e503caf083b5",
+      "claim_type": "fact",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "溪云机器人",
+      "predicate": "在开园日的身份",
+      "object": "首批入驻企业，现场完成入驻登记",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c004",
+      "doc_id": "d8-004",
+      "chunk_id": "0c6c1b93-aa38-4d3b-92aa-e503caf083b5",
+      "claim_type": "fact",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "溪云机器人",
+      "predicate": "租赁的生产制造区厂房面积",
+      "object": "一栋 2000 平方米厂房",
+      "normalized": {
+        "value": "2000",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c005",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "numeric",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "云栖智造园开园当日",
+      "predicate": "入驻企业数量",
+      "object": "42 家",
+      "normalized": {
+        "value": "42",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c006",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "numeric",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "云栖智造园开园当日",
+      "predicate": "现场签约投资总额",
+      "object": "68 亿元",
+      "normalized": {
+        "value": "68",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c007",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "numeric",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "云栖智造园",
+      "predicate": "园区规划总面积",
+      "object": "2800 亩",
+      "normalized": {
+        "value": "2800",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c008",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "numeric",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "云栖智造园",
+      "predicate": "一期建成面积",
+      "object": "1200 亩",
+      "normalized": {
+        "value": "1200",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c009",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "fact",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "云栖智造园",
+      "predicate": "功能分区",
+      "object": "研发孵化区、生产制造区和综合服务区三个板块",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c010",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "fact",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "研发孵化区",
+      "predicate": "配置",
+      "object": "共享实验室与路演厅",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c011",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "fact",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "综合服务区",
+      "predicate": "配置",
+      "object": "政务窗口、人才公寓和餐饮配套",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c012",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "temporal",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "临江区人民政府",
+      "predicate": "发布《云栖智造园入驻企业扶持办法》（2024 原版）的时间",
+      "object": "2024 年开园仪式上，由临江区区长沈亦然当场宣读",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c013",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "numeric",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "《云栖智造园入驻企业扶持办法》（2024 原版）租金补贴条款",
+      "predicate": "补贴比例与年限",
+      "object": "按实付租金的 30% 补贴 2 年",
+      "normalized": {
+        "value": "30%/2年",
+        "unit": "%/年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c014",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "numeric",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "《云栖智造园入驻企业扶持办法》（2024 原版）首次入驻奖励",
+      "predicate": "奖励金额",
+      "object": "一次性拨付 50 万元",
+      "normalized": {
+        "value": "50",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c015",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "numeric",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "《云栖智造园入驻企业扶持办法》（2024 原版）人才安家补贴",
+      "predicate": "补贴上限",
+      "object": "每人 8 万元",
+      "normalized": {
+        "value": "8",
+        "unit": "万元/人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c016",
+      "doc_id": "d8-004",
+      "chunk_id": "9d2e4718-fc7f-472e-8b0d-bd3fb583d04e",
+      "claim_type": "temporal",
+      "section": "一、入驻云栖园的起点：2024 年开园日",
+      "subject": "《云栖智造园入驻企业扶持办法》（2024 原版）申报窗口",
+      "predicate": "集中受理时间",
+      "object": "每年 3 月与 9 月",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c017",
+      "doc_id": "d8-004",
+      "chunk_id": "5b6d80d5-8584-419c-909f-df093ee3d586",
+      "claim_type": "numeric",
+      "section": "二、共享实验室如何压缩中试周期",
+      "subject": "溪云机器人",
+      "predicate": "通过共享实验室与园区内中试链路配合，2025 年中试周期缩短比例",
+      "object": "40%",
+      "normalized": {
+        "value": "40",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "顾清芜复盘口径"
+    },
+    {
+      "claim_id": "d8-004-c018",
+      "doc_id": "d8-004",
+      "chunk_id": "5b6d80d5-8584-419c-909f-df093ee3d586",
+      "claim_type": "fact",
+      "section": "二、共享实验室如何压缩中试周期",
+      "subject": "视觉分拣项目",
+      "predicate": "中试周期变化",
+      "object": "过去从样机定型到小批量验证要走三个月，现在同样的工作量一个多月就能跑完",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c019",
+      "doc_id": "d8-004",
+      "chunk_id": "5b6d80d5-8584-419c-909f-df093ee3d586",
+      "claim_type": "fact",
+      "section": "二、共享实验室如何压缩中试周期",
+      "subject": "溪云机器人协作机器人产品线",
+      "predicate": "2025 年进展",
+      "object": "顺利实现量产，与中试环节的提速直接相关",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c020",
+      "doc_id": "d8-004",
+      "chunk_id": "5b6d80d5-8584-419c-909f-df093ee3d586",
+      "claim_type": "fact",
+      "section": "二、共享实验室如何压缩中试周期",
+      "subject": "云栖园共享实验室",
+      "predicate": "预约方式与样机转移时效",
+      "object": "按机时预约，设备清单在园区平台上公开，样机从实验室转移到试产线基本可以当天完成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c021",
+      "doc_id": "d8-004",
+      "chunk_id": "5c7f391e-f96c-4bd6-8889-7c6ae9bfa151",
+      "claim_type": "temporal",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "《云栖智造园入驻企业扶持办法》修订版",
+      "predicate": "施行日期",
+      "object": "2025年4月1日",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c022",
+      "doc_id": "d8-004",
+      "chunk_id": "5c7f391e-f96c-4bd6-8889-7c6ae9bfa151",
+      "claim_type": "fact",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "《云栖智造园入驻企业扶持办法》修订工作",
+      "predicate": "牵头单位",
+      "object": "临江区经济发展与政策研究室（简称区经研室）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c023",
+      "doc_id": "d8-004",
+      "chunk_id": "5c7f391e-f96c-4bd6-8889-7c6ae9bfa151",
+      "claim_type": "numeric",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "区经研室 2024 年 11 月赴园区开展企业座谈",
+      "predicate": "收集诉求数量",
+      "object": "46 条",
+      "normalized": {
+        "value": "46",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": "原文为两轮企业座谈收集诉求 46 条"
+    },
+    {
+      "claim_id": "d8-004-c024",
+      "doc_id": "d8-004",
+      "chunk_id": "5c7f391e-f96c-4bd6-8889-7c6ae9bfa151",
+      "claim_type": "temporal",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "《云栖智造园入驻企业扶持办法》修订草案",
+      "predicate": "形成并公开征求意见的时间",
+      "object": "2025 年 1 月",
+      "normalized": {
+        "value": "2025-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c025",
+      "doc_id": "d8-004",
+      "chunk_id": "5c7f391e-f96c-4bd6-8889-7c6ae9bfa151",
+      "claim_type": "temporal",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "《云栖智造园入驻企业扶持办法》修订版条款合规审查",
+      "predicate": "完成时间",
+      "object": "2025 年 2 月（联合法制部门完成）",
+      "normalized": {
+        "value": "2025-02"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c026",
+      "doc_id": "d8-004",
+      "chunk_id": "5c7f391e-f96c-4bd6-8889-7c6ae9bfa151",
+      "claim_type": "fact",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "沈亦然区长",
+      "predicate": "在 4 月宣贯会上强调的修订思路",
+      "object": "政策修订要聚焦企业实际负担",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c027",
+      "doc_id": "d8-004",
+      "chunk_id": "f5a76a30-c658-4b34-860d-de62168fdaf8",
+      "claim_type": "numeric",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "2024 原版租金补贴",
+      "predicate": "补贴比例与期限",
+      "object": "按实付租金的 30% 补贴两年",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c028",
+      "doc_id": "d8-004",
+      "chunk_id": "f5a76a30-c658-4b34-860d-de62168fdaf8",
+      "claim_type": "numeric",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "2025 修订版租金补贴",
+      "predicate": "补贴比例与期限",
+      "object": "按实付租金的 35% 补贴三年",
+      "normalized": {
+        "value": "35",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c029",
+      "doc_id": "d8-004",
+      "chunk_id": "f5a76a30-c658-4b34-860d-de62168fdaf8",
+      "claim_type": "numeric",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "2024 原版首次入驻奖励",
+      "predicate": "拨付方式",
+      "object": "一次性拨付 50 万元",
+      "normalized": {
+        "value": "50",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c030",
+      "doc_id": "d8-004",
+      "chunk_id": "f5a76a30-c658-4b34-860d-de62168fdaf8",
+      "claim_type": "numeric",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "2025 修订版首次入驻奖励",
+      "predicate": "拨付方式",
+      "object": "分两期拨付，首期 30 万元、验收达标后拨付余款 20 万元",
+      "normalized": {
+        "value": "30+20",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c031",
+      "doc_id": "d8-004",
+      "chunk_id": "f5a76a30-c658-4b34-860d-de62168fdaf8",
+      "claim_type": "numeric",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "2025 修订版研发投入补贴",
+      "predicate": "补贴比例与单个企业上限",
+      "object": "按年度研发投入的 5% 给予补贴，单个企业上限 100 万元",
+      "normalized": {
+        "value": "5%/100",
+        "unit": "%/万元"
+      },
+      "confidence": "high",
+      "notes": "2024 原版无该条款"
+    },
+    {
+      "claim_id": "d8-004-c032",
+      "doc_id": "d8-004",
+      "chunk_id": "f5a76a30-c658-4b34-860d-de62168fdaf8",
+      "claim_type": "fact",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "申报窗口（2024 原版）",
+      "predicate": "受理方式",
+      "object": "每年 3 月与 9 月集中受理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c033",
+      "doc_id": "d8-004",
+      "chunk_id": "f5a76a30-c658-4b34-860d-de62168fdaf8",
+      "claim_type": "fact",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "申报窗口（2025 修订版）",
+      "predicate": "受理方式",
+      "object": "全年受理、按季度集中评审",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c034",
+      "doc_id": "d8-004",
+      "chunk_id": "a679a4e2-bbff-45ba-9887-77c7459f872f",
+      "claim_type": "numeric",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "溪云机器人 2025 年研发投入",
+      "predicate": "金额",
+      "object": "1500 万元",
+      "normalized": {
+        "value": "1500",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "按 5% 测算可获补贴 75 万元，低于 100 万元上限"
+    },
+    {
+      "claim_id": "d8-004-c035",
+      "doc_id": "d8-004",
+      "chunk_id": "a679a4e2-bbff-45ba-9887-77c7459f872f",
+      "claim_type": "numeric",
+      "section": "政策修订（扶持办法修订版）",
+      "subject": "溪云机器人按修订版测算的研发补贴金额",
+      "predicate": "测算可获补贴金额",
+      "object": "75 万元",
+      "normalized": {
+        "value": "75",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "计划全部投入视觉分拣系统的下一代算法迭代"
+    },
+    {
+      "claim_id": "d8-004-c036",
+      "doc_id": "d8-004",
+      "chunk_id": "a679a4e2-bbff-45ba-9887-77c7459f872f",
+      "claim_type": "fact",
+      "section": "四、与园区运营公司的服务打交道",
+      "subject": "云栖智造园区运营有限公司",
+      "predicate": "总部地址与负责人",
+      "object": "总部在云溪市临江区云智路 88 号，负责人是总经理陆明远",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c037",
+      "doc_id": "d8-004",
+      "chunk_id": "a679a4e2-bbff-45ba-9887-77c7459f872f",
+      "claim_type": "temporal",
+      "section": "四、与园区运营公司的服务打交道",
+      "subject": "云栖智造园区运营有限公司",
+      "predicate": "成立日期",
+      "object": "2021 年 3 月 18 日",
+      "normalized": {
+        "value": "2021-03-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c038",
+      "doc_id": "d8-004",
+      "chunk_id": "a679a4e2-bbff-45ba-9887-77c7459f872f",
+      "claim_type": "fact",
+      "section": "四、与园区运营公司的服务打交道",
+      "subject": "云栖智造园区运营有限公司",
+      "predicate": "职责范围",
+      "object": "园区招商与运营管理、政策申报服务窗口、物业服务与安防、入驻企业数据统计上报",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c039",
+      "doc_id": "d8-004",
+      "chunk_id": "825501b7-c113-4b64-b09d-92e1b5743373",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "园区入驻登记流程",
+      "predicate": "办结内容",
+      "object": "资质核验、场地分配、水电开通一次办结，开园当天半天之内拿到厂房钥匙和水电户号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c040",
+      "doc_id": "d8-004",
+      "chunk_id": "825501b7-c113-4b64-b09d-92e1b5743373",
+      "claim_type": "numeric",
+      "section": "n/a",
+      "subject": "园区运营的政策申报服务窗口",
+      "predicate": "出具推荐意见时限",
+      "object": "3 个工作日",
+      "normalized": {
+        "value": "3",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c041",
+      "doc_id": "d8-004",
+      "chunk_id": "825501b7-c113-4b64-b09d-92e1b5743373",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "修订版政策的首次申报",
+      "predicate": "办理时长",
+      "object": "材料初审加推荐意见一周内办完",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c042",
+      "doc_id": "d8-004",
+      "chunk_id": "825501b7-c113-4b64-b09d-92e1b5743373",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "园区运营沟通机制",
+      "predicate": "形式",
+      "object": "季度企业座谈会，每季度收集企业诉求，整理后上报区经研室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c043",
+      "doc_id": "d8-004",
+      "chunk_id": "825501b7-c113-4b64-b09d-92e1b5743373",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "溪云机器人的两条建议",
+      "predicate": "内容",
+      "object": "共享实验室机时预约公开化、研发补贴按季度评审",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c044",
+      "doc_id": "d8-004",
+      "chunk_id": "825501b7-c113-4b64-b09d-92e1b5743373",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "园区运营服务邮箱",
+      "predicate": "邮箱地址",
+      "object": "service@yunqi-park.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c045",
+      "doc_id": "d8-004",
+      "chunk_id": "4bf4209e-f489-45d3-a802-7df4415a3d59",
+      "claim_type": "numeric",
+      "section": "五、园区里的人和产业生态",
+      "subject": "园区总产值",
+      "predicate": "2025 年数值及同比增速",
+      "object": "28.3 亿元，同比增长 31.6%（2024 年为 21.5 亿元）",
+      "normalized": {
+        "value": "28.3",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": "数据来自区经研室年度综述（报告编号 LJ-JYS-2025-007）"
+    },
+    {
+      "claim_id": "d8-004-c046",
+      "doc_id": "d8-004",
+      "chunk_id": "4bf4209e-f489-45d3-a802-7df4415a3d59",
+      "claim_type": "numeric",
+      "section": "五、园区里的人和产业生态",
+      "subject": "入驻企业总数",
+      "predicate": "2025 年底数值及新增数",
+      "object": "87 家，一年新增 29 家（2024 年底为 58 家）",
+      "normalized": {
+        "value": "87",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c047",
+      "doc_id": "d8-004",
+      "chunk_id": "4bf4209e-f489-45d3-a802-7df4415a3d59",
+      "claim_type": "numeric",
+      "section": "五、园区里的人和产业生态",
+      "subject": "园区就业人数",
+      "predicate": "变化",
+      "object": "从 4100 人增加到 6400 人，净增 2300 人",
+      "normalized": {
+        "value": "6400",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c048",
+      "doc_id": "d8-004",
+      "chunk_id": "4bf4209e-f489-45d3-a802-7df4415a3d59",
+      "claim_type": "numeric",
+      "section": "五、园区里的人和产业生态",
+      "subject": "企业政策满意率",
+      "predicate": "2025 年数值及变化",
+      "object": "从 2024 年的 84.5% 提升到 2025 年的 91.2%，提升 6.7 个百分点",
+      "normalized": {
+        "value": "91.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c049",
+      "doc_id": "d8-004",
+      "chunk_id": "4bf4209e-f489-45d3-a802-7df4415a3d59",
+      "claim_type": "numeric",
+      "section": "五、园区里的人和产业生态",
+      "subject": "智能制造方向企业",
+      "predicate": "截至 2025 年底数量及占比",
+      "object": "60 家，占全部 87 家入驻企业的 69.0%",
+      "normalized": {
+        "value": "60",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c050",
+      "doc_id": "d8-004",
+      "chunk_id": "4bf4209e-f489-45d3-a802-7df4415a3d59",
+      "claim_type": "fact",
+      "section": "五、园区里的人和产业生态",
+      "subject": "企业政策满意率口径",
+      "predicate": "计算方式与问卷回收率",
+      "object": "按“满意+基本满意”占有效问卷的比例计算，问卷覆盖全部入驻企业，回收率 92%",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c051",
+      "doc_id": "d8-004",
+      "chunk_id": "f08ee565-dfdb-491e-bf8d-f7c3a7f4e880",
+      "claim_type": "numeric",
+      "section": "五、园区里的人和产业生态",
+      "subject": "园区综合服务区人才公寓",
+      "predicate": "套数",
+      "object": "860 套",
+      "normalized": {
+        "value": "860",
+        "unit": "套"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c052",
+      "doc_id": "d8-004",
+      "chunk_id": "f08ee565-dfdb-491e-bf8d-f7c3a7f4e880",
+      "claim_type": "numeric",
+      "section": "五、园区里的人和产业生态",
+      "subject": "原版政策人才安家补贴",
+      "predicate": "上限",
+      "object": "每人 8 万元",
+      "normalized": {
+        "value": "8",
+        "unit": "万元/人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c053",
+      "doc_id": "d8-004",
+      "chunk_id": "f08ee565-dfdb-491e-bf8d-f7c3a7f4e880",
+      "claim_type": "fact",
+      "section": "五、园区里的人和产业生态",
+      "subject": "顾清芜总结的园区对企业发展的帮助",
+      "predicate": "三点内容",
+      "object": "一是补贴办法修订降低了初创期现金流压力；二是共享实验室缩短了中试周期；三是园区产业链配套带来供应商就近采购的便利（伺服、减速器、视觉模组供应商在周边，物料补货周期从按周算变成按天算）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c054",
+      "doc_id": "d8-004",
+      "chunk_id": "f08ee565-dfdb-491e-bf8d-f7c3a7f4e880",
+      "claim_type": "numeric",
+      "section": "六、写给考虑入驻的同行：三点观察",
+      "subject": "临江区给园区定下的产值目标",
+      "predicate": "目标值",
+      "object": "三年产值 60 亿元",
+      "normalized": {
+        "value": "60",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c055",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "看政策要看修订节奏",
+      "subject": "云栖园修订后的租金补贴政策",
+      "predicate": "补贴比例与年限",
+      "object": "35% 补贴三年",
+      "normalized": {
+        "value": "35",
+        "unit": "%（补贴三年）"
+      },
+      "confidence": "high",
+      "notes": "原政策为 30% 补贴两年，修订后变为 35% 补贴三年"
+    },
+    {
+      "claim_id": "d8-004-c056",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "看政策要看修订节奏",
+      "subject": "云栖园修订前的租金补贴政策",
+      "predicate": "补贴比例与年限",
+      "object": "30% 补贴两年",
+      "normalized": {
+        "value": "30",
+        "unit": "%（补贴两年）"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c057",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "看政策要看修订节奏",
+      "subject": "修订后的首次入驻奖励拨付方式",
+      "predicate": "拨付方式",
+      "object": "分两期拨付（首期 30 万元、验收达标后拨付余款 20 万元）",
+      "normalized": {
+        "value": "首期30万元，验收达标后20万元",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c058",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "看政策要看修订节奏",
+      "subject": "修订前的首次入驻奖励",
+      "predicate": "拨付方式",
+      "object": "一次性 50 万元",
+      "normalized": {
+        "value": "50",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c059",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "看政策要看修订节奏",
+      "subject": "云栖园新增的研发补贴政策",
+      "predicate": "补贴比例与上限",
+      "object": "按研发投入 5%、上限 100 万元",
+      "normalized": {
+        "value": "5",
+        "unit": "%（上限100万元）"
+      },
+      "confidence": "high",
+      "notes": "为修订后新增的补贴"
+    },
+    {
+      "claim_id": "d8-004-c060",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "temporal",
+      "section": "看政策要看修订节奏",
+      "subject": "修订后政策申报的申报窗口",
+      "predicate": "受理方式",
+      "object": "全年受理按季度评审",
+      "normalized": {
+        "value": "全年受理按季度评审",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "修订前为每年 3 月与 9 月集中受理"
+    },
+    {
+      "claim_id": "d8-004-c061",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "看政策要看修订节奏",
+      "subject": "企业座谈提出的诉求数量",
+      "predicate": "条数",
+      "object": "46 条",
+      "normalized": {
+        "value": "46",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c062",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "算综合成本，不要只算租金",
+      "subject": "共享实验室、中试车间",
+      "predicate": "中试周期压缩幅度",
+      "object": "40%",
+      "normalized": {
+        "value": "40",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c063",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "算综合成本，不要只算租金",
+      "subject": "云栖园人才公寓",
+      "predicate": "套数",
+      "object": "860 套",
+      "normalized": {
+        "value": "860",
+        "unit": "套"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c064",
+      "doc_id": "d8-004",
+      "chunk_id": "59c978ad-d579-4997-b7e8-550926f26678",
+      "claim_type": "numeric",
+      "section": "主动使用服务机制",
+      "subject": "政策申报代办",
+      "predicate": "初审时限",
+      "object": "3 个工作日",
+      "normalized": {
+        "value": "3",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c065",
+      "doc_id": "d8-004",
+      "chunk_id": "5d46e286-f25d-4c3f-97fe-81827bd63799",
+      "claim_type": "numeric",
+      "section": "入驻一年总结",
+      "subject": "溪云机器人",
+      "predicate": "入驻一年后中试周期缩短幅度",
+      "object": "40%",
+      "normalized": {
+        "value": "40",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c066",
+      "doc_id": "d8-004",
+      "chunk_id": "5d46e286-f25d-4c3f-97fe-81827bd63799",
+      "claim_type": "numeric",
+      "section": "入驻一年总结",
+      "subject": "溪云机器人",
+      "predicate": "入驻一年后研发补贴测算到位金额",
+      "object": "75 万元",
+      "normalized": {
+        "value": "75",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c067",
+      "doc_id": "d8-004",
+      "chunk_id": "5d46e286-f25d-4c3f-97fe-81827bd63799",
+      "claim_type": "numeric",
+      "section": "入驻一年总结",
+      "subject": "溪云机器人在云栖园的厂房",
+      "predicate": "面积",
+      "object": "2000 平方米",
+      "normalized": {
+        "value": "2000",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-004-c068",
+      "doc_id": "d8-004",
+      "chunk_id": "5d46e286-f25d-4c3f-97fe-81827bd63799",
+      "claim_type": "fact",
+      "section": "入驻一年总结",
+      "subject": "溪云机器人",
+      "predicate": "入驻一年后的产品线状态",
+      "object": "协作机器人产品线量产",
+      "normalized": {
+        "value": "产品线量产",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": "入驻时为一条协作机器人产品线，一年后量产"
+    }
+  ]
+}

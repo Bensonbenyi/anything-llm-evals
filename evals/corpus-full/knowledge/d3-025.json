@@ -1,0 +1,1078 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d3-025",
+    "title": "宁舒宁处方与装置使用监测数据汇总表（2025年第二季度，v1.1）",
+    "domain": "D3",
+    "sub_domain": "D3.3 医疗器械与检测服务",
+    "format": "xlsx",
+    "doc_version": "v1.1",
+    "summary": "本表汇总宁澜制药对枸橼酸艾沙康特罗吸入粉雾剂（宁舒宁）v1.1 及其配套装置 NL-120 干粉吸入器在 2025 年第二季度（2025-04-01 至 2025-06-30）主动监测期内的处方与装置使用监测数据，涵盖监测基本信息、剂量合规建议、装置投诉、儿童用药、相互作用、禁忌及贮存要求等内容。",
+    "topics": [
+      "宁舒宁处方监测",
+      "装置使用监测",
+      "剂量修订对比",
+      "随访登记",
+      "报告期与数据来源",
+      "NL-120装置投诉分类",
+      "使用宣教要点",
+      "数据使用声明",
+      "数据处理说明",
+      "门诊处方量统计",
+      "儿童剂量与随访",
+      "装置投诉",
+      "说明书剂量修订对比",
+      "临床研究FEV1结果",
+      "药物警戒主动监测",
+      "宁舒宁吸入粉雾剂",
+      "NL-120干粉吸入器",
+      "剂量合规建议",
+      "不良反应报告",
+      "贮存与有效期",
+      "宁舒宁",
+      "处方与装置使用监测",
+      "虚构语料声明"
+    ],
+    "entities": [
+      {
+        "name": "宁舒宁",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "韩叙澄",
+        "type": "person",
+        "aliases": [
+          "韩叙澄医师"
+        ]
+      },
+      {
+        "name": "宁澜制药有限公司药物警戒部门",
+        "type": "organization",
+        "aliases": [
+          "pv@ninglan-pharma.example"
+        ]
+      },
+      {
+        "name": "NL-120干粉吸入器",
+        "type": "product",
+        "aliases": [
+          "NL-120"
+        ]
+      },
+      {
+        "name": "杏林园区配套教学医院及协作机构",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "枸橼酸艾沙康特罗吸入粉雾剂（宁舒宁）",
+        "type": "product",
+        "aliases": [
+          "宁舒宁",
+          "Juyuansuan Aishakanteluo Xiru Fenwuji"
+        ]
+      },
+      {
+        "name": "泽川市杏林生物医药园",
+        "type": "location",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2025年第二季度"
+    },
+    "sections": [
+      {
+        "heading": "报告期与数据来源",
+        "chunk_ids": [
+          "1fe62d11-98c5-4fd3-9170-fb0f35e814e0"
+        ]
+      },
+      {
+        "heading": "剂量修订前后对比",
+        "chunk_ids": [
+          "3557cbd3-e20e-444d-bb51-7c2326786b16"
+        ]
+      },
+      {
+        "heading": "韩叙澄医师随访登记摘录",
+        "chunk_ids": [
+          "86082f84-a6f1-4f03-8489-83bdc9a2639c"
+        ]
+      },
+      {
+        "heading": "NL-120装置投诉分类",
+        "chunk_ids": [
+          "bb1c75de-417c-4cd5-abaf-c511a422050c"
+        ]
+      },
+      {
+        "heading": "数据使用声明",
+        "chunk_ids": [
+          "e542d11c-34a6-4c79-b2ff-efd0b11a2a03"
+        ]
+      },
+      {
+        "heading": "主动监测期结论与建议",
+        "chunk_ids": [
+          "ef5e390d-93bd-4806-89d8-df5fab448176"
+        ]
+      },
+      {
+        "heading": "门诊处方量统计",
+        "chunk_ids": [
+          "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07"
+        ]
+      },
+      {
+        "heading": "随访登记",
+        "chunk_ids": [
+          "563b9976-def7-4b7e-9455-7a048f336923"
+        ]
+      },
+      {
+        "heading": "v1.0与v1.1对比",
+        "chunk_ids": [
+          "d0e4c87b-adc8-45b4-a8a8-f201eed3dd2f"
+        ]
+      },
+      {
+        "heading": "监测基本信息",
+        "chunk_ids": [
+          "d229314d-9857-41c7-817a-ea9d8badcdd1"
+        ]
+      },
+      {
+        "heading": "监测结论与用药建议",
+        "chunk_ids": [
+          "e5864b28-e4c3-4be8-a1f1-024c45ba1449"
+        ]
+      },
+      {
+        "heading": "不良事件发生率",
+        "chunk_ids": [
+          "3b996f6e-6388-43f3-9c96-a218f612f225"
+        ]
+      },
+      {
+        "heading": "声明",
+        "chunk_ids": [
+          "4194d73b-209a-4057-b2e1-19d555f0076c"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d3-025-c001",
+      "doc_id": "d3-025",
+      "chunk_id": "1fe62d11-98c5-4fd3-9170-fb0f35e814e0",
+      "claim_type": "temporal",
+      "section": "报告期与数据来源",
+      "subject": "宁舒宁处方与装置使用监测数据汇总表",
+      "predicate": "报告期",
+      "object": "2025年第二季度",
+      "normalized": {
+        "value": "2025Q2"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c002",
+      "doc_id": "d3-025",
+      "chunk_id": "1fe62d11-98c5-4fd3-9170-fb0f35e814e0",
+      "claim_type": "fact",
+      "section": "报告期与数据来源",
+      "subject": "宁舒宁处方与装置使用监测数据汇总表",
+      "predicate": "文档版本",
+      "object": "v1.1",
+      "normalized": {
+        "value": "v1.1"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c003",
+      "doc_id": "d3-025",
+      "chunk_id": "1fe62d11-98c5-4fd3-9170-fb0f35e814e0",
+      "claim_type": "fact",
+      "section": "报告期与数据来源",
+      "subject": "本内容",
+      "predicate": "用途声明",
+      "object": "为虚构语料，仅用于RAG评测，不构成用药建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c004",
+      "doc_id": "d3-025",
+      "chunk_id": "3557cbd3-e20e-444d-bb51-7c2326786b16",
+      "claim_type": "fact",
+      "section": "剂量修订前后对比",
+      "subject": "宁舒宁处方与装置使用监测数据汇总表",
+      "predicate": "包含章节",
+      "object": "剂量修订前后对比",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c005",
+      "doc_id": "d3-025",
+      "chunk_id": "86082f84-a6f1-4f03-8489-83bdc9a2639c",
+      "claim_type": "relation",
+      "section": "韩叙澄医师随访登记摘录",
+      "subject": "韩叙澄医师",
+      "predicate": "随访登记摘录所属文档",
+      "object": "宁舒宁处方与装置使用监测数据汇总表（2025年第二季度，v1.1）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c006",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "numeric",
+      "section": "NL-120装置投诉分类",
+      "subject": "剂量确认咔哒声未感知投诉",
+      "predicate": "起数",
+      "object": "15",
+      "normalized": {
+        "value": "15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c007",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "numeric",
+      "section": "NL-120装置投诉分类",
+      "subject": "剂量确认咔哒声未感知投诉",
+      "predicate": "占投诉比例",
+      "object": "35.7%",
+      "normalized": {
+        "value": "35.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c008",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "fact",
+      "section": "NL-120装置投诉分类",
+      "subject": "剂量确认咔哒声未感知投诉",
+      "predicate": "处理建议",
+      "object": "指导患者确认剂量递送",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c009",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "numeric",
+      "section": "NL-120装置投诉分类",
+      "subject": "剂量碟计数窗卡滞投诉",
+      "predicate": "起数",
+      "object": "11",
+      "normalized": {
+        "value": "11"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c010",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "fact",
+      "section": "NL-120装置投诉分类",
+      "subject": "剂量碟计数窗卡滞投诉",
+      "predicate": "处理建议",
+      "object": "更换装置并登记批次",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c011",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "numeric",
+      "section": "NL-120装置投诉分类",
+      "subject": "吸嘴防尘罩缺失或破损投诉",
+      "predicate": "起数",
+      "object": "9",
+      "normalized": {
+        "value": "9"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c012",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "fact",
+      "section": "NL-120装置投诉分类",
+      "subject": "吸嘴防尘罩缺失或破损投诉",
+      "predicate": "使用宣教要点",
+      "object": "每周用干燥布擦拭吸嘴，禁止水洗",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c013",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "numeric",
+      "section": "NL-120装置投诉分类",
+      "subject": "装药时未保持装置水平导致撒粉投诉",
+      "predicate": "起数",
+      "object": "7",
+      "normalized": {
+        "value": "7"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c014",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "numeric",
+      "section": "NL-120装置投诉分类",
+      "subject": "NL-120装置投诉合计",
+      "predicate": "起数",
+      "object": "42",
+      "normalized": {
+        "value": "42"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c015",
+      "doc_id": "d3-025",
+      "chunk_id": "bb1c75de-417c-4cd5-abaf-c511a422050c",
+      "claim_type": "numeric",
+      "section": "NL-120装置投诉分类",
+      "subject": "NL-120装置投诉合计",
+      "predicate": "占处方比例",
+      "object": "0.33%",
+      "normalized": {
+        "value": "0.33",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c016",
+      "doc_id": "d3-025",
+      "chunk_id": "e542d11c-34a6-4c79-b2ff-efd0b11a2a03",
+      "claim_type": "numeric",
+      "section": "数据使用声明",
+      "subject": "儿童处方占比",
+      "predicate": "数值",
+      "object": "18.5%",
+      "normalized": {
+        "value": "18.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c017",
+      "doc_id": "d3-025",
+      "chunk_id": "e542d11c-34a6-4c79-b2ff-efd0b11a2a03",
+      "claim_type": "fact",
+      "section": "数据使用声明",
+      "subject": "本工作簿数据处理说明",
+      "predicate": "儿童处方占比复算公式",
+      "object": "2346/12680*100=18.5%",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c018",
+      "doc_id": "d3-025",
+      "chunk_id": "e542d11c-34a6-4c79-b2ff-efd0b11a2a03",
+      "claim_type": "fact",
+      "section": "数据使用声明",
+      "subject": "本工作簿数据处理说明",
+      "predicate": "装置投诉占处方比例复算公式",
+      "object": "42/12680*100=0.33%",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c019",
+      "doc_id": "d3-025",
+      "chunk_id": "e542d11c-34a6-4c79-b2ff-efd0b11a2a03",
+      "claim_type": "fact",
+      "section": "数据使用声明",
+      "subject": "本工作簿编制单位",
+      "predicate": "编制单位",
+      "object": "宁澜制药有限公司药物警戒部门",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c020",
+      "doc_id": "d3-025",
+      "chunk_id": "e542d11c-34a6-4c79-b2ff-efd0b11a2a03",
+      "claim_type": "fact",
+      "section": "数据使用声明",
+      "subject": "本工作簿数据来源",
+      "predicate": "同簇关联文档",
+      "object": "d3-021修订版说明书、d3-022儿童补充说明、d3-023初版说明书、d3-024临床研究文档",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c021",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "报告期门诊处方量",
+      "predicate": "数值",
+      "object": "12680张",
+      "normalized": {
+        "value": "12680",
+        "unit": "张"
+      },
+      "confidence": "high",
+      "notes": "杏林园区配套教学医院及协作机构汇总，含成人与儿童处方"
+    },
+    {
+      "claim_id": "d3-025-c022",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "6-12岁儿童处方量",
+      "predicate": "数值",
+      "object": "2346张",
+      "normalized": {
+        "value": "2346",
+        "unit": "张"
+      },
+      "confidence": "high",
+      "notes": "儿童适应症为支气管哮喘维持治疗"
+    },
+    {
+      "claim_id": "d3-025-c023",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "儿童处方占比",
+      "predicate": "数值",
+      "object": "18.5%",
+      "normalized": {
+        "value": "18.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "2346/12680*100，占比计算可复算"
+    },
+    {
+      "claim_id": "d3-025-c024",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "成人处方量",
+      "predicate": "数值",
+      "object": "10334张",
+      "normalized": {
+        "value": "10334",
+        "unit": "张"
+      },
+      "confidence": "high",
+      "notes": "12680-2346"
+    },
+    {
+      "claim_id": "d3-025-c025",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "报告期装置投诉数",
+      "predicate": "数值",
+      "object": "42起",
+      "normalized": {
+        "value": "42",
+        "unit": "起"
+      },
+      "confidence": "high",
+      "notes": "NL-120干粉吸入器相关投诉"
+    },
+    {
+      "claim_id": "d3-025-c026",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "装置投诉占处方比例",
+      "predicate": "数值",
+      "object": "0.33%",
+      "normalized": {
+        "value": "0.33",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "比例低于千分之五"
+    },
+    {
+      "claim_id": "d3-025-c027",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "儿童单次维持剂量",
+      "predicate": "数值",
+      "object": "180μg",
+      "normalized": {
+        "value": "180",
+        "unit": "μg"
+      },
+      "confidence": "high",
+      "notes": "与成人v1.1维持剂量一致，儿童补充说明覆盖至12岁"
+    },
+    {
+      "claim_id": "d3-025-c028",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "儿童每日最大剂量",
+      "predicate": "数值",
+      "object": "360μg",
+      "normalized": {
+        "value": "360",
+        "unit": "μg"
+      },
+      "confidence": "high",
+      "notes": "每日两次给药，不得超过最大剂量"
+    },
+    {
+      "claim_id": "d3-025-c029",
+      "doc_id": "d3-025",
+      "chunk_id": "f7d34d4d-cb0c-48d4-9d04-f9d3091f5f07",
+      "claim_type": "numeric",
+      "section": "门诊处方量统计",
+      "subject": "儿童随访时长",
+      "predicate": "数值",
+      "object": "24周",
+      "normalized": {
+        "value": "24",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": "登记于随访sheet"
+    },
+    {
+      "claim_id": "d3-025-c030",
+      "doc_id": "d3-025",
+      "chunk_id": "563b9976-def7-4b7e-9455-7a048f336923",
+      "claim_type": "fact",
+      "section": "随访登记",
+      "subject": "剂量修订前的处方习惯",
+      "predicate": "修订前多数处方的用药方案",
+      "object": "每次240微克、每日两次的v1.0方案",
+      "confidence": "high",
+      "notes": "部分医师在说明书修订日期2025-06-20后未及时切换至新剂量"
+    },
+    {
+      "claim_id": "d3-025-c031",
+      "doc_id": "d3-025",
+      "chunk_id": "563b9976-def7-4b7e-9455-7a048f336923",
+      "claim_type": "numeric",
+      "section": "随访登记",
+      "subject": "单次剂量下调百分比",
+      "predicate": "数值",
+      "object": "25.0%",
+      "normalized": {
+        "value": "25.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "登记随访24周观察依从性与不良反应"
+    },
+    {
+      "claim_id": "d3-025-c032",
+      "doc_id": "d3-025",
+      "chunk_id": "563b9976-def7-4b7e-9455-7a048f336923",
+      "claim_type": "relation",
+      "section": "随访登记",
+      "subject": "NL-120装置切换",
+      "predicate": "切换前后规格变化",
+      "object": "由60吸/支（240微克剂量泡）切换到120吸/支（180微克剂量泡）",
+      "confidence": "high",
+      "notes": "部分患者误以为剂量未变而重复吸药"
+    },
+    {
+      "claim_id": "d3-025-c033",
+      "doc_id": "d3-025",
+      "chunk_id": "563b9976-def7-4b7e-9455-7a048f336923",
+      "claim_type": "fact",
+      "section": "随访登记",
+      "subject": "6岁以下儿童安全性",
+      "predicate": "确立状态",
+      "object": "尚未确立",
+      "confidence": "high",
+      "notes": "随访记录心悸、咽喉刺激、轻度震颤、头痛等不良反应"
+    },
+    {
+      "claim_id": "d3-025-c034",
+      "doc_id": "d3-025",
+      "chunk_id": "563b9976-def7-4b7e-9455-7a048f336923",
+      "claim_type": "fact",
+      "section": "随访登记",
+      "subject": "特殊人群（孕妇）用药原则",
+      "predicate": "使用条件",
+      "object": "仅在对母体获益明确大于风险时使用",
+      "confidence": "high",
+      "notes": "老年患者无需调整起始剂量但需监测心率"
+    },
+    {
+      "claim_id": "d3-025-c035",
+      "doc_id": "d3-025",
+      "chunk_id": "d0e4c87b-adc8-45b4-a8a8-f201eed3dd2f",
+      "claim_type": "temporal",
+      "section": "v1.0与v1.1对比",
+      "subject": "说明书v1.1修订日期",
+      "predicate": "日期",
+      "object": "2025-06-20",
+      "normalized": {
+        "value": "2025-06-20"
+      },
+      "confidence": "high",
+      "notes": "v1.0修订日期为2024-03-15，修订周期约15个月"
+    },
+    {
+      "claim_id": "d3-025-c036",
+      "doc_id": "d3-025",
+      "chunk_id": "d0e4c87b-adc8-45b4-a8a8-f201eed3dd2f",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1对比",
+      "subject": "v1.1单次维持剂量",
+      "predicate": "方案",
+      "object": "每次180微克，每日两次",
+      "normalized": {
+        "value": "180",
+        "unit": "微克"
+      },
+      "confidence": "high",
+      "notes": "v1.0为每次240微克，每日两次；下调120μg/日"
+    },
+    {
+      "claim_id": "d3-025-c037",
+      "doc_id": "d3-025",
+      "chunk_id": "d0e4c87b-adc8-45b4-a8a8-f201eed3dd2f",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1对比",
+      "subject": "v1.1每日最大剂量",
+      "predicate": "数值",
+      "object": "360微克",
+      "normalized": {
+        "value": "360",
+        "unit": "微克"
+      },
+      "confidence": "high",
+      "notes": "v1.0为480微克，下调120μg，每日两次给药上限"
+    },
+    {
+      "claim_id": "d3-025-c038",
+      "doc_id": "d3-025",
+      "chunk_id": "d0e4c87b-adc8-45b4-a8a8-f201eed3dd2f",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1对比",
+      "subject": "临床研究受试者总数",
+      "predicate": "数值",
+      "object": "486例",
+      "normalized": {
+        "value": "486",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": "III期临床研究，治疗组324例+安慰剂组162例"
+    },
+    {
+      "claim_id": "d3-025-c039",
+      "doc_id": "d3-025",
+      "chunk_id": "d0e4c87b-adc8-45b4-a8a8-f201eed3dd2f",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1对比",
+      "subject": "治疗组FEV1谷值较基线变化",
+      "predicate": "数值",
+      "object": "0.21L",
+      "normalized": {
+        "value": "0.21",
+        "unit": "L"
+      },
+      "confidence": "high",
+      "notes": "支气管舒张维持，给药后谷值评估"
+    },
+    {
+      "claim_id": "d3-025-c040",
+      "doc_id": "d3-025",
+      "chunk_id": "d0e4c87b-adc8-45b4-a8a8-f201eed3dd2f",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1对比",
+      "subject": "FEV1谷值改善绝对差值",
+      "predicate": "数值",
+      "object": "0.12L",
+      "normalized": {
+        "value": "0.12",
+        "unit": "L"
+      },
+      "confidence": "high",
+      "notes": "0.21-0.09=0.12，治疗组优于安慰剂（安慰剂组0.09L）"
+    },
+    {
+      "claim_id": "d3-025-c041",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "temporal",
+      "section": "监测基本信息",
+      "subject": "报告期起",
+      "predicate": "日期",
+      "object": "2025-04-01",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": "主动监测期数据收集起始日"
+    },
+    {
+      "claim_id": "d3-025-c042",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "temporal",
+      "section": "监测基本信息",
+      "subject": "报告期止",
+      "predicate": "日期",
+      "object": "2025-06-30",
+      "normalized": {
+        "value": "2025-06-30"
+      },
+      "confidence": "high",
+      "notes": "主动监测期数据收集截止日"
+    },
+    {
+      "claim_id": "d3-025-c043",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "fact",
+      "section": "监测基本信息",
+      "subject": "数据汇集地",
+      "predicate": "地点",
+      "object": "泽川市杏林生物医药园",
+      "confidence": "high",
+      "notes": "园区药物警戒数据中心负责数据汇总"
+    },
+    {
+      "claim_id": "d3-025-c044",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "fact",
+      "section": "监测基本信息",
+      "subject": "编制主体",
+      "predicate": "编制单位",
+      "object": "宁澜制药有限公司药物警戒部门",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c045",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "temporal",
+      "section": "监测基本信息",
+      "subject": "说明书修订日期",
+      "predicate": "日期",
+      "object": "2025-06-20",
+      "normalized": {
+        "value": "2025-06-20"
+      },
+      "confidence": "high",
+      "notes": "v1.1修订版说明书发布日"
+    },
+    {
+      "claim_id": "d3-025-c046",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "temporal",
+      "section": "监测基本信息",
+      "subject": "初次批准日期",
+      "predicate": "日期",
+      "object": "2024-03-15",
+      "normalized": {
+        "value": "2024-03-15"
+      },
+      "confidence": "high",
+      "notes": "艾沙康特罗获批上市日"
+    },
+    {
+      "claim_id": "d3-025-c047",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "fact",
+      "section": "监测基本信息",
+      "subject": "监测性质",
+      "predicate": "监测期类型",
+      "object": "剂量修订后六个月主动监测期",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c048",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "numeric",
+      "section": "监测基本信息",
+      "subject": "药品有效期",
+      "predicate": "有效期",
+      "object": "24个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": "按批准贮存条件执行"
+    },
+    {
+      "claim_id": "d3-025-c049",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "fact",
+      "section": "监测基本信息",
+      "subject": "贮存温度",
+      "predicate": "允许贮存温度范围",
+      "object": "5℃至30℃",
+      "confidence": "high",
+      "notes": "超温贮存药品不得使用"
+    },
+    {
+      "claim_id": "d3-025-c050",
+      "doc_id": "d3-025",
+      "chunk_id": "d229314d-9857-41c7-817a-ea9d8badcdd1",
+      "claim_type": "fact",
+      "section": "监测基本信息",
+      "subject": "联系方式",
+      "predicate": "药物警戒报告接收邮箱",
+      "object": "pv@ninglan-pharma.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c051",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "summary",
+      "section": "监测结论与用药建议",
+      "subject": "报告期不良反应报告",
+      "predicate": "主要不良反应",
+      "object": "心悸、咽喉刺激、轻度震颤、头痛为主，未见新的重大安全信号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c052",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "procedure",
+      "section": "监测结论与用药建议",
+      "subject": "剂量合规建议",
+      "predicate": "v1.1说明书规定剂量方案",
+      "object": "每次180微克、每日两次，每日最大剂量360微克",
+      "confidence": "high",
+      "notes": "不得沿用每次240微克、每日两次的旧方案"
+    },
+    {
+      "claim_id": "d3-025-c053",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "numeric",
+      "section": "监测结论与用药建议",
+      "subject": "NL-120干粉吸入器",
+      "predicate": "报告期投诉数量",
+      "object": "42起",
+      "normalized": {
+        "value": "42",
+        "unit": "起"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c054",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "numeric",
+      "section": "监测结论与用药建议",
+      "subject": "NL-120干粉吸入器",
+      "predicate": "投诉占处方比例",
+      "object": "0.33%",
+      "normalized": {
+        "value": "0.33",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c055",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "procedure",
+      "section": "监测结论与用药建议",
+      "subject": "NL-120干粉吸入器",
+      "predicate": "装置使用宣教要点",
+      "object": "装药前保持装置水平、深而有力吸气、干布擦拭吸嘴禁止水洗",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c056",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "fact",
+      "section": "监测结论与用药建议",
+      "subject": "儿童用药",
+      "predicate": "适用年龄范围",
+      "object": "6岁及以上儿童可使用，6岁以下安全性尚未确立",
+      "confidence": "high",
+      "notes": "儿童单次维持剂量180微克，随访24周"
+    },
+    {
+      "claim_id": "d3-025-c057",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "numeric",
+      "section": "监测结论与用药建议",
+      "subject": "儿童用药",
+      "predicate": "儿童单次维持剂量",
+      "object": "180微克",
+      "normalized": {
+        "value": "180",
+        "unit": "微克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c058",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "relation",
+      "section": "监测结论与用药建议",
+      "subject": "药物相互作用提醒",
+      "predicate": "合并用药注意事项",
+      "object": "避免与非选择性β受体阻滞剂合用；与排钾利尿剂合用需监测血钾；与单胺氧化酶抑制剂合用需间隔至少14天",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c059",
+      "doc_id": "d3-025",
+      "chunk_id": "e5864b28-e4c3-4be8-a1f1-024c45ba1449",
+      "claim_type": "fact",
+      "section": "监测结论与用药建议",
+      "subject": "禁忌提醒",
+      "predicate": "禁忌情形",
+      "object": "对枸橼酸艾沙康特罗或任何辅料过敏者禁用；不用于急性哮喘发作的缓解；仅供吸入给药，不可口服",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c060",
+      "doc_id": "d3-025",
+      "chunk_id": "3b996f6e-6388-43f3-9c96-a218f612f225",
+      "claim_type": "numeric",
+      "section": "不良事件发生率",
+      "subject": "治疗组不良事件发生率",
+      "predicate": "发生率",
+      "object": "14.5%",
+      "normalized": {
+        "value": "14.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "47/324*100，以心悸、咽喉刺激、轻度震颤、头痛为主"
+    },
+    {
+      "claim_id": "d3-025-c061",
+      "doc_id": "d3-025",
+      "chunk_id": "3b996f6e-6388-43f3-9c96-a218f612f225",
+      "claim_type": "numeric",
+      "section": "不良事件发生率",
+      "subject": "治疗组心率加快≥20次/分发生率",
+      "predicate": "发生率",
+      "object": "2.8%",
+      "normalized": {
+        "value": "2.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "9/324*100，老年患者需监测心率"
+    },
+    {
+      "claim_id": "d3-025-c062",
+      "doc_id": "d3-025",
+      "chunk_id": "4194d73b-209a-4057-b2e1-19d555f0076c",
+      "claim_type": "fact",
+      "section": "声明",
+      "subject": "本表",
+      "predicate": "性质",
+      "object": "虚构语料，仅用于RAG评测",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c063",
+      "doc_id": "d3-025",
+      "chunk_id": "4194d73b-209a-4057-b2e1-19d555f0076c",
+      "claim_type": "fact",
+      "section": "声明",
+      "subject": "本表",
+      "predicate": "是否构成用药建议",
+      "object": "不构成用药建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-025-c064",
+      "doc_id": "d3-025",
+      "chunk_id": "4194d73b-209a-4057-b2e1-19d555f0076c",
+      "claim_type": "fact",
+      "section": "声明",
+      "subject": "所有机构、药品与数据",
+      "predicate": "真实性",
+      "object": "均为虚构",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

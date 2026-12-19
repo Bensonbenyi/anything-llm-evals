@@ -1,0 +1,1031 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d4-010",
+    "title": "纹叠实验结果明细表（v2.0，xlsx）：主实验、消融与延迟基准逐格数据",
+    "domain": "D4",
+    "sub_domain": "D4.3 评测方法与基准",
+    "format": "xlsx",
+    "doc_version": "v2.0",
+    "summary": "本表为纹叠实验结果明细表（v2.0，xlsx 格式），提供主实验、消融与延迟基准的逐格数据。表中所有提升/降幅均可由 Sheet1、Sheet2、Sheet3 的原始数值逐格复算，并与纹叠论文 v2.0（d4-007）、技术附录（d4-008）及沧简数据卡（d4-009）保持一致。",
+    "topics": [
+      "纹叠分块框架",
+      "沧简长文档检索评测基准",
+      "主实验结果",
+      "消融实验",
+      "延迟基准",
+      "Recall@5",
+      "nDCG@10",
+      "纹叠v2.0",
+      "参数对照",
+      "动态重叠",
+      "纹叠实验结果",
+      "复算说明",
+      "主实验",
+      "消融",
+      "数据一致性"
+    ],
+    "entities": [
+      {
+        "name": "纹叠",
+        "type": "product",
+        "aliases": [
+          "纹叠分块框架"
+        ]
+      },
+      {
+        "name": "沧简长文档检索评测基准",
+        "type": "publication",
+        "aliases": [
+          "沧简基准"
+        ]
+      },
+      {
+        "name": "蓝聿修",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "涂婉书",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "棠浦大学文本检索实验室",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "纹叠分块框架",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "《纹叠：中文长文档分块与重叠策略的系统性研究》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "断川",
+        "type": "term",
+        "aliases": [
+          "虚构开源分句器"
+        ]
+      },
+      {
+        "name": "沧简基准语料",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "纹叠论文v2.0",
+        "type": "publication",
+        "aliases": [
+          "d4-007"
+        ]
+      },
+      {
+        "name": "技术附录",
+        "type": "publication",
+        "aliases": [
+          "d4-008"
+        ]
+      },
+      {
+        "name": "沧简数据卡",
+        "type": "publication",
+        "aliases": [
+          "d4-009"
+        ]
+      },
+      {
+        "name": "Sheet1",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "Sheet2",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "Sheet3",
+        "type": "other",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "主实验结果表",
+        "chunk_ids": [
+          "4f5a8818-9f32-4134-be70-e253af84e0bb"
+        ]
+      },
+      {
+        "heading": "消融实验表",
+        "chunk_ids": [
+          "167d65bd-64c4-44ff-a590-c64fa52a8c70"
+        ]
+      },
+      {
+        "heading": "提升幅度复算列",
+        "chunk_ids": [
+          "51c08be3-bf34-460b-b55a-7f1946d9fc62"
+        ]
+      },
+      {
+        "heading": "延迟基准表",
+        "chunk_ids": [
+          "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9"
+        ]
+      },
+      {
+        "heading": "配置参数对照表",
+        "chunk_ids": [
+          "f36ad71c-150d-42da-9386-23b5af7ded40",
+          "0dfac35e-d083-4c14-991e-d37eab389cb9"
+        ]
+      },
+      {
+        "heading": "参数对照表",
+        "chunk_ids": [
+          "86c98528-2064-4f70-a827-f7276789d4d0"
+        ]
+      },
+      {
+        "heading": "消融实验结果表",
+        "chunk_ids": [
+          "e4a21172-0645-4948-8945-f4f0971c35ed"
+        ]
+      },
+      {
+        "heading": "实验执行机构",
+        "chunk_ids": [
+          "9cbc5ac2-0da8-4e73-80c1-a33bda1b3d5f"
+        ]
+      },
+      {
+        "heading": "复算说明",
+        "chunk_ids": [
+          "f243200a-283f-48f6-bf78-f75958fae918"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d4-010-c001",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "固定窗口基线（固定512 token分块、无重叠）",
+      "predicate": "Recall@5",
+      "object": "65.1%",
+      "normalized": {
+        "value": "65.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c002",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "固定窗口基线（固定512 token分块、无重叠）",
+      "predicate": "nDCG@10",
+      "object": "54.9%",
+      "normalized": {
+        "value": "54.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c003",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "固定窗口基线（固定512 token分块、无重叠）",
+      "predicate": "MRR",
+      "object": "48.2%",
+      "normalized": {
+        "value": "48.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c004",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "固定窗口基线（固定512 token分块、无重叠）",
+      "predicate": "Recall@100",
+      "object": "88.3%",
+      "normalized": {
+        "value": "88.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c005",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "纹叠v1.0配置（固定64 token重叠）",
+      "predicate": "Recall@5",
+      "object": "68.2%",
+      "normalized": {
+        "value": "68.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c006",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "纹叠v1.0配置（固定64 token重叠）",
+      "predicate": "nDCG@10",
+      "object": "57.4%",
+      "normalized": {
+        "value": "57.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c007",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "fact",
+      "section": "主实验结果表",
+      "subject": "纹叠v1.0配置",
+      "predicate": "Recall@100 与 MRR 记录情况",
+      "object": "该版本未记录此指标（表中以—表示）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c008",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "纹叠v2.0配置（句界对齐的动态重叠，64–128 token）",
+      "predicate": "Recall@5",
+      "object": "70.6%",
+      "normalized": {
+        "value": "70.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c009",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "纹叠v2.0配置（句界对齐的动态重叠，64–128 token）",
+      "predicate": "nDCG@10",
+      "object": "59.8%",
+      "normalized": {
+        "value": "59.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c010",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "纹叠v2.0配置（句界对齐的动态重叠，64–128 token）",
+      "predicate": "MRR",
+      "object": "52.3%",
+      "normalized": {
+        "value": "52.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c011",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "numeric",
+      "section": "主实验结果表",
+      "subject": "纹叠v2.0配置（句界对齐的动态重叠，64–128 token）",
+      "predicate": "Recall@100",
+      "object": "91.2%",
+      "normalized": {
+        "value": "91.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c012",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "fact",
+      "section": "主实验结果表",
+      "subject": "纹叠v2.0配置主实验结果",
+      "predicate": "结果复核人",
+      "object": "蓝聿修（涂婉书审定）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c013",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "fact",
+      "section": "主实验结果表",
+      "subject": "主实验数据来源",
+      "predicate": "所用基准与测试集规模",
+      "object": "沧简长文档检索评测基准 v2.0 测试集（2800条查询）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c014",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "fact",
+      "section": "主实验结果表",
+      "subject": "主实验设置",
+      "predicate": "检索编码器与随机种子",
+      "object": "检索编码器冻结使用；随机种子42",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c015",
+      "doc_id": "d4-010",
+      "chunk_id": "4f5a8818-9f32-4134-be70-e253af84e0bb",
+      "claim_type": "fact",
+      "section": "主实验结果表",
+      "subject": "纹叠v2.0配置（本文）",
+      "predicate": "重叠策略",
+      "object": "句界对齐的动态重叠（64–128 token）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c016",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "numeric",
+      "section": "延迟基准表",
+      "subject": "固定窗口基线",
+      "predicate": "P95端到端延迟",
+      "object": "386 ms",
+      "normalized": {
+        "value": "386",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c017",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "numeric",
+      "section": "延迟基准表",
+      "subject": "纹叠v1.0配置",
+      "predicate": "P95端到端延迟",
+      "object": "412 ms",
+      "normalized": {
+        "value": "412",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c018",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "numeric",
+      "section": "延迟基准表",
+      "subject": "纹叠v2.0配置（本文）",
+      "predicate": "P95端到端延迟",
+      "object": "428 ms",
+      "normalized": {
+        "value": "428",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c019",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "numeric",
+      "section": "延迟基准表",
+      "subject": "纹叠v1.0配置",
+      "predicate": "较固定基线增幅",
+      "object": "6.7%",
+      "normalized": {
+        "value": "6.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c020",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "numeric",
+      "section": "延迟基准表",
+      "subject": "纹叠v2.0配置（本文）",
+      "predicate": "较固定基线增幅",
+      "object": "10.9%",
+      "normalized": {
+        "value": "10.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c021",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "numeric",
+      "section": "延迟基准表",
+      "subject": "纹叠v2.0配置（本文）",
+      "predicate": "较v1.0配置增幅",
+      "object": "3.9%",
+      "normalized": {
+        "value": "3.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c022",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "fact",
+      "section": "延迟基准表",
+      "subject": "纹叠v2.0配置（本文）",
+      "predicate": "延迟开销分布",
+      "object": "查询阶段零额外开销，开销集中在索引阶段",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c023",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "fact",
+      "section": "延迟基准表",
+      "subject": "延迟测量环境",
+      "predicate": "部署方式与延迟记录口径",
+      "object": "索引服务与检索服务分离部署，延迟统一记录P95",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c024",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "numeric",
+      "section": "延迟基准表",
+      "subject": "纹叠分块框架",
+      "predicate": "索引阶段预处理耗时",
+      "object": "96 ms/千文档",
+      "normalized": {
+        "value": "96",
+        "unit": "ms/千文档"
+      },
+      "confidence": "high",
+      "notes": "表注"
+    },
+    {
+      "claim_id": "d4-010-c025",
+      "doc_id": "d4-010",
+      "chunk_id": "c3127c03-a730-4ffa-bb8c-db5e76ba3ae9",
+      "claim_type": "numeric",
+      "section": "延迟基准表",
+      "subject": "纹叠分块框架",
+      "predicate": "批量索引每批文档数",
+      "object": "1000文档",
+      "normalized": {
+        "value": "1000",
+        "unit": "文档"
+      },
+      "confidence": "high",
+      "notes": "表注"
+    },
+    {
+      "claim_id": "d4-010-c026",
+      "doc_id": "d4-010",
+      "chunk_id": "0dfac35e-d083-4c14-991e-d37eab389cb9",
+      "claim_type": "numeric",
+      "section": "配置参数对照表",
+      "subject": "Recall@5：v2.0较固定基线",
+      "predicate": "提升结果",
+      "object": "5.5 个百分点",
+      "normalized": {
+        "value": "5.5",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c027",
+      "doc_id": "d4-010",
+      "chunk_id": "0dfac35e-d083-4c14-991e-d37eab389cb9",
+      "claim_type": "numeric",
+      "section": "配置参数对照表",
+      "subject": "Recall@5：v2.0较v1.0配置",
+      "predicate": "提升结果",
+      "object": "2.4 个百分点",
+      "normalized": {
+        "value": "2.4",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c028",
+      "doc_id": "d4-010",
+      "chunk_id": "0dfac35e-d083-4c14-991e-d37eab389cb9",
+      "claim_type": "numeric",
+      "section": "配置参数对照表",
+      "subject": "nDCG@10：v2.0较固定基线",
+      "predicate": "提升结果",
+      "object": "4.9 个百分点",
+      "normalized": {
+        "value": "4.9",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c029",
+      "doc_id": "d4-010",
+      "chunk_id": "0dfac35e-d083-4c14-991e-d37eab389cb9",
+      "claim_type": "numeric",
+      "section": "配置参数对照表",
+      "subject": "MRR：v2.0较固定基线",
+      "predicate": "提升结果",
+      "object": "4.1 个百分点",
+      "normalized": {
+        "value": "4.1",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c030",
+      "doc_id": "d4-010",
+      "chunk_id": "0dfac35e-d083-4c14-991e-d37eab389cb9",
+      "claim_type": "numeric",
+      "section": "配置参数对照表",
+      "subject": "Recall@100：v2.0较固定基线",
+      "predicate": "提升结果",
+      "object": "2.9 个百分点",
+      "normalized": {
+        "value": "2.9",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c031",
+      "doc_id": "d4-010",
+      "chunk_id": "0dfac35e-d083-4c14-991e-d37eab389cb9",
+      "claim_type": "numeric",
+      "section": "配置参数对照表",
+      "subject": "消融：移除动态重叠",
+      "predicate": "Recall@5降幅",
+      "object": "1.7 个百分点",
+      "normalized": {
+        "value": "1.7",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c032",
+      "doc_id": "d4-010",
+      "chunk_id": "0dfac35e-d083-4c14-991e-d37eab389cb9",
+      "claim_type": "numeric",
+      "section": "配置参数对照表",
+      "subject": "消融：移除句界对齐",
+      "predicate": "Recall@5降幅",
+      "object": "1.2 个百分点",
+      "normalized": {
+        "value": "1.2",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c033",
+      "doc_id": "d4-010",
+      "chunk_id": "0dfac35e-d083-4c14-991e-d37eab389cb9",
+      "claim_type": "numeric",
+      "section": "配置参数对照表",
+      "subject": "测试集查询数：v2.0较v1.0",
+      "predicate": "增加结果",
+      "object": "400 条",
+      "normalized": {
+        "value": "400",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c034",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "relation",
+      "section": "参数对照表",
+      "subject": "纹叠重叠策略（v1.0→v2.0）",
+      "predicate": "取值变化",
+      "object": "v1.0为固定64 token重叠，v2.0为句界对齐的动态重叠（64–128 token，增益评分驱动）",
+      "normalized": {
+        "value": "64-128",
+        "unit": "token"
+      },
+      "confidence": "high",
+      "notes": "对应变更C1"
+    },
+    {
+      "claim_id": "d4-010-c035",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠测试集查询数（v2.0）",
+      "predicate": "取值",
+      "object": "2800条（新增400条跨领域查询）",
+      "normalized": {
+        "value": "2800",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": "对应变更C2；v1.0为2400条"
+    },
+    {
+      "claim_id": "d4-010-c036",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠测试集查询数（v1.0）",
+      "predicate": "取值",
+      "object": "2400条",
+      "normalized": {
+        "value": "2400",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c037",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠动态重叠窗口（v2.0）",
+      "predicate": "取值范围",
+      "object": "下限64 token、上限128 token",
+      "normalized": {
+        "value": "64-128",
+        "unit": "token"
+      },
+      "confidence": "high",
+      "notes": "仅v2.0"
+    },
+    {
+      "claim_id": "d4-010-c038",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠增益评分阈值（v2.0）",
+      "predicate": "取值",
+      "object": "0.15",
+      "normalized": {
+        "value": "0.15"
+      },
+      "confidence": "high",
+      "notes": "仅v2.0"
+    },
+    {
+      "claim_id": "d4-010-c039",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠目标分块长度",
+      "predicate": "v1.0与v2.0取值",
+      "object": "512 token（未变更）",
+      "normalized": {
+        "value": "512",
+        "unit": "token"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c040",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "fact",
+      "section": "参数对照表",
+      "subject": "纹叠超短文档处理",
+      "predicate": "策略",
+      "object": "<256 token不切分、不重叠（v1.0与v2.0未变更）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c041",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠检索编码器参数量（冻结使用）",
+      "predicate": "取值",
+      "object": "110000000个（v1.0与v2.0未变更）",
+      "normalized": {
+        "value": "110000000",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c042",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠沧简基准语料",
+      "predicate": "规模",
+      "object": "120000篇、平均3200字、8个领域子集（语料未变，仅测试集扩充）",
+      "normalized": {
+        "value": "120000",
+        "unit": "篇"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c043",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠批量索引",
+      "predicate": "每批文档数",
+      "object": "1000文档（v1.0与v2.0未变更）",
+      "normalized": {
+        "value": "1000",
+        "unit": "文档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c044",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠实验随机种子",
+      "predicate": "取值",
+      "object": "42（v1.0与v2.0未变更）",
+      "normalized": {
+        "value": "42"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c045",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠索引阶段预处理耗时",
+      "predicate": "取值",
+      "object": "96 ms/千文档（v1.0与v2.0未变更）",
+      "normalized": {
+        "value": "96",
+        "unit": "ms/千文档"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c046",
+      "doc_id": "d4-010",
+      "chunk_id": "86c98528-2064-4f70-a827-f7276789d4d0",
+      "claim_type": "numeric",
+      "section": "参数对照表",
+      "subject": "纹叠开发集查询数",
+      "predicate": "取值",
+      "object": "1600条（v1.0与v2.0未变更）",
+      "normalized": {
+        "value": "1600",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c047",
+      "doc_id": "d4-010",
+      "chunk_id": "e4a21172-0645-4948-8945-f4f0971c35ed",
+      "claim_type": "numeric",
+      "section": "消融实验结果表",
+      "subject": "纹叠v2.0完整配置（对照）",
+      "predicate": "Recall@5",
+      "object": "70.6%",
+      "normalized": {
+        "value": "70.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "句界对齐的动态重叠，增益评分阈值0.15"
+    },
+    {
+      "claim_id": "d4-010-c048",
+      "doc_id": "d4-010",
+      "chunk_id": "e4a21172-0645-4948-8945-f4f0971c35ed",
+      "claim_type": "numeric",
+      "section": "消融实验结果表",
+      "subject": "纹叠消融：移除动态重叠（退化为固定64 token重叠）",
+      "predicate": "Recall@5",
+      "object": "68.9%，较完整配置降幅1.7个百分点",
+      "normalized": {
+        "value": "68.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "v1.0→v2.0消融项之一，对应C1变更"
+    },
+    {
+      "claim_id": "d4-010-c049",
+      "doc_id": "d4-010",
+      "chunk_id": "e4a21172-0645-4948-8945-f4f0971c35ed",
+      "claim_type": "numeric",
+      "section": "消融实验结果表",
+      "subject": "纹叠消融：移除句界对齐（退化为词级切分）",
+      "predicate": "Recall@5",
+      "object": "69.4%，较完整配置降幅1.2个百分点",
+      "normalized": {
+        "value": "69.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "基于虚构开源分句器“断川”的句法切分器被旁路"
+    },
+    {
+      "claim_id": "d4-010-c050",
+      "doc_id": "d4-010",
+      "chunk_id": "e4a21172-0645-4948-8945-f4f0971c35ed",
+      "claim_type": "fact",
+      "section": "消融实验结果表",
+      "subject": "纹叠消融：移除增益评分（退化为均匀重叠）",
+      "predicate": "Recall@5 明细数值依据",
+      "object": "见纹叠论文v2.0正文消融一节，明细数值以论文正文为准；为v2.0新增的第4项消融",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c051",
+      "doc_id": "d4-010",
+      "chunk_id": "e4a21172-0645-4948-8945-f4f0971c35ed",
+      "claim_type": "fact",
+      "section": "消融实验结果表",
+      "subject": "纹叠消融项数量",
+      "predicate": "版本差异",
+      "object": "v1.0为3项消融（去重叠、去句界对齐、换分句器），v2.0扩充为4项",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c052",
+      "doc_id": "d4-010",
+      "chunk_id": "9cbc5ac2-0da8-4e73-80c1-a33bda1b3d5f",
+      "claim_type": "fact",
+      "section": "实验执行机构",
+      "subject": "纹叠实验执行机构",
+      "predicate": "名称",
+      "object": "棠浦大学文本检索实验室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c053",
+      "doc_id": "d4-010",
+      "chunk_id": "9cbc5ac2-0da8-4e73-80c1-a33bda1b3d5f",
+      "claim_type": "relation",
+      "section": "实验执行机构",
+      "subject": "纹叠实验作者",
+      "predicate": "角色",
+      "object": "第一作者蓝聿修，通讯作者涂婉书",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c054",
+      "doc_id": "d4-010",
+      "chunk_id": "f243200a-283f-48f6-bf78-f75958fae918",
+      "claim_type": "fact",
+      "section": "复算说明",
+      "subject": "纹叠实验结果明细表（v2.0）",
+      "predicate": "所有提升/降幅的复算依据",
+      "object": "可由Sheet1、Sheet2、Sheet3的原始数值逐格复算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c055",
+      "doc_id": "d4-010",
+      "chunk_id": "f243200a-283f-48f6-bf78-f75958fae918",
+      "claim_type": "relation",
+      "section": "复算说明",
+      "subject": "纹叠实验结果明细表（v2.0）",
+      "predicate": "与纹叠论文v2.0（d4-007）的关系",
+      "object": "保持一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c056",
+      "doc_id": "d4-010",
+      "chunk_id": "f243200a-283f-48f6-bf78-f75958fae918",
+      "claim_type": "relation",
+      "section": "复算说明",
+      "subject": "纹叠实验结果明细表（v2.0）",
+      "predicate": "与技术附录（d4-008）的关系",
+      "object": "保持一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-010-c057",
+      "doc_id": "d4-010",
+      "chunk_id": "f243200a-283f-48f6-bf78-f75958fae918",
+      "claim_type": "relation",
+      "section": "复算说明",
+      "subject": "纹叠实验结果明细表（v2.0）",
+      "predicate": "与沧简数据卡（d4-009）的关系",
+      "object": "保持一致",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

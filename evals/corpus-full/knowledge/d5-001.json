@@ -1,0 +1,1174 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d5-001",
+    "title": "《雾港旧信》（初版 v1.0）全文",
+    "domain": "D5",
+    "sub_domain": "D5.1 长篇小说",
+    "format": "pdf",
+    "doc_version": "v1.0",
+    "summary": "长篇小说《雾港旧信》中段内容：闻岸归乡后对五封未拆旧信进行归档、编号与拆封，从旧信一号发现接头记录式的线索，走访灯塔街，接触灯塔看守人家族后人覃照棠，对照灯塔值班记录与旧信，发现 1989 年雾季灯塔耗油异常、值夜者两人等疑点，并引出 1993 年搬运工失踪旧案。",
+    "topics": [
+      "悬疑长篇小说",
+      "旧信线索",
+      "雾港祖宅",
+      "产权纠葛",
+      "三重物证",
+      "旧信归档与拆封",
+      "灯塔看守人家族",
+      "1989 年值班记录",
+      "口述、记录、信文交叉归档",
+      "搬运工失踪案",
+      "雾港旧信",
+      "1993 年失踪案",
+      "灯塔值夜",
+      "夹墙纸灰",
+      "覃家调离",
+      "老港停用",
+      "未寄出的回信",
+      "封墙归档",
+      "初版附记",
+      "出版信息",
+      "虚构声明"
+    ],
+    "entities": [
+      {
+        "name": "裴叙白",
+        "type": "person",
+        "aliases": [
+          "雾中渡者"
+        ]
+      },
+      {
+        "name": "汀洲文汇出版社",
+        "type": "organization",
+        "aliases": [
+          "汀洲文汇出版传媒有限公司"
+        ]
+      },
+      {
+        "name": "《雾港旧信》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "闻岸",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "雾港",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "灯塔街十七号",
+        "type": "location",
+        "aliases": [
+          "覃家旧宅"
+        ]
+      },
+      {
+        "name": "潮声巷邮局旧址",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "三号码头仓库",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "覃照棠",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "雾港灯塔",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "覃家",
+        "type": "organization",
+        "aliases": [
+          "灯塔看守人的家族"
+        ]
+      },
+      {
+        "name": "覃照棠的父亲",
+        "type": "person",
+        "aliases": [
+          "父亲"
+        ]
+      },
+      {
+        "name": "潮声巷邮局",
+        "type": "location",
+        "aliases": [
+          "潮声巷邮局旧址"
+        ]
+      },
+      {
+        "name": "旧信",
+        "type": "term",
+        "aliases": [
+          "五封旧信"
+        ]
+      },
+      {
+        "name": "雾港旧信",
+        "type": "publication",
+        "aliases": [
+          "本书"
+        ]
+      },
+      {
+        "name": "潮线之下",
+        "type": "publication",
+        "aliases": [
+          "2016年首部短篇集"
+        ]
+      },
+      {
+        "name": "旧信五号",
+        "type": "term",
+        "aliases": [
+          "第五封"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2023-08-12",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "初版 v1.0"
+    },
+    "sections": [
+      {
+        "heading": "卷首与版本页",
+        "chunk_ids": [
+          "d56f0b5c-9dd7-444d-887b-1401f28e326e"
+        ]
+      },
+      {
+        "heading": "第一章《回港的渡船》",
+        "chunk_ids": [
+          "7fa4abba-9ec6-4cd7-a0f8-5d4646603d2a"
+        ]
+      },
+      {
+        "heading": "第二章《十七号的钥匙》",
+        "chunk_ids": [
+          "7fa4abba-9ec6-4cd7-a0f8-5d4646603d2a"
+        ]
+      },
+      {
+        "heading": "第三章《夹墙》",
+        "chunk_ids": [
+          "6c13499d-7447-4509-93fa-8f0974ae220f"
+        ]
+      },
+      {
+        "heading": "第四章《不拆的信》",
+        "chunk_ids": [
+          "85481b1c-053d-4765-83e1-4558d59fd9f0"
+        ]
+      },
+      {
+        "heading": "第五章《第一封旧信》",
+        "chunk_ids": [
+          "85481b1c-053d-4765-83e1-4558d59fd9f0"
+        ]
+      },
+      {
+        "heading": "第六章《隔湾的灯》",
+        "chunk_ids": [
+          "85481b1c-053d-4765-83e1-4558d59fd9f0",
+          "dc380bd1-e263-4e57-ba4a-62dd240fdb05"
+        ]
+      },
+      {
+        "heading": "第七章《灯塔街的住户》",
+        "chunk_ids": [
+          "dc380bd1-e263-4e57-ba4a-62dd240fdb05"
+        ]
+      },
+      {
+        "heading": "第八章《覃照棠》",
+        "chunk_ids": [
+          "dc380bd1-e263-4e57-ba4a-62dd240fdb05"
+        ]
+      },
+      {
+        "heading": "第九章《值班记录》",
+        "chunk_ids": [
+          "dc380bd1-e263-4e57-ba4a-62dd240fdb05",
+          "2d207a93-4bd6-4c79-9b88-5036b89e4814"
+        ]
+      },
+      {
+        "heading": "第十章《雾散之前》",
+        "chunk_ids": [
+          "2d207a93-4bd6-4c79-9b88-5036b89e4814"
+        ]
+      },
+      {
+        "heading": "第十一章《搬运工失踪案》",
+        "chunk_ids": [
+          "2d207a93-4bd6-4c79-9b88-5036b89e4814"
+        ]
+      },
+      {
+        "heading": "第十二章《夹墙里的纸灰》",
+        "chunk_ids": [
+          "e5a09b35-8e77-4416-869e-0ffe1c4ac761"
+        ]
+      },
+      {
+        "heading": "第十三至十八章：纸灰与未寄出的回信",
+        "chunk_ids": [
+          "e5a09b35-8e77-4416-869e-0ffe1c4ac761"
+        ]
+      },
+      {
+        "heading": "第十三章《被烧掉的信》",
+        "chunk_ids": [
+          "e5a09b35-8e77-4416-869e-0ffe1c4ac761"
+        ]
+      },
+      {
+        "heading": "第十四章《两个人值夜》",
+        "chunk_ids": [
+          "e5a09b35-8e77-4416-869e-0ffe1c4ac761",
+          "d9e36e0d-2681-4acb-9456-90afcd26deda"
+        ]
+      },
+      {
+        "heading": "第十五章《调离》",
+        "chunk_ids": [
+          "d9e36e0d-2681-4acb-9456-90afcd26deda"
+        ]
+      },
+      {
+        "heading": "第十六章《老港停用》",
+        "chunk_ids": [
+          "d9e36e0d-2681-4acb-9456-90afcd26deda"
+        ]
+      },
+      {
+        "heading": "第十七章《父亲的那本笔记》",
+        "chunk_ids": [
+          "d9e36e0d-2681-4acb-9456-90afcd26deda"
+        ]
+      },
+      {
+        "heading": "第十八章《未寄出的回信》",
+        "chunk_ids": [
+          "20ec6d97-153f-406e-9d60-8ca83e52d940"
+        ]
+      },
+      {
+        "heading": "尾声：雾未散",
+        "chunk_ids": [
+          "20ec6d97-153f-406e-9d60-8ca83e52d940"
+        ]
+      },
+      {
+        "heading": "初版附记",
+        "chunk_ids": [
+          "c81d1e17-603b-4d87-850e-a476089e4851"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d5-001-c001",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "relation",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》",
+      "predicate": "作者",
+      "object": "裴叙白（笔名：雾中渡者）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c002",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "relation",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》",
+      "predicate": "出版社",
+      "object": "汀洲文汇出版社",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c003",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "temporal",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》",
+      "predicate": "出版日期",
+      "object": "2023-08-12",
+      "normalized": {
+        "value": "2023-08-12"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c004",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "fact",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》",
+      "predicate": "体裁",
+      "object": "悬疑长篇小说，单线叙事加插叙旧信",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c005",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "numeric",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》（初版 v1.0）",
+      "predicate": "全书正文章数",
+      "object": "18 章",
+      "normalized": {
+        "value": "18",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": "另附尾声"
+    },
+    {
+      "claim_id": "d5-001-c006",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "numeric",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》（初版 v1.0）",
+      "predicate": "正文篇幅",
+      "object": "约 268000 字",
+      "normalized": {
+        "value": "268000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c007",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "numeric",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》",
+      "predicate": "信件数量",
+      "object": "5 封",
+      "normalized": {
+        "value": "5",
+        "unit": "封"
+      },
+      "confidence": "high",
+      "notes": "编号自旧信一号至旧信五号"
+    },
+    {
+      "claim_id": "d5-001-c008",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "temporal",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》中的旧信",
+      "predicate": "寄出年份与地点",
+      "object": "1989 年自雾港潮声巷邮局旧址寄出",
+      "normalized": {
+        "value": "1989",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "收信地址为灯塔街十七号"
+    },
+    {
+      "claim_id": "d5-001-c009",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "fact",
+      "section": "卷首与版本页",
+      "subject": "《雾港旧信》",
+      "predicate": "贯穿全书的三重物证",
+      "object": "信封上的邮戳、墙内的纸灰、值班记录上的涂改",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c010",
+      "doc_id": "d5-001",
+      "chunk_id": "d56f0b5c-9dd7-444d-887b-1401f28e326e",
+      "claim_type": "fact",
+      "section": "卷首与版本页",
+      "subject": "雾港",
+      "predicate": "性质",
+      "object": "虚构的南岭省滨海小城，多雾，老港区与灯塔隔湾相望",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c011",
+      "doc_id": "d5-001",
+      "chunk_id": "7fa4abba-9ec6-4cd7-a0f8-5d4646603d2a",
+      "claim_type": "fact",
+      "section": "第一章《回港的渡船》",
+      "subject": "闻岸",
+      "predicate": "年龄与职业",
+      "object": "42 岁，职业是报纸资料室管理员",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c012",
+      "doc_id": "d5-001",
+      "chunk_id": "7fa4abba-9ec6-4cd7-a0f8-5d4646603d2a",
+      "claim_type": "fact",
+      "section": "第二章《十七号的钥匙》",
+      "subject": "灯塔街十七号",
+      "predicate": "归属",
+      "object": "覃家旧宅，如今归属闻岸家族",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c013",
+      "doc_id": "d5-001",
+      "chunk_id": "7fa4abba-9ec6-4cd7-a0f8-5d4646603d2a",
+      "claim_type": "fact",
+      "section": "第二章《十七号的钥匙》",
+      "subject": "闻岸",
+      "predicate": "发现异常的位置",
+      "object": "西厢房同一面墙，敲东半边是实音，敲西半边是空响",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c014",
+      "doc_id": "d5-001",
+      "chunk_id": "6c13499d-7447-4509-93fa-8f0974ae220f",
+      "claim_type": "fact",
+      "section": "第三章《夹墙》",
+      "subject": "闻岸撬开夹墙后发现",
+      "predicate": "发现物",
+      "object": "一只铁皮盒，装着五封旧信，信封完整，邮戳年份为 1989 年，寄自潮声巷邮局旧址，收信人是灯塔街十七号的旧住户",
+      "confidence": "high",
+      "notes": "信没有拆过"
+    },
+    {
+      "claim_id": "d5-001-c015",
+      "doc_id": "d5-001",
+      "chunk_id": "6c13499d-7447-4509-93fa-8f0974ae220f",
+      "claim_type": "fact",
+      "section": "第三章《夹墙》",
+      "subject": "夹墙内旧信信封上的字迹",
+      "predicate": "与何物相同",
+      "object": "与父亲留下的一本旧笔记一模一样",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c016",
+      "doc_id": "d5-001",
+      "chunk_id": "85481b1c-053d-4765-83e1-4558d59fd9f0",
+      "claim_type": "numeric",
+      "section": "第四章《不拆的信》",
+      "subject": "闻岸",
+      "predicate": "拍照、编号、建立索引的旧信数量",
+      "object": "五封",
+      "normalized": {
+        "value": "5",
+        "unit": "封"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c017",
+      "doc_id": "d5-001",
+      "chunk_id": "85481b1c-053d-4765-83e1-4558d59fd9f0",
+      "claim_type": "fact",
+      "section": "第四章《不拆的信》",
+      "subject": "闻岸",
+      "predicate": "工作守则内容",
+      "object": "先归档，后拆封；先核对，后推断；不确定的事，一律记为存疑",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c018",
+      "doc_id": "d5-001",
+      "chunk_id": "85481b1c-053d-4765-83e1-4558d59fd9f0",
+      "claim_type": "fact",
+      "section": "第五章《第一封旧信》",
+      "subject": "旧信一号",
+      "predicate": "收信对象",
+      "object": "十七号的人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c019",
+      "doc_id": "d5-001",
+      "chunk_id": "85481b1c-053d-4765-83e1-4558d59fd9f0",
+      "claim_type": "fact",
+      "section": "第五章《第一封旧信》",
+      "subject": "闻岸",
+      "predicate": "对旧信一号性质的判断",
+      "object": "不是家书，更像是一份用家常语气写成的接头记录",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c020",
+      "doc_id": "d5-001",
+      "chunk_id": "85481b1c-053d-4765-83e1-4558d59fd9f0",
+      "claim_type": "fact",
+      "section": "第五章《第一封旧信》",
+      "subject": "旧信一号",
+      "predicate": "末尾被水渍晕开后仅可辨的两字",
+      "object": "等我",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c021",
+      "doc_id": "d5-001",
+      "chunk_id": "dc380bd1-e263-4e57-ba4a-62dd240fdb05",
+      "claim_type": "fact",
+      "section": "第七章《灯塔街的住户》",
+      "subject": "覃家",
+      "predicate": "在雾港守灯的代数及家族规矩",
+      "object": "守了三代灯，'雾越大，灯越要亮'是覃家的规矩",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c022",
+      "doc_id": "d5-001",
+      "chunk_id": "dc380bd1-e263-4e57-ba4a-62dd240fdb05",
+      "claim_type": "relation",
+      "section": "第八章《覃照棠》",
+      "subject": "覃照棠",
+      "predicate": "身份",
+      "object": "雾港灯塔看守人的孙女",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c023",
+      "doc_id": "d5-001",
+      "chunk_id": "dc380bd1-e263-4e57-ba4a-62dd240fdb05",
+      "claim_type": "temporal",
+      "section": "第八章《覃照棠》",
+      "subject": "覃照棠的父亲",
+      "predicate": "接任灯塔看守的年份",
+      "object": "1989 年",
+      "normalized": {
+        "value": "1989",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "恰是旧信寄出的同一年"
+    },
+    {
+      "claim_id": "d5-001-c024",
+      "doc_id": "d5-001",
+      "chunk_id": "dc380bd1-e263-4e57-ba4a-62dd240fdb05",
+      "claim_type": "fact",
+      "section": "第八章《覃照棠》",
+      "subject": "覃照棠",
+      "predicate": "见到五封旧信时说出的关键引语",
+      "object": "有些信寄出去，就再没人敢拆。",
+      "confidence": "high",
+      "notes": "全书的关键引语"
+    },
+    {
+      "claim_id": "d5-001-c025",
+      "doc_id": "d5-001",
+      "chunk_id": "dc380bd1-e263-4e57-ba4a-62dd240fdb05",
+      "claim_type": "fact",
+      "section": "第八章《覃照棠》",
+      "subject": "覃照棠父亲晚年反复擦拭的空铁皮盒",
+      "predicate": "盒盖上写的字",
+      "object": "十七号",
+      "confidence": "high",
+      "notes": "那正是旧信原本应该收留的地方"
+    },
+    {
+      "claim_id": "d5-001-c026",
+      "doc_id": "d5-001",
+      "chunk_id": "2d207a93-4bd6-4c79-9b88-5036b89e4814",
+      "claim_type": "fact",
+      "section": "第九章《值班记录》",
+      "subject": "旧信二号至四号提及的内容",
+      "predicate": "与 1989 年夜班记录的对应关系",
+      "object": "'夜航''卸货''三号灯位'与 1989 年某些异常的夜班记录对应",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c027",
+      "doc_id": "d5-001",
+      "chunk_id": "2d207a93-4bd6-4c79-9b88-5036b89e4814",
+      "claim_type": "numeric",
+      "section": "第九章《值班记录》",
+      "subject": "异常夜晚的灯塔耗油量",
+      "predicate": "与平常耗油量的比值",
+      "object": "几乎是平常的两倍",
+      "normalized": {
+        "value": "2",
+        "unit": "倍"
+      },
+      "confidence": "high",
+      "notes": "灯亮得过久，亮得不像一盏普通的灯"
+    },
+    {
+      "claim_id": "d5-001-c028",
+      "doc_id": "d5-001",
+      "chunk_id": "2d207a93-4bd6-4c79-9b88-5036b89e4814",
+      "claim_type": "fact",
+      "section": "第九章《值班记录》",
+      "subject": "异常几个夜晚的值夜者",
+      "predicate": "人数及姓名记录情况",
+      "object": "不是一个人，而是两个人，其中一人的名字被水渍与涂改抹去",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c029",
+      "doc_id": "d5-001",
+      "chunk_id": "2d207a93-4bd6-4c79-9b88-5036b89e4814",
+      "claim_type": "fact",
+      "section": "第十章《雾散之前》",
+      "subject": "覃照棠引述的家族口述",
+      "predicate": "内容",
+      "object": "雾散之前，灯不能灭",
+      "confidence": "high",
+      "notes": "原是看守人的行话"
+    },
+    {
+      "claim_id": "d5-001-c030",
+      "doc_id": "d5-001",
+      "chunk_id": "2d207a93-4bd6-4c79-9b88-5036b89e4814",
+      "claim_type": "procedure",
+      "section": "第十章《雾散之前》",
+      "subject": "闻岸",
+      "predicate": "交叉归档的判定规则",
+      "object": "三个来源排成三列，凡有两列以上吻合的条目记为'可确认'，只有单列的记为'存疑'",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c031",
+      "doc_id": "d5-001",
+      "chunk_id": "2d207a93-4bd6-4c79-9b88-5036b89e4814",
+      "claim_type": "temporal",
+      "section": "第十一章《搬运工失踪案》",
+      "subject": "雾港搬运工失踪案",
+      "predicate": "发生年份与破案状态",
+      "object": "1993 年发生，至今未破",
+      "normalized": {
+        "value": "1993",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c032",
+      "doc_id": "d5-001",
+      "chunk_id": "20a01af8-ce8c-4d74-bae9-57b4050d0d2b",
+      "claim_type": "temporal",
+      "section": "时间线梳理",
+      "subject": "旧信寄出年份",
+      "predicate": "寄出时间",
+      "object": "1989 年",
+      "normalized": {
+        "value": "1989",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c033",
+      "doc_id": "d5-001",
+      "chunk_id": "20a01af8-ce8c-4d74-bae9-57b4050d0d2b",
+      "claim_type": "temporal",
+      "section": "时间线梳理",
+      "subject": "雾港失踪案",
+      "predicate": "案发年份",
+      "object": "1993 年",
+      "normalized": {
+        "value": "1993",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c034",
+      "doc_id": "d5-001",
+      "chunk_id": "20a01af8-ce8c-4d74-bae9-57b4050d0d2b",
+      "claim_type": "numeric",
+      "section": "时间线梳理",
+      "subject": "旧信寄出与失踪案案发之间的间隔",
+      "predicate": "时间间隔",
+      "object": "4 年",
+      "normalized": {
+        "value": "4",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c035",
+      "doc_id": "d5-001",
+      "chunk_id": "20a01af8-ce8c-4d74-bae9-57b4050d0d2b",
+      "claim_type": "fact",
+      "section": "时间线梳理",
+      "subject": "1993 年失踪案之后",
+      "predicate": "被调离雾港的家族",
+      "object": "灯塔看守家族",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c036",
+      "doc_id": "d5-001",
+      "chunk_id": "e5a09b35-8e77-4416-869e-0ffe1c4ac761",
+      "claim_type": "fact",
+      "section": "第十二章《夹墙里的纸灰》",
+      "subject": "灯塔街十七号的夹墙",
+      "predicate": "内侧发现的痕迹",
+      "object": "焚烧未尽的纸灰",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c037",
+      "doc_id": "d5-001",
+      "chunk_id": "e5a09b35-8e77-4416-869e-0ffe1c4ac761",
+      "claim_type": "fact",
+      "section": "第十二章《夹墙里的纸灰》",
+      "subject": "旧信五号",
+      "predicate": "拆开后内容",
+      "object": "一行编号与半句残语：“第五封之后，不要再寄。”",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c038",
+      "doc_id": "d5-001",
+      "chunk_id": "e5a09b35-8e77-4416-869e-0ffe1c4ac761",
+      "claim_type": "fact",
+      "section": "第十三章《被烧掉的信》",
+      "subject": "灰烬中辨出的残字笔迹",
+      "predicate": "与何种笔迹相同",
+      "object": "旧信一号的笔迹",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c039",
+      "doc_id": "d5-001",
+      "chunk_id": "e5a09b35-8e77-4416-869e-0ffe1c4ac761",
+      "claim_type": "temporal",
+      "section": "第十三章《被烧掉的信》",
+      "subject": "回信焚毁事件",
+      "predicate": "发生时间",
+      "object": "1989 年至 1993 年之间的某个雾夜",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c040",
+      "doc_id": "d5-001",
+      "chunk_id": "e5a09b35-8e77-4416-869e-0ffe1c4ac761",
+      "claim_type": "fact",
+      "section": "第十三章《被烧掉的信》",
+      "subject": "残字中反复出现的数字",
+      "predicate": "可能的解释",
+      "object": "既可能指旧信编号，也可能指值班记录里的三号灯位",
+      "confidence": "high",
+      "notes": "闻岸把两种解释并列登记，不做取舍"
+    },
+    {
+      "claim_id": "d5-001-c041",
+      "doc_id": "d5-001",
+      "chunk_id": "e5a09b35-8e77-4416-869e-0ffe1c4ac761",
+      "claim_type": "fact",
+      "section": "第十四章《两个人值夜》",
+      "subject": "两个人值夜中的另一人身份",
+      "predicate": "身份状态",
+      "object": "身份不明",
+      "confidence": "high",
+      "notes": "其中一人是覃照棠的父亲"
+    },
+    {
+      "claim_id": "d5-001-c042",
+      "doc_id": "d5-001",
+      "chunk_id": "e5a09b35-8e77-4416-869e-0ffe1c4ac761",
+      "claim_type": "relation",
+      "section": "第十四章《两个人值夜》",
+      "subject": "旧信三号中“等我”所指的人",
+      "predicate": "对应对象",
+      "object": "记录里被抹去名字的人",
+      "confidence": "high",
+      "notes": "support_chunk_ids 相邻 chunk 继续描述涂改痕迹"
+    },
+    {
+      "claim_id": "d5-001-c043",
+      "doc_id": "d5-001",
+      "chunk_id": "d9e36e0d-2681-4acb-9456-90afcd26deda",
+      "claim_type": "fact",
+      "section": "第十四章《两个人值夜》",
+      "subject": "涂改抹去名字的痕迹",
+      "predicate": "掩盖层数",
+      "object": "分两层：先用墨涂，再用纸贴",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c044",
+      "doc_id": "d5-001",
+      "chunk_id": "d9e36e0d-2681-4acb-9456-90afcd26deda",
+      "claim_type": "temporal",
+      "section": "第十五章《调离》",
+      "subject": "覃家被调离雾港",
+      "predicate": "发生时间",
+      "object": "1993 年失踪案后",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c045",
+      "doc_id": "d5-001",
+      "chunk_id": "d9e36e0d-2681-4acb-9456-90afcd26deda",
+      "claim_type": "numeric",
+      "section": "第十五章《调离》",
+      "subject": "那年冬天灯塔灭灯",
+      "predicate": "灭灯持续天数",
+      "object": "三天",
+      "normalized": {
+        "value": "3",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": "灭灯的三天正是失踪案调查最紧的三天"
+    },
+    {
+      "claim_id": "d5-001-c046",
+      "doc_id": "d5-001",
+      "chunk_id": "d9e36e0d-2681-4acb-9456-90afcd26deda",
+      "claim_type": "temporal",
+      "section": "第十六章《老港停用》",
+      "subject": "雾港老港",
+      "predicate": "正式停用年份",
+      "object": "2019 年",
+      "normalized": {
+        "value": "2019",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c047",
+      "doc_id": "d5-001",
+      "chunk_id": "d9e36e0d-2681-4acb-9456-90afcd26deda",
+      "claim_type": "fact",
+      "section": "第十七章《父亲的那本笔记》",
+      "subject": "父亲留下的旧笔记笔迹",
+      "predicate": "与何种笔迹一致",
+      "object": "旧信笔迹",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c048",
+      "doc_id": "d5-001",
+      "chunk_id": "d9e36e0d-2681-4acb-9456-90afcd26deda",
+      "claim_type": "fact",
+      "section": "第十七章《父亲的那本笔记》",
+      "subject": "父亲离开雾港的原因",
+      "predicate": "逃离对象",
+      "object": "“第五封之后”的那句警告",
+      "confidence": "high",
+      "notes": "笔记表明父亲知晓值夜秘密，也在那 4 年的通信链条之中"
+    },
+    {
+      "claim_id": "d5-001-c049",
+      "doc_id": "d5-001",
+      "chunk_id": "20ec6d97-153f-406e-9d60-8ca83e52d940",
+      "claim_type": "fact",
+      "section": "第十八章《未寄出的回信》",
+      "subject": "闻岸写的回信",
+      "predicate": "收信人一栏",
+      "object": "空着",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c050",
+      "doc_id": "d5-001",
+      "chunk_id": "20ec6d97-153f-406e-9d60-8ca83e52d940",
+      "claim_type": "fact",
+      "section": "第十八章《未寄出的回信》",
+      "subject": "闻岸",
+      "predicate": "对真相的处理方式",
+      "object": "把五封信、值班记录、纸灰残字重新归档成完整一册放回夹墙重新封墙，没有报案也没有公开",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c051",
+      "doc_id": "d5-001",
+      "chunk_id": "20ec6d97-153f-406e-9d60-8ca83e52d940",
+      "claim_type": "summary",
+      "section": "第十八章《未寄出的回信》",
+      "subject": "第十三至十八章",
+      "predicate": "收束方式",
+      "object": "以“封墙”收束：真相被重建，也被重新掩埋",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c052",
+      "doc_id": "d5-001",
+      "chunk_id": "20ec6d97-153f-406e-9d60-8ca83e52d940",
+      "claim_type": "fact",
+      "section": "尾声：雾未散",
+      "subject": "覃照棠的话",
+      "predicate": "内容",
+      "object": "雾散之前，灯不能灭",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c053",
+      "doc_id": "d5-001",
+      "chunk_id": "20ec6d97-153f-406e-9d60-8ca83e52d940",
+      "claim_type": "temporal",
+      "section": "尾声：雾未散",
+      "subject": "旧信",
+      "predicate": "寄出年份",
+      "object": "1989 年",
+      "normalized": {
+        "value": "1989",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c054",
+      "doc_id": "d5-001",
+      "chunk_id": "20ec6d97-153f-406e-9d60-8ca83e52d940",
+      "claim_type": "temporal",
+      "section": "尾声：雾未散",
+      "subject": "搬运工失踪年份",
+      "predicate": "年份",
+      "object": "1993 年",
+      "normalized": {
+        "value": "1993",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c055",
+      "doc_id": "d5-001",
+      "chunk_id": "20ec6d97-153f-406e-9d60-8ca83e52d940",
+      "claim_type": "fact",
+      "section": "尾声：雾未散",
+      "subject": "被封存事物的地点",
+      "predicate": "所在地点",
+      "object": "灯塔街十七号的夹墙里",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c056",
+      "doc_id": "d5-001",
+      "chunk_id": "20ec6d97-153f-406e-9d60-8ca83e52d940",
+      "claim_type": "fact",
+      "section": "尾声：雾未散",
+      "subject": "旧信五号的残语",
+      "predicate": "内容",
+      "object": "第五封之后，不要再寄。",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c057",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "temporal",
+      "section": "初版附记",
+      "subject": "本书初版",
+      "predicate": "出版日期",
+      "object": "2023-08-12",
+      "normalized": {
+        "value": "2023-08-12",
+        "unit": "日期"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c058",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "fact",
+      "section": "初版附记",
+      "subject": "本书初版",
+      "predicate": "出版社",
+      "object": "汀洲文汇出版社",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c059",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "temporal",
+      "section": "初版附记",
+      "subject": "本书文稿",
+      "predicate": "完成日期",
+      "object": "2023-05-20",
+      "normalized": {
+        "value": "2023-05-20",
+        "unit": "日期"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c060",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "numeric",
+      "section": "初版附记",
+      "subject": "本书正文",
+      "predicate": "字数",
+      "object": "约 268000 字",
+      "normalized": {
+        "value": "268000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c061",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "numeric",
+      "section": "初版附记",
+      "subject": "本书",
+      "predicate": "章节数",
+      "object": "全书 18 章",
+      "normalized": {
+        "value": "18",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c062",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "numeric",
+      "section": "初版附记",
+      "subject": "本书",
+      "predicate": "插叙旧信数量",
+      "object": "旧信 5 封",
+      "normalized": {
+        "value": "5",
+        "unit": "封"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c063",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "numeric",
+      "section": "初版附记",
+      "subject": "本书初版",
+      "predicate": "首印册数",
+      "object": "8000 册",
+      "normalized": {
+        "value": "8000",
+        "unit": "册"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c064",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "numeric",
+      "section": "初版附记",
+      "subject": "本书初版",
+      "predicate": "定价",
+      "object": "56 元",
+      "normalized": {
+        "value": "56",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c065",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "temporal",
+      "section": "初版附记",
+      "subject": "作者首部短篇集《潮线之下》",
+      "predicate": "出版年份",
+      "object": "2016 年",
+      "normalized": {
+        "value": "2016",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-001-c066",
+      "doc_id": "d5-001",
+      "chunk_id": "c81d1e17-603b-4d87-850e-a476089e4851",
+      "claim_type": "fact",
+      "section": "初版附记",
+      "subject": "作者裴叙白",
+      "predicate": "创作背景",
+      "object": "长期在南岭省滨海城市生活，以港口旧城为背景写封闭社区罪案，雾港及其人物均为虚构",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

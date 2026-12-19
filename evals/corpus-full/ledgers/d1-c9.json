@@ -1,0 +1,409 @@
+{
+  "cluster_id": "D1-c9",
+  "domain": "D1",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "product",
+      "canonical_name": "檀风 D3",
+      "short_name": "D3",
+      "english_name": "Tanfeng D3",
+      "legal_name": "",
+      "aliases": [
+        "TF-D3H"
+      ],
+      "version": "v1.6",
+      "attributes": {
+        "category": "家用压缩机除湿机",
+        "key_features": [
+          "压缩机除湿",
+          "湿度自动控制",
+          "满水停机",
+          "连续排水",
+          "干衣模式",
+          "万向脚轮"
+        ],
+        "included_items": [
+          "除湿机主机一台",
+          "排水软管一条",
+          "说明书",
+          "保修卡"
+        ],
+        "usage_steps": [
+          "将机器放置在平稳地面",
+          "接通电源按电源键开机",
+          "按湿度键设定目标湿度",
+          "选择除湿或干衣模式",
+          "水箱满水后倒空或连接连续排水管"
+        ],
+        "maintenance": [
+          "每两周清洗进风滤网",
+          "每两周倒空水箱并擦干",
+          "每季度检查排水管是否弯折",
+          "长期停用时开启送风吹干内部"
+        ],
+        "safety_notes": [
+          "机器倾斜后需静置两小时再通电",
+          "禁止在密闭无通风环境长时间连续运行",
+          "倒水前必须先关闭电源",
+          "进出风口不得遮挡",
+          "禁止擅自拆卸压缩机舱"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "檀风 D3 上一代",
+      "short_name": "D3 上一代",
+      "english_name": "Tanfeng D3 Gen5",
+      "legal_name": "",
+      "aliases": [
+        "TF-D3G"
+      ],
+      "version": "v1.5",
+      "attributes": {
+        "category": "家用压缩机除湿机（旧版）",
+        "key_features": [
+          "压缩机除湿",
+          "湿度自动控制",
+          "满水停机",
+          "连续排水",
+          "万向脚轮"
+        ],
+        "included_items": [
+          "除湿机主机一台",
+          "排水软管一条",
+          "说明书"
+        ],
+        "usage_steps": [
+          "平稳放置后开机",
+          "按湿度键设定目标湿度"
+        ],
+        "maintenance": [
+          "清洗进风滤网",
+          "倒空水箱"
+        ],
+        "safety_notes": [
+          "倒水前先断电",
+          "进出风口不得遮挡"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "复合滤网 AF-D3",
+      "short_name": "AF-D3",
+      "english_name": "Filter AF-D3",
+      "legal_name": "",
+      "aliases": [
+        "AF-D3"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "category": "替换滤网",
+        "key_features": [
+          "可水洗初效滤网",
+          "防霉涂层",
+          "卡扣安装"
+        ],
+        "included_items": [
+          "滤网一片"
+        ],
+        "usage_steps": [
+          "断电后取下进风格栅并装入滤网"
+        ],
+        "maintenance": [
+          "每两周清水冲洗并阴干"
+        ],
+        "safety_notes": [
+          "不可暴晒"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "檀风环境设备",
+      "short_name": "檀风设备",
+      "english_name": "Tanfeng Environment",
+      "legal_name": "檀风环境设备（虚构）有限公司",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "address": "虚构市竹溪路 44 号",
+        "service_hotline": "400-800-0909",
+        "service_hours": "每日 08:30 至 20:30",
+        "website": "tanfeng.example",
+        "after_sales_policy": "提供上门检修与寄修服务；保修期内非人为故障免费维修。"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "檀风 D3",
+      "predicate": "除湿量（v1.6）",
+      "value": 22,
+      "unit": "L/天",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "檀风 D3",
+      "predicate": "除湿量（v1.5）",
+      "value": 18,
+      "unit": "L/天",
+      "source_doc": "d1-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "檀风 D3",
+      "predicate": "水箱容量",
+      "value": 4.2,
+      "unit": "L",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "檀风 D3",
+      "predicate": "额定功率（v1.6）",
+      "value": 320,
+      "unit": "W",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "檀风 D3",
+      "predicate": "额定功率（v1.5）",
+      "value": 280,
+      "unit": "W",
+      "source_doc": "d1-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "檀风 D3",
+      "predicate": "运行噪声（v1.6）",
+      "value": 42,
+      "unit": "dB(A)",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "檀风 D3",
+      "predicate": "运行噪声（v1.5）",
+      "value": 45,
+      "unit": "dB(A)",
+      "source_doc": "d1-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "檀风 D3",
+      "predicate": "适用面积（v1.6）",
+      "value": "40–80",
+      "unit": "平方米",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "檀风 D3",
+      "predicate": "适用面积（v1.5）",
+      "value": "30–60",
+      "unit": "平方米",
+      "source_doc": "d1-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "檀风 D3",
+      "predicate": "湿度设定范围",
+      "value": "40–70",
+      "unit": "%",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "檀风 D3",
+      "predicate": "整机质量",
+      "value": 13.5,
+      "unit": "kg",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "檀风 D3",
+      "predicate": "外形尺寸",
+      "value": "350×280×600",
+      "unit": "mm",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "檀风 D3",
+      "predicate": "冷媒类型",
+      "value": "R134a",
+      "unit": "",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "檀风 D3",
+      "predicate": "冷媒充注量",
+      "value": 0.18,
+      "unit": "kg",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "檀风 D3",
+      "predicate": "额定电压",
+      "value": 220,
+      "unit": "V",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "檀风 D3",
+      "predicate": "进风滤网清洗周期",
+      "value": 14,
+      "unit": "天",
+      "source_doc": "d1-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "檀风 D3",
+      "predicate": "水箱倒空周期",
+      "value": 14,
+      "unit": "天",
+      "source_doc": "d1-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "檀风 D3",
+      "predicate": "整机保修期限",
+      "value": 2,
+      "unit": "年",
+      "source_doc": "d1-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "檀风 D3",
+      "predicate": "压缩机保修期限",
+      "value": 3,
+      "unit": "年",
+      "source_doc": "d1-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "檀风 D3",
+      "predicate": "倾斜后静置时长",
+      "value": 2,
+      "unit": "小时",
+      "source_doc": "d1-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "檀风 D3",
+      "predicate": "发布日期（v1.6）",
+      "value": "2025-08",
+      "unit": "",
+      "source_doc": "d1-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "檀风 D3",
+      "predicate": "发布日期（v1.5）",
+      "value": "2024-05",
+      "unit": "",
+      "source_doc": "d1-042",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.5",
+      "new_version": "v1.6",
+      "field": "除湿量",
+      "old_value": "18 L/天",
+      "new_value": "22 L/天"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.5",
+      "new_version": "v1.6",
+      "field": "额定功率",
+      "old_value": "280 W",
+      "new_value": "320 W"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.5",
+      "new_version": "v1.6",
+      "field": "运行噪声",
+      "old_value": "45 dB(A)",
+      "new_value": "42 dB(A)"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.5",
+      "new_version": "v1.6",
+      "field": "适用面积",
+      "old_value": "30–60 平方米",
+      "new_value": "40–80 平方米"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d1-041",
+      "format": "pdf",
+      "version": "v1.6",
+      "role": "manual_new"
+    },
+    {
+      "doc_id": "d1-042",
+      "format": "docx",
+      "version": "v1.5",
+      "role": "manual_old"
+    },
+    {
+      "doc_id": "d1-043",
+      "format": "xlsx",
+      "version": "v1.6",
+      "role": "spec_table_both_versions"
+    },
+    {
+      "doc_id": "d1-044",
+      "format": "xlsx",
+      "version": "v1.6",
+      "role": "maintenance_schedule"
+    },
+    {
+      "doc_id": "d1-045",
+      "format": "md",
+      "version": "v1.6",
+      "role": "faq_and_warranty"
+    }
+  ]
+}

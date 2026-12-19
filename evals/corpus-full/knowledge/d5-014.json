@@ -1,0 +1,1134 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d5-014",
+    "title": "《铁马渡》v1.0—v2.0 修订对照表（三十六条改动明细）",
+    "domain": "D5",
+    "sub_domain": "D5.1 长篇小说",
+    "format": "md",
+    "doc_version": "v2.0",
+    "summary": "本文档逐条记录虚构历史武侠长篇小说《铁马渡》由 v1.0 初版修订至 v2.0 修订版所做的全部 36 条改动，供校对、检索与版本追溯使用。改动分三类：籍贯改动 5 条、年龄改动 7 条、章节调整 24 条，均属设定校准与结构调整，不影响故事结局。",
+    "topics": [
+      "《铁马渡》修订对照表",
+      "版本对照",
+      "籍贯改动",
+      "年龄改动",
+      "章节调整",
+      "虚构历史武侠小说",
+      "修订对照表",
+      "沈孤鸿",
+      "版本修订原则",
+      "章节合并",
+      "章序校准",
+      "卷次重划",
+      "章题打磨",
+      "字数与卷数变化",
+      "三十六条改动明细",
+      "校对确认"
+    ],
+    "entities": [
+      {
+        "name": "《铁马渡》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "穆青崖",
+        "type": "person",
+        "aliases": [
+          "作者（署名笔名）"
+        ]
+      },
+      {
+        "name": "沈孤鸿",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "柳听澜",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "贺九阙",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "铁马渡",
+        "type": "location",
+        "aliases": [
+          "铁马渡口"
+        ]
+      },
+      {
+        "name": "雁回城",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "铁川镇",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "作者手记（d5-015）",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "铁马渡口",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "渡口书肆校对组",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "河祠断简",
+        "type": "term",
+        "aliases": [
+          "修订版第九章《河祠断简》"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2024-03-15",
+      "effective_date": "not-stated",
+      "supersedes": "v1.0",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "一、对照表使用说明",
+        "chunk_ids": [
+          "8511989d-4d10-4574-aa95-dfe15f23ccba",
+          "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+          "23193c86-196a-4240-8372-555813c6ee8f"
+        ]
+      },
+      {
+        "heading": "二、籍贯改动条目（五条）",
+        "chunk_ids": [
+          "23193c86-196a-4240-8372-555813c6ee8f"
+        ]
+      },
+      {
+        "heading": "二、地名改动条目（籍贯相关，五条）",
+        "chunk_ids": [
+          "313f77ce-1ff4-4983-a26a-996a61ce2589",
+          "e01c3f2f-7104-4982-912b-6a3c2a834166"
+        ]
+      },
+      {
+        "heading": "三、年龄改动条目（七条）",
+        "chunk_ids": [
+          "e01c3f2f-7104-4982-912b-6a3c2a834166",
+          "0e742fed-dd1c-400d-89b0-9f71903a2bf3"
+        ]
+      },
+      {
+        "heading": "年龄下调改动（七条，含 N-05）",
+        "chunk_ids": [
+          "639cbfa2-6583-44eb-a7d2-b33d8e3605bd"
+        ]
+      },
+      {
+        "heading": "四、章节调整条目（二十四条，含第九、十章合并）",
+        "chunk_ids": [
+          "639cbfa2-6583-44eb-a7d2-b33d8e3605bd",
+          "b1bd5fa1-a5fe-4892-8a04-569a975b4a6b",
+          "ec243065-7c87-4e5c-bac9-970828720cd7"
+        ]
+      },
+      {
+        "heading": "五、字数与卷数变化汇总",
+        "chunk_ids": [
+          "ec243065-7c87-4e5c-bac9-970828720cd7",
+          "779e8b2d-f658-447d-81f1-489d754d7333"
+        ]
+      },
+      {
+        "heading": "三十六条改动明细（汇总口径）",
+        "chunk_ids": [
+          "86686f23-4b00-43ae-a2dc-152c654640d4"
+        ]
+      },
+      {
+        "heading": "六、校对确认页",
+        "chunk_ids": [
+          "86686f23-4b00-43ae-a2dc-152c654640d4",
+          "70f0c5de-8bee-46cd-951c-06ec43d9a815"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d5-014-c001",
+      "doc_id": "d5-014",
+      "chunk_id": "8511989d-4d10-4574-aa95-dfe15f23ccba",
+      "claim_type": "fact",
+      "section": "一、对照表使用说明",
+      "subject": "《铁马渡》",
+      "predicate": "作品类型",
+      "object": "虚构历史武侠长篇小说",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c002",
+      "doc_id": "d5-014",
+      "chunk_id": "8511989d-4d10-4574-aa95-dfe15f23ccba",
+      "claim_type": "relation",
+      "section": "一、对照表使用说明",
+      "subject": "《铁马渡》",
+      "predicate": "作者",
+      "object": "穆青崖（署名笔名）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c003",
+      "doc_id": "d5-014",
+      "chunk_id": "8511989d-4d10-4574-aa95-dfe15f23ccba",
+      "claim_type": "fact",
+      "section": "一、对照表使用说明",
+      "subject": "《铁马渡》v1.0 初版",
+      "predicate": "完稿日期",
+      "object": "2022-11-08",
+      "normalized": {
+        "value": "2022-11-08",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c004",
+      "doc_id": "d5-014",
+      "chunk_id": "8511989d-4d10-4574-aa95-dfe15f23ccba",
+      "claim_type": "temporal",
+      "section": "一、对照表使用说明",
+      "subject": "《铁马渡》v2.0 修订版",
+      "predicate": "修订完成日期",
+      "object": "2024-03-15",
+      "normalized": {
+        "value": "2024-03-15",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c005",
+      "doc_id": "d5-014",
+      "chunk_id": "8511989d-4d10-4574-aa95-dfe15f23ccba",
+      "claim_type": "summary",
+      "section": "一、对照表使用说明",
+      "subject": "《铁马渡》",
+      "predicate": "故事主线",
+      "object": "北地马帮少主沈孤鸿押运军粮渡河，卷入庙堂与江湖的双面阴谋，最终在铁马渡口完成抉择；全书以渡口四季为叙事框架",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c006",
+      "doc_id": "d5-014",
+      "chunk_id": "8511989d-4d10-4574-aa95-dfe15f23ccba",
+      "claim_type": "fact",
+      "section": "一、对照表使用说明",
+      "subject": "穆青崖",
+      "predicate": "本次修订的目的",
+      "object": "使人物时间线自洽，统一调整主角年龄与籍贯，并合并冗余章节",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c007",
+      "doc_id": "d5-014",
+      "chunk_id": "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+      "claim_type": "numeric",
+      "section": "一、对照表使用说明",
+      "subject": "《铁马渡》v1.0—v2.0 全部改动",
+      "predicate": "改动条目总数",
+      "object": "36 条",
+      "normalized": {
+        "value": "36",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c008",
+      "doc_id": "d5-014",
+      "chunk_id": "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+      "claim_type": "fact",
+      "section": "一、对照表使用说明",
+      "subject": "初版与修订版（v1.0 与 v2.0）",
+      "predicate": "情节走向关系",
+      "object": "情节走向完全一致，全部改动均属设定校准与结构调整，不影响故事结局",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c009",
+      "doc_id": "d5-014",
+      "chunk_id": "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+      "claim_type": "numeric",
+      "section": "一、对照表使用说明",
+      "subject": "籍贯改动条目",
+      "predicate": "条目数量",
+      "object": "5 条",
+      "normalized": {
+        "value": "5",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c010",
+      "doc_id": "d5-014",
+      "chunk_id": "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+      "claim_type": "numeric",
+      "section": "一、对照表使用说明",
+      "subject": "年龄改动条目",
+      "predicate": "条目数量",
+      "object": "7 条",
+      "normalized": {
+        "value": "7",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c011",
+      "doc_id": "d5-014",
+      "chunk_id": "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+      "claim_type": "numeric",
+      "section": "一、对照表使用说明",
+      "subject": "章节调整条目",
+      "predicate": "条目数量",
+      "object": "24 条",
+      "normalized": {
+        "value": "24",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c012",
+      "doc_id": "d5-014",
+      "chunk_id": "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+      "claim_type": "fact",
+      "section": "一、对照表使用说明",
+      "subject": "沈孤鸿（v1.0 至 v2.0）",
+      "predicate": "年龄改动",
+      "object": "由二十九岁下调至二十六岁",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c013",
+      "doc_id": "d5-014",
+      "chunk_id": "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+      "claim_type": "fact",
+      "section": "一、对照表使用说明",
+      "subject": "沈孤鸿（v1.0 至 v2.0）",
+      "predicate": "籍贯改动",
+      "object": "由雁回城改为铁川镇",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c014",
+      "doc_id": "d5-014",
+      "chunk_id": "64fe82e4-06f2-443e-b180-a30f0ca92afb",
+      "claim_type": "fact",
+      "section": "一、对照表使用说明",
+      "subject": "章节调整条目",
+      "predicate": "核心改动",
+      "object": "第九、十章合并",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c015",
+      "doc_id": "d5-014",
+      "chunk_id": "23193c86-196a-4240-8372-555813c6ee8f",
+      "claim_type": "fact",
+      "section": "二、籍贯改动条目（五条）",
+      "subject": "本对照表、正文修订说明与作者手记（d5-015）三处记载",
+      "predicate": "不一致时的处理规则",
+      "object": "凡发现任何一处记载不一致，以作者手记所载修订记录为准并反馈校对组",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c016",
+      "doc_id": "d5-014",
+      "chunk_id": "23193c86-196a-4240-8372-555813c6ee8f",
+      "claim_type": "fact",
+      "section": "二、籍贯改动条目（五条）",
+      "subject": "铁川镇",
+      "predicate": "与主角设定的贴合关系",
+      "object": "地处北地马帮运道之上，与沈孤鸿马帮少主的身份、兼习刀法的家学背景更为贴合",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c017",
+      "doc_id": "d5-014",
+      "chunk_id": "23193c86-196a-4240-8372-555813c6ee8f",
+      "claim_type": "fact",
+      "section": "二、籍贯改动条目（五条）",
+      "subject": "雁回城（初版）",
+      "predicate": "改动范围说明",
+      "object": "凡初版正文中出现雁回城并指向主角出身之处均按新设定替换或重写；非指向主角出身的雁回城公共地标描写不受影响，并非每一处提及雁回城都计入条目",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c018",
+      "doc_id": "d5-014",
+      "chunk_id": "23193c86-196a-4240-8372-555813c6ee8f",
+      "claim_type": "fact",
+      "section": "二、籍贯改动条目（五条）",
+      "subject": "籍贯改动涉及的三个关键情节",
+      "predicate": "具体位置",
+      "object": "第三章雪夜接镖、第十一章渡口对峙、第二十四章焚约离岸",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c019",
+      "doc_id": "d5-014",
+      "chunk_id": "313f77ce-1ff4-4983-a26a-996a61ce2589",
+      "claim_type": "relation",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "J-01（第一章人物出场介绍）",
+      "predicate": "修订版写法（初版为沈孤鸿籍贯雁回城）",
+      "object": "沈孤鸿籍贯铁川镇",
+      "confidence": "high",
+      "notes": "设定主条目，籍贯唯一出处"
+    },
+    {
+      "claim_id": "d5-014-c020",
+      "doc_id": "d5-014",
+      "chunk_id": "313f77ce-1ff4-4983-a26a-996a61ce2589",
+      "claim_type": "relation",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "J-02（第三章雪夜接镖对话）",
+      "predicate": "修订版写法（初版为鸿少爷自报家门为雁回城人）",
+      "object": "鸿少爷自报家门为铁川镇人",
+      "confidence": "high",
+      "notes": "对白随设定调整"
+    },
+    {
+      "claim_id": "d5-014-c021",
+      "doc_id": "d5-014",
+      "chunk_id": "313f77ce-1ff4-4983-a26a-996a61ce2589",
+      "claim_type": "relation",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "J-03（第五章书肆夜谈背景注）",
+      "predicate": "修订版写法（初版为柳先生提及鸿少爷来自雁回城）",
+      "object": "柳先生提及鸿少爷来自铁川镇",
+      "confidence": "high",
+      "notes": "他人视角同步"
+    },
+    {
+      "claim_id": "d5-014-c022",
+      "doc_id": "d5-014",
+      "chunk_id": "313f77ce-1ff4-4983-a26a-996a61ce2589",
+      "claim_type": "relation",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "J-04（第十一章渡口对峙骂阵）",
+      "predicate": "修订版写法（初版为贺九阙讥其为雁回城遗少）",
+      "object": "贺九阙讥其为铁川镇遗少",
+      "confidence": "high",
+      "notes": "对白随设定调整"
+    },
+    {
+      "claim_id": "d5-014-c023",
+      "doc_id": "d5-014",
+      "chunk_id": "313f77ce-1ff4-4983-a26a-996a61ce2589",
+      "claim_type": "relation",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "J-05（第二十四章焚约离岸独白）",
+      "predicate": "修订版写法（初版为孤鸿自述雁回城旧事）",
+      "object": "孤鸿自述铁川镇旧事",
+      "confidence": "high",
+      "notes": "独白随设定调整"
+    },
+    {
+      "claim_id": "d5-014-c024",
+      "doc_id": "d5-014",
+      "chunk_id": "e01c3f2f-7104-4982-912b-6a3c2a834166",
+      "claim_type": "fact",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "《铁马渡》地名改动条目（J-01 至 J-05）",
+      "predicate": "改动范围",
+      "object": "五条均只改动地名指向，不改动情节走向",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c025",
+      "doc_id": "d5-014",
+      "chunk_id": "e01c3f2f-7104-4982-912b-6a3c2a834166",
+      "claim_type": "fact",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "柳听澜",
+      "predicate": "第五章书肆夜谈中的身份背景",
+      "object": "第五章书肆夜谈是柳听澜首次完整登场之处，他祖上因直笔获罪，隐姓埋名于渡口书肆",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c026",
+      "doc_id": "d5-014",
+      "chunk_id": "e01c3f2f-7104-4982-912b-6a3c2a834166",
+      "claim_type": "fact",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "第五章书肆夜谈背景注对沈孤鸿来历的判断",
+      "predicate": "影响",
+      "object": "直接影响第十九章献出残卷的信任铺垫",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c027",
+      "doc_id": "d5-014",
+      "chunk_id": "e01c3f2f-7104-4982-912b-6a3c2a834166",
+      "claim_type": "fact",
+      "section": "二、地名改动条目（籍贯相关，五条）",
+      "subject": "修订后全书",
+      "predicate": "雁回城指称主角籍贯的语句情况",
+      "object": "修订后全书不再存在以雁回城指称主角籍贯的语句，校对组已按全文检索确认",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c028",
+      "doc_id": "d5-014",
+      "chunk_id": "e01c3f2f-7104-4982-912b-6a3c2a834166",
+      "claim_type": "numeric",
+      "section": "三、年龄改动条目（七条）",
+      "subject": "年龄改动条目总数",
+      "predicate": "条目数量",
+      "object": "七条",
+      "normalized": {
+        "value": "7",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c029",
+      "doc_id": "d5-014",
+      "chunk_id": "e01c3f2f-7104-4982-912b-6a3c2a834166",
+      "claim_type": "numeric",
+      "section": "三、年龄改动条目（七条）",
+      "subject": "沈孤鸿",
+      "predicate": "年龄调整幅度（初版二十九岁统一为修订版二十六岁）",
+      "object": "合计下调 3 岁",
+      "normalized": {
+        "value": "3",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c030",
+      "doc_id": "d5-014",
+      "chunk_id": "0e742fed-dd1c-400d-89b0-9f71903a2bf3",
+      "claim_type": "numeric",
+      "section": "三、年龄改动条目（七条）",
+      "subject": "N-01（第一章人物出场介绍）",
+      "predicate": "修订版写法（初版为沈孤鸿时年二十九岁）",
+      "object": "沈孤鸿时年二十六岁",
+      "confidence": "high",
+      "notes": "设定主条目"
+    },
+    {
+      "claim_id": "d5-014-c031",
+      "doc_id": "d5-014",
+      "chunk_id": "0e742fed-dd1c-400d-89b0-9f71903a2bf3",
+      "claim_type": "numeric",
+      "section": "三、年龄改动条目（七条）",
+      "subject": "N-03（第三章雪夜接镖）",
+      "predicate": "修订版写法（初版为堂上称其二十九岁壮年）",
+      "object": "堂上称其二十六岁青年",
+      "confidence": "high",
+      "notes": "对白随设定调整"
+    },
+    {
+      "claim_id": "d5-014-c032",
+      "doc_id": "d5-014",
+      "chunk_id": "0e742fed-dd1c-400d-89b0-9f71903a2bf3",
+      "claim_type": "numeric",
+      "section": "三、年龄改动条目（七条）",
+      "subject": "N-04（第十一章渡口对峙）",
+      "predicate": "修订版写法（初版为贺九阙以二十九岁老江湖相讥）",
+      "object": "贺九阙以二十六岁少年成名相讥",
+      "confidence": "high",
+      "notes": "对白随设定调整"
+    },
+    {
+      "claim_id": "d5-014-c033",
+      "doc_id": "d5-014",
+      "chunk_id": "0e742fed-dd1c-400d-89b0-9f71903a2bf3",
+      "claim_type": "numeric",
+      "section": "三、年龄改动条目（七条）",
+      "subject": "N-07（第二十四章焚约离岸）",
+      "predicate": "修订版写法（初版为终章回顾二十九年行旅）",
+      "object": "终章回顾二十六年行旅",
+      "confidence": "high",
+      "notes": "结尾收束对齐"
+    },
+    {
+      "claim_id": "d5-014-c034",
+      "doc_id": "d5-014",
+      "chunk_id": "639cbfa2-6583-44eb-a7d2-b33d8e3605bd",
+      "claim_type": "numeric",
+      "section": "年龄下调改动（七条，含 N-05）",
+      "subject": "《铁马渡》修订的七条年龄改动",
+      "predicate": "年龄数值由 29 岁改为 26 岁的下调幅度",
+      "object": "统一下调 3 岁",
+      "normalized": {
+        "value": "3",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c035",
+      "doc_id": "d5-014",
+      "chunk_id": "639cbfa2-6583-44eb-a7d2-b33d8e3605bd",
+      "claim_type": "fact",
+      "section": "年龄下调改动（七条，含 N-05）",
+      "subject": "N-05 条目（第十九章献出残卷）",
+      "predicate": "柳听澜推算沈孤鸿生年的依据",
+      "object": "史官世家的档案",
+      "confidence": "high",
+      "notes": "该条用于证明其父与二十年前沉粮案的牵连，是本次修订耗时最长的一条"
+    },
+    {
+      "claim_id": "d5-014-c036",
+      "doc_id": "d5-014",
+      "chunk_id": "639cbfa2-6583-44eb-a7d2-b33d8e3605bd",
+      "claim_type": "numeric",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "《铁马渡》初版全书",
+      "predicate": "章数与卷数",
+      "object": "二十六章、分四卷",
+      "normalized": {
+        "value": "26",
+        "unit": "章；4 卷"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c037",
+      "doc_id": "d5-014",
+      "chunk_id": "639cbfa2-6583-44eb-a7d2-b33d8e3605bd",
+      "claim_type": "numeric",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "《铁马渡》修订版全书",
+      "predicate": "章数与卷数",
+      "object": "二十四章、分三卷",
+      "normalized": {
+        "value": "24",
+        "unit": "章；3 卷"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c038",
+      "doc_id": "d5-014",
+      "chunk_id": "639cbfa2-6583-44eb-a7d2-b33d8e3605bd",
+      "claim_type": "numeric",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "《铁马渡》修订相对初版",
+      "predicate": "全书减少的章数与卷数",
+      "object": "减少 2 章，卷数由 4 卷减至 3 卷，减少 1 卷",
+      "normalized": {
+        "value": "2",
+        "unit": "章；卷数减少 1 卷"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c039",
+      "doc_id": "d5-014",
+      "chunk_id": "b1bd5fa1-a5fe-4892-8a04-569a975b4a6b",
+      "claim_type": "fact",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "修订版 C-01 条目",
+      "predicate": "初版第九章《河祠夜雨》与第十章《灯下断简》合并后的新章名",
+      "object": "第九章《河祠断简》",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c040",
+      "doc_id": "d5-014",
+      "chunk_id": "b1bd5fa1-a5fe-4892-8a04-569a975b4a6b",
+      "claim_type": "fact",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "修订版 C-02 条目（渡口对峙章）",
+      "predicate": "沈孤鸿与贺九阙正面交锋一章的处理方式",
+      "object": "正文一字未删，仅章号登记更新",
+      "confidence": "high",
+      "notes": "该章是全书武戏的高点"
+    },
+    {
+      "claim_id": "d5-014-c041",
+      "doc_id": "d5-014",
+      "chunk_id": "b1bd5fa1-a5fe-4892-8a04-569a975b4a6b",
+      "claim_type": "numeric",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "修订版 C-03 条目",
+      "predicate": "合并引起的章序前移涉及的章数",
+      "object": "原第十二至第二十六章共 15 章的章号校准",
+      "normalized": {
+        "value": "15",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": "无跳号、无重号"
+    },
+    {
+      "claim_id": "d5-014-c042",
+      "doc_id": "d5-014",
+      "chunk_id": "b1bd5fa1-a5fe-4892-8a04-569a975b4a6b",
+      "claim_type": "fact",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "修订版 C-05 条目",
+      "predicate": "初版第二、第三卷合并后的结果",
+      "object": "修订版第二卷，以渡口对峙一线为核心",
+      "confidence": "high",
+      "notes": "覆盖渡口由秋入冬的叙事段落"
+    },
+    {
+      "claim_id": "d5-014-c043",
+      "doc_id": "d5-014",
+      "chunk_id": "b1bd5fa1-a5fe-4892-8a04-569a975b4a6b",
+      "claim_type": "fact",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "修订版 C-06 条目",
+      "predicate": "初版第四卷在修订版中的对应卷次及收束章节",
+      "object": "修订版第三卷，收束于第二十四章焚约离岸",
+      "confidence": "high",
+      "notes": "卷末引语统一改写"
+    },
+    {
+      "claim_id": "d5-014-c044",
+      "doc_id": "d5-014",
+      "chunk_id": "ec243065-7c87-4e5c-bac9-970828720cd7",
+      "claim_type": "numeric",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "章题打磨与其余调整条目 C-07 至 C-14",
+      "predicate": "条目数量及性质",
+      "object": "共 8 条，为各章章题字句打磨",
+      "normalized": {
+        "value": "8",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c045",
+      "doc_id": "d5-014",
+      "chunk_id": "ec243065-7c87-4e5c-bac9-970828720cd7",
+      "claim_type": "numeric",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "条目 C-15 至 C-20",
+      "predicate": "条目数量及性质",
+      "object": "共 6 条，为合并后过渡段重写",
+      "normalized": {
+        "value": "6",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c046",
+      "doc_id": "d5-014",
+      "chunk_id": "ec243065-7c87-4e5c-bac9-970828720cd7",
+      "claim_type": "numeric",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "条目 C-21 至 C-24",
+      "predicate": "条目数量及性质",
+      "object": "共 4 条，为卷首引语与章末收束语的对应更新",
+      "normalized": {
+        "value": "4",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c047",
+      "doc_id": "d5-014",
+      "chunk_id": "ec243065-7c87-4e5c-bac9-970828720cd7",
+      "claim_type": "fact",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "柳听澜出场章节的章题表述",
+      "predicate": "在哪些条目中微调",
+      "object": "C-09、C-19 两条",
+      "confidence": "high",
+      "notes": "出场章节为第五章书肆夜谈、第十九章献出残卷"
+    },
+    {
+      "claim_id": "d5-014-c048",
+      "doc_id": "d5-014",
+      "chunk_id": "ec243065-7c87-4e5c-bac9-970828720cd7",
+      "claim_type": "fact",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "贺九阙出场章节的收束语",
+      "predicate": "在哪些条目中更新",
+      "object": "C-16、C-23 两条",
+      "confidence": "high",
+      "notes": "出场章节为第十一章渡口对峙、第二十二章雪原决斗"
+    },
+    {
+      "claim_id": "d5-014-c049",
+      "doc_id": "d5-014",
+      "chunk_id": "ec243065-7c87-4e5c-bac9-970828720cd7",
+      "claim_type": "fact",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "铁马渡口作为全书核心场景的引语",
+      "predicate": "在哪些条目中统一为同一句渡口铭文",
+      "object": "C-08、C-24 两条",
+      "confidence": "high",
+      "notes": "以呼应百年前铁甲马队踏碎河冰救城、渡口因此得名的旧传说；铭文在修订版卷首、卷末各出现一次"
+    },
+    {
+      "claim_id": "d5-014-c050",
+      "doc_id": "d5-014",
+      "chunk_id": "ec243065-7c87-4e5c-bac9-970828720cd7",
+      "claim_type": "fact",
+      "section": "四、章节调整条目（二十四条，含第九、十章合并）",
+      "subject": "修订版二十四条条目的编号",
+      "predicate": "编号连续性",
+      "object": "编号连续、无重号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c051",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "numeric",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "《铁马渡》v1.0 初版",
+      "predicate": "章节数",
+      "object": "26 章",
+      "normalized": {
+        "value": "26",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c052",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "numeric",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "《铁马渡》v2.0 修订版",
+      "predicate": "章节数",
+      "object": "24 章",
+      "normalized": {
+        "value": "24",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c053",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "numeric",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "《铁马渡》v1.0 初版",
+      "predicate": "卷数",
+      "object": "4 卷",
+      "normalized": {
+        "value": "4",
+        "unit": "卷"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c054",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "numeric",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "《铁马渡》v2.0 修订版",
+      "predicate": "卷数",
+      "object": "3 卷",
+      "normalized": {
+        "value": "3",
+        "unit": "卷"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c055",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "numeric",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "《铁马渡》v1.0 初版",
+      "predicate": "总字数",
+      "object": "约 418000 字",
+      "normalized": {
+        "value": "418000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c056",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "numeric",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "《铁马渡》v2.0 修订版",
+      "predicate": "总字数",
+      "object": "约 402600 字",
+      "normalized": {
+        "value": "402600",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c057",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "numeric",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "《铁马渡》v1.0 至 v2.0 修订",
+      "predicate": "单章平均字数变化幅度",
+      "object": "增加约 4.3%",
+      "normalized": {
+        "value": "4.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "初版约 16077 字/章，修订版约 16775 字/章"
+    },
+    {
+      "claim_id": "d5-014-c058",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "fact",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "《铁马渡》v1.0 至 v2.0 修订的主要方向",
+      "predicate": "修订方向",
+      "object": "合并冗余章节、收紧叙事，而非单纯删减内容",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c059",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "fact",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "被合并的第九、十章初版合计字数",
+      "predicate": "合计字数",
+      "object": "约一万五千余字",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c060",
+      "doc_id": "d5-014",
+      "chunk_id": "779e8b2d-f658-447d-81f1-489d754d7333",
+      "claim_type": "fact",
+      "section": "五、字数与卷数变化汇总",
+      "subject": "修订版第九章《河祠断简》",
+      "predicate": "贯通的两条主线线索",
+      "object": "河祠夜雨的现场与灯下断简的文书",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c061",
+      "doc_id": "d5-014",
+      "chunk_id": "86686f23-4b00-43ae-a2dc-152c654640d4",
+      "claim_type": "numeric",
+      "section": "三十六条改动明细（汇总口径）",
+      "subject": "《铁马渡》v1.0—v2.0 修订对照表三类条目",
+      "predicate": "合计条目数",
+      "object": "36 条（5 + 7 + 24）",
+      "normalized": {
+        "value": "36",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": "5 条籍贯条目、7 条年龄条目、24 条章节调整条目"
+    },
+    {
+      "claim_id": "d5-014-c062",
+      "doc_id": "d5-014",
+      "chunk_id": "86686f23-4b00-43ae-a2dc-152c654640d4",
+      "claim_type": "temporal",
+      "section": "六、校对确认页",
+      "subject": "《铁马渡》v1.0 初版",
+      "predicate": "完稿日期",
+      "object": "2022-11-08",
+      "normalized": {
+        "value": "2022-11-08",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c063",
+      "doc_id": "d5-014",
+      "chunk_id": "86686f23-4b00-43ae-a2dc-152c654640d4",
+      "claim_type": "temporal",
+      "section": "六、校对确认页",
+      "subject": "《铁马渡》v2.0 修订版",
+      "predicate": "完成日期",
+      "object": "2024-03-15",
+      "normalized": {
+        "value": "2024-03-15",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c064",
+      "doc_id": "d5-014",
+      "chunk_id": "86686f23-4b00-43ae-a2dc-152c654640d4",
+      "claim_type": "temporal",
+      "section": "六、校对确认页",
+      "subject": "《铁马渡》v2.0 修订版",
+      "predicate": "连载启动日期",
+      "object": "2024-04-02",
+      "normalized": {
+        "value": "2024-04-02",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c065",
+      "doc_id": "d5-014",
+      "chunk_id": "86686f23-4b00-43ae-a2dc-152c654640d4",
+      "claim_type": "numeric",
+      "section": "六、校对确认页",
+      "subject": "《铁马渡》初版完稿至修订版完成",
+      "predicate": "间隔天数",
+      "object": "493 天",
+      "normalized": {
+        "value": "493",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c066",
+      "doc_id": "d5-014",
+      "chunk_id": "70f0c5de-8bee-46cd-951c-06ec43d9a815",
+      "claim_type": "numeric",
+      "section": "六、校对确认页",
+      "subject": "《铁马渡》修订完成至连载启动",
+      "predicate": "间隔天数",
+      "object": "18 天",
+      "normalized": {
+        "value": "18",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c067",
+      "doc_id": "d5-014",
+      "chunk_id": "70f0c5de-8bee-46cd-951c-06ec43d9a815",
+      "claim_type": "fact",
+      "section": "六、校对确认页",
+      "subject": "《铁马渡》作者手记（d5-015）修订记录条目",
+      "predicate": "条目数",
+      "object": "3 条",
+      "normalized": {
+        "value": "3",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": "统一调整主角年龄与籍贯、合并第九、十章冗余章节、字数与卷数汇总说明"
+    },
+    {
+      "claim_id": "d5-014-c068",
+      "doc_id": "d5-014",
+      "chunk_id": "70f0c5de-8bee-46cd-951c-06ec43d9a815",
+      "claim_type": "fact",
+      "section": "六、校对确认页",
+      "subject": "沈孤鸿年龄表述的引用依据版本",
+      "predicate": "应以版本数据为准",
+      "object": "修订版的二十六岁",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c069",
+      "doc_id": "d5-014",
+      "chunk_id": "70f0c5de-8bee-46cd-951c-06ec43d9a815",
+      "claim_type": "fact",
+      "section": "六、校对确认页",
+      "subject": "沈孤鸿籍贯表述的引用依据版本",
+      "predicate": "应以版本数据为准",
+      "object": "修订版的铁川镇",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-014-c070",
+      "doc_id": "d5-014",
+      "chunk_id": "70f0c5de-8bee-46cd-951c-06ec43d9a815",
+      "claim_type": "temporal",
+      "section": "六、校对确认页",
+      "subject": "《铁马渡》v1.0—v2.0 修订对照表校对",
+      "predicate": "校对完成日期",
+      "object": "2024-03-15",
+      "normalized": {
+        "value": "2024-03-15",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

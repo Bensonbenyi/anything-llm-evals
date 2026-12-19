@@ -1,0 +1,575 @@
+{
+  "cluster_id": "D7-c9",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "鲸汐跨境电子商务股份有限公司",
+      "short_name": "鲸汐股份",
+      "english_name": "Jingxi Cross-border E-commerce Co., Ltd.",
+      "legal_name": "鲸汐跨境电子商务股份有限公司",
+      "aliases": [
+        "鲸汐",
+        "JXEC"
+      ],
+      "version": "2025",
+      "attributes": {
+        "业务板块": [
+          "北美站独立站零售",
+          "欧洲站第三方平台",
+          "东南亚新兴市场",
+          "海外仓服务"
+        ],
+        "总部": "宁波市梅湾数字经济产业园",
+        "成立时间": "2016-03-18",
+        "报告编号": "鲸析〔2025〕第047号",
+        "证券简称": "鲸汐跨境",
+        "证券代码": "873915",
+        "治理要点": [
+          "董事会下设跨境合规委员会",
+          "季度经营分析会制度",
+          "海外税务申报由首席财务官直管"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "鲸选家居自营品牌",
+      "short_name": "鲸选",
+      "english_name": "WhalePick Home",
+      "legal_name": "",
+      "aliases": [
+        "WhalePick",
+        "鲸选自营"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "品类结构": [
+          "收纳整理",
+          "厨房小物",
+          "软装 textiles",
+          "小型家电"
+        ],
+        "核心市场": [
+          "美国",
+          "德国",
+          "泰国"
+        ],
+        "销售渠道": [
+          "独立站",
+          "亚马逊",
+          "Shopee"
+        ],
+        "品牌定位": "中价位、高频复购家居用品",
+        "品牌策略要点": [
+          "客单价稳定在38-45美元区间",
+          "以套装销售提升连带率",
+          "会员积分换购促复购"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "汐流智能物流中台",
+      "short_name": "汐流",
+      "english_name": "TideFlow Logistics",
+      "legal_name": "",
+      "aliases": [
+        "TideFlow",
+        "汐流中台"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "功能模块": [
+          "头程干线比价",
+          "海外仓库存预警",
+          "退货逆向物流路由",
+          "广告投放ROI看板"
+        ],
+        "上线时间": "2023-11-06",
+        "运维要点": [
+          "每日凌晨批量同步三平台订单",
+          "库存预警阈值按品类分设",
+          "退货质检数据回流商品标签体系"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "闻若澜",
+      "short_name": "闻女士",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "首席财务官",
+        "CFO"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "首席财务官",
+        "背景小传": "注册会计师出身，2019年加入鲸汐，主导海外仓资产化与独立站毛利改善项目",
+        "报告分工": [
+          "主持年度经营分析报告编制",
+          "签发季度附注",
+          "牵头2026年度预算评审"
+        ],
+        "管理主张": "以单位经济模型（UE）为核心考核各市场盈亏"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "宁波梅湾数字经济产业园",
+      "short_name": "梅湾园区",
+      "english_name": "Meiwan Digital Economy Industrial Park",
+      "legal_name": "",
+      "aliases": [
+        "梅湾园区",
+        "公司注册地"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地点属性": "宁波市跨境电商综合试验区核心片区",
+        "公司使用情况": [
+          "总部办公位于B3栋",
+          "数据中台机房托管于园区智算中心",
+          "享受跨境电商综试区所得税优惠"
+        ],
+        "园区服务": [
+          "出口退税一站式窗口",
+          "海外仓补贴申报辅导"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "api",
+      "canonical_name": "鲸汐经营数据接口",
+      "short_name": "JX-FIN-API",
+      "english_name": "JX-FIN-API",
+      "legal_name": "",
+      "aliases": [
+        "jx-fin-api",
+        "鲸汐财务数据接口"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "端点": [
+          "/v1/gmv/daily（按市场返回GMV日值）",
+          "/v1/returns/summary（退货率汇总）",
+          "/v1/cac/by-channel（分渠道获客成本）",
+          "/v1/repurchase/cohort（复购率同期群）"
+        ],
+        "鉴权方式": "OAuth2 客户端凭证",
+        "限流规则": "每分钟120次",
+        "错误语义": [
+          "400 参数缺失或格式错误",
+          "401 令牌无效或过期",
+          "403 无该市场数据权限",
+          "404 请求日期区间无数据",
+          "429 超出限流",
+          "500 中台内部错误"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2024年度合并GMV",
+      "value": 42600,
+      "unit": "万元",
+      "source_doc": "d7-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2024年度营业收入",
+      "value": 39800,
+      "unit": "万元",
+      "source_doc": "d7-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2024年度净利润",
+      "value": 2760,
+      "unit": "万元",
+      "source_doc": "d7-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2023年度合并GMV",
+      "value": 35500,
+      "unit": "万元",
+      "source_doc": "d7-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "GMV同比增长率",
+      "value": 20.0,
+      "unit": "%",
+      "source_doc": "d7-041",
+      "derived_from": "(42600 - 35500) / 35500 * 100 = 20.0%"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "净利率",
+      "value": 6.9,
+      "unit": "%",
+      "source_doc": "d7-041",
+      "derived_from": "2760 / 39800 * 100 = 6.9%"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2024年度订单总量",
+      "value": 1180000,
+      "unit": "单",
+      "source_doc": "d7-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "客单价",
+      "value": 360.59,
+      "unit": "元",
+      "source_doc": "d7-041",
+      "derived_from": "42600万元 / 1180000单 = 360.59元/单"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "全年综合退货率",
+      "value": 7.8,
+      "unit": "%",
+      "source_doc": "d7-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2023年度综合退货率",
+      "value": 9.2,
+      "unit": "%",
+      "source_doc": "d7-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "退货率同比下降",
+      "value": 1.4,
+      "unit": "个百分点",
+      "source_doc": "d7-042",
+      "derived_from": "9.2% - 7.8% = 1.4个百分点"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "北美市场退货率",
+      "value": 8.6,
+      "unit": "%",
+      "source_doc": "d7-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "欧洲市场退货率",
+      "value": 6.9,
+      "unit": "%",
+      "source_doc": "d7-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "东南亚市场退货率",
+      "value": 5.4,
+      "unit": "%",
+      "source_doc": "d7-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "退货商品中尺寸不符占比",
+      "value": 34.0,
+      "unit": "%",
+      "source_doc": "d7-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "退货商品中质量问题占比",
+      "value": 27.0,
+      "unit": "%",
+      "source_doc": "d7-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "退货商品中与描述不符占比",
+      "value": 22.0,
+      "unit": "%",
+      "source_doc": "d7-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "全年综合获客成本",
+      "value": 86.5,
+      "unit": "元",
+      "source_doc": "d7-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "独立站渠道获客成本",
+      "value": 112.4,
+      "unit": "元",
+      "source_doc": "d7-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "第三方平台渠道获客成本",
+      "value": 61.8,
+      "unit": "元",
+      "source_doc": "d7-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "独立站获客成本高于平台渠道",
+      "value": 50.6,
+      "unit": "元",
+      "source_doc": "d7-043",
+      "derived_from": "112.4 - 61.8 = 50.6元"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "全年市场费用总额",
+      "value": 3245,
+      "unit": "万元",
+      "source_doc": "d7-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "全年新客数量",
+      "value": 375143,
+      "unit": "人",
+      "source_doc": "d7-043",
+      "derived_from": "3245万元 / 86.5元 = 375143人（四舍五入）"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "全年90天复购率",
+      "value": 28.5,
+      "unit": "%",
+      "source_doc": "d7-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2023年度90天复购率",
+      "value": 24.1,
+      "unit": "%",
+      "source_doc": "d7-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "复购率同比提升",
+      "value": 4.4,
+      "unit": "个百分点",
+      "source_doc": "d7-044",
+      "derived_from": "28.5% - 24.1% = 4.4个百分点"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "会员用户复购率",
+      "value": 41.2,
+      "unit": "%",
+      "source_doc": "d7-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "非会员用户复购率",
+      "value": 19.6,
+      "unit": "%",
+      "source_doc": "d7-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "会员复购率相对非会员提升幅度",
+      "value": 21.6,
+      "unit": "个百分点",
+      "source_doc": "d7-044",
+      "derived_from": "41.2% - 19.6% = 21.6个百分点"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2025年度预算GMV目标",
+      "value": 51100,
+      "unit": "万元",
+      "source_doc": "d7-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2025年度预算GMV同比增长目标",
+      "value": 20.0,
+      "unit": "%",
+      "source_doc": "d7-045",
+      "derived_from": "(51100 - 42600) / 42600 * 100 = 20.0%"
+    },
+    {
+      "fact_id": "F32",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2025年度退货率控制目标",
+      "value": 7.0,
+      "unit": "%",
+      "source_doc": "d7-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2025年度获客成本控制目标",
+      "value": 82.0,
+      "unit": "元",
+      "source_doc": "d7-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "获客成本预算较2024年下降",
+      "value": 5.2,
+      "unit": "%",
+      "source_doc": "d7-045",
+      "derived_from": "(86.5 - 82.0) / 86.5 * 100 = 5.2%"
+    },
+    {
+      "fact_id": "F35",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "2025年度复购率目标",
+      "value": 31.0,
+      "unit": "%",
+      "source_doc": "d7-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "北美市场GMV占比",
+      "value": 52.0,
+      "unit": "%",
+      "source_doc": "d7-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "欧洲市场GMV占比",
+      "value": 31.0,
+      "unit": "%",
+      "source_doc": "d7-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "东南亚市场GMV占比",
+      "value": 17.0,
+      "unit": "%",
+      "source_doc": "d7-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F39",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "三大市场GMV占比合计校验",
+      "value": 100.0,
+      "unit": "%",
+      "source_doc": "d7-041",
+      "derived_from": "52.0% + 31.0% + 17.0% = 100.0%"
+    },
+    {
+      "fact_id": "F40",
+      "subject": "鲸汐跨境电子商务股份有限公司",
+      "predicate": "报告签发日期",
+      "value": "2025-04-22",
+      "unit": "",
+      "source_doc": "d7-044",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d7-041",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "annual_financial_workbook"
+    },
+    {
+      "doc_id": "d7-042",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "returns_analysis_worksheet"
+    },
+    {
+      "doc_id": "d7-043",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "marketing_cost_worksheet"
+    },
+    {
+      "doc_id": "d7-044",
+      "format": "pdf",
+      "version": "2025",
+      "role": "annual_operation_analysis_report"
+    },
+    {
+      "doc_id": "d7-045",
+      "format": "md",
+      "version": "2025",
+      "role": "budget_planning_memo"
+    }
+  ]
+}

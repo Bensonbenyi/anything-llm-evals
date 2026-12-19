@@ -1,0 +1,1760 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d3-010",
+    "title": "童安舒年龄分段剂量与成分摄入量对照表 v1.1（含API参数）",
+    "domain": "D3",
+    "sub_domain": "D3.2 非处方药与健康产品",
+    "format": "xlsx",
+    "doc_version": "v1.1",
+    "summary": "本表格文档汇总虚构药品童安舒（布洛芬氨酚口服混悬液）v1.1 的储存条件、开封后使用期限、禁忌与相互作用提示，各年龄分段的单次剂量与布洛芬、对乙酰氨基酚成分摄入量换算，以及临床试验关键数据与上市后监测信息。文档明确声明为虚构语料，仅用于 RAG 评测。",
+    "topics": [
+      "童安舒",
+      "年龄分段剂量",
+      "成分摄入量",
+      "每瓶总量与库存换算",
+      "API参数",
+      "修订前后剂量对照",
+      "用药查询接口参数",
+      "临床数据",
+      "生产信息",
+      "成分含量换算",
+      "布洛芬总量",
+      "对乙酰氨基酚总量",
+      "有效期与开封后使用期限",
+      "剂量修订",
+      "剂量对照表",
+      "储存条件",
+      "临床试验数据",
+      "药物警戒",
+      "儿童剂量修订",
+      "成分摄入量换算",
+      "禁忌与注意事项",
+      "布洛芬摄入量",
+      "对乙酰氨基酚摄入量",
+      "用药查询接口",
+      "生产企业信息",
+      "辅料配方调整",
+      "儿童用药注意事项",
+      "单次剂量与给药次数估算",
+      "生产批次与放行检验",
+      "开封后使用期限"
+    ],
+    "entities": [
+      {
+        "name": "童安舒",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "云和制药",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "童安舒（布洛芬氨酚口服混悬液）",
+        "type": "product",
+        "aliases": [
+          "童安舒"
+        ]
+      },
+      {
+        "name": "苏婉宁",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "《儿科临床药理通讯》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "山梨醇",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "对乙酰氨基酚",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "布洛芬",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "童安舒用药查询接口",
+        "type": "product",
+        "aliases": [
+          "TonganShu Dosage Query API"
+        ]
+      },
+      {
+        "name": "清江医科大学附属儿童医院",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "云和制药（Yunhe Pharmaceutical Co., Ltd.）",
+        "type": "organization",
+        "aliases": [
+          "云和制药"
+        ]
+      },
+      {
+        "name": "临港生物医药产业园",
+        "type": "location",
+        "aliases": [
+          "临港园区"
+        ]
+      },
+      {
+        "name": "日落黄",
+        "type": "term",
+        "aliases": [
+          "人工着色剂日落黄"
+        ]
+      },
+      {
+        "name": "临港园区",
+        "type": "location",
+        "aliases": [
+          "清江市临港生物医药产业园"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.1"
+    },
+    "sections": [
+      {
+        "heading": "每瓶总量与库存换算表",
+        "chunk_ids": [
+          "008b41ff-fe63-4786-a8d7-9b9159fcd27e"
+        ]
+      },
+      {
+        "heading": "年龄分段剂量表",
+        "chunk_ids": [
+          "24211c42-37cd-4dd3-92e8-3a05f1857f4e"
+        ]
+      },
+      {
+        "heading": "修订前后剂量对照表",
+        "chunk_ids": [
+          "25fe6f6b-712c-4ab1-b767-d7a352d3f216"
+        ]
+      },
+      {
+        "heading": "用药查询接口参数表",
+        "chunk_ids": [
+          "4196f8d1-ece8-4f90-857b-0f422d23a61a"
+        ]
+      },
+      {
+        "heading": "临床数据与生产信息表",
+        "chunk_ids": [
+          "a82e5069-715f-4402-a1ff-c1e588673a99"
+        ]
+      },
+      {
+        "heading": "成分含量与单次摄入量换算表",
+        "chunk_ids": [
+          "bd9be4ea-69e6-40bd-8878-8ed46d5d5f78"
+        ]
+      },
+      {
+        "heading": "储存有效期与使用提示表",
+        "chunk_ids": [
+          "f1e4e565-87da-4d95-9dc9-a2d88d261aec",
+          "22c99011-d12f-4106-9eb7-0ff4a9df3d30"
+        ]
+      },
+      {
+        "heading": "年龄分段剂量对照表",
+        "chunk_ids": [
+          "7a50bdff-9a27-4a52-97d9-fe63cb137a46"
+        ]
+      },
+      {
+        "heading": "储存与使用提示表",
+        "chunk_ids": [
+          "93801f15-e20f-41f8-bf4e-9765896dce0b"
+        ]
+      },
+      {
+        "heading": "成分含量与单次活性成分摄入量换算表",
+        "chunk_ids": [
+          "93d32f0e-3f0b-4d12-8b54-9149b990da32"
+        ]
+      },
+      {
+        "heading": "临床试验关键数据汇总与上市后监测",
+        "chunk_ids": [
+          "a4904780-8aeb-4811-b4b9-3621e212999f"
+        ]
+      },
+      {
+        "heading": "v1.0与v1.1修订对照表",
+        "chunk_ids": [
+          "c933507e-89c3-435d-94ff-704f5270b3e5"
+        ]
+      },
+      {
+        "heading": "童安舒用药查询接口参数与错误码说明",
+        "chunk_ids": [
+          "d55fa9a4-2611-4109-af91-d86fe0da64ae"
+        ]
+      },
+      {
+        "heading": "年龄分段剂量与注意事项",
+        "chunk_ids": [
+          "04603029-7e69-426a-8062-2dc4656d1f4e"
+        ]
+      },
+      {
+        "heading": "童安舒用药查询接口与年龄分段剂量",
+        "chunk_ids": [
+          "14efeff3-9fff-4cad-8e77-eea96ed8b373"
+        ]
+      },
+      {
+        "heading": "生产企业信息",
+        "chunk_ids": [
+          "b9cab2e2-1ed8-4094-90fc-255b97e84d7a"
+        ]
+      },
+      {
+        "heading": "单次摄入量换算表",
+        "chunk_ids": [
+          "c4b1b75a-0464-4597-bd9f-ddd6c7f9263d"
+        ]
+      },
+      {
+        "heading": "辅料配方调整",
+        "chunk_ids": [
+          "ec190671-88f6-4c29-97ee-7d41718bd1cb"
+        ]
+      },
+      {
+        "heading": "儿童用药注意事项",
+        "chunk_ids": [
+          "ec190671-88f6-4c29-97ee-7d41718bd1cb"
+        ]
+      },
+      {
+        "heading": "剂量与给药估算",
+        "chunk_ids": [
+          "f4eb9d6f-db0a-4426-a16f-8321db0b83b3"
+        ]
+      },
+      {
+        "heading": "生产批次信息",
+        "chunk_ids": [
+          "f4eb9d6f-db0a-4426-a16f-8321db0b83b3"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d3-010-c001",
+      "doc_id": "d3-010",
+      "chunk_id": "008b41ff-fe63-4786-a8d7-9b9159fcd27e",
+      "claim_type": "fact",
+      "section": "每瓶总量与库存换算表",
+      "subject": "童安舒年龄分段剂量与成分摄入量对照表 v1.1（含API参数）",
+      "predicate": "包含的工作表",
+      "object": "每瓶总量与库存换算表",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c002",
+      "doc_id": "d3-010",
+      "chunk_id": "008b41ff-fe63-4786-a8d7-9b9159fcd27e",
+      "claim_type": "fact",
+      "section": "每瓶总量与库存换算表",
+      "subject": "童安舒年龄分段剂量与成分摄入量对照表 v1.1（含API参数）",
+      "predicate": "文档版本",
+      "object": "v1.1",
+      "normalized": {
+        "value": "1.1",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c003",
+      "doc_id": "d3-010",
+      "chunk_id": "008b41ff-fe63-4786-a8d7-9b9159fcd27e",
+      "claim_type": "definition",
+      "section": "每瓶总量与库存换算表",
+      "subject": "本工作簿（虚构声明）",
+      "predicate": "语料性质",
+      "object": "虚构语料，其中机构、药品、人物与数据均为虚构，仅用于 RAG 评测",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c004",
+      "doc_id": "d3-010",
+      "chunk_id": "24211c42-37cd-4dd3-92e8-3a05f1857f4e",
+      "claim_type": "fact",
+      "section": "年龄分段剂量表",
+      "subject": "童安舒年龄分段剂量与成分摄入量对照表 v1.1（含API参数）",
+      "predicate": "包含的工作表",
+      "object": "年龄分段剂量表",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c005",
+      "doc_id": "d3-010",
+      "chunk_id": "24211c42-37cd-4dd3-92e8-3a05f1857f4e",
+      "claim_type": "fact",
+      "section": "年龄分段剂量表",
+      "subject": "本工作簿内容",
+      "predicate": "建议性质声明",
+      "object": "不构成用药建议，也不构成医疗建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c006",
+      "doc_id": "d3-010",
+      "chunk_id": "25fe6f6b-712c-4ab1-b767-d7a352d3f216",
+      "claim_type": "fact",
+      "section": "修订前后剂量对照表",
+      "subject": "童安舒年龄分段剂量与成分摄入量对照表 v1.1（含API参数）",
+      "predicate": "包含的工作表",
+      "object": "修订前后剂量对照表",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c007",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "fact",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒",
+      "predicate": "每瓶容量",
+      "object": "100毫升/瓶",
+      "normalized": {
+        "value": "100",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c008",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "numeric",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒每毫升",
+      "predicate": "布洛芬含量",
+      "object": "20毫克",
+      "normalized": {
+        "value": "20",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c009",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "numeric",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒每毫升",
+      "predicate": "对乙酰氨基酚含量",
+      "object": "32毫克",
+      "normalized": {
+        "value": "32",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c010",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "numeric",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒每瓶（100毫升）",
+      "predicate": "布洛芬总量",
+      "object": "2000毫克",
+      "normalized": {
+        "value": "2000",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c011",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "numeric",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒每瓶（100毫升）",
+      "predicate": "对乙酰氨基酚总量",
+      "object": "3200毫克",
+      "normalized": {
+        "value": "3200",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c012",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "numeric",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒",
+      "predicate": "开封后使用期限",
+      "object": "3个月",
+      "normalized": {
+        "value": "3",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c013",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "numeric",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒",
+      "predicate": "有效期",
+      "object": "24个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c014",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "fact",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒",
+      "predicate": "保存条件",
+      "object": "密封，不超过25摄氏度保存",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c015",
+      "doc_id": "d3-010",
+      "chunk_id": "22c99011-d12f-4106-9eb7-0ff4a9df3d30",
+      "claim_type": "numeric",
+      "section": "储存有效期与使用提示表",
+      "subject": "童安舒（按1-3岁单次剂量2.5毫升计算）",
+      "predicate": "一瓶100毫升约可供单次给药次数",
+      "object": "约40次",
+      "normalized": {
+        "value": "40",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": "由100÷2.5推得"
+    },
+    {
+      "claim_id": "d3-010-c016",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "fact",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒",
+      "predicate": "适用年龄范围",
+      "object": "1岁至12岁儿童",
+      "confidence": "high",
+      "notes": "适用于普通感冒或流行性感冒引起的发热，并用于缓解头痛、咽痛、牙痛等轻至中度疼痛"
+    },
+    {
+      "claim_id": "d3-010-c017",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "fact",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒",
+      "predicate": "生产厂家",
+      "object": "云和制药",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c018",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "fact",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒",
+      "predicate": "批准文号",
+      "object": "国药准字H20235588（虚构）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c019",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒（1-3岁，v1.1）",
+      "predicate": "单次剂量",
+      "object": "2.5毫升",
+      "normalized": {
+        "value": "2.5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": "本行为v1.1修订值（修订生效日期2025-03-01）"
+    },
+    {
+      "claim_id": "d3-010-c020",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒（1-3岁，v1.1）",
+      "predicate": "两次给药最小间隔",
+      "object": "8小时",
+      "normalized": {
+        "value": "8",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "必要时每8小时一次"
+    },
+    {
+      "claim_id": "d3-010-c021",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒（1-3岁，v1.1）",
+      "predicate": "每日剂量上限",
+      "object": "10毫升",
+      "normalized": {
+        "value": "10",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c022",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "temporal",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒 v1.1（1-3岁）剂量修订",
+      "predicate": "修订生效日期",
+      "object": "2025-03-01",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c023",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒（1-3岁，v1.0，已废止）",
+      "predicate": "单次剂量",
+      "object": "3.0毫升",
+      "normalized": {
+        "value": "3.0",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c024",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒（1-3岁，v1.0，已废止）",
+      "predicate": "每日剂量上限",
+      "object": "12毫升",
+      "normalized": {
+        "value": "12",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c025",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒（4-6岁，v1.1）",
+      "predicate": "单次剂量",
+      "object": "5毫升",
+      "normalized": {
+        "value": "5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c026",
+      "doc_id": "d3-010",
+      "chunk_id": "7a50bdff-9a27-4a52-97d9-fe63cb137a46",
+      "claim_type": "fact",
+      "section": "年龄分段剂量对照表",
+      "subject": "童安舒",
+      "predicate": "联合用药禁忌",
+      "object": "严禁与其他含对乙酰氨基酚的复方制剂同用，避免与其他非甾体抗炎药合用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c027",
+      "doc_id": "d3-010",
+      "chunk_id": "93801f15-e20f-41f8-bf4e-9765896dce0b",
+      "claim_type": "fact",
+      "section": "储存与使用提示表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "储存条件",
+      "object": "密封，不超过25摄氏度保存",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c028",
+      "doc_id": "d3-010",
+      "chunk_id": "93801f15-e20f-41f8-bf4e-9765896dce0b",
+      "claim_type": "numeric",
+      "section": "储存与使用提示表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "开封后使用期限",
+      "object": "3个月",
+      "normalized": {
+        "value": "3",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c029",
+      "doc_id": "d3-010",
+      "chunk_id": "93801f15-e20f-41f8-bf4e-9765896dce0b",
+      "claim_type": "numeric",
+      "section": "储存与使用提示表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "有效期",
+      "object": "24个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c030",
+      "doc_id": "d3-010",
+      "chunk_id": "93801f15-e20f-41f8-bf4e-9765896dce0b",
+      "claim_type": "fact",
+      "section": "储存与使用提示表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "禁忌提示",
+      "object": "对布洛芬、对乙酰氨基酚或任一辅料过敏者禁用；严重肝肾功能不全者禁用；活动性消化道溃疡患儿禁用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c031",
+      "doc_id": "d3-010",
+      "chunk_id": "93801f15-e20f-41f8-bf4e-9765896dce0b",
+      "claim_type": "fact",
+      "section": "储存与使用提示表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "相互作用提示",
+      "object": "不得与其他含对乙酰氨基酚的复方制剂同用；避免与其他非甾体抗炎药合用；与抗凝药合用需咨询医师",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c032",
+      "doc_id": "d3-010",
+      "chunk_id": "93801f15-e20f-41f8-bf4e-9765896dce0b",
+      "claim_type": "fact",
+      "section": "储存与使用提示表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "家长提示",
+      "object": "按年龄与体重双重核对剂量，避免重复给药；低月龄患儿退热用药需更加保守",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c033",
+      "doc_id": "d3-010",
+      "chunk_id": "93d32f0e-3f0b-4d12-8b54-9149b990da32",
+      "claim_type": "numeric",
+      "section": "成分含量与单次活性成分摄入量换算表",
+      "subject": "童安舒 v1.1",
+      "predicate": "布洛芬含量",
+      "object": "每毫升20毫克",
+      "normalized": {
+        "value": "20",
+        "unit": "毫克/毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c034",
+      "doc_id": "d3-010",
+      "chunk_id": "93d32f0e-3f0b-4d12-8b54-9149b990da32",
+      "claim_type": "numeric",
+      "section": "成分含量与单次活性成分摄入量换算表",
+      "subject": "童安舒 v1.1",
+      "predicate": "对乙酰氨基酚含量",
+      "object": "每毫升32毫克",
+      "normalized": {
+        "value": "32",
+        "unit": "毫克/毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c035",
+      "doc_id": "d3-010",
+      "chunk_id": "93d32f0e-3f0b-4d12-8b54-9149b990da32",
+      "claim_type": "fact",
+      "section": "成分含量与单次活性成分摄入量换算表",
+      "subject": "童安舒 v1.1",
+      "predicate": "辅料成分",
+      "object": "辅料含山梨醇（每毫升150毫克）、甘油、樱桃香精、纯化水",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c036",
+      "doc_id": "d3-010",
+      "chunk_id": "93d32f0e-3f0b-4d12-8b54-9149b990da32",
+      "claim_type": "fact",
+      "section": "成分含量与单次活性成分摄入量换算表",
+      "subject": "童安舒 v1.1",
+      "predicate": "着色剂配方情况",
+      "object": "v1.1为无着色剂配方（已删除日落黄）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c037",
+      "doc_id": "d3-010",
+      "chunk_id": "93d32f0e-3f0b-4d12-8b54-9149b990da32",
+      "claim_type": "numeric",
+      "section": "成分含量与单次活性成分摄入量换算表",
+      "subject": "童安舒 v1.1（1-3岁）",
+      "predicate": "单次剂量",
+      "object": "2.5毫升",
+      "normalized": {
+        "value": "2.5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": "对应布洛芬单次摄入量50毫克、对乙酰氨基酚单次摄入量80毫克"
+    },
+    {
+      "claim_id": "d3-010-c038",
+      "doc_id": "d3-010",
+      "chunk_id": "93d32f0e-3f0b-4d12-8b54-9149b990da32",
+      "claim_type": "numeric",
+      "section": "成分含量与单次活性成分摄入量换算表",
+      "subject": "童安舒 v1.1（4-6岁）",
+      "predicate": "单次剂量",
+      "object": "每次5毫升",
+      "normalized": {
+        "value": "5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": "对应布洛芬100毫克、对乙酰氨基酚160毫克"
+    },
+    {
+      "claim_id": "d3-010-c039",
+      "doc_id": "d3-010",
+      "chunk_id": "93d32f0e-3f0b-4d12-8b54-9149b990da32",
+      "claim_type": "fact",
+      "section": "成分含量与单次活性成分摄入量换算表",
+      "subject": "童安舒 v1.1",
+      "predicate": "用药频次",
+      "object": "每8小时一次，24小时内不超过4次",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c040",
+      "doc_id": "d3-010",
+      "chunk_id": "a4904780-8aeb-4811-b4b9-3621e212999f",
+      "claim_type": "numeric",
+      "section": "临床试验关键数据汇总与上市后监测",
+      "subject": "童安舒 v1.0 临床试验",
+      "predicate": "入组人数",
+      "object": "480例",
+      "normalized": {
+        "value": "480",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c041",
+      "doc_id": "d3-010",
+      "chunk_id": "a4904780-8aeb-4811-b4b9-3621e212999f",
+      "claim_type": "numeric",
+      "section": "临床试验关键数据汇总与上市后监测",
+      "subject": "童安舒 v1.0 临床试验",
+      "predicate": "退热起效时间中位数",
+      "object": "45分钟",
+      "normalized": {
+        "value": "45",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c042",
+      "doc_id": "d3-010",
+      "chunk_id": "a4904780-8aeb-4811-b4b9-3621e212999f",
+      "claim_type": "numeric",
+      "section": "临床试验关键数据汇总与上市后监测",
+      "subject": "童安舒 v1.0 临床试验",
+      "predicate": "退热持续时长中位数",
+      "object": "6小时",
+      "normalized": {
+        "value": "6",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c043",
+      "doc_id": "d3-010",
+      "chunk_id": "a4904780-8aeb-4811-b4b9-3621e212999f",
+      "claim_type": "numeric",
+      "section": "临床试验关键数据汇总与上市后监测",
+      "subject": "童安舒 v1.0 临床试验",
+      "predicate": "体温平均下降幅度",
+      "object": "1.4摄氏度",
+      "normalized": {
+        "value": "1.4",
+        "unit": "摄氏度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c044",
+      "doc_id": "d3-010",
+      "chunk_id": "a4904780-8aeb-4811-b4b9-3621e212999f",
+      "claim_type": "numeric",
+      "section": "临床试验关键数据汇总与上市后监测",
+      "subject": "童安舒 v1.0 临床试验",
+      "predicate": "不良反应发生率",
+      "object": "2.9%（14/480）",
+      "normalized": {
+        "value": "2.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "主要表现为偶见恶心、食欲下降，罕见皮疹，出现皮疹应停药就医"
+    },
+    {
+      "claim_id": "d3-010-c045",
+      "doc_id": "d3-010",
+      "chunk_id": "a4904780-8aeb-4811-b4b9-3621e212999f",
+      "claim_type": "fact",
+      "section": "临床试验关键数据汇总与上市后监测",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）临床试验",
+      "predicate": "主持人与发表期刊",
+      "object": "试验由临床研究牵头人苏婉宁主持，退热药合理使用综述在《儿科临床药理通讯》发表",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c046",
+      "doc_id": "d3-010",
+      "chunk_id": "a4904780-8aeb-4811-b4b9-3621e212999f",
+      "claim_type": "fact",
+      "section": "临床试验关键数据汇总与上市后监测",
+      "subject": "云和制药",
+      "predicate": "上市后监测联系方式",
+      "object": "药物警戒邮箱 pv@yunhe-pharma.example，客服邮箱 service@yunhe-pharma.example",
+      "confidence": "high",
+      "notes": "设立儿童用药专项稳定性研究组，并建立药物警戒与不良反应收集流程"
+    },
+    {
+      "claim_id": "d3-010-c047",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "temporal",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.0",
+      "predicate": "批准日期",
+      "object": "2024-06-15",
+      "normalized": {
+        "value": "2024-06-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c048",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "temporal",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "修订生效日期",
+      "object": "2025-03-01",
+      "normalized": {
+        "value": "2025-03-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c049",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.0",
+      "predicate": "1-3岁单次剂量",
+      "object": "每次3.0毫升",
+      "normalized": {
+        "value": "3.0",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c050",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "1-3岁单次剂量",
+      "object": "每次2.5毫升",
+      "normalized": {
+        "value": "2.5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c051",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.0",
+      "predicate": "1-3岁每日剂量上限",
+      "object": "每日不超过12毫升",
+      "normalized": {
+        "value": "12",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c052",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "1-3岁每日剂量上限",
+      "object": "每日不超过10毫升",
+      "normalized": {
+        "value": "10",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c053",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "每毫升布洛芬含量",
+      "object": "20毫克",
+      "normalized": {
+        "value": "20",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": "按每毫升含布洛芬20毫克、对乙酰氨基酚32毫克换算"
+    },
+    {
+      "claim_id": "d3-010-c054",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "每毫升对乙酰氨基酚含量",
+      "object": "32毫克",
+      "normalized": {
+        "value": "32",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c055",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "1-3岁单次布洛芬摄入量",
+      "object": "50毫克",
+      "normalized": {
+        "value": "50",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": "单次布洛芬摄入量由60毫克降至50毫克"
+    },
+    {
+      "claim_id": "d3-010-c056",
+      "doc_id": "d3-010",
+      "chunk_id": "c933507e-89c3-435d-94ff-704f5270b3e5",
+      "claim_type": "numeric",
+      "section": "v1.0与v1.1修订对照表",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "1-3岁单次对乙酰氨基酚摄入量",
+      "object": "80毫克",
+      "normalized": {
+        "value": "80",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": "单次对乙酰氨基酚摄入量由96毫克降至80毫克"
+    },
+    {
+      "claim_id": "d3-010-c057",
+      "doc_id": "d3-010",
+      "chunk_id": "d55fa9a4-2611-4109-af91-d86fe0da64ae",
+      "claim_type": "fact",
+      "section": "童安舒用药查询接口参数与错误码说明",
+      "subject": "童安舒用药查询接口 v1.0",
+      "predicate": "剂量查询端点",
+      "object": "GET /api/v1/dosage?age={月龄}&weight={kg}",
+      "confidence": "high",
+      "notes": "返回推荐单次剂量与频次"
+    },
+    {
+      "claim_id": "d3-010-c058",
+      "doc_id": "d3-010",
+      "chunk_id": "d55fa9a4-2611-4109-af91-d86fe0da64ae",
+      "claim_type": "numeric",
+      "section": "童安舒用药查询接口参数与错误码说明",
+      "subject": "童安舒用药查询接口 v1.0",
+      "predicate": "可用性目标",
+      "object": "99.5%",
+      "normalized": {
+        "value": "99.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c059",
+      "doc_id": "d3-010",
+      "chunk_id": "d55fa9a4-2611-4109-af91-d86fe0da64ae",
+      "claim_type": "numeric",
+      "section": "童安舒用药查询接口参数与错误码说明",
+      "subject": "童安舒用药查询接口 v1.0",
+      "predicate": "平均响应时间（毫秒）",
+      "object": "120",
+      "normalized": {
+        "value": "120",
+        "unit": "毫秒"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c060",
+      "doc_id": "d3-010",
+      "chunk_id": "d55fa9a4-2611-4109-af91-d86fe0da64ae",
+      "claim_type": "numeric",
+      "section": "童安舒用药查询接口参数与错误码说明",
+      "subject": "童安舒用药查询接口 v1.0",
+      "predicate": "每月查询上限（次）",
+      "object": "50000",
+      "normalized": {
+        "value": "50000",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c061",
+      "doc_id": "d3-010",
+      "chunk_id": "d55fa9a4-2611-4109-af91-d86fe0da64ae",
+      "claim_type": "fact",
+      "section": "童安舒用药查询接口参数与错误码说明",
+      "subject": "童安舒用药查询接口 v1.0",
+      "predicate": "错误码400的语义",
+      "object": "参数缺失或月龄不在1-12岁范围内",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c062",
+      "doc_id": "d3-010",
+      "chunk_id": "d55fa9a4-2611-4109-af91-d86fe0da64ae",
+      "claim_type": "fact",
+      "section": "童安舒用药查询接口参数与错误码说明",
+      "subject": "童安舒用药查询接口 v1.0",
+      "predicate": "错误码404的语义",
+      "object": "无匹配年龄分段",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c063",
+      "doc_id": "d3-010",
+      "chunk_id": "d55fa9a4-2611-4109-af91-d86fe0da64ae",
+      "claim_type": "fact",
+      "section": "童安舒用药查询接口参数与错误码说明",
+      "subject": "童安舒用药查询接口响应",
+      "predicate": "附声明内容",
+      "object": "接口结果不构成用药建议，用药前请阅读说明书并咨询医师或药师",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c064",
+      "doc_id": "d3-010",
+      "chunk_id": "04603029-7e69-426a-8062-2dc4656d1f4e",
+      "claim_type": "fact",
+      "section": "年龄分段剂量与注意事项",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "开封后使用期限",
+      "object": "开封后3个月内使用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c065",
+      "doc_id": "d3-010",
+      "chunk_id": "04603029-7e69-426a-8062-2dc4656d1f4e",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量与注意事项",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "有效期",
+      "object": "24个月",
+      "normalized": {
+        "value": "24",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c066",
+      "doc_id": "d3-010",
+      "chunk_id": "04603029-7e69-426a-8062-2dc4656d1f4e",
+      "claim_type": "fact",
+      "section": "年龄分段剂量与注意事项",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "不良反应",
+      "object": "偶见恶心、食欲下降，罕见皮疹，出现应停药就医",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c067",
+      "doc_id": "d3-010",
+      "chunk_id": "04603029-7e69-426a-8062-2dc4656d1f4e",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量与注意事项",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "适用年龄下限",
+      "object": "1岁",
+      "normalized": {
+        "value": "1",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": "适用年龄下限1岁、上限12岁"
+    },
+    {
+      "claim_id": "d3-010-c068",
+      "doc_id": "d3-010",
+      "chunk_id": "04603029-7e69-426a-8062-2dc4656d1f4e",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量与注意事项",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "适用年龄上限",
+      "object": "12岁",
+      "normalized": {
+        "value": "12",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c069",
+      "doc_id": "d3-010",
+      "chunk_id": "04603029-7e69-426a-8062-2dc4656d1f4e",
+      "claim_type": "fact",
+      "section": "年龄分段剂量与注意事项",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）",
+      "predicate": "禁忌人群",
+      "object": "对布洛芬、对乙酰氨基酚或任一辅料过敏者禁用，严重肝肾功能不全者禁用，活动性消化道溃疡患儿禁用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c070",
+      "doc_id": "d3-010",
+      "chunk_id": "04603029-7e69-426a-8062-2dc4656d1f4e",
+      "claim_type": "numeric",
+      "section": "年龄分段剂量与注意事项",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "10-12岁每日剂量上限",
+      "object": "40毫升",
+      "normalized": {
+        "value": "40",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c071",
+      "doc_id": "d3-010",
+      "chunk_id": "04603029-7e69-426a-8062-2dc4656d1f4e",
+      "claim_type": "fact",
+      "section": "年龄分段剂量与注意事项",
+      "subject": "童安舒（布洛芬氨酚口服混悬液）v1.1",
+      "predicate": "10-12岁用药频次",
+      "object": "必要时每8小时一次，24小时内不超过4次",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c072",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "numeric",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒（1-3岁）",
+      "predicate": "推荐单次剂量",
+      "object": "每次2.5毫升",
+      "normalized": {
+        "value": "2.5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c073",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "numeric",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒（4-6岁）",
+      "predicate": "推荐单次剂量",
+      "object": "每次5毫升",
+      "normalized": {
+        "value": "5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c074",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "numeric",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒（7-9岁）",
+      "predicate": "推荐单次剂量",
+      "object": "每次7.5毫升",
+      "normalized": {
+        "value": "7.5",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c075",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "numeric",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒（10-12岁）",
+      "predicate": "推荐单次剂量",
+      "object": "每次10毫升",
+      "normalized": {
+        "value": "10",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c076",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "fact",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒用药查询接口",
+      "predicate": "给药频次与24小时内次数上限",
+      "object": "必要时每8小时一次、24小时内不超过4次",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c077",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "fact",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒用药查询接口 v1.0",
+      "predicate": "月龄参数适用范围",
+      "object": "按月计算，适用范围为1岁至12岁儿童",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c078",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "fact",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒用药查询接口",
+      "predicate": "月龄参数超出适用范围时的返回状态码",
+      "object": "400",
+      "normalized": {
+        "value": "400"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c079",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "fact",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒用药查询接口",
+      "predicate": "剂量数据库维护期间返回的状态码",
+      "object": "503",
+      "normalized": {
+        "value": "503"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c080",
+      "doc_id": "d3-010",
+      "chunk_id": "14efeff3-9fff-4cad-8e77-eea96ed8b373",
+      "claim_type": "numeric",
+      "section": "童安舒用药查询接口与年龄分段剂量",
+      "subject": "童安舒用药查询接口",
+      "predicate": "每月查询上限",
+      "object": "50000次",
+      "normalized": {
+        "value": "50000",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c081",
+      "doc_id": "d3-010",
+      "chunk_id": "b9cab2e2-1ed8-4094-90fc-255b97e84d7a",
+      "claim_type": "fact",
+      "section": "生产企业信息",
+      "subject": "云和制药（Yunhe Pharmaceutical Co., Ltd.）",
+      "predicate": "药品生产许可证编号",
+      "object": "ZP-2019-04472（编号虚构）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c082",
+      "doc_id": "d3-010",
+      "chunk_id": "b9cab2e2-1ed8-4094-90fc-255b97e84d7a",
+      "claim_type": "numeric",
+      "section": "生产企业信息",
+      "subject": "临港园区",
+      "predicate": "占地面积",
+      "object": "约200公顷",
+      "normalized": {
+        "value": "200",
+        "unit": "公顷"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c083",
+      "doc_id": "d3-010",
+      "chunk_id": "b9cab2e2-1ed8-4094-90fc-255b97e84d7a",
+      "claim_type": "temporal",
+      "section": "生产企业信息",
+      "subject": "云和制药入驻临港园区",
+      "predicate": "入驻年份",
+      "object": "2019年",
+      "normalized": {
+        "value": "2019",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c084",
+      "doc_id": "d3-010",
+      "chunk_id": "b9cab2e2-1ed8-4094-90fc-255b97e84d7a",
+      "claim_type": "temporal",
+      "section": "生产企业信息",
+      "subject": "临港园区儿童制剂专用车间",
+      "predicate": "建成并通过GMP符合性检查的年份",
+      "object": "2022年",
+      "normalized": {
+        "value": "2022",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c085",
+      "doc_id": "d3-010",
+      "chunk_id": "b9cab2e2-1ed8-4094-90fc-255b97e84d7a",
+      "claim_type": "relation",
+      "section": "生产企业信息",
+      "subject": "临港园区",
+      "predicate": "与外部机构建立数据共享机制的协作对象",
+      "object": "清江医科大学附属儿童医院（儿童用药安全性监测协作点）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c086",
+      "doc_id": "d3-010",
+      "chunk_id": "c4b1b75a-0464-4597-bd9f-ddd6c7f9263d",
+      "claim_type": "numeric",
+      "section": "单次摄入量换算表",
+      "subject": "童安舒 v1.1（7-9岁，每次7.5毫升）",
+      "predicate": "对应布洛芬与对乙酰氨基酚单次摄入量",
+      "object": "布洛芬150毫克、对乙酰氨基酚240毫克",
+      "normalized": {
+        "value": "150/240",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": "由公式7.5×20与7.5×32推得"
+    },
+    {
+      "claim_id": "d3-010-c087",
+      "doc_id": "d3-010",
+      "chunk_id": "c4b1b75a-0464-4597-bd9f-ddd6c7f9263d",
+      "claim_type": "numeric",
+      "section": "单次摄入量换算表",
+      "subject": "童安舒 v1.1（10-12岁，每次10毫升）",
+      "predicate": "对应布洛芬与对乙酰氨基酚单次摄入量",
+      "object": "布洛芬200毫克、对乙酰氨基酚320毫克",
+      "normalized": {
+        "value": "200/320",
+        "unit": "毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c088",
+      "doc_id": "d3-010",
+      "chunk_id": "c4b1b75a-0464-4597-bd9f-ddd6c7f9263d",
+      "claim_type": "numeric",
+      "section": "单次摄入量换算表",
+      "subject": "童安舒 v1.1（10-12岁）",
+      "predicate": "每日剂量上限及全天成分摄入上限",
+      "object": "每日剂量上限40毫升，全天布洛芬不超过800毫克、对乙酰氨基酚不超过1280毫克",
+      "normalized": {
+        "value": "40/800/1280",
+        "unit": "毫升/毫克/毫克"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c089",
+      "doc_id": "d3-010",
+      "chunk_id": "ec190671-88f6-4c29-97ee-7d41718bd1cb",
+      "claim_type": "relation",
+      "section": "辅料配方调整",
+      "subject": "童安舒 v1.0 辅料配方",
+      "predicate": "含人工着色剂",
+      "object": "日落黄",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c090",
+      "doc_id": "d3-010",
+      "chunk_id": "ec190671-88f6-4c29-97ee-7d41718bd1cb",
+      "claim_type": "relation",
+      "section": "辅料配方调整",
+      "subject": "童安舒 v1.1 辅料配方",
+      "predicate": "着色剂情况",
+      "object": "删除日落黄，改为无着色剂配方",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c091",
+      "doc_id": "d3-010",
+      "chunk_id": "ec190671-88f6-4c29-97ee-7d41718bd1cb",
+      "claim_type": "numeric",
+      "section": "辅料配方调整",
+      "subject": "童安舒 v1.1 辅料山梨醇",
+      "predicate": "每毫升含量",
+      "object": "150毫克",
+      "normalized": {
+        "value": "150",
+        "unit": "毫克/毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c092",
+      "doc_id": "d3-010",
+      "chunk_id": "ec190671-88f6-4c29-97ee-7d41718bd1cb",
+      "claim_type": "temporal",
+      "section": "辅料配方调整",
+      "subject": "童安舒辅料配方调整（v1.1）",
+      "predicate": "修订生效日期",
+      "object": "2025-03-01",
+      "normalized": {
+        "value": "2025-03-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c093",
+      "doc_id": "d3-010",
+      "chunk_id": "ec190671-88f6-4c29-97ee-7d41718bd1cb",
+      "claim_type": "relation",
+      "section": "辅料配方调整",
+      "subject": "临港园区检验中心",
+      "predicate": "v1.1辅料变更后承担的工作",
+      "object": "配合开展辅料变更放行检验，检验合格批次按v1.1配方放行",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c094",
+      "doc_id": "d3-010",
+      "chunk_id": "ec190671-88f6-4c29-97ee-7d41718bd1cb",
+      "claim_type": "fact",
+      "section": "儿童用药注意事项",
+      "subject": "童安舒 v1.1 儿童用药注意事项",
+      "predicate": "新增条目",
+      "object": "脱水或持续呕吐患儿应在医师指导下使用",
+      "confidence": "high",
+      "notes": "v1.0未单列脱水患儿注意事项，v1.1新增"
+    },
+    {
+      "claim_id": "d3-010-c095",
+      "doc_id": "d3-010",
+      "chunk_id": "ec190671-88f6-4c29-97ee-7d41718bd1cb",
+      "claim_type": "fact",
+      "section": "儿童用药注意事项",
+      "subject": "童安舒用药查询接口",
+      "predicate": "同步该注意事项条目的方式",
+      "object": "写入儿童用药注意事项文本列表并接入notices端点",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c096",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "numeric",
+      "section": "剂量与给药估算",
+      "subject": "童安舒 10-12岁 单次剂量",
+      "predicate": "单次剂量",
+      "object": "10毫升",
+      "normalized": {
+        "value": "10",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c097",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "numeric",
+      "section": "剂量与给药估算",
+      "subject": "童安舒 v1.1 每瓶容量",
+      "predicate": "每瓶容量",
+      "object": "100毫升/瓶",
+      "normalized": {
+        "value": "100",
+        "unit": "毫升/瓶"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c098",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "numeric",
+      "section": "剂量与给药估算",
+      "subject": "童安舒 v1.1 一瓶100毫升（按10-12岁单次剂量10毫升）",
+      "predicate": "约可供单次给药次数",
+      "object": "10次",
+      "normalized": {
+        "value": "10",
+        "unit": "次"
+      },
+      "confidence": "medium",
+      "notes": "由100÷10推得"
+    },
+    {
+      "claim_id": "d3-010-c099",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "numeric",
+      "section": "剂量与给药估算",
+      "subject": "童安舒 10-12岁 每日最多使用量",
+      "predicate": "每日最多使用量（受24小时内不超过4次与每日剂量上限40毫升限制）",
+      "object": "40毫升",
+      "normalized": {
+        "value": "40",
+        "unit": "毫升"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c100",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "numeric",
+      "section": "剂量与给药估算",
+      "subject": "童安舒 v1.1 一瓶100毫升（10-12岁按每日最多40毫升使用）",
+      "predicate": "约可用天数",
+      "object": "约2.5天",
+      "normalized": {
+        "value": "2.5",
+        "unit": "天"
+      },
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c101",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "fact",
+      "section": "剂量与给药估算",
+      "subject": "童安舒 v1.1",
+      "predicate": "开封后使用期限要求及执行方式",
+      "object": "开封后3个月内使用，瓶上标注开封日期以便执行该要求",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c102",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "fact",
+      "section": "生产批次信息",
+      "subject": "童安舒全部批次",
+      "predicate": "灌装地点",
+      "object": "清江市临港生物医药产业园（简称临港园区）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c103",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "fact",
+      "section": "生产批次信息",
+      "subject": "临港园区第三方检验中心",
+      "predicate": "承担的职责",
+      "object": "承担药品放行检验；放行检验合格后方可出厂",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-010-c104",
+      "doc_id": "d3-010",
+      "chunk_id": "f4eb9d6f-db0a-4426-a16f-8321db0b83b3",
+      "claim_type": "fact",
+      "section": "生产批次信息",
+      "subject": "临港园区生产区",
+      "predicate": "执行的质量管理要求",
+      "object": "GMP要求",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

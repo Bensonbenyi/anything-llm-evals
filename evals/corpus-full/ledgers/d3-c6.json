@@ -1,0 +1,501 @@
+{
+  "cluster_id": "D3-c6",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "澜岫制药有限公司",
+      "short_name": "澜岫制药",
+      "english_name": "Lanxiu Pharmaceutical Co., Ltd.",
+      "legal_name": "澜岫制药有限公司",
+      "aliases": [
+        "LanxiuPharma"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "成立时间": "2011年（虚构）",
+        "注册地址": "虚构的澜川市青岚医药产业园12号",
+        "业务板块": [
+          "非处方感冒与止咳类制剂",
+          "颗粒剂生产线",
+          "质量研究与注册事务"
+        ],
+        "质量体系要点": [
+          "执行GMP颗粒剂生产线年度验证",
+          "批记录双复核制度",
+          "药品不良反应季度汇总上报机制"
+        ],
+        "组织架构": [
+          "药学部（顾砚秋任主管药师）",
+          "生产技术部",
+          "质量管理部",
+          "注册事务部"
+        ],
+        "园区布局": [
+          "青岚园区12号地块共3条颗粒剂生产线",
+          "共用园区质量检测中心"
+        ],
+        "联系方式": "service@lanxiu-pharma.example"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "drug",
+      "canonical_name": "愈清舒感冒颗粒",
+      "short_name": "愈清舒",
+      "english_name": "Yuqingshu Cold Granules",
+      "legal_name": "",
+      "aliases": [
+        "yuqingshuganmakeli",
+        "愈清舒颗粒",
+        "YC-Granol-12"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "汉语拼音": "yu qing shu gan mao ke li",
+        "批准文号": "国药准字Z20244152（虚构）",
+        "剂型": "颗粒剂，每袋装10克",
+        "规格": "10克/袋，每盒12袋",
+        "处方组成": [
+          "对乙酰氨基酚（每袋含300毫克，虚构配比）",
+          "马来酸氯苯那敏（每袋含2毫克，虚构配比）",
+          "人工牛黄（每袋含10毫克，虚构配比）",
+          "辅料：蔗糖、糊精、甜菊糖苷"
+        ],
+        "适应症": [
+          "缓解普通感冒及流行性感冒引起的发热",
+          "缓解头痛、四肢酸痛",
+          "缓解鼻塞、流涕、打喷嚏、咽痛"
+        ],
+        "用法用量": [
+          "成人及12岁以上儿童：一次1袋，一日3次，温开水冲服",
+          "12岁以下儿童不推荐使用（见儿童补充说明）",
+          "连续使用不得超过7天"
+        ],
+        "禁忌": [
+          "对本品任何成分过敏者禁用",
+          "严重肝肾功能不全者禁用",
+          "服用期间禁止饮酒或含酒精饮料"
+        ],
+        "注意事项要点": [
+          "不得与含对乙酰氨基酚的其他药品同服",
+          "肝功能不全者慎用",
+          "服药后可能出现嗜睡，驾驶及操作机械者慎用",
+          "高血压、心脏病、甲状腺疾病患者遵医嘱"
+        ],
+        "不良反应要点": [
+          "偶见嗜睡、口干、恶心",
+          "罕见皮疹，出现应停药就医"
+        ],
+        "贮藏": "密封，置阴凉干燥处保存，有效期24个月",
+        "免责声明": "本资料不构成用药建议，用药请咨询医师或药师"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "drug",
+      "canonical_name": "愈清舒儿童感冒颗粒",
+      "short_name": "儿童愈清舒",
+      "english_name": "Yuqingshu Pediatric Cold Granules",
+      "legal_name": "",
+      "aliases": [
+        "YC-Granol-P6"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "汉语拼音": "yu qing shu er tong gan mao ke li",
+        "定位": "仅供资料研究参考的儿童补充制剂说明（与主说明书适应症一致，剂量分段不同）",
+        "规格": "5克/袋，每盒10袋",
+        "剂量分段": [
+          "2-3岁：一次半袋，一日2次",
+          "4-6岁：一次半袋，一日3次",
+          "7-11岁：一次1袋，一日2-3次",
+          "2岁以下禁用",
+          "12岁及以上使用成人剂型"
+        ],
+        "单日剂量上限": "儿童单日对乙酰氨基酚总量不超过900毫克（虚构上限，与分段剂量自洽）",
+        "禁忌": [
+          "对本品任何成分过敏者禁用",
+          "2岁以下儿童禁用"
+        ],
+        "与主说明书一致性": [
+          "适应症范围相同",
+          "成人剂量上限与儿童单日上限口径一致",
+          "相互作用警示同主说明书"
+        ],
+        "免责声明": "本资料不构成用药建议，儿童用药请遵医嘱"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "顾砚秋",
+      "short_name": "顾砚秋药师",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "顾药师",
+        "药学部复核负责人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "澜岫制药药学部主管药师，负责说明书复核与用药咨询培训（虚构人物）",
+        "工作要点": [
+          "组织门店药师说明书一致性培训",
+          "整理不良反应季度汇总",
+          "主持剂量分段核对工作"
+        ],
+        "培训经历": [
+          "2024年组织8场培训，覆盖45家门店",
+          "培训考核通过率95.6%"
+        ],
+        "引语主题": [
+          "按说明书剂量服用的重要性",
+          "儿童不宜套用成人剂量",
+          "连用7天不缓解应就医"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "青岚医药产业园",
+      "short_name": "青岚园区",
+      "english_name": "Qinglan Pharmaceutical Industrial Park",
+      "legal_name": "",
+      "aliases": [
+        "澜川市青岚医药产业园"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "位置": "虚构的澜川市青岚区",
+        "园区概况": [
+          "2013年开园（虚构），聚集制剂与药用辅料企业",
+          "设立园区共用质量检测中心，承担理化检验与留样观察",
+          "园区实行GMP合规巡查与环保排放双监管"
+        ],
+        "地块布局": [
+          "12号地块集中布置澜岫制药颗粒剂生产线",
+          "周边为辅料企业与物流仓储区",
+          "园区检测中心位于8号地块综合楼"
+        ],
+        "与澜岫制药的关系": [
+          "澜岫制药注册地址与主要生产场所均在园区12号地块",
+          "公司不良反应季度汇总会议在园区综合楼召开"
+        ],
+        "园区管理要点": [
+          "入驻企业需提交年度质量体系自查报告",
+          "共用检测中心提供留样与稳定性考察服务",
+          "园区对含糖类辅料仓储实行防潮专项管理"
+        ],
+        "免责声明": "本资料不构成用药建议，用药请咨询医师或药师"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "每袋装量",
+      "value": 10,
+      "unit": "克",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "每盒袋数",
+      "value": 12,
+      "unit": "袋",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "每袋对乙酰氨基酚含量",
+      "value": 300,
+      "unit": "毫克",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "每袋马来酸氯苯那敏含量",
+      "value": 2,
+      "unit": "毫克",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "每袋人工牛黄含量",
+      "value": 10,
+      "unit": "毫克",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "成人单次服用袋数",
+      "value": 1,
+      "unit": "袋",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "成人每日服用次数",
+      "value": 3,
+      "unit": "次",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "成人每日对乙酰氨基酚摄入量",
+      "value": 900,
+      "unit": "毫克",
+      "source_doc": "d3-027",
+      "derived_from": "300 * 1 * 3 = 900"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "成人每日马来酸氯苯那敏摄入量",
+      "value": 6,
+      "unit": "毫克",
+      "source_doc": "d3-027",
+      "derived_from": "2 * 1 * 3 = 6"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "连续使用最长时间",
+      "value": 7,
+      "unit": "天",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "成人适用最低年龄",
+      "value": 12,
+      "unit": "岁",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "愈清舒感冒颗粒",
+      "predicate": "有效期",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d3-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "愈清舒儿童感冒颗粒",
+      "predicate": "每袋装量",
+      "value": 5,
+      "unit": "克",
+      "source_doc": "d3-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "愈清舒儿童感冒颗粒",
+      "predicate": "每盒袋数",
+      "value": 10,
+      "unit": "袋",
+      "source_doc": "d3-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "愈清舒儿童感冒颗粒",
+      "predicate": "儿童单日对乙酰氨基酚总量上限",
+      "value": 900,
+      "unit": "毫克",
+      "source_doc": "d3-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "愈清舒儿童感冒颗粒",
+      "predicate": "儿童适用最低年龄",
+      "value": 2,
+      "unit": "岁",
+      "source_doc": "d3-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "愈清舒儿童感冒颗粒",
+      "predicate": "7-11岁单次服用袋数",
+      "value": 1,
+      "unit": "袋",
+      "source_doc": "d3-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "愈清舒儿童感冒颗粒",
+      "predicate": "7-11岁每日最多服用次数",
+      "value": 3,
+      "unit": "次",
+      "source_doc": "d3-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "愈清舒儿童感冒颗粒",
+      "predicate": "2-3岁每日服用次数",
+      "value": 2,
+      "unit": "次",
+      "source_doc": "d3-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "顾砚秋",
+      "predicate": "2024年组织药师培训场次",
+      "value": 8,
+      "unit": "场",
+      "source_doc": "d3-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "顾砚秋",
+      "predicate": "2024年培训覆盖门店数量",
+      "value": 45,
+      "unit": "家",
+      "source_doc": "d3-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "顾砚秋",
+      "predicate": "培训考核通过率",
+      "value": 95.6,
+      "unit": "%",
+      "source_doc": "d3-029",
+      "derived_from": "(431 / 451) * 100 = 95.6%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "澜岫制药有限公司",
+      "predicate": "2024年颗粒剂生产批次数",
+      "value": 68,
+      "unit": "批",
+      "source_doc": "d3-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "澜岫制药有限公司",
+      "predicate": "2024年批记录一次合格率",
+      "value": 98.5,
+      "unit": "%",
+      "source_doc": "d3-030",
+      "derived_from": "(67 / 68) * 100 = 98.5%"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "澜岫制药有限公司",
+      "predicate": "2024年第四季度不良反应报告例数",
+      "value": 6,
+      "unit": "例",
+      "source_doc": "d3-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "澜岫制药有限公司",
+      "predicate": "2024年全年不良反应报告例数",
+      "value": 19,
+      "unit": "例",
+      "source_doc": "d3-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "澜岫制药有限公司",
+      "predicate": "第四季度不良反应占全年比例",
+      "value": 31.6,
+      "unit": "%",
+      "source_doc": "d3-030",
+      "derived_from": "(6 / 19) * 100 = 31.6%"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "澜岫制药有限公司",
+      "predicate": "2024年颗粒剂产量",
+      "value": 210,
+      "unit": "万袋",
+      "source_doc": "d3-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "澜岫制药有限公司",
+      "predicate": "青岚园区12号地块生产线数量",
+      "value": 3,
+      "unit": "条",
+      "source_doc": "d3-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "澜岫制药有限公司",
+      "predicate": "2024年质量偏差关闭平均用时",
+      "value": 12.5,
+      "unit": "天",
+      "source_doc": "d3-030",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d3-026",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "drug_package_insert"
+    },
+    {
+      "doc_id": "d3-027",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "patient_medication_guide"
+    },
+    {
+      "doc_id": "d3-028",
+      "format": "md",
+      "version": "v1.0",
+      "role": "pediatric_supplement_note"
+    },
+    {
+      "doc_id": "d3-029",
+      "format": "md",
+      "version": "v1.0",
+      "role": "pharmacist_training_article"
+    },
+    {
+      "doc_id": "d3-030",
+      "format": "xlsx",
+      "version": "v1.0",
+      "role": "quality_metrics_workbook"
+    }
+  ]
+}

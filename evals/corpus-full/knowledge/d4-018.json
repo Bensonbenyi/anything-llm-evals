@@ -1,0 +1,1607 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d4-018",
+    "title": "数枢方法 v2.0 消融实验报告（按格算问答测试集复算）",
+    "domain": "D4",
+    "sub_domain": "D4.3 评测方法与基准",
+    "format": "md",
+    "doc_version": "v2.0",
+    "summary": "本报告是《数枢：表格问答数值推理方法》（NumPivot）v2.0 正式版的配套消融实验报告，由澜庭数据智能实验室发布。报告针对 v1.0 到 v2.0 的四项版本差异逐项给出消融设置、复算口径、结果表与解释，采用固定评测脚本 LT-EVAL-09。文中机构、人员、方法、数据集与数值均为虚构语料，仅用于 RAG 检索与评测。",
+    "topics": [
+      "消融实验报告",
+      "表格问答",
+      "数值推理",
+      "版本差异",
+      "评测协议",
+      "格算问答数据集",
+      "消融实验",
+      "固定评测脚本 LT-EVAL-09",
+      "复算口径",
+      "数枢 v2.0",
+      "单元格排序模块",
+      "符号对齐模块",
+      "数值分桶模块",
+      "跨行比较",
+      "准确率复算",
+      "延迟分析",
+      "模块贡献排序",
+      "跨文档一致性核对",
+      "基线对比",
+      "格算问答测试集",
+      "格算问答",
+      "LT-EVAL-09",
+      "复算"
+    ],
+    "entities": [
+      {
+        "name": "数枢方法",
+        "type": "product",
+        "aliases": [
+          "NumPivot 方法",
+          "NumPivot: Numerical Reasoning over Tables for Question Answering",
+          "数枢：表格问答数值推理方法"
+        ]
+      },
+      {
+        "name": "澜庭数据智能实验室",
+        "type": "organization",
+        "aliases": [
+          "澜庭实验室",
+          "Lanting Data Intelligence Lab"
+        ]
+      },
+      {
+        "name": "秦朗曦",
+        "type": "person",
+        "aliases": [
+          "Langxi Qin"
+        ]
+      },
+      {
+        "name": "柯睿铭",
+        "type": "person",
+        "aliases": [
+          "Ruiming Ke"
+        ]
+      },
+      {
+        "name": "LT-EVAL-09",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "格算问答评测数据集",
+        "type": "publication",
+        "aliases": [
+          "GridCalcQA",
+          "格算数据集",
+          "格算问答"
+        ]
+      },
+      {
+        "name": "数枢 v2.0",
+        "type": "product",
+        "aliases": [
+          "数枢"
+        ]
+      },
+      {
+        "name": "澜庭实验室",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "数枢方法 v2.0",
+        "type": "product",
+        "aliases": [
+          "完整模型",
+          "v2.0"
+        ]
+      },
+      {
+        "name": "单元格排序模块",
+        "type": "term",
+        "aliases": [
+          "排序模块",
+          "A3 对应移除组件"
+        ]
+      },
+      {
+        "name": "符号对齐模块",
+        "type": "term",
+        "aliases": [
+          "A1 对应移除组件"
+        ]
+      },
+      {
+        "name": "数值分桶模块",
+        "type": "term",
+        "aliases": [
+          "数值分桶嵌入模块",
+          "A2 对应移除组件"
+        ]
+      },
+      {
+        "name": "格算问答测试集",
+        "type": "publication",
+        "aliases": [
+          "测试集",
+          "跨行比较子集"
+        ]
+      },
+      {
+        "name": "d4-019",
+        "type": "publication",
+        "aliases": [
+          "数据集附录"
+        ]
+      },
+      {
+        "name": "TabChain",
+        "type": "product",
+        "aliases": [
+          "表链推理基线方法"
+        ]
+      },
+      {
+        "name": "主论文 v2.0（d4-017）",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "可复现性卡片（d4-020）",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "数据集附录（d4-019）",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "预印本 v1.0（d4-016）",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "单元格排序",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "数值分桶",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "符号对齐",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "A3 架构",
+        "type": "term",
+        "aliases": [
+          "v1.0 架构"
+        ]
+      },
+      {
+        "name": "d4-017",
+        "type": "publication",
+        "aliases": [
+          "主论文 v2.0"
+        ]
+      },
+      {
+        "name": "d4-016",
+        "type": "publication",
+        "aliases": [
+          "预印本 v1.0"
+        ]
+      },
+      {
+        "name": "d4-020",
+        "type": "publication",
+        "aliases": [
+          "可复现性卡片"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "1. 报告目的与版本背景",
+        "chunk_ids": [
+          "28dc4251-818a-4419-9505-38cdcd617768",
+          "5b0735b0-5b14-4b4b-a997-ef9fc2f4b8bb",
+          "6ad43f59-38ed-4969-bac6-afdc41d0bea7"
+        ]
+      },
+      {
+        "heading": "2. 消融协议与固定评测脚本 LT-EVAL-09",
+        "chunk_ids": [
+          "6ad43f59-38ed-4969-bac6-afdc41d0bea7"
+        ]
+      },
+      {
+        "heading": "2.1 评测数据概况",
+        "chunk_ids": [
+          "3c428e70-151b-475a-9b9b-f88a7b8a69b4"
+        ]
+      },
+      {
+        "heading": "2.2 固定脚本与复算口径",
+        "chunk_ids": [
+          "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+          "b65571aa-531f-4a89-a486-f15f7342054c"
+        ]
+      },
+      {
+        "heading": "2.3 消融设置定义",
+        "chunk_ids": [
+          "b65571aa-531f-4a89-a486-f15f7342054c"
+        ]
+      },
+      {
+        "heading": "3. 完整模型与各消融设置结果表",
+        "chunk_ids": [
+          "79e22d9e-2cd9-4e30-a5a1-50b09f01c60e"
+        ]
+      },
+      {
+        "heading": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+        "chunk_ids": [
+          "06d73e09-007e-4f6d-8926-81f8f9ddbb8c",
+          "4afa9c4c-3ec5-4249-9bef-a925e9f46420"
+        ]
+      },
+      {
+        "heading": "5. 符号对齐与数值分桶模块贡献分析",
+        "chunk_ids": [
+          "4afa9c4c-3ec5-4249-9bef-a925e9f46420"
+        ]
+      },
+      {
+        "heading": "5.1 符号对齐模块",
+        "chunk_ids": [
+          "4afa9c4c-3ec5-4249-9bef-a925e9f46420",
+          "85ba5ec9-0953-48b8-b810-2252988f722a"
+        ]
+      },
+      {
+        "heading": "5.2 数值分桶嵌入模块",
+        "chunk_ids": [
+          "85ba5ec9-0953-48b8-b810-2252988f722a"
+        ]
+      },
+      {
+        "heading": "5.3 模块贡献排序与解释",
+        "chunk_ids": [
+          "85ba5ec9-0953-48b8-b810-2252988f722a",
+          "af87acb4-3a0a-4630-abaa-ae6f4e68f609"
+        ]
+      },
+      {
+        "heading": "6. 与主论文表号一致性核对及结果讨论",
+        "chunk_ids": [
+          "af87acb4-3a0a-4630-abaa-ae6f4e68f609"
+        ]
+      },
+      {
+        "heading": "6.1 跨文档一致性核对",
+        "chunk_ids": [
+          "96282c1e-0395-4d55-9156-b9d9230d2667"
+        ]
+      },
+      {
+        "heading": "6.2 基线参照与讨论",
+        "chunk_ids": [
+          "ca392e18-d841-476d-9104-d51990292895"
+        ]
+      },
+      {
+        "heading": "6.3 常见复算问答",
+        "chunk_ids": [
+          "278a7959-f520-4e0c-aa78-e078b51a4aa6"
+        ]
+      },
+      {
+        "heading": "7. 结论",
+        "chunk_ids": [
+          "278a7959-f520-4e0c-aa78-e078b51a4aa6",
+          "55053f73-cc05-4cba-a3a8-cb2416bdcfc8"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d4-018-c001",
+      "doc_id": "d4-018",
+      "chunk_id": "28dc4251-818a-4419-9505-38cdcd617768",
+      "claim_type": "fact",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v2.0 消融实验报告（按格算问答测试集复算）",
+      "predicate": "文档编号",
+      "object": "d4-018",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c002",
+      "doc_id": "d4-018",
+      "chunk_id": "28dc4251-818a-4419-9505-38cdcd617768",
+      "claim_type": "fact",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v2.0 消融实验报告（按格算问答测试集复算）",
+      "predicate": "角色",
+      "object": "消融实验报告（ablation_report）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c003",
+      "doc_id": "d4-018",
+      "chunk_id": "28dc4251-818a-4419-9505-38cdcd617768",
+      "claim_type": "fact",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v2.0 消融实验报告（按格算问答测试集复算）",
+      "predicate": "发布机构",
+      "object": "澜庭数据智能实验室（虚构）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c004",
+      "doc_id": "d4-018",
+      "chunk_id": "28dc4251-818a-4419-9505-38cdcd617768",
+      "claim_type": "fact",
+      "section": "1. 报告目的与版本背景",
+      "subject": "本报告（d4-018）",
+      "predicate": "语料性质声明",
+      "object": "虚构语料，仅用于 RAG 检索与评测，不构成任何真实研究结论、投资建议或使用建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c005",
+      "doc_id": "d4-018",
+      "chunk_id": "5b0735b0-5b14-4b4b-a997-ef9fc2f4b8bb",
+      "claim_type": "fact",
+      "section": "1. 报告目的与版本背景",
+      "subject": "澜庭实验室",
+      "predicate": "研究方向",
+      "object": "表格结构理解、数值符号推理、可复现评测协议与推理效率优化四个方面",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c006",
+      "doc_id": "d4-018",
+      "chunk_id": "5b0735b0-5b14-4b4b-a997-ef9fc2f4b8bb",
+      "claim_type": "temporal",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v1.0 预印本",
+      "predicate": "发布日期",
+      "object": "2025-03-18",
+      "normalized": {
+        "value": "2025-03-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c007",
+      "doc_id": "d4-018",
+      "chunk_id": "5b0735b0-5b14-4b4b-a997-ef9fc2f4b8bb",
+      "claim_type": "temporal",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v2.0 正式版",
+      "predicate": "发布日期",
+      "object": "2025-07-02",
+      "normalized": {
+        "value": "2025-07-02"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c008",
+      "doc_id": "d4-018",
+      "chunk_id": "5b0735b0-5b14-4b4b-a997-ef9fc2f4b8bb",
+      "claim_type": "numeric",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v1.0 预印本与 v2.0 正式版发布",
+      "predicate": "两者发布间隔天数",
+      "object": "106 天",
+      "normalized": {
+        "value": "106",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c009",
+      "doc_id": "d4-018",
+      "chunk_id": "6ad43f59-38ed-4969-bac6-afdc41d0bea7",
+      "claim_type": "numeric",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v2.0 测试集准确率",
+      "predicate": "由 v1.0 的 62.4% 提升至 v2.0 的数值",
+      "object": "68.9%（提升 6.5 个百分点）",
+      "normalized": {
+        "value": "68.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "v1.0 值 62.4%，提升 6.5 个百分点"
+    },
+    {
+      "claim_id": "d4-018-c010",
+      "doc_id": "d4-018",
+      "chunk_id": "6ad43f59-38ed-4969-bac6-afdc41d0bea7",
+      "claim_type": "numeric",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v2.0 平均推理延迟",
+      "predicate": "由 v1.0 的 340 ms 降至 v2.0 的数值",
+      "object": "255 ms（降低 25.0%）",
+      "normalized": {
+        "value": "255",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": "v1.0 值 340 ms，降低 25.0%"
+    },
+    {
+      "claim_id": "d4-018-c011",
+      "doc_id": "d4-018",
+      "chunk_id": "6ad43f59-38ed-4969-bac6-afdc41d0bea7",
+      "claim_type": "fact",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v2.0 方法架构",
+      "predicate": "核心模块构成",
+      "object": "新增单元格排序模块，共 4 个核心模块",
+      "confidence": "high",
+      "notes": "v1.0 为「符号对齐 + 数值分桶 + 推理头，共 3 个核心模块」"
+    },
+    {
+      "claim_id": "d4-018-c012",
+      "doc_id": "d4-018",
+      "chunk_id": "6ad43f59-38ed-4969-bac6-afdc41d0bea7",
+      "claim_type": "numeric",
+      "section": "1. 报告目的与版本背景",
+      "subject": "数枢方法 v2.0 逐模块消融结果",
+      "predicate": "三项消融数值",
+      "object": "66.1% / 65.3% / 64.0%",
+      "normalized": {
+        "value": "66.1/65.3/64.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "对应第 4 项版本差异：增加跨行比较子集分析与逐模块消融"
+    },
+    {
+      "claim_id": "d4-018-c013",
+      "doc_id": "d4-018",
+      "chunk_id": "6ad43f59-38ed-4969-bac6-afdc41d0bea7",
+      "claim_type": "relation",
+      "section": "1. 报告目的与版本背景",
+      "subject": "秦朗曦（Langxi Qin）",
+      "predicate": "撰写分工",
+      "object": "第一作者，负责消融设计与结果分析",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c014",
+      "doc_id": "d4-018",
+      "chunk_id": "6ad43f59-38ed-4969-bac6-afdc41d0bea7",
+      "claim_type": "relation",
+      "section": "1. 报告目的与版本背景",
+      "subject": "柯睿铭（Ruiming Ke）",
+      "predicate": "撰写分工",
+      "object": "通信作者，负责评测协议、延迟测量口径与可复现性审核",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c015",
+      "doc_id": "d4-018",
+      "chunk_id": "6ad43f59-38ed-4969-bac6-afdc41d0bea7",
+      "claim_type": "fact",
+      "section": "2. 消融协议与固定评测脚本 LT-EVAL-09",
+      "subject": "数枢方法 v2.0 消融实验",
+      "predicate": "固定评测脚本",
+      "object": "LT-EVAL-09",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c016",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "fact",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集的数据形态",
+      "predicate": "数据形态",
+      "object": "半结构化表格配自然语言问题与数值答案",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c017",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "fact",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集问题类型",
+      "predicate": "覆盖的问题类型",
+      "object": "单元格取值、跨行数值比较、列内求和与均值、比率计算四类",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c018",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "numeric",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集",
+      "predicate": "问题总数",
+      "object": "16500 个问题",
+      "normalized": {
+        "value": "16500",
+        "unit": "个问题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c019",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "numeric",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集",
+      "predicate": "配表格数量",
+      "object": "1650 张表格",
+      "normalized": {
+        "value": "1650",
+        "unit": "张表格"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c020",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "numeric",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集表格",
+      "predicate": "表格平均行数与列数",
+      "object": "平均 26 行、9 列",
+      "normalized": {
+        "value": "26行、9列",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c021",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "numeric",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集测试集",
+      "predicate": "问题数量",
+      "object": "4800 个问题（由 16500 − 10500 − 1200 复算得出）",
+      "normalized": {
+        "value": "4800",
+        "unit": "个问题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c022",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "numeric",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集训练集",
+      "predicate": "问题数量",
+      "object": "10500 个问题",
+      "normalized": {
+        "value": "10500",
+        "unit": "个问题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c023",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "numeric",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集开发集",
+      "predicate": "问题数量",
+      "object": "1200 个问题",
+      "normalized": {
+        "value": "1200",
+        "unit": "个问题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c024",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "fact",
+      "section": "2.1 评测数据概况",
+      "subject": "格算数据集",
+      "predicate": "划分协议",
+      "object": "训练、开发、测试三段固定划分，划分种子公开",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c025",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "relation",
+      "section": "2.2 固定脚本与复算口径",
+      "subject": "所有消融运行",
+      "predicate": "执行脚本",
+      "object": "澜庭实验室公开的固定评测脚本 LT-EVAL-09",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c026",
+      "doc_id": "d4-018",
+      "chunk_id": "3c428e70-151b-475a-9b9b-f88a7b8a69b4",
+      "claim_type": "fact",
+      "section": "2.2 固定脚本与复算口径",
+      "subject": "柯睿铭强调的口径",
+      "predicate": "复算原则",
+      "object": "固定评测脚本优于口头声明，所有百分点提升都应能从结果表直接算出",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c027",
+      "doc_id": "d4-018",
+      "chunk_id": "b65571aa-531f-4a89-a486-f15f7342054c",
+      "claim_type": "procedure",
+      "section": "2.2 固定脚本与复算口径",
+      "subject": "每个消融设置",
+      "predicate": "运行次数与报告方式",
+      "object": "相同随机种子、相同测试集、相同解码配置下运行三次，报告三次运行的平均准确率与平均延迟，不取最好一次",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c028",
+      "doc_id": "d4-018",
+      "chunk_id": "b65571aa-531f-4a89-a486-f15f7342054c",
+      "claim_type": "numeric",
+      "section": "2.3 消融设置定义",
+      "subject": "数枢 v2.0（完整模型）",
+      "predicate": "核心模块数",
+      "object": "4 个核心模块（单元格符号对齐模块、数值分桶嵌入模块、单元格排序模块、推理头解码器）",
+      "normalized": {
+        "value": "4",
+        "unit": "个核心模块"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c029",
+      "doc_id": "d4-018",
+      "chunk_id": "b65571aa-531f-4a89-a486-f15f7342054c",
+      "claim_type": "numeric",
+      "section": "2.3 消融设置定义",
+      "subject": "数枢 v2.0（完整模型）",
+      "predicate": "参数量",
+      "object": "1100000000 个",
+      "normalized": {
+        "value": "1100000000",
+        "unit": "个参数"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c030",
+      "doc_id": "d4-018",
+      "chunk_id": "b65571aa-531f-4a89-a486-f15f7342054c",
+      "claim_type": "numeric",
+      "section": "2.3 消融设置定义",
+      "subject": "数枢 v1.0 架构",
+      "predicate": "核心模块数",
+      "object": "3 个核心模块（符号对齐、数值分桶、推理头）",
+      "normalized": {
+        "value": "3",
+        "unit": "个核心模块"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c031",
+      "doc_id": "d4-018",
+      "chunk_id": "b65571aa-531f-4a89-a486-f15f7342054c",
+      "claim_type": "fact",
+      "section": "2.3 消融设置定义",
+      "subject": "消融设置 A1",
+      "predicate": "设置内容",
+      "object": "移除单元格符号对齐模块，其余模块保留",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c032",
+      "doc_id": "d4-018",
+      "chunk_id": "b65571aa-531f-4a89-a486-f15f7342054c",
+      "claim_type": "fact",
+      "section": "2.3 消融设置定义",
+      "subject": "消融设置 A2",
+      "predicate": "设置内容",
+      "object": "移除数值分桶嵌入模块，其余模块保留",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c033",
+      "doc_id": "d4-018",
+      "chunk_id": "b65571aa-531f-4a89-a486-f15f7342054c",
+      "claim_type": "fact",
+      "section": "2.3 消融设置定义",
+      "subject": "消融设置 A3",
+      "predicate": "设置内容",
+      "object": "移除单元格排序模块（即退化为 v1.0 的 3 模块架构），其余模块保留",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c034",
+      "doc_id": "d4-018",
+      "chunk_id": "79e22d9e-2cd9-4e30-a5a1-50b09f01c60e",
+      "claim_type": "procedure",
+      "section": "2.3 消融设置定义",
+      "subject": "每个消融设置移除模块后",
+      "predicate": "训练方式",
+      "object": "按原训练配置在同一训练集（10500 个问题）上重新训练，训练轮数与超参数保持一致，开发集仅用于早停判断，不参与测试集调参",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c035",
+      "doc_id": "d4-018",
+      "chunk_id": "79e22d9e-2cd9-4e30-a5a1-50b09f01c60e",
+      "claim_type": "numeric",
+      "section": "3. 完整模型与各消融设置结果表",
+      "subject": "完整模型（数枢 v2.0，4 个核心模块）",
+      "predicate": "格算问答测试集准确率（表 R-1）",
+      "object": "68.9%",
+      "normalized": {
+        "value": "68.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "表 R-1，对应主论文 v2.0 表 4，测试集 4800 个问题"
+    },
+    {
+      "claim_id": "d4-018-c036",
+      "doc_id": "d4-018",
+      "chunk_id": "79e22d9e-2cd9-4e30-a5a1-50b09f01c60e",
+      "claim_type": "numeric",
+      "section": "3. 完整模型与各消融设置结果表",
+      "subject": "完整模型（数枢 v2.0，4 个核心模块）",
+      "predicate": "平均推理延迟（表 R-1）",
+      "object": "255 ms",
+      "normalized": {
+        "value": "255",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c037",
+      "doc_id": "d4-018",
+      "chunk_id": "79e22d9e-2cd9-4e30-a5a1-50b09f01c60e",
+      "claim_type": "numeric",
+      "section": "3. 完整模型与各消融设置结果表",
+      "subject": "A1（移除符号对齐模块）",
+      "predicate": "格算问答测试集准确率（表 R-1）",
+      "object": "66.1%",
+      "normalized": {
+        "value": "66.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c038",
+      "doc_id": "d4-018",
+      "chunk_id": "79e22d9e-2cd9-4e30-a5a1-50b09f01c60e",
+      "claim_type": "numeric",
+      "section": "3. 完整模型与各消融设置结果表",
+      "subject": "A2（移除数值分桶模块）",
+      "predicate": "格算问答测试集准确率（表 R-1）",
+      "object": "65.3%",
+      "normalized": {
+        "value": "65.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c039",
+      "doc_id": "d4-018",
+      "chunk_id": "79e22d9e-2cd9-4e30-a5a1-50b09f01c60e",
+      "claim_type": "numeric",
+      "section": "3. 完整模型与各消融设置结果表",
+      "subject": "A3（移除单元格排序模块，即 v1.0 架构）",
+      "predicate": "格算问答测试集准确率（表 R-1）",
+      "object": "64.0%",
+      "normalized": {
+        "value": "64.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c040",
+      "doc_id": "d4-018",
+      "chunk_id": "79e22d9e-2cd9-4e30-a5a1-50b09f01c60e",
+      "claim_type": "numeric",
+      "section": "3. 完整模型与各消融设置结果表",
+      "subject": "A3（移除单元格排序模块，即 v1.0 架构）",
+      "predicate": "平均推理延迟（表 R-1）",
+      "object": "340 ms",
+      "normalized": {
+        "value": "340",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c041",
+      "doc_id": "d4-018",
+      "chunk_id": "06d73e09-007e-4f6d-8926-81f8f9ddbb8c",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "数枢方法 v2.0 完整模型",
+      "predicate": "测试集准确率",
+      "object": "68.9%",
+      "normalized": {
+        "value": "68.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c042",
+      "doc_id": "d4-018",
+      "chunk_id": "06d73e09-007e-4f6d-8926-81f8f9ddbb8c",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "移除单元格排序模块后的模型（A3）",
+      "predicate": "测试集准确率",
+      "object": "64.0%",
+      "normalized": {
+        "value": "64.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c043",
+      "doc_id": "d4-018",
+      "chunk_id": "06d73e09-007e-4f6d-8926-81f8f9ddbb8c",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "单元格排序模块",
+      "predicate": "移除后准确率下降幅度",
+      "object": "4.9 个百分点",
+      "normalized": {
+        "value": "4.9",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": "68.9% 减 64.0%，是三个模块中消融降幅最大的一项"
+    },
+    {
+      "claim_id": "d4-018-c044",
+      "doc_id": "d4-018",
+      "chunk_id": "06d73e09-007e-4f6d-8926-81f8f9ddbb8c",
+      "claim_type": "fact",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "单元格排序模块",
+      "predicate": "与 v1.0 的关系",
+      "object": "v2.0 相对 v1.0 唯一新增的架构组件",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c045",
+      "doc_id": "d4-018",
+      "chunk_id": "06d73e09-007e-4f6d-8926-81f8f9ddbb8c",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "符号对齐模块",
+      "predicate": "移除后准确率下降幅度",
+      "object": "2.8 个百分点",
+      "normalized": {
+        "value": "2.8",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": "68.9% 减 A1 的 66.1%"
+    },
+    {
+      "claim_id": "d4-018-c046",
+      "doc_id": "d4-018",
+      "chunk_id": "06d73e09-007e-4f6d-8926-81f8f9ddbb8c",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "数值分桶模块",
+      "predicate": "移除后准确率下降幅度",
+      "object": "3.6 个百分点",
+      "normalized": {
+        "value": "3.6",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": "68.9% 减 A2 的 65.3%"
+    },
+    {
+      "claim_id": "d4-018-c047",
+      "doc_id": "d4-018",
+      "chunk_id": "06d73e09-007e-4f6d-8926-81f8f9ddbb8c",
+      "claim_type": "fact",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "秦朗曦",
+      "predicate": "对排序模块作用的观点",
+      "object": "数值推理必须显式建模表格行列语义，排序模块的作用是在推理头读数之前，把与问题相关的候选行按数值语义排序，避免长表跨行比较时的行错位",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c048",
+      "doc_id": "d4-018",
+      "chunk_id": "4afa9c4c-3ec5-4249-9bef-a925e9f46420",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "完整 v2.0 模型",
+      "predicate": "跨行比较子集准确率",
+      "object": "71.2%",
+      "normalized": {
+        "value": "71.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "跨行比较子集共 960 个问题"
+    },
+    {
+      "claim_id": "d4-018-c049",
+      "doc_id": "d4-018",
+      "chunk_id": "4afa9c4c-3ec5-4249-9bef-a925e9f46420",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "跨行比较子集",
+      "predicate": "问题数量",
+      "object": "960 个问题",
+      "normalized": {
+        "value": "960",
+        "unit": "个问题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c050",
+      "doc_id": "d4-018",
+      "chunk_id": "4afa9c4c-3ec5-4249-9bef-a925e9f46420",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "完整模型（数枢方法 v2.0）",
+      "predicate": "平均延迟",
+      "object": "255 ms",
+      "normalized": {
+        "value": "255",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c051",
+      "doc_id": "d4-018",
+      "chunk_id": "4afa9c4c-3ec5-4249-9bef-a925e9f46420",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "v1.0 架构（A3）",
+      "predicate": "平均延迟",
+      "object": "340 ms",
+      "normalized": {
+        "value": "340",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c052",
+      "doc_id": "d4-018",
+      "chunk_id": "4afa9c4c-3ec5-4249-9bef-a925e9f46420",
+      "claim_type": "numeric",
+      "section": "4. 单元格排序模块贡献分析（下降 4.9 个百分点）",
+      "subject": "完整模型相对 v1.0 架构（A3）",
+      "predicate": "平均延迟降低幅度",
+      "object": "25.0%",
+      "normalized": {
+        "value": "25.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "由 (340 − 255) / 340 × 100 复算"
+    },
+    {
+      "claim_id": "d4-018-c053",
+      "doc_id": "d4-018",
+      "chunk_id": "85ba5ec9-0953-48b8-b810-2252988f722a",
+      "claim_type": "numeric",
+      "section": "5.1 符号对齐模块",
+      "subject": "移除符号对齐模块后的模型（A1）",
+      "predicate": "测试集准确率",
+      "object": "66.1%",
+      "normalized": {
+        "value": "66.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "较完整模型下降 2.8 个百分点"
+    },
+    {
+      "claim_id": "d4-018-c054",
+      "doc_id": "d4-018",
+      "chunk_id": "85ba5ec9-0953-48b8-b810-2252988f722a",
+      "claim_type": "numeric",
+      "section": "5.2 数值分桶嵌入模块",
+      "subject": "移除数值分桶模块后的模型（A2）",
+      "predicate": "测试集准确率",
+      "object": "65.3%",
+      "normalized": {
+        "value": "65.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "较完整模型下降 3.6 个百分点"
+    },
+    {
+      "claim_id": "d4-018-c055",
+      "doc_id": "d4-018",
+      "chunk_id": "85ba5ec9-0953-48b8-b810-2252988f722a",
+      "claim_type": "numeric",
+      "section": "5.2 数值分桶嵌入模块",
+      "subject": "比率计算类问题",
+      "predicate": "问题数量",
+      "object": "3597 个",
+      "normalized": {
+        "value": "3597",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "依据数据集附录（d4-019）的统计"
+    },
+    {
+      "claim_id": "d4-018-c056",
+      "doc_id": "d4-018",
+      "chunk_id": "85ba5ec9-0953-48b8-b810-2252988f722a",
+      "claim_type": "numeric",
+      "section": "5.2 数值分桶嵌入模块",
+      "subject": "测试集全部问题",
+      "predicate": "问题总数",
+      "object": "16500 个",
+      "normalized": {
+        "value": "16500",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "比率计算类问题占全部问题的 21.8%"
+    },
+    {
+      "claim_id": "d4-018-c057",
+      "doc_id": "d4-018",
+      "chunk_id": "af87acb4-3a0a-4630-abaa-ae6f4e68f609",
+      "claim_type": "numeric",
+      "section": "5.3 模块贡献排序与解释",
+      "subject": "单元格排序模块",
+      "predicate": "消融单模块移除贡献",
+      "object": "4.9 个百分点",
+      "normalized": {
+        "value": "4.9",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c058",
+      "doc_id": "d4-018",
+      "chunk_id": "af87acb4-3a0a-4630-abaa-ae6f4e68f609",
+      "claim_type": "numeric",
+      "section": "5.3 模块贡献排序与解释",
+      "subject": "数值分桶模块",
+      "predicate": "消融单模块移除贡献",
+      "object": "3.6 个百分点",
+      "normalized": {
+        "value": "3.6",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c059",
+      "doc_id": "d4-018",
+      "chunk_id": "af87acb4-3a0a-4630-abaa-ae6f4e68f609",
+      "claim_type": "numeric",
+      "section": "5.3 模块贡献排序与解释",
+      "subject": "符号对齐模块",
+      "predicate": "消融单模块移除贡献",
+      "object": "2.8 个百分点",
+      "normalized": {
+        "value": "2.8",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c060",
+      "doc_id": "d4-018",
+      "chunk_id": "af87acb4-3a0a-4630-abaa-ae6f4e68f609",
+      "claim_type": "numeric",
+      "section": "5.3 模块贡献排序与解释",
+      "subject": "三个模块降幅之和",
+      "predicate": "数值",
+      "object": "11.3 个百分点",
+      "normalized": {
+        "value": "11.3",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": "4.9 + 3.6 + 2.8 = 11.3"
+    },
+    {
+      "claim_id": "d4-018-c061",
+      "doc_id": "d4-018",
+      "chunk_id": "af87acb4-3a0a-4630-abaa-ae6f4e68f609",
+      "claim_type": "fact",
+      "section": "5.3 模块贡献排序与解释",
+      "subject": "本报告对多模块联合移除的外推",
+      "predicate": "处理方式",
+      "object": "不做外推，相关联合消融留待后续工作",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c062",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "fact",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "本报告表 R-1 与主论文 v2.0（d4-017）表 4、消融章节及可复现性卡片（d4-020）",
+      "predicate": "核对结果",
+      "object": "三方核对一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c063",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "numeric",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "完整模型准确率",
+      "predicate": "数值",
+      "object": "68.9%",
+      "normalized": {
+        "value": "68.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c064",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "numeric",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "A1 准确率",
+      "predicate": "数值",
+      "object": "66.1%",
+      "normalized": {
+        "value": "66.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c065",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "numeric",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "A2 准确率",
+      "predicate": "数值",
+      "object": "65.3%",
+      "normalized": {
+        "value": "65.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c066",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "numeric",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "A3 准确率",
+      "predicate": "数值",
+      "object": "64.0%",
+      "normalized": {
+        "value": "64.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c067",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "numeric",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "延迟口径",
+      "predicate": "数值",
+      "object": "255 ms 与 340 ms",
+      "confidence": "high",
+      "notes": "三方一致"
+    },
+    {
+      "claim_id": "d4-018-c068",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "numeric",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "数据集附录（d4-019）中测试集问题数",
+      "predicate": "数值",
+      "object": "4800 个问题",
+      "normalized": {
+        "value": "4800",
+        "unit": "个问题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c069",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "numeric",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "跨行比较子集问题数",
+      "predicate": "数值",
+      "object": "960 个问题",
+      "normalized": {
+        "value": "960",
+        "unit": "个问题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c070",
+      "doc_id": "d4-018",
+      "chunk_id": "96282c1e-0395-4d55-9156-b9d9230d2667",
+      "claim_type": "fact",
+      "section": "6.1 跨文档一致性核对",
+      "subject": "预印本 v1.0（d4-016）中的 62.4% 准确率与 340 ms 延迟",
+      "predicate": "对应关系",
+      "object": "对应本报告 A3 行，即 v1.0 架构在测试集上的表现",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c071",
+      "doc_id": "d4-018",
+      "chunk_id": "ca392e18-d841-476d-9104-d51990292895",
+      "claim_type": "numeric",
+      "section": "6.2 基线参照与讨论",
+      "subject": "表链推理基线方法（TabChain）准确率",
+      "predicate": "数值",
+      "object": "51.6%",
+      "normalized": {
+        "value": "51.6",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c072",
+      "doc_id": "d4-018",
+      "chunk_id": "ca392e18-d841-476d-9104-d51990292895",
+      "claim_type": "numeric",
+      "section": "6.2 基线参照与讨论",
+      "subject": "规则模板基线（无需训练）准确率",
+      "predicate": "数值",
+      "object": "48.7%",
+      "normalized": {
+        "value": "48.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c073",
+      "doc_id": "d4-018",
+      "chunk_id": "ca392e18-d841-476d-9104-d51990292895",
+      "claim_type": "numeric",
+      "section": "6.2 基线参照与讨论",
+      "subject": "大模型零样本基线（直接读表作答）准确率",
+      "predicate": "数值",
+      "object": "55.3%",
+      "normalized": {
+        "value": "55.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c074",
+      "doc_id": "d4-018",
+      "chunk_id": "ca392e18-d841-476d-9104-d51990292895",
+      "claim_type": "numeric",
+      "section": "6.2 基线参照与讨论",
+      "subject": "完整 v2.0 模型相对零样本基线",
+      "predicate": "提升幅度",
+      "object": "13.6 个百分点",
+      "normalized": {
+        "value": "13.6",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": "68.9 − 55.3 = 13.6"
+    },
+    {
+      "claim_id": "d4-018-c075",
+      "doc_id": "d4-018",
+      "chunk_id": "ca392e18-d841-476d-9104-d51990292895",
+      "claim_type": "numeric",
+      "section": "6.2 基线参照与讨论",
+      "subject": "完整 v2.0 模型相对表链基线",
+      "predicate": "提升幅度",
+      "object": "17.3 个百分点",
+      "normalized": {
+        "value": "17.3",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": "68.9 − 51.6 = 17.3"
+    },
+    {
+      "claim_id": "d4-018-c076",
+      "doc_id": "d4-018",
+      "chunk_id": "ca392e18-d841-476d-9104-d51990292895",
+      "claim_type": "fact",
+      "section": "6.2 基线参照与讨论",
+      "subject": "A3（即 v1.0 架构）的 64.0%",
+      "predicate": "与基线的关系",
+      "object": "仍高于全部三类基线",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c077",
+      "doc_id": "d4-018",
+      "chunk_id": "278a7959-f520-4e0c-aa78-e078b51a4aa6",
+      "claim_type": "fact",
+      "section": "6.3 常见复算问答",
+      "subject": "三次运行取平均",
+      "predicate": "采用原因",
+      "object": "取最好会高估真实性能，与柯睿铭「所有百分点提升都应能从结果表直接算出」的口径不符",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c078",
+      "doc_id": "d4-018",
+      "chunk_id": "278a7959-f520-4e0c-aa78-e078b51a4aa6",
+      "claim_type": "numeric",
+      "section": "6.3 常见复算问答",
+      "subject": "62.4%",
+      "predicate": "数值来源",
+      "object": "预印本 v1.0 报告的历史数值",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c079",
+      "doc_id": "d4-018",
+      "chunk_id": "278a7959-f520-4e0c-aa78-e078b51a4aa6",
+      "claim_type": "numeric",
+      "section": "6.3 常见复算问答",
+      "subject": "A3（v2.0 训练管线下重新训练的退化架构）",
+      "predicate": "报告准确率",
+      "object": "64.0%",
+      "normalized": {
+        "value": "64.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "62.4% 与 A3 的 64.0% 口径不同，不可混用"
+    },
+    {
+      "claim_id": "d4-018-c080",
+      "doc_id": "d4-018",
+      "chunk_id": "278a7959-f520-4e0c-aa78-e078b51a4aa6",
+      "claim_type": "numeric",
+      "section": "6.3 常见复算问答",
+      "subject": "排序模块",
+      "predicate": "延迟变化",
+      "object": "由 340 ms 降至 255 ms，降低 25.0%",
+      "normalized": {
+        "value": "25.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "候选行缩减抵消了新增模块开销"
+    },
+    {
+      "claim_id": "d4-018-c081",
+      "doc_id": "d4-018",
+      "chunk_id": "55053f73-cc05-4cba-a3a8-cb2416bdcfc8",
+      "claim_type": "numeric",
+      "section": "7. 结论",
+      "subject": "单元格排序模块",
+      "predicate": "消融贡献",
+      "object": "4.9 个百分点（68.9% 对 64.0%）",
+      "normalized": {
+        "value": "4.9",
+        "unit": "百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c082",
+      "doc_id": "d4-018",
+      "chunk_id": "55053f73-cc05-4cba-a3a8-cb2416bdcfc8",
+      "claim_type": "numeric",
+      "section": "7. 结论",
+      "subject": "数值分桶模块",
+      "predicate": "消融贡献",
+      "object": "3.6 个百分点（68.9% 对 65.3%）",
+      "normalized": {
+        "value": "3.6",
+        "unit": "百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c083",
+      "doc_id": "d4-018",
+      "chunk_id": "55053f73-cc05-4cba-a3a8-cb2416bdcfc8",
+      "claim_type": "numeric",
+      "section": "7. 结论",
+      "subject": "符号对齐模块",
+      "predicate": "消融贡献",
+      "object": "2.8 个百分点（68.9% 对 66.1%）",
+      "normalized": {
+        "value": "2.8",
+        "unit": "百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c084",
+      "doc_id": "d4-018",
+      "chunk_id": "55053f73-cc05-4cba-a3a8-cb2416bdcfc8",
+      "claim_type": "numeric",
+      "section": "7. 结论",
+      "subject": "排序模块",
+      "predicate": "延迟降低幅度",
+      "object": "25.0%（340 ms 至 255 ms）",
+      "normalized": {
+        "value": "25.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c085",
+      "doc_id": "d4-018",
+      "chunk_id": "55053f73-cc05-4cba-a3a8-cb2416bdcfc8",
+      "claim_type": "numeric",
+      "section": "7. 结论",
+      "subject": "排序模块在跨行比较子集（960 个问题）上",
+      "predicate": "准确率",
+      "object": "71.2%",
+      "normalized": {
+        "value": "71.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c086",
+      "doc_id": "d4-018",
+      "chunk_id": "55053f73-cc05-4cba-a3a8-cb2416bdcfc8",
+      "claim_type": "fact",
+      "section": "7. 结论",
+      "subject": "数枢 v2.0 逐模块消融",
+      "predicate": "所用评测脚本",
+      "object": "LT-EVAL-09（固定评测脚本）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c087",
+      "doc_id": "d4-018",
+      "chunk_id": "55053f73-cc05-4cba-a3a8-cb2416bdcfc8",
+      "claim_type": "relation",
+      "section": "7. 结论",
+      "subject": "本报告全部结果",
+      "predicate": "与以下文档一致",
+      "object": "主论文 v2.0（d4-017）、预印本 v1.0（d4-016）、数据集附录（d4-019）及可复现性卡片（d4-020）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-018-c088",
+      "doc_id": "d4-018",
+      "chunk_id": "55053f73-cc05-4cba-a3a8-cb2416bdcfc8",
+      "claim_type": "fact",
+      "section": "7. 结论",
+      "subject": "消融结论",
+      "predicate": "局限",
+      "object": "限于格算问答数据集的表格规模与问题类型分布，向更长表格或其他表格问答场景的迁移需另行验证",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "cluster_id": "D2-c9",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "衡盈融资租赁（上海）有限公司",
+      "short_name": "衡盈租赁",
+      "english_name": "Hengying Financial Leasing (Shanghai) Co., Ltd.",
+      "legal_name": "衡盈融资租赁（上海）有限公司",
+      "aliases": [
+        "出租人",
+        "租赁公司"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91310115MA1K8XQ04L（虚构编号）",
+        "住所": "上海市浦东新区世纪大道虚构88号衡盈大厦18层",
+        "业务定位": [
+          "设备直租",
+          "售后回租",
+          "厂商租赁合作"
+        ],
+        "签约代表": "秦慕航（业务总监）",
+        "内部审批流程": [
+          "项目立项",
+          "风控评审",
+          "租委会决议",
+          "放款"
+        ],
+        "争议处理偏好": "先行协商，协商不成提交上海仲裁委员会"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "澄江精密制造（苏州）有限公司",
+      "short_name": "澄江精密",
+      "english_name": "Chengjiang Precision Manufacturing (Suzhou) Co., Ltd.",
+      "legal_name": "澄江精密制造（苏州）有限公司",
+      "aliases": [
+        "承租人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91320594MA1W2RB77K（虚构编号）",
+        "住所": "苏州工业园区澄澜路虚构26号",
+        "主营": [
+          "五轴精密零件加工",
+          "航空结构件配套",
+          "医疗器械部件"
+        ],
+        "签约代表": "裴映雪（财务总监）",
+        "融资用途": "购置五轴联动加工中心用于新能源车用精密件扩产",
+        "还款来源": [
+          "主营回款",
+          "下游客户应收账款",
+          "股东增资承诺"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "VX-5200 五轴联动加工中心",
+      "short_name": "VX-5200",
+      "english_name": "VX-5200 Five-Axis Machining Center",
+      "legal_name": "",
+      "aliases": [
+        "租赁设备",
+        "标的设备"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "供应商（虚构）": "临浏机床装备（常州）有限公司",
+        "出厂编号": "VX5200-2025-0138",
+        "关键配置": [
+          "双摆头工作台",
+          "直线电机驱动",
+          "闭环光栅反馈",
+          "恒温冷却系统"
+        ],
+        "维保安排": [
+          "整机质保24个月",
+          "每2000小时一级保养",
+          "衡盈租赁投保、澄江精密日常维护"
+        ],
+        "交付车间": "澄江精密苏州工业园区三号车间B区"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "秦慕航",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "出租人签约代表"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "衡盈租赁业务总监",
+        "职责": [
+          "项目尽调",
+          "合同条款谈判",
+          "租后检查"
+        ],
+        "立场要点": "坚持设备抵押与保证金并举，关注租金回收率与设备残值",
+        "引语主题": [
+          "风险敞口控制",
+          "租后季度巡检安排"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "裴映雪",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "承租人签约代表"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "澄江精密财务总监",
+        "职责": [
+          "现金流测算",
+          "租金支付计划执行",
+          "保险理赔对接"
+        ],
+        "立场要点": "争取宽限期与提前结清折让，强调月租金与产能爬坡匹配",
+        "引语主题": [
+          "扩产投资回报",
+          "租金现金流压力"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "short_name": "融资租赁合同2025",
+      "english_name": "Financial Leasing Contract for Five-Axis Machining Center (2025)",
+      "legal_name": "",
+      "aliases": [
+        "合同编号HY-RZ-2025-056"
+      ],
+      "version": "2025",
+      "attributes": {
+        "合同结构": [
+          "第一条 定义",
+          "第二条 租赁物与交付",
+          "第三条 租金与支付",
+          "第四条 保证金与留购",
+          "第五条 保险与维保",
+          "第六条 违约责任",
+          "第七条 争议解决"
+        ],
+        "担保安排": [
+          "设备抵押给出租人",
+          "保证金抵扣顺序：违约金→欠付租金→留购价"
+        ],
+        "违约条款要点": [
+          "逾期每日万分之五违约金",
+          "连续两期未付可宣布加速到期",
+          "延迟交付每日5000元赔偿"
+        ],
+        "提前结清": "承租人可提前结清，按未还本金3%支付补偿金"
+      }
+    },
+    {
+      "entity_id": "E7",
+      "kind": "place",
+      "canonical_name": "澄江精密苏州工业园区三号车间",
+      "short_name": "三号车间",
+      "english_name": "Chengjiang Workshop No.3, Suzhou Industrial Park",
+      "legal_name": "",
+      "aliases": [
+        "设备安装场地",
+        "交付地点"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地址": "苏州工业园区澄澜路26号厂区东侧",
+        "车间条件": [
+          "承重地面已完成加固",
+          "独立恒温机房",
+          "预留380V动力柜接口"
+        ],
+        "验收参与方": [
+          "澄江精密设备部",
+          "供应商调试工程师",
+          "衡盈租赁租后专员"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "租赁本金",
+      "value": 12800000,
+      "unit": "元",
+      "source_doc": "d2-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "租赁年利率",
+      "value": 6.8,
+      "unit": "%",
+      "source_doc": "d2-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "月利率",
+      "value": 0.5667,
+      "unit": "%",
+      "source_doc": "d2-042",
+      "derived_from": "(6.8 / 12) = 0.5667%"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "租赁期数",
+      "value": 36,
+      "unit": "月",
+      "source_doc": "d2-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "月租金（等额本息）",
+      "value": 394055.33,
+      "unit": "元",
+      "source_doc": "d2-042",
+      "derived_from": "12800000 × 0.0056667 × 1.0056667^36 / (1.0056667^36 − 1) = 394055.33"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "租金总额",
+      "value": 14185991.88,
+      "unit": "元",
+      "source_doc": "d2-042",
+      "derived_from": "(394055.33 × 36) = 14185991.88"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "利息总额",
+      "value": 1385991.88,
+      "unit": "元",
+      "source_doc": "d2-042",
+      "derived_from": "(14185991.88 - 12800000) = 1385991.88"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "留购价",
+      "value": 25600,
+      "unit": "元",
+      "source_doc": "d2-041",
+      "derived_from": "(12800000 × 0.2 / 100) = 25600"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "保证金",
+      "value": 1280000,
+      "unit": "元",
+      "source_doc": "d2-041",
+      "derived_from": "(12800000 × 10 / 100) = 1280000"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "逾期日违约金率",
+      "value": 0.05,
+      "unit": "%",
+      "source_doc": "d2-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "合同签署日",
+      "value": "2025-03-15",
+      "unit": "",
+      "source_doc": "d2-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "设备交付日",
+      "value": "2025-03-28",
+      "unit": "",
+      "source_doc": "d2-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "验收合格日",
+      "value": "2025-03-30",
+      "unit": "",
+      "source_doc": "d2-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "起租日",
+      "value": "2025-04-01",
+      "unit": "",
+      "source_doc": "d2-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "首期租金支付日",
+      "value": "2025-05-01",
+      "unit": "",
+      "source_doc": "d2-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "保险金额",
+      "value": 15360000,
+      "unit": "元",
+      "source_doc": "d2-044",
+      "derived_from": "(12800000 × 1.2) = 15360000"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "保险年费率",
+      "value": 0.35,
+      "unit": "%",
+      "source_doc": "d2-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "年度保费",
+      "value": 53760,
+      "unit": "元",
+      "source_doc": "d2-044",
+      "derived_from": "(15360000 × 0.35 / 100) = 53760"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "VX-5200 五轴联动加工中心",
+      "predicate": "折旧年限",
+      "value": 10,
+      "unit": "年",
+      "source_doc": "d2-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "VX-5200 五轴联动加工中心",
+      "predicate": "期末残值率",
+      "value": 5,
+      "unit": "%",
+      "source_doc": "d2-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "VX-5200 五轴联动加工中心",
+      "predicate": "期末残值",
+      "value": 640000,
+      "unit": "元",
+      "source_doc": "d2-044",
+      "derived_from": "(12800000 × 5 / 100) = 640000"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "提前结清补偿比例",
+      "value": 3,
+      "unit": "%",
+      "source_doc": "d2-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "提前结清补偿金额上限示例",
+      "value": 384000,
+      "unit": "元",
+      "source_doc": "d2-041",
+      "derived_from": "(12800000 × 3 / 100) = 384000"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "VX-5200 五轴联动加工中心",
+      "predicate": "整机重量",
+      "value": 8.5,
+      "unit": "吨",
+      "source_doc": "d2-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "VX-5200 五轴联动加工中心",
+      "predicate": "主轴最高转速",
+      "value": 24000,
+      "unit": "r/min",
+      "source_doc": "d2-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "供应商延迟交付日赔偿额",
+      "value": 5000,
+      "unit": "元/日",
+      "source_doc": "d2-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "每期逾期一日违约金示例",
+      "value": 197.03,
+      "unit": "元",
+      "source_doc": "d2-041",
+      "derived_from": "(394055.33 × 0.05 / 100) = 197.03"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《澄江精密五轴加工中心融资租赁合同（2025）》",
+      "predicate": "每年租金支付期数",
+      "value": 12,
+      "unit": "期",
+      "source_doc": "d2-042",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d2-041",
+      "format": "pdf",
+      "version": "2025",
+      "role": "master_lease_contract"
+    },
+    {
+      "doc_id": "d2-042",
+      "format": "pdf",
+      "version": "2025",
+      "role": "rent_payment_schedule"
+    },
+    {
+      "doc_id": "d2-043",
+      "format": "docx",
+      "version": "2025",
+      "role": "delivery_acceptance_certificate"
+    },
+    {
+      "doc_id": "d2-044",
+      "format": "docx",
+      "version": "2025",
+      "role": "insurance_maintenance_addendum"
+    },
+    {
+      "doc_id": "d2-045",
+      "format": "md",
+      "version": "2025",
+      "role": "legal_review_memo"
+    }
+  ]
+}

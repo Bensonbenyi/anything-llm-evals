@@ -1,0 +1,924 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-035",
+    "title": "东畴农业专业合作社2025年度生产统计表",
+    "domain": "D8",
+    "sub_domain": "D8.1 地方与产业新闻",
+    "format": "xlsx",
+    "doc_version": "2025",
+    "summary": "本文件为东畴农业专业合作社2025年度生产统计表（虚构语料），涵盖收购烘干与加工链条数据以及种植面积与片区分布数据。内容包括统一收购价、烘干损耗率、低温仓储、品牌加工包装量、烘干仓储中心处理能力，以及2025年与2024年种植面积对比、片区分布、主栽品种与农艺指标等统计指标。",
+    "topics": [
+      "社员增收",
+      "单产与总产量测算",
+      "社员分红",
+      "种植面积",
+      "数据核对",
+      "稻米统一收购与烘干",
+      "低温仓储",
+      "品牌大米加工包装",
+      "种植面积与片区分布",
+      "主栽品种临溪晚粳稻",
+      "农艺指标",
+      "农业合作社",
+      "生产统计",
+      "水稻种植",
+      "烘干仓储"
+    ],
+    "entities": [
+      {
+        "name": "东畴农业专业合作社",
+        "type": "organization",
+        "aliases": [
+          "合作社"
+        ]
+      },
+      {
+        "name": "临溪晚粳稻",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "贺田丰",
+        "type": "person",
+        "aliases": [
+          "理事长"
+        ]
+      },
+      {
+        "name": "柳青禾",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "临溪镇",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "临溪镇农技推广站",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "云岭农情数据平台",
+        "type": "other",
+        "aliases": [
+          "Yunling Agro-data Platform"
+        ]
+      },
+      {
+        "name": "县供销联社",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "云岭县融媒体中心",
+        "type": "organization",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2025"
+    },
+    "sections": [
+      {
+        "heading": "社员农户与增收对照",
+        "chunk_ids": [
+          "046f59e0-861c-4bda-9afa-31d09d97961d"
+        ]
+      },
+      {
+        "heading": "单产与总产量测算",
+        "chunk_ids": [
+          "2405fdbf-e57e-4cfc-b439-34401388debf"
+        ]
+      },
+      {
+        "heading": "分红与成本收益汇总",
+        "chunk_ids": [
+          "3a9ccf07-498f-425d-8eef-d16f4ef19a0c"
+        ]
+      },
+      {
+        "heading": "收购烘干与加工链条",
+        "chunk_ids": [
+          "c5a26033-9232-475c-a460-65ab9e0b3ceb"
+        ]
+      },
+      {
+        "heading": "声明与说明",
+        "chunk_ids": [
+          "ca2375de-1894-4357-b925-3293685c4cf6"
+        ]
+      },
+      {
+        "heading": "种植面积与片区分布",
+        "chunk_ids": [
+          "d64f35fa-749b-4b91-95e0-ec7496f600f9"
+        ]
+      },
+      {
+        "heading": "项目与基本信息",
+        "chunk_ids": [
+          "946ea549-d62d-4f80-b17e-12ef9e6aab16"
+        ]
+      },
+      {
+        "heading": "业务与组织结构",
+        "chunk_ids": [
+          "bd019d2c-4a54-412a-a2dc-235f302966d0"
+        ]
+      },
+      {
+        "heading": "产出链路与说明",
+        "chunk_ids": [
+          "7c4427ba-cf82-4a62-98de-abd6d1544679"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-035-c001",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "numeric",
+      "section": "社员农户与增收对照",
+      "subject": "东畴农业专业合作社2025年参与社员农户数",
+      "predicate": "2025年数值",
+      "object": "860",
+      "normalized": {
+        "value": "860",
+        "unit": "户"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c002",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "numeric",
+      "section": "社员农户与增收对照",
+      "subject": "东畴农业专业合作社参与社员农户数同比",
+      "predicate": "同比增长率",
+      "object": "16.2",
+      "normalized": {
+        "value": "16.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c003",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "numeric",
+      "section": "社员农户与增收对照",
+      "subject": "东畴农业专业合作社社员户均毛收入",
+      "predicate": "2025年数值",
+      "object": "18980",
+      "normalized": {
+        "value": "18980",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c004",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "numeric",
+      "section": "社员农户与增收对照",
+      "subject": "东畴农业专业合作社社员户均毛收入",
+      "predicate": "2024年数值",
+      "object": "15370",
+      "normalized": {
+        "value": "15370",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c005",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "numeric",
+      "section": "社员农户与增收对照",
+      "subject": "东畴农业专业合作社社员户均增收金额",
+      "predicate": "户均增收金额",
+      "object": "3610",
+      "normalized": {
+        "value": "3610",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c006",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "numeric",
+      "section": "社员农户与增收对照",
+      "subject": "东畴农业专业合作社社员户均增收比例",
+      "predicate": "户均增收比例",
+      "object": "23.5",
+      "normalized": {
+        "value": "23.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c007",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "relation",
+      "section": "社员农户与增收对照",
+      "subject": "东畴农业专业合作社增收因素",
+      "predicate": "双因素驱动",
+      "object": "收购价与产量",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c008",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "fact",
+      "section": "社员农户与增收对照",
+      "subject": "贺田丰",
+      "predicate": "在2025-11-08座谈会上的说明",
+      "object": "亩产提升靠良种加良法",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c009",
+      "doc_id": "d8-035",
+      "chunk_id": "046f59e0-861c-4bda-9afa-31d09d97961d",
+      "claim_type": "fact",
+      "section": "社员农户与增收对照",
+      "subject": "柳青禾",
+      "predicate": "数据核对工作",
+      "object": "核对合作社台账、县农情简报并专访社员代表",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c010",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "numeric",
+      "section": "单产与总产量测算",
+      "subject": "东畴农业专业合作社平均亩产",
+      "predicate": "2025年数值",
+      "object": "640",
+      "normalized": {
+        "value": "640",
+        "unit": "公斤"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c011",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "numeric",
+      "section": "单产与总产量测算",
+      "subject": "东畴农业专业合作社平均亩产",
+      "predicate": "2024年数值",
+      "object": "590",
+      "normalized": {
+        "value": "590",
+        "unit": "公斤"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c012",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "numeric",
+      "section": "单产与总产量测算",
+      "subject": "东畴农业专业合作社平均亩产同比",
+      "predicate": "同比增长率",
+      "object": "8.5",
+      "normalized": {
+        "value": "8.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c013",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "numeric",
+      "section": "单产与总产量测算",
+      "subject": "东畴农业专业合作社当年总产量",
+      "predicate": "2025年数值",
+      "object": "7680",
+      "normalized": {
+        "value": "7680",
+        "unit": "吨"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c014",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "numeric",
+      "section": "单产与总产量测算",
+      "subject": "东畴农业专业合作社当年总产量",
+      "predicate": "2024年数值",
+      "object": "6195",
+      "normalized": {
+        "value": "6195",
+        "unit": "吨"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c015",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "numeric",
+      "section": "单产与总产量测算",
+      "subject": "东畴农业专业合作社总产量同比",
+      "predicate": "同比增长率",
+      "object": "24.0",
+      "normalized": {
+        "value": "24.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c016",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "fact",
+      "section": "单产与总产量测算",
+      "subject": "临溪晚粳稻",
+      "predicate": "灌浆期温差特性",
+      "object": "灌浆期昼夜温差大利于品质形成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c017",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "temporal",
+      "section": "单产与总产量测算",
+      "subject": "东畴农业专业合作社开镰收割",
+      "predicate": "采收节点",
+      "object": "2025-09-28",
+      "normalized": {
+        "value": "2025-09-28"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c018",
+      "doc_id": "d8-035",
+      "chunk_id": "2405fdbf-e57e-4cfc-b439-34401388debf",
+      "claim_type": "temporal",
+      "section": "单产与总产量测算",
+      "subject": "收购烘干收尾",
+      "predicate": "完成日期",
+      "object": "2025-10-25",
+      "normalized": {
+        "value": "2025-10-25"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c019",
+      "doc_id": "d8-035",
+      "chunk_id": "3a9ccf07-498f-425d-8eef-d16f4ef19a0c",
+      "claim_type": "numeric",
+      "section": "分红与成本收益汇总",
+      "subject": "东畴农业专业合作社社员分红总额",
+      "predicate": "2025年度社员分红总额",
+      "object": "2580000",
+      "normalized": {
+        "value": "2580000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c020",
+      "doc_id": "d8-035",
+      "chunk_id": "3a9ccf07-498f-425d-8eef-d16f4ef19a0c",
+      "claim_type": "numeric",
+      "section": "分红与成本收益汇总",
+      "subject": "东畴农业专业合作社种植面积",
+      "predicate": "种植面积",
+      "object": "12000",
+      "normalized": {
+        "value": "12000",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c021",
+      "doc_id": "d8-035",
+      "chunk_id": "3a9ccf07-498f-425d-8eef-d16f4ef19a0c",
+      "claim_type": "numeric",
+      "section": "分红与成本收益汇总",
+      "subject": "东畴农业专业合作社种植面积同比",
+      "predicate": "同比增长率",
+      "object": "14.3",
+      "normalized": {
+        "value": "14.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c022",
+      "doc_id": "d8-035",
+      "chunk_id": "3a9ccf07-498f-425d-8eef-d16f4ef19a0c",
+      "claim_type": "numeric",
+      "section": "分红与成本收益汇总",
+      "subject": "东畴农业专业合作社种植面积增长量",
+      "predicate": "增长面积",
+      "object": "1500",
+      "normalized": {
+        "value": "1500",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c023",
+      "doc_id": "d8-035",
+      "chunk_id": "3a9ccf07-498f-425d-8eef-d16f4ef19a0c",
+      "claim_type": "temporal",
+      "section": "分红与成本收益汇总",
+      "subject": "丰收总结座谈会",
+      "predicate": "召开日期",
+      "object": "2025-11-08",
+      "normalized": {
+        "value": "2025-11-08"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c024",
+      "doc_id": "d8-035",
+      "chunk_id": "3a9ccf07-498f-425d-8eef-d16f4ef19a0c",
+      "claim_type": "fact",
+      "section": "分红与成本收益汇总",
+      "subject": "丰收总结座谈会",
+      "predicate": "主持与与会情况",
+      "object": "贺田丰主持，柳青禾与会核对数据",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c025",
+      "doc_id": "d8-035",
+      "chunk_id": "3a9ccf07-498f-425d-8eef-d16f4ef19a0c",
+      "claim_type": "fact",
+      "section": "分红与成本收益汇总",
+      "subject": "东畴农业专业合作社统计数据",
+      "predicate": "数据一致性",
+      "object": "与d8-031丰收报道、d8-032县农业简报、d8-033乡野专栏、d8-034农技综述保持一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c026",
+      "doc_id": "d8-035",
+      "chunk_id": "c5a26033-9232-475c-a460-65ab9e0b3ceb",
+      "claim_type": "numeric",
+      "section": "收购烘干与加工链条",
+      "subject": "东畴农业专业合作社稻米统一收购",
+      "predicate": "合作社统一收购价",
+      "object": "2.96元/公斤",
+      "normalized": {
+        "value": "2.96",
+        "unit": "元/公斤"
+      },
+      "confidence": "high",
+      "notes": "收购价高于市场价保障社员收益"
+    },
+    {
+      "claim_id": "d8-035-c027",
+      "doc_id": "d8-035",
+      "chunk_id": "c5a26033-9232-475c-a460-65ab9e0b3ceb",
+      "claim_type": "numeric",
+      "section": "收购烘干与加工链条",
+      "subject": "烘干中心降水",
+      "predicate": "烘干损耗率",
+      "object": "1.8%",
+      "normalized": {
+        "value": "1.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "统一收割减少损耗"
+    },
+    {
+      "claim_id": "d8-035-c028",
+      "doc_id": "d8-035",
+      "chunk_id": "c5a26033-9232-475c-a460-65ab9e0b3ceb",
+      "claim_type": "fact",
+      "section": "收购烘干与加工链条",
+      "subject": "仓储环节",
+      "predicate": "烘干后存放方式",
+      "object": "入低温仓储",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c029",
+      "doc_id": "d8-035",
+      "chunk_id": "c5a26033-9232-475c-a460-65ab9e0b3ceb",
+      "claim_type": "numeric",
+      "section": "收购烘干与加工链条",
+      "subject": "品牌大米加工包装",
+      "predicate": "品牌加工包装量",
+      "object": "3100吨",
+      "normalized": {
+        "value": "3100",
+        "unit": "吨"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c030",
+      "doc_id": "d8-035",
+      "chunk_id": "c5a26033-9232-475c-a460-65ab9e0b3ceb",
+      "claim_type": "numeric",
+      "section": "收购烘干与加工链条",
+      "subject": "品牌加工包装",
+      "predicate": "品牌加工占总产量比例",
+      "object": "40.4%",
+      "normalized": {
+        "value": "40.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "3100除以7680乘100等于40.4%"
+    },
+    {
+      "claim_id": "d8-035-c031",
+      "doc_id": "d8-035",
+      "chunk_id": "c5a26033-9232-475c-a460-65ab9e0b3ceb",
+      "claim_type": "numeric",
+      "section": "收购烘干与加工链条",
+      "subject": "烘干仓储中心（1座）",
+      "predicate": "日处理能力",
+      "object": "120吨",
+      "normalized": {
+        "value": "120",
+        "unit": "吨"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c032",
+      "doc_id": "d8-035",
+      "chunk_id": "c5a26033-9232-475c-a460-65ab9e0b3ceb",
+      "claim_type": "numeric",
+      "section": "收购烘干与加工链条",
+      "subject": "临溪晚粳稻",
+      "predicate": "生育期",
+      "object": "约150天",
+      "normalized": {
+        "value": "150",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c033",
+      "doc_id": "d8-035",
+      "chunk_id": "c5a26033-9232-475c-a460-65ab9e0b3ceb",
+      "claim_type": "numeric",
+      "section": "收购烘干与加工链条",
+      "subject": "种植环节机插秧覆盖率",
+      "predicate": "机插秧覆盖率",
+      "object": "92.0%",
+      "normalized": {
+        "value": "92.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "与临溪镇农技推广站技术托管相关"
+    },
+    {
+      "claim_id": "d8-035-c034",
+      "doc_id": "d8-035",
+      "chunk_id": "d64f35fa-749b-4b91-95e0-ec7496f600f9",
+      "claim_type": "numeric",
+      "section": "种植面积与片区分布",
+      "subject": "东畴合作社在临溪镇五片区合计种植面积（2025年）",
+      "predicate": "当年种植面积",
+      "object": "12000亩",
+      "normalized": {
+        "value": "12000",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c035",
+      "doc_id": "d8-035",
+      "chunk_id": "d64f35fa-749b-4b91-95e0-ec7496f600f9",
+      "claim_type": "numeric",
+      "section": "种植面积与片区分布",
+      "subject": "东畴合作社种植面积",
+      "predicate": "2024年种植面积",
+      "object": "10500亩",
+      "normalized": {
+        "value": "10500",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": "同比增14.3%"
+    },
+    {
+      "claim_id": "d8-035-c036",
+      "doc_id": "d8-035",
+      "chunk_id": "d64f35fa-749b-4b91-95e0-ec7496f600f9",
+      "claim_type": "numeric",
+      "section": "种植面积与片区分布",
+      "subject": "东畴合作社种植面积",
+      "predicate": "种植面积增长量",
+      "object": "1500亩",
+      "normalized": {
+        "value": "1500",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": "12000减10500得出增长1500亩"
+    },
+    {
+      "claim_id": "d8-035-c037",
+      "doc_id": "d8-035",
+      "chunk_id": "d64f35fa-749b-4b91-95e0-ec7496f600f9",
+      "claim_type": "numeric",
+      "section": "种植面积与片区分布",
+      "subject": "理事会下设生产片区",
+      "predicate": "生产片区数",
+      "object": "5个",
+      "normalized": {
+        "value": "5",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "配备农技服务队"
+    },
+    {
+      "claim_id": "d8-035-c038",
+      "doc_id": "d8-035",
+      "chunk_id": "d64f35fa-749b-4b91-95e0-ec7496f600f9",
+      "claim_type": "fact",
+      "section": "种植面积与片区分布",
+      "subject": "品种结构",
+      "predicate": "主栽品种",
+      "object": "临溪晚粳稻",
+      "confidence": "high",
+      "notes": "生育期约150天，耐密植抗倒伏，2024年与2025年主栽品种不变"
+    },
+    {
+      "claim_id": "d8-035-c039",
+      "doc_id": "d8-035",
+      "chunk_id": "d64f35fa-749b-4b91-95e0-ec7496f600f9",
+      "claim_type": "fact",
+      "section": "种植面积与片区分布",
+      "subject": "规模化种植补贴",
+      "predicate": "政策执行状态",
+      "object": "执行中",
+      "confidence": "high",
+      "notes": "县里推行粮食规模化种植补贴，高标准农田建设三年行动"
+    },
+    {
+      "claim_id": "d8-035-c040",
+      "doc_id": "d8-035",
+      "chunk_id": "946ea549-d62d-4f80-b17e-12ef9e6aab16",
+      "claim_type": "fact",
+      "section": "项目与基本信息",
+      "subject": "东畴农业专业合作社",
+      "predicate": "注册信息",
+      "object": "2016-03-18 注册于临溪镇市场监管部门",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c041",
+      "doc_id": "d8-035",
+      "chunk_id": "946ea549-d62d-4f80-b17e-12ef9e6aab16",
+      "claim_type": "fact",
+      "section": "项目与基本信息",
+      "subject": "临溪镇",
+      "predicate": "地理位置",
+      "object": "云岭县东部丘陵平原过渡带",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c042",
+      "doc_id": "d8-035",
+      "chunk_id": "946ea549-d62d-4f80-b17e-12ef9e6aab16",
+      "claim_type": "numeric",
+      "section": "项目与基本信息",
+      "subject": "临溪晚粳稻",
+      "predicate": "生育期",
+      "object": "约150天",
+      "normalized": {
+        "value": "150",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c043",
+      "doc_id": "d8-035",
+      "chunk_id": "946ea549-d62d-4f80-b17e-12ef9e6aab16",
+      "claim_type": "fact",
+      "section": "项目与基本信息",
+      "subject": "贺田丰",
+      "predicate": "出生年份",
+      "object": "1978年",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c044",
+      "doc_id": "d8-035",
+      "chunk_id": "946ea549-d62d-4f80-b17e-12ef9e6aab16",
+      "claim_type": "temporal",
+      "section": "项目与基本信息",
+      "subject": "贺田丰",
+      "predicate": "主持丰收总结座谈会日期",
+      "object": "2025-11-08",
+      "normalized": {
+        "value": "2025-11-08"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c045",
+      "doc_id": "d8-035",
+      "chunk_id": "946ea549-d62d-4f80-b17e-12ef9e6aab16",
+      "claim_type": "fact",
+      "section": "项目与基本信息",
+      "subject": "柳青禾",
+      "predicate": "身份",
+      "object": "云岭县融媒体中心农业条线记者，《云岭乡野观察》专栏作者",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c046",
+      "doc_id": "d8-035",
+      "chunk_id": "bd019d2c-4a54-412a-a2dc-235f302966d0",
+      "claim_type": "fact",
+      "section": "业务与组织结构",
+      "subject": "东畴农业专业合作社",
+      "predicate": "组织结构",
+      "object": "理事会7人；监事会3人；生产片区5个；烘干仓储中心1座；农技服务队",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c047",
+      "doc_id": "d8-035",
+      "chunk_id": "bd019d2c-4a54-412a-a2dc-235f302966d0",
+      "claim_type": "fact",
+      "section": "业务与组织结构",
+      "subject": "云岭农情数据平台",
+      "predicate": "404错误语义",
+      "object": "乡镇编码不存在",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c048",
+      "doc_id": "d8-035",
+      "chunk_id": "bd019d2c-4a54-412a-a2dc-235f302966d0",
+      "claim_type": "fact",
+      "section": "业务与组织结构",
+      "subject": "云岭农情数据平台",
+      "predicate": "422错误语义",
+      "object": "统计周期缺失",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c049",
+      "doc_id": "d8-035",
+      "chunk_id": "bd019d2c-4a54-412a-a2dc-235f302966d0",
+      "claim_type": "fact",
+      "section": "业务与组织结构",
+      "subject": "云岭农情数据平台",
+      "predicate": "429错误语义",
+      "object": "简报期访问限流",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c050",
+      "doc_id": "d8-035",
+      "chunk_id": "bd019d2c-4a54-412a-a2dc-235f302966d0",
+      "claim_type": "fact",
+      "section": "业务与组织结构",
+      "subject": "东畴农业专业合作社",
+      "predicate": "技术托管协议签订对象",
+      "object": "临溪镇农技推广站",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c051",
+      "doc_id": "d8-035",
+      "chunk_id": "bd019d2c-4a54-412a-a2dc-235f302966d0",
+      "claim_type": "temporal",
+      "section": "业务与组织结构",
+      "subject": "东畴农业专业合作社2025年度生产",
+      "predicate": "开镰收割日期",
+      "object": "2025-09-28",
+      "normalized": {
+        "value": "2025-09-28"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c052",
+      "doc_id": "d8-035",
+      "chunk_id": "bd019d2c-4a54-412a-a2dc-235f302966d0",
+      "claim_type": "temporal",
+      "section": "业务与组织结构",
+      "subject": "东畴农业专业合作社2025年度生产",
+      "predicate": "春耕备耕现场会日期",
+      "object": "2025-03-20",
+      "normalized": {
+        "value": "2025-03-20"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c053",
+      "doc_id": "d8-035",
+      "chunk_id": "7c4427ba-cf82-4a62-98de-abd6d1544679",
+      "claim_type": "procedure",
+      "section": "产出链路与说明",
+      "subject": "东畴农业专业合作社",
+      "predicate": "产出链路",
+      "object": "田间收割；合作社烘干中心降水；低温仓储；品牌加工包装",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-035-c054",
+      "doc_id": "d8-035",
+      "chunk_id": "7c4427ba-cf82-4a62-98de-abd6d1544679",
+      "claim_type": "fact",
+      "section": "产出链路与说明",
+      "subject": "东畴农业专业合作社2025年度生产统计表",
+      "predicate": "关联文档",
+      "object": "d8-031丰收报道；d8-032县农业简报；d8-033乡野专栏；d8-034农技综述",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

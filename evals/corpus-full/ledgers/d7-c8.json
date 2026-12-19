@@ -1,0 +1,476 @@
+{
+  "cluster_id": "D7-c8",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "曜阳光伏科技股份有限公司",
+      "short_name": "曜阳光伏",
+      "english_name": "Yaoyang Photovoltaic Technology Co., Ltd.",
+      "legal_name": "曜阳光伏科技股份有限公司",
+      "aliases": [
+        "曜阳股份",
+        "证券代码301872"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "业务板块": [
+          "光伏组件研发制造",
+          "分布式电站系统集成",
+          "硅片外协采购管理"
+        ],
+        "证券信息": {
+          "证券简称": "曜阳光伏",
+          "证券代码": "301872",
+          "上市板块": "创业板（虚构）"
+        },
+        "公司治理要点": [
+          "董事会下设审计委员会",
+          "季度经营报告由财务中心编制",
+          "重大事项需董事会审议后披露"
+        ],
+        "报告编号规则": "季度报告编号格式：YY-公司代码-年度-季度-序号"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "曜阳-72HT双玻组件",
+      "short_name": "72HT组件",
+      "english_name": "Yaoyang-72HT Bifacial Module",
+      "legal_name": "",
+      "aliases": [
+        "YK-72HT",
+        "72HT"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "产品定位": "大尺寸双玻单晶PERC+TOPCon混布路线，面向地面电站",
+        "应用场景": [
+          "地面电站",
+          "农光互补项目"
+        ],
+        "销售策略": [
+          "海外以美元长单为主",
+          "国内以集采框架协议为主"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "曜阳-54TP屋顶组件",
+      "short_name": "54TP组件",
+      "english_name": "Yaoyang-54TP Rooftop Module",
+      "legal_name": "",
+      "aliases": [
+        "YK-54TP",
+        "54TP"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "产品定位": "中小尺寸轻量化组件，面向工商业与户用屋顶",
+        "应用场景": [
+          "工商业屋顶",
+          "户用光伏"
+        ],
+        "渠道要点": [
+          "经销商网络分销",
+          "随电站系统集成业务配套出货"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "童慧岚",
+      "short_name": "童总监",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "财务总监童慧岚"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "财务总监",
+        "小传": [
+          "注册会计师出身",
+          "2019年加入曜阳光伏",
+          "负责季度经营报告与财务报表附注的签批"
+        ],
+        "本季关注议题": [
+          "硅料价格波动对单位成本的影响",
+          "海外汇兑损益",
+          "研发投入占比提升路径"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "澜川智造基地",
+      "short_name": "澜川基地",
+      "english_name": "Lanchuan Intelligent Manufacturing Base",
+      "legal_name": "",
+      "aliases": [
+        "澜川组件生产基地"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "区位描述": "位于虚构的澜川经济技术开发区",
+        "产线构成": [
+          "72HT大尺寸组件产线",
+          "54TP屋顶组件产线",
+          "组件封装与测试车间"
+        ],
+        "运营要点": [
+          "季度产能按产线排产计划分解",
+          "产能利用率按出货量/季度产能口径核算"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "2025年第三季度经营报告（曜阳光伏）",
+      "short_name": "Q3经营报告",
+      "english_name": "Q3 2025 Operating Report of Yaoyang PV",
+      "legal_name": "",
+      "aliases": [
+        "报告编号YY-PV-2025-Q3-018",
+        "2025Q3经营报告"
+      ],
+      "version": "2025Q3",
+      "attributes": {
+        "报告期": [
+          "2025-07-01",
+          "2025-09-30"
+        ],
+        "文档体系": [
+          "季度经营数据表（xlsx）",
+          "组件价格与成本明细表（xlsx）",
+          "季度经营报告正文（docx）",
+          "财务报表附注（docx）",
+          "成本与费用分析备忘录（md）"
+        ],
+        "编制与审议": [
+          "财务中心编制",
+          "财务总监签批",
+          "2025-10-28董事会审议",
+          "2025-10-30对外披露"
+        ],
+        "论证结构": [
+          "先披露出货量与收入",
+          "再分析毛利率与费用率",
+          "最后给出下季度展望"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度组件出货量",
+      "value": 1850,
+      "unit": "MW",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度营业收入",
+      "value": 3880,
+      "unit": "百万元",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度营业成本",
+      "value": 2872,
+      "unit": "百万元",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度毛利",
+      "value": 1008,
+      "unit": "百万元",
+      "source_doc": "d7-038",
+      "derived_from": "3880 - 2872 = 1008"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度毛利率",
+      "value": 25.98,
+      "unit": "%",
+      "source_doc": "d7-038",
+      "derived_from": "(3880 - 2872) / 3880 * 100 = 25.98%"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度销售费用",
+      "value": 142,
+      "unit": "百万元",
+      "source_doc": "d7-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度管理费用",
+      "value": 128,
+      "unit": "百万元",
+      "source_doc": "d7-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度研发费用",
+      "value": 96,
+      "unit": "百万元",
+      "source_doc": "d7-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度期间费用率",
+      "value": 9.38,
+      "unit": "%",
+      "source_doc": "d7-040",
+      "derived_from": "(142 + 128 + 96) / 3880 * 100 = 9.38%"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度研发投入占营业收入比例",
+      "value": 2.47,
+      "unit": "%",
+      "source_doc": "d7-039",
+      "derived_from": "96 / 3880 * 100 = 2.47%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度归属于母公司股东的净利润",
+      "value": 312,
+      "unit": "百万元",
+      "source_doc": "d7-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度净利率",
+      "value": 8.04,
+      "unit": "%",
+      "source_doc": "d7-038",
+      "derived_from": "312 / 3880 * 100 = 8.04%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度组件平均销售单价",
+      "value": 2.1,
+      "unit": "元/W",
+      "source_doc": "d7-037",
+      "derived_from": "3880 / 1850 = 2.10元/W"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度单位组件销售成本",
+      "value": 1.552,
+      "unit": "元/W",
+      "source_doc": "d7-037",
+      "derived_from": "2872 / 1850 = 1.552元/W"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "澜川智造基地",
+      "predicate": "2025年第三季度组件产能",
+      "value": 2300,
+      "unit": "MW",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "澜川智造基地",
+      "predicate": "2025年第三季度产能利用率",
+      "value": 80.43,
+      "unit": "%",
+      "source_doc": "d7-040",
+      "derived_from": "1850 / 2300 * 100 = 80.43%"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度国内市场出货量",
+      "value": 1110,
+      "unit": "MW",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度海外市场出货量",
+      "value": 740,
+      "unit": "MW",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度国内出货占比",
+      "value": 60.0,
+      "unit": "%",
+      "source_doc": "d7-038",
+      "derived_from": "1110 / 1850 * 100 = 60.0%"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度海外出货占比",
+      "value": 40.0,
+      "unit": "%",
+      "source_doc": "d7-038",
+      "derived_from": "740 / 1850 * 100 = 40.0%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "曜阳-72HT双玻组件",
+      "predicate": "2025年第三季度出货量",
+      "value": 1210,
+      "unit": "MW",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "曜阳-54TP屋顶组件",
+      "predicate": "2025年第三季度出货量",
+      "value": 640,
+      "unit": "MW",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第二季度营业收入",
+      "value": 3560,
+      "unit": "百万元",
+      "source_doc": "d7-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第三季度营业收入环比增长率",
+      "value": 8.99,
+      "unit": "%",
+      "source_doc": "d7-038",
+      "derived_from": "(3880 - 3560) / 3560 * 100 = 8.99%"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "2025年第二季度单位组件销售成本",
+      "value": 1.62,
+      "unit": "元/W",
+      "source_doc": "d7-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "曜阳光伏科技股份有限公司",
+      "predicate": "单位组件销售成本环比降幅",
+      "value": 4.2,
+      "unit": "%",
+      "source_doc": "d7-040",
+      "derived_from": "(1.62 - 1.552) / 1.62 * 100 = 4.20%"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "2025年第三季度经营报告（曜阳光伏）",
+      "predicate": "报告期起始日",
+      "value": "2025-07-01",
+      "unit": "",
+      "source_doc": "d7-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "2025年第三季度经营报告（曜阳光伏）",
+      "predicate": "报告期截止日",
+      "value": "2025-09-30",
+      "unit": "",
+      "source_doc": "d7-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "2025年第三季度经营报告（曜阳光伏）",
+      "predicate": "董事会审议日",
+      "value": "2025-10-28",
+      "unit": "",
+      "source_doc": "d7-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "2025年第三季度经营报告（曜阳光伏）",
+      "predicate": "对外披露日",
+      "value": "2025-10-30",
+      "unit": "",
+      "source_doc": "d7-038",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d7-036",
+      "format": "xlsx",
+      "version": "2025Q3",
+      "role": "quarterly_data_sheet"
+    },
+    {
+      "doc_id": "d7-037",
+      "format": "xlsx",
+      "version": "2025Q3",
+      "role": "price_cost_table"
+    },
+    {
+      "doc_id": "d7-038",
+      "format": "docx",
+      "version": "2025Q3",
+      "role": "quarterly_report"
+    },
+    {
+      "doc_id": "d7-039",
+      "format": "docx",
+      "version": "2025Q3",
+      "role": "financial_notes"
+    },
+    {
+      "doc_id": "d7-040",
+      "format": "md",
+      "version": "2025Q3",
+      "role": "analysis_memo"
+    }
+  ]
+}

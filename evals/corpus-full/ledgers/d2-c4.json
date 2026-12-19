@@ -1,0 +1,505 @@
+{
+  "cluster_id": "D2-c4",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "恒远置业发展有限公司",
+      "short_name": "恒远置业",
+      "english_name": "Hengyuan Property Development Co., Ltd.",
+      "legal_name": "恒远置业发展有限公司",
+      "aliases": [
+        "出租方",
+        "出租方主体"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91310115MAHY8307QX",
+        "住所": "上海市浦东新区金汇路 188 号恒远大厦 21 层",
+        "法定代表人": "林昭衡",
+        "业务定位": [
+          "商业地产开发与持有",
+          "购物中心与街区商业运营",
+          "物业租赁与资产管理"
+        ],
+        "谈判立场": [
+          "要求押金覆盖三个月租金",
+          "坚持年度租金递增机制",
+          "对免租期延长设置装修进度前置条件"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "澄枫商贸有限公司",
+      "short_name": "澄枫商贸",
+      "english_name": "Chengfeng Trading Co., Ltd.",
+      "legal_name": "澄枫商贸有限公司",
+      "aliases": [
+        "承租方",
+        "承租方主体"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91310105MACF6612KP",
+        "住所": "上海市虹口区四川北路 868 号 12 层",
+        "法定代表人": "苏念棠",
+        "业务定位": [
+          "连锁精品零售",
+          "家居生活用品品牌运营",
+          "华东区门店拓展"
+        ],
+        "谈判立场": [
+          "争取更长的装修免租期",
+          "希望降低首年租金基数",
+          "要求明确物业费调价须提前书面通知"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "place",
+      "canonical_name": "恒远金汇商业中心三层3F-08号商铺",
+      "short_name": "3F-08商铺",
+      "english_name": "Unit 3F-08, Hengyuan Jinhui Commercial Center",
+      "legal_name": "",
+      "aliases": [
+        "租赁标的物",
+        "标的商铺"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地址": "上海市浦东新区金汇路 168 号恒远金汇商业中心三层",
+        "建筑面积": "820 平方米",
+        "规划用途": "零售商业",
+        "交付状态": "毛坯交付，独立水电表，消防二次报批由承租方负责",
+        "配套设施": [
+          "独立新风机组",
+          "货运电梯共用",
+          "地下二层配套仓储位 2 个"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "work",
+      "canonical_name": "《商业物业租赁合同》",
+      "short_name": "租赁合同",
+      "english_name": "Commercial Property Lease Contract",
+      "legal_name": "",
+      "aliases": [
+        "合同编号HY-JH-2024-117（2024版）",
+        "合同编号HY-JH-2025-032（2025版）"
+      ],
+      "version": "2025",
+      "attributes": {
+        "核心条款结构": [
+          "租赁期限与交付",
+          "租金、押金与支付方式",
+          "免租期与装修管理",
+          "租金递增与物业费",
+          "违约责任与提前解约",
+          "争议解决"
+        ],
+        "2024版要点": [
+          "月租金46000元",
+          "押金三个月",
+          "免租期30天",
+          "年递增4%",
+          "逾期付款按日万分之五计违约金"
+        ],
+        "2025版要点": [
+          "月租金48000元",
+          "押金三个月",
+          "免租期45天且与装修验收挂钩",
+          "年递增5%",
+          "提前解约赔偿两个月租金"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "林昭衡",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "恒远置业法定代表人",
+        "出租方签约代表"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "恒远置业发展有限公司法定代表人、总经理",
+        "背景小传": "从业十七年的商业地产运营负责人，主导金汇商业中心招商，重视租金递增的可预期性",
+        "关键引语主题": [
+          "递增比例反映运营成本上涨",
+          "免租期延长须与装修进度绑定",
+          "押金是履约信用的基础"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "苏念棠",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "澄枫商贸法定代表人",
+        "承租方签约代表"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "澄枫商贸有限公司法定代表人、华东区拓展负责人",
+        "背景小传": "连锁零售品牌创始人之一，负责华东门店选址与开业节奏，擅长以装修周期换取商务条件",
+        "关键引语主题": [
+          "免租期决定开业窗口",
+          "租金基数影响单店盈亏平衡",
+          "要求变更条款书面留痕"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "恒远金汇商业中心三层3F-08号商铺",
+      "predicate": "建筑面积",
+      "value": 820,
+      "unit": "平方米",
+      "source_doc": "d2-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版月租金",
+      "value": 46000,
+      "unit": "元",
+      "source_doc": "d2-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版月租金",
+      "value": 48000,
+      "unit": "元",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版押金（三个月租金）",
+      "value": 138000,
+      "unit": "元",
+      "source_doc": "d2-016",
+      "derived_from": "3 * 46000 = 138000"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版押金（三个月租金）",
+      "value": 144000,
+      "unit": "元",
+      "source_doc": "d2-017",
+      "derived_from": "3 * 48000 = 144000"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版免租期",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d2-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版免租期",
+      "value": 45,
+      "unit": "天",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版年租金递增比例",
+      "value": 4,
+      "unit": "%",
+      "source_doc": "d2-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版年租金递增比例",
+      "value": 5,
+      "unit": "%",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版第二年度月租金",
+      "value": 47840,
+      "unit": "元",
+      "source_doc": "d2-016",
+      "derived_from": "46000 * 1.04 = 47840"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版第三年度月租金",
+      "value": 49753.6,
+      "unit": "元",
+      "source_doc": "d2-016",
+      "derived_from": "46000 * 1.04 * 1.04 = 49753.6"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版第二年度月租金",
+      "value": 50400,
+      "unit": "元",
+      "source_doc": "d2-017",
+      "derived_from": "48000 * 1.05 = 50400"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版第三年度月租金",
+      "value": 52920,
+      "unit": "元",
+      "source_doc": "d2-017",
+      "derived_from": "48000 * 1.05 * 1.05 = 52920"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版免租期租金价值",
+      "value": 46000,
+      "unit": "元",
+      "source_doc": "d2-016",
+      "derived_from": "46000 / 30 * 30 = 46000"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版免租期租金价值",
+      "value": 72000,
+      "unit": "元",
+      "source_doc": "d2-017",
+      "derived_from": "48000 / 30 * 45 = 72000"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "物业管理费单价",
+      "value": 28,
+      "unit": "元/平方米/月",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "月物业管理费",
+      "value": 22960,
+      "unit": "元",
+      "source_doc": "d2-017",
+      "derived_from": "820 * 28 = 22960"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "逾期付款违约金日利率",
+      "value": 0.05,
+      "unit": "%",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版提前解约赔偿标准",
+      "value": 2,
+      "unit": "个月租金",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版提前解约赔偿金额（按首年月租金）",
+      "value": 96000,
+      "unit": "元",
+      "source_doc": "d2-017",
+      "derived_from": "2 * 48000 = 96000"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版租赁期起始日",
+      "value": "2024-07-01",
+      "unit": "",
+      "source_doc": "d2-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版租赁期届满日",
+      "value": "2027-06-30",
+      "unit": "",
+      "source_doc": "d2-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版租赁期起始日",
+      "value": "2025-03-01",
+      "unit": "",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版租赁期届满日",
+      "value": "2028-02-29",
+      "unit": "",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2024版签署日期",
+      "value": "2024-05-16",
+      "unit": "",
+      "source_doc": "d2-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版签署日期",
+      "value": "2025-01-20",
+      "unit": "",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版相对2024版月租金增幅",
+      "value": 4.3,
+      "unit": "%",
+      "source_doc": "d2-018",
+      "derived_from": "(48000 - 46000) / 46000 * 100 = 4.3%"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版免租期租金价值较2024版增加额",
+      "value": 26000,
+      "unit": "元",
+      "source_doc": "d2-018",
+      "derived_from": "72000 - 46000 = 26000"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "2025版租赁期月数",
+      "value": 36,
+      "unit": "个月",
+      "source_doc": "d2-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《商业物业租赁合同》",
+      "predicate": "水电保证金",
+      "value": 20000,
+      "unit": "元",
+      "source_doc": "d2-019",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "月租金",
+      "old_value": "46000元",
+      "new_value": "48000元"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "押金（三个月租金）",
+      "old_value": "138000元",
+      "new_value": "144000元"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "免租期",
+      "old_value": "30天",
+      "new_value": "45天（与装修验收挂钩）"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "2024",
+      "new_version": "2025",
+      "field": "年租金递增比例",
+      "old_value": "4%",
+      "new_value": "5%"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d2-016",
+      "format": "pdf",
+      "version": "2024",
+      "role": "original_lease_contract_2024"
+    },
+    {
+      "doc_id": "d2-017",
+      "format": "pdf",
+      "version": "2025",
+      "role": "revised_lease_contract_2025"
+    },
+    {
+      "doc_id": "d2-018",
+      "format": "docx",
+      "version": "2025",
+      "role": "version_change_summary"
+    },
+    {
+      "doc_id": "d2-019",
+      "format": "docx",
+      "version": "2025",
+      "role": "handover_and_acceptance_record"
+    },
+    {
+      "doc_id": "d2-020",
+      "format": "docx",
+      "version": "2025",
+      "role": "negotiation_memorandum"
+    }
+  ]
+}

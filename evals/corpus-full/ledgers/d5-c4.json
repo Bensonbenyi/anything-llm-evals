@@ -1,0 +1,610 @@
+{
+  "cluster_id": "D5-c4",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "澄江文澜出版传媒有限公司",
+      "short_name": "澄江文澜",
+      "english_name": "Chengjiang Wenlan Publishing Media Co., Ltd.",
+      "legal_name": "澄江文澜出版传媒有限公司",
+      "aliases": [
+        "文澜社"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "公司要点": [
+          "注册地：澄江市滨澜区",
+          "业务板块：文学出版、数字阅读、版权代理",
+          "与本簇相关业务：《同福里十九号》初版与修订版的策划与发行"
+        ],
+        "出版流程要点": [
+          "选题立项→三审三校→初版发行→作者修订→修订版发行",
+          "修订版须附修订记录与新旧对照表"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "祁叙洲",
+      "short_name": "祁叙洲",
+      "english_name": "Qi Xuzhou",
+      "legal_name": "",
+      "aliases": [
+        "作者",
+        "笔名'澜下客'"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": [
+          "都市家庭题材小说作者，出身江南老城",
+          "以老弄堂里的三代人故事见长",
+          "坚持修订时保留旧版存档以供对照"
+        ],
+        "手记主题": [
+          "修订动机：人物职业与居住空间的合理性",
+          "对初版读者的致意",
+          "楼层意象的调整理由"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "work",
+      "canonical_name": "《同福里十九号》",
+      "short_name": "《同福里》",
+      "english_name": "No. 19 Tongfu Lane",
+      "legal_name": "",
+      "aliases": [
+        "同福里十九号（初版）",
+        "同福里十九号（修订版）"
+      ],
+      "version": "v1.0→v2.0",
+      "attributes": {
+        "题材": "都市家庭长篇小说",
+        "初版结构": [
+          "共三十四章，分四部",
+          "以老宅楼层的空间转换为叙事骨架"
+        ],
+        "修订版结构": [
+          "共三十七章，新增尾声一章",
+          "人物职业线与居住楼层重排",
+          "增加修订记录、正文修订说明、新旧对照表、作者手记四个附属部分"
+        ],
+        "主题": [
+          "三代同堂的亲情与离散",
+          "城市更新中的老宅记忆",
+          "职业变迁折射的家庭关系"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "同福里十九号",
+      "short_name": "十九号老宅",
+      "english_name": "No. 19 Tongfu Lane",
+      "legal_name": "",
+      "aliases": [
+        "同福里老宅"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地点设定": [
+          "位于虚构的澄江市南澜区同福里弄堂",
+          "三层砖木结构老宅带阁楼",
+          "二十世纪三十年代建成"
+        ],
+        "楼层功能（初版）": [
+          "一楼：祖辈起居与堂屋",
+          "二楼：中年一代卧室",
+          "阁楼：孙辈书房"
+        ],
+        "楼层功能（修订版）": [
+          "一楼：祖辈起居与堂屋",
+          "二楼：孙辈卧室（楼层调整）",
+          "阁楼：中年一代书房兼卧室（楼层调整）"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "温拂晓",
+      "short_name": "拂晓",
+      "english_name": "Wen Fuxiao",
+      "legal_name": "",
+      "aliases": [
+        "温家次女",
+        "书中主角之一"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "人物线": [
+          "初版职业：杂志社记者",
+          "修订版职业：社区规划师",
+          "从都市职场回归老宅保护议题"
+        ],
+        "性格要点": [
+          "执拗、重旧物",
+          "推动老宅纳入风貌保护"
+        ],
+        "情节梗概": [
+          "第四部中主持老宅修缮听证",
+          "尾声中搬回二楼居住"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "温慎行",
+      "short_name": "慎行",
+      "english_name": "Wen Shenxing",
+      "legal_name": "",
+      "aliases": [
+        "温家长子"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "人物线": [
+          "初版职业：外贸公司销售经理",
+          "修订版职业：建筑结构工程师",
+          "修订版中承担老宅结构测绘情节"
+        ],
+        "年龄设定": [
+          "初版四十岁（小说时间线内）",
+          "修订版四十二岁（时间线顺延两年）"
+        ],
+        "情节梗概": [
+          "二部中与父亲争执修缮出资",
+          "三部中携测绘图返回老宅"
+        ]
+      }
+    },
+    {
+      "entity_id": "E7",
+      "kind": "person",
+      "canonical_name": "温守拙",
+      "short_name": "温老先生",
+      "english_name": "Wen Shouzhuo",
+      "legal_name": "",
+      "aliases": [
+        "祖辈家长"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "人物线": [
+          "退休中学语文教师",
+          "老宅产权人",
+          "一至三部始终居住一楼堂屋旁的卧室"
+        ],
+        "情节梗概": [
+          "第一部开篇向孙辈讲述老宅历史",
+          "第四部签署修缮同意书",
+          "尾声中见证全家重聚"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《同福里十九号》",
+      "predicate": "初版总章节数",
+      "value": 34,
+      "unit": "章",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版总章节数",
+      "value": 37,
+      "unit": "章",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版新增章节数",
+      "value": 3,
+      "unit": "章",
+      "source_doc": "d5-017",
+      "derived_from": "(37 - 34) = 3"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《同福里十九号》",
+      "predicate": "初版出版日期",
+      "value": "2023-03-18",
+      "unit": "",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版出版日期",
+      "value": "2025-05-06",
+      "unit": "",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《同福里十九号》",
+      "predicate": "初版到修订版间隔天数",
+      "value": 780,
+      "unit": "天",
+      "source_doc": "d5-018",
+      "derived_from": "2025-05-06 至 2023-03-18 共 780 天"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《同福里十九号》",
+      "predicate": "初版字数",
+      "value": 286000,
+      "unit": "字",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版字数",
+      "value": 312000,
+      "unit": "字",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版新增字数",
+      "value": 26000,
+      "unit": "字",
+      "source_doc": "d5-018",
+      "derived_from": "312000 - 286000 = 26000"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版字数增幅百分比",
+      "value": 9.1,
+      "unit": "%",
+      "source_doc": "d5-018",
+      "derived_from": "(312000 - 286000) / 286000 * 100 = 9.1%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "温拂晓",
+      "predicate": "初版设定年龄",
+      "value": 27,
+      "unit": "岁",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "温拂晓",
+      "predicate": "修订版设定年龄",
+      "value": 29,
+      "unit": "岁",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "温慎行",
+      "predicate": "初版设定年龄",
+      "value": 40,
+      "unit": "岁",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "温慎行",
+      "predicate": "修订版设定年龄",
+      "value": 42,
+      "unit": "岁",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "温守拙",
+      "predicate": "小说时间线内年龄",
+      "value": 71,
+      "unit": "岁",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "同福里十九号",
+      "predicate": "老宅建成年份",
+      "value": 1936,
+      "unit": "年",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "同福里十九号",
+      "predicate": "修订版小说时间线内房龄",
+      "value": 87,
+      "unit": "年",
+      "source_doc": "d5-017",
+      "derived_from": "2023 - 1936 = 87"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "同福里十九号",
+      "predicate": "老宅楼层数",
+      "value": 3,
+      "unit": "层",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "同福里十九号",
+      "predicate": "老宅建筑面积",
+      "value": 218,
+      "unit": "平方米",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《同福里十九号》",
+      "predicate": "初版首印册数",
+      "value": 8000,
+      "unit": "册",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版首印册数",
+      "value": 12000,
+      "unit": "册",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版首印增幅",
+      "value": 50.0,
+      "unit": "%",
+      "source_doc": "d5-019",
+      "derived_from": "(12000 - 8000) / 8000 * 100 = 50.0%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《同福里十九号》",
+      "predicate": "初版发行后三个月销量",
+      "value": 5600,
+      "unit": "册",
+      "source_doc": "d5-020",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《同福里十九号》",
+      "predicate": "初版三个月售出率",
+      "value": 70.0,
+      "unit": "%",
+      "source_doc": "d5-020",
+      "derived_from": "5600 / 8000 * 100 = 70.0%"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版主要改动处数",
+      "value": 46,
+      "unit": "处",
+      "source_doc": "d5-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版人物职业改动处数",
+      "value": 12,
+      "unit": "处",
+      "source_doc": "d5-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版居住楼层改动处数",
+      "value": 9,
+      "unit": "处",
+      "source_doc": "d5-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版其余改动处数",
+      "value": 25,
+      "unit": "处",
+      "source_doc": "d5-018",
+      "derived_from": "(46 - 12 - 9) = 25"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《同福里十九号》",
+      "predicate": "修订记录日期",
+      "value": "2025-04-11",
+      "unit": "",
+      "source_doc": "d5-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "祁叙洲",
+      "predicate": "修订历时月数",
+      "value": 14,
+      "unit": "个月",
+      "source_doc": "d5-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "《同福里十九号》",
+      "predicate": "初版第十二章楼层场景",
+      "value": 3,
+      "unit": "层（阁楼）",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版第十二章楼层场景",
+      "value": 2,
+      "unit": "层",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "《同福里十九号》",
+      "predicate": "对照表条目数",
+      "value": 46,
+      "unit": "条",
+      "source_doc": "d5-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "澄江文澜出版传媒有限公司",
+      "predicate": "修订版定价",
+      "value": 58,
+      "unit": "元",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "澄江文澜出版传媒有限公司",
+      "predicate": "初版定价",
+      "value": 49,
+      "unit": "元",
+      "source_doc": "d5-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "澄江文澜出版传媒有限公司",
+      "predicate": "修订版定价上调",
+      "value": 9,
+      "unit": "元",
+      "source_doc": "d5-018",
+      "derived_from": "58 - 49 = 9"
+    },
+    {
+      "fact_id": "F37",
+      "subject": "《同福里十九号》",
+      "predicate": "修订版附属部分数量",
+      "value": 4,
+      "unit": "个",
+      "source_doc": "d5-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "同福里十九号",
+      "predicate": "老宅修缮听证日期（小说情节内）",
+      "value": "2022-10-09",
+      "unit": "",
+      "source_doc": "d5-017",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "温拂晓职业",
+      "old_value": "杂志社记者",
+      "new_value": "社区规划师"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "温慎行职业",
+      "old_value": "外贸公司销售经理",
+      "new_value": "建筑结构工程师"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "居住楼层安排",
+      "old_value": "二楼为中年一代卧室，阁楼为孙辈书房",
+      "new_value": "二楼为孙辈卧室，阁楼为中年一代书房兼卧室"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "章节结构",
+      "old_value": "共三十四章，无尾声",
+      "new_value": "共三十七章，新增尾声一章"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "温慎行设定年龄",
+      "old_value": "40岁",
+      "new_value": "42岁"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d5-016",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "first_edition_novel"
+    },
+    {
+      "doc_id": "d5-017",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "revised_edition_novel"
+    },
+    {
+      "doc_id": "d5-018",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "revision_comparison_table"
+    },
+    {
+      "doc_id": "d5-019",
+      "format": "md",
+      "version": "v2.0",
+      "role": "authors_revision_notes"
+    },
+    {
+      "doc_id": "d5-020",
+      "format": "md",
+      "version": "v2.0",
+      "role": "publisher_release_report"
+    }
+  ]
+}

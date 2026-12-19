@@ -1,0 +1,7216 @@
+{
+  "corpus": "corpus-full-v2",
+  "corpus_version": "v2",
+  "segments": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8"
+  ],
+  "docs": [
+    {
+      "id": "d1-001",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "泠杉 L5壁挂式变频空调使用说明书（v2.1）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.1",
+      "role": "manual_new",
+      "doc_number": "d1-001",
+      "source": "sources/d1-001.md",
+      "output": "files/d1-001.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-002",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "泠杉 L5壁挂式变频空调使用说明书（v2.0）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.0",
+      "role": "manual_old",
+      "doc_number": "LS-L5A-IM-v2.0",
+      "source": "sources/d1-002.md",
+      "output": "files/d1-002.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-003",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "泠杉 L5主要技术参数与能效表（v2.1）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.1",
+      "role": "spec_table_both_versions",
+      "doc_number": "LS-SPEC-L5-v2.1",
+      "source": "sources/d1-003.json",
+      "output": "files/d1-003.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-004",
+      "domain": "D1",
+      "format": "md",
+      "title": "泠杉 L5 安装与日常维护指南（v2.1）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.1",
+      "role": "install_and_maintenance",
+      "doc_number": "d1-004",
+      "source": "sources/d1-004.md",
+      "output": "files/d1-004.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-005",
+      "domain": "D1",
+      "format": "docx",
+      "title": "泠杉 L5保修条款与常见问题（v2.1）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.1",
+      "role": "warranty_and_faq",
+      "doc_number": "d1-005",
+      "source": "sources/d1-005.md",
+      "output": "files/d1-005.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-006",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "拓野 T3扫拖机器人使用说明书（v1.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.3",
+      "role": "manual_new",
+      "doc_number": "d1-006",
+      "source": "sources/d1-006.md",
+      "output": "files/d1-006.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-007",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "拓野 T3扫拖机器人使用说明书（v1.2）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.2",
+      "role": "manual_old",
+      "doc_number": "TY-T3M-MAN-v1.2",
+      "source": "sources/d1-007.md",
+      "output": "files/d1-007.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-008",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "拓野 T3技术参数对照表（v1.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.3",
+      "role": "spec_table_both_versions",
+      "doc_number": "TY-T3N-SPEC-V1.3",
+      "source": "sources/d1-008.json",
+      "output": "files/d1-008.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-009",
+      "domain": "D1",
+      "format": "md",
+      "title": "拓野 T3 App 配网与日常维护指南（v1.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.3",
+      "role": "app_pairing_and_maintenance",
+      "doc_number": "d1-009",
+      "source": "sources/d1-009.md",
+      "output": "files/d1-009.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-010",
+      "domain": "D1",
+      "format": "docx",
+      "title": "拓野 T3 保修条款与常见问题（v1.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.3",
+      "role": "warranty_and_faq",
+      "doc_number": "QY-WTY-T3-010",
+      "source": "sources/d1-010.md",
+      "output": "files/d1-010.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-011",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "砚露 A2家用空气净化器使用说明书（v3.1）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v3.1",
+      "role": "manual_new",
+      "doc_number": "YL-A2P",
+      "source": "sources/d1-011.md",
+      "output": "files/d1-011.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-012",
+      "domain": "D1",
+      "format": "docx",
+      "title": "砚露 A2家用空气净化器使用说明书（v3.0）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v3.0",
+      "role": "manual_old",
+      "doc_number": "YL-A2N-MAN-3.0",
+      "source": "sources/d1-012.md",
+      "output": "files/d1-012.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-013",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "砚露 A2主要技术参数对照表（v3.1）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v3.1",
+      "role": "spec_table_both_versions",
+      "doc_number": "YL-D1-013",
+      "source": "sources/d1-013.json",
+      "output": "files/d1-013.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-014",
+      "domain": "D1",
+      "format": "md",
+      "title": "砚露 A2滤网更换与维护指南（v3.1）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v3.1",
+      "role": "filter_maintenance",
+      "doc_number": "YL-FM-2025-014",
+      "source": "sources/d1-014.md",
+      "output": "files/d1-014.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-015",
+      "domain": "D1",
+      "format": "md",
+      "title": "砚露 A2 常见问题与保修条款（v3.1）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v3.1",
+      "role": "faq_and_warranty",
+      "doc_number": "d1-015",
+      "source": "sources/d1-015.md",
+      "output": "files/d1-015.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-016",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "禾刻 C4智能电饭煲使用说明书（v1.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.1",
+      "role": "manual_new",
+      "doc_number": "d1-016",
+      "source": "sources/d1-016.md",
+      "output": "files/d1-016.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-017",
+      "domain": "D1",
+      "format": "docx",
+      "title": "禾刻 C4智能电饭煲使用说明书（v1.0）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.0",
+      "role": "manual_old",
+      "doc_number": "HK-C4P-MAN-v1.0",
+      "source": "sources/d1-017.md",
+      "output": "files/d1-017.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-018",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "禾刻 C4主要技术参数对照表（v1.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.1",
+      "role": "spec_table_both_versions",
+      "doc_number": "HK-C4-SPEC-018",
+      "source": "sources/d1-018.json",
+      "output": "files/d1-018.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-019",
+      "domain": "D1",
+      "format": "md",
+      "title": "禾刻 C4清洁保养指南（v1.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.1",
+      "role": "care_and_cleaning",
+      "doc_number": "HK-C4R-CARE-V11",
+      "source": "sources/d1-019.md",
+      "output": "files/d1-019.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-020",
+      "domain": "D1",
+      "format": "md",
+      "title": "禾刻 C4 故障排查与保修条款（v1.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.1",
+      "role": "troubleshooting_and_warranty",
+      "doc_number": "d1-020",
+      "source": "sources/d1-020.md",
+      "output": "files/d1-020.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-021",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "汐岸 E1声波电动牙刷使用说明书（v2.2）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.2",
+      "role": "manual_new",
+      "doc_number": "d1-021",
+      "source": "sources/d1-021.md",
+      "output": "files/d1-021.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-022",
+      "domain": "D1",
+      "format": "docx",
+      "title": "汐岸 E1声波电动牙刷使用说明书（v2.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.1",
+      "role": "manual_old",
+      "doc_number": "XA-E1P-OM-2024",
+      "source": "sources/d1-022.md",
+      "output": "files/d1-022.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-023",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "汐岸 E1技术参数对照表（v2.2）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.2",
+      "role": "spec_table_both_versions",
+      "doc_number": "d1-023",
+      "source": "sources/d1-023.json",
+      "output": "files/d1-023.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-024",
+      "domain": "D1",
+      "format": "md",
+      "title": "汐岸 E1使用与护理指南（v2.2）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.2",
+      "role": "usage_and_care",
+      "doc_number": "d1-024",
+      "source": "sources/d1-024.md",
+      "output": "files/d1-024.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-025",
+      "domain": "D1",
+      "format": "md",
+      "title": "汐岸 E1常见问题与保修条款（v2.2）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.2",
+      "role": "faq_and_warranty",
+      "doc_number": "d1-025",
+      "source": "sources/d1-025.md",
+      "output": "files/d1-025.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-026",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "鹿岐 M2半自动意式咖啡机使用说明书（v1.4）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.4",
+      "role": "manual_new",
+      "doc_number": "d1-026",
+      "source": "sources/d1-026.md",
+      "output": "files/d1-026.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-027",
+      "domain": "D1",
+      "format": "docx",
+      "title": "鹿岐 M2 半自动意式咖啡机使用说明书（v1.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.3",
+      "role": "manual_old",
+      "doc_number": "LQ-M2W-MANUAL-v1.3",
+      "source": "sources/d1-027.md",
+      "output": "files/d1-027.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-028",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "鹿岐 M2技术参数对照表（v1.4）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.4",
+      "role": "spec_table_both_versions",
+      "doc_number": "d1-028",
+      "source": "sources/d1-028.json",
+      "output": "files/d1-028.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-029",
+      "domain": "D1",
+      "format": "md",
+      "title": "鹿岐 M2 故障排查指南（v1.4）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.4",
+      "role": "troubleshooting",
+      "doc_number": "d1-029",
+      "source": "sources/d1-029.md",
+      "output": "files/d1-029.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-030",
+      "domain": "D1",
+      "format": "md",
+      "title": "鹿岐 M2 清洁保养与保修条款（v1.4）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v1.4",
+      "role": "cleaning_and_warranty",
+      "doc_number": "d1-030",
+      "source": "sources/d1-030.md",
+      "output": "files/d1-030.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-031",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "霁川 L8全自动智能门锁使用说明书（v4.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v4.1",
+      "role": "manual_new",
+      "doc_number": "d1-031",
+      "source": "sources/d1-031.md",
+      "output": "files/d1-031.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-032",
+      "domain": "D1",
+      "format": "docx",
+      "title": "霁川 L8全自动智能门锁使用说明书（v4.0）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v4.0",
+      "role": "manual_old",
+      "doc_number": "d1-032",
+      "source": "sources/d1-032.md",
+      "output": "files/d1-032.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-033",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "霁川 L8主要技术参数对照表（v4.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v4.1",
+      "role": "spec_table_both_versions",
+      "doc_number": "d1-033",
+      "source": "sources/d1-033.json",
+      "output": "files/d1-033.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-034",
+      "domain": "D1",
+      "format": "md",
+      "title": "霁川 L8 安装与维护指南（v4.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v4.1",
+      "role": "install_and_maintenance",
+      "doc_number": "JC-IM-L8-41",
+      "source": "sources/d1-034.md",
+      "output": "files/d1-034.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-035",
+      "domain": "D1",
+      "format": "md",
+      "title": "霁川 L8 常见问题与保修条款（v4.1）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v4.1",
+      "role": "faq_and_warranty",
+      "doc_number": "d1-035",
+      "source": "sources/d1-035.md",
+      "output": "files/d1-035.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-036",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "栖桐 W5嵌入式洗碗机使用说明书（v2.0）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.0",
+      "role": "manual_new",
+      "doc_number": "QT-W5B-MAN-V2.0",
+      "source": "sources/d1-036.md",
+      "output": "files/d1-036.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-037",
+      "domain": "D1",
+      "format": "docx",
+      "title": "栖桐 W5嵌入式洗碗机使用说明书（v1.9）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v1.9",
+      "role": "manual_old",
+      "doc_number": "QT-W5A-MANUAL",
+      "source": "sources/d1-037.md",
+      "output": "files/d1-037.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-038",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "栖桐 W5洗涤程序与参数表（v2.0）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.0",
+      "role": "program_and_spec_table",
+      "doc_number": "QT-W5-PRG-TBL-v2.0",
+      "source": "sources/d1-038.json",
+      "output": "files/d1-038.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-039",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "栖桐 W5新旧版本对照表（v2.0）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.0",
+      "role": "version_compare_table",
+      "doc_number": "d1-039",
+      "source": "sources/d1-039.json",
+      "output": "files/d1-039.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-040",
+      "domain": "D1",
+      "format": "md",
+      "title": "栖桐 W5 安装与日常维护指南（v2.0）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v2.0",
+      "role": "install_and_maintenance",
+      "doc_number": "d1-040",
+      "source": "sources/d1-040.md",
+      "output": "files/d1-040.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-041",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "檀风 D3家用压缩机除湿机使用说明书（v1.6）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v1.6",
+      "role": "manual_new",
+      "doc_number": "TF-D3H-MANUAL-V16",
+      "source": "sources/d1-041.md",
+      "output": "files/d1-041.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-042",
+      "domain": "D1",
+      "format": "docx",
+      "title": "檀风 D3家用压缩机除湿机使用说明书（v1.5）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v1.5",
+      "role": "manual_old",
+      "doc_number": "d1-042",
+      "source": "sources/d1-042.md",
+      "output": "files/d1-042.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-043",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "檀风 D3主要技术参数对照表（v1.6）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v1.6",
+      "role": "spec_table_both_versions",
+      "doc_number": "d1-043",
+      "source": "sources/d1-043.json",
+      "output": "files/d1-043.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-044",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "檀风 D3 维护周期表（v1.6）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v1.6",
+      "role": "maintenance_schedule",
+      "doc_number": "d1-044",
+      "source": "sources/d1-044.json",
+      "output": "files/d1-044.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-045",
+      "domain": "D1",
+      "format": "md",
+      "title": "檀风 D3常见问题与保修条款（v1.6）",
+      "sub_domain": "D1.1 大家电说明书",
+      "version": "v1.6",
+      "role": "faq_and_warranty",
+      "doc_number": "d1-045",
+      "source": "sources/d1-045.md",
+      "output": "files/d1-045.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-046",
+      "domain": "D1",
+      "format": "pdf",
+      "title": "朔野 G6便携式筋膜枪使用说明书（v2.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.3",
+      "role": "manual_new",
+      "doc_number": "SY-G6L-MAN-v2.3",
+      "source": "sources/d1-046.md",
+      "output": "files/d1-046.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-047",
+      "domain": "D1",
+      "format": "docx",
+      "title": "朔野 G6便携式筋膜枪使用说明书（v2.2）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.2",
+      "role": "manual_old",
+      "doc_number": "d1-047",
+      "source": "sources/d1-047.md",
+      "output": "files/d1-047.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-048",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "朔野 G6主要技术参数对照表（v2.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.3",
+      "role": "spec_table_both_versions",
+      "doc_number": "d1-048",
+      "source": "sources/d1-048.json",
+      "output": "files/d1-048.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-049",
+      "domain": "D1",
+      "format": "xlsx",
+      "title": "朔野 G6护理与使用周期表（v2.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.3",
+      "role": "care_and_use_table",
+      "doc_number": "d1-049",
+      "source": "sources/d1-049.json",
+      "output": "files/d1-049.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d1-050",
+      "domain": "D1",
+      "format": "md",
+      "title": "朔野 G6常见问题与保修条款（v2.3）",
+      "sub_domain": "D1.2 小家电与个护",
+      "version": "v2.3",
+      "role": "faq_and_warranty",
+      "doc_number": "d1-050",
+      "source": "sources/d1-050.md",
+      "output": "files/d1-050.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-001",
+      "domain": "D2",
+      "format": "xlsx",
+      "title": "驰云数据库 StarDB 托管服务费用与 SLA 赔付测算工作簿（2025 版）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "2025",
+      "role": "sla_calculation_workbook",
+      "doc_number": "d2-001",
+      "source": "sources/d2-001.json",
+      "output": "files/d2-001.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-002",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "云驰智算与恒泰数科云数据库服务主协议（2025 版，2025-04-01 生效）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "2025",
+      "role": "master_agreement_new",
+      "doc_number": "主协议 2025 版（配套 SLA 补充条款 2025 版）",
+      "source": "sources/d2-002.md",
+      "output": "files/d2-002.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-003",
+      "domain": "D2",
+      "format": "docx",
+      "title": "云驰智算与恒泰数科云数据库服务主协议（2024 版旧版存档，2024-04-01 生效）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "2024",
+      "role": "master_agreement_archive",
+      "doc_number": "d2-003",
+      "source": "sources/d2-003.md",
+      "output": "files/d2-003.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-004",
+      "domain": "D2",
+      "format": "docx",
+      "title": "驰云数据库 StarDB 服务等级补充条款（SLA Addendum，2025 版）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "2025",
+      "role": "sla_addendum_new",
+      "doc_number": "SLA-ADD-2025-StarDB",
+      "source": "sources/d2-004.md",
+      "output": "files/d2-004.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-005",
+      "domain": "D2",
+      "format": "md",
+      "title": "2024 版至 2025 版主协议变更说明与谈判纪要（恒泰数科—云驰智算）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "change_negotiation_notes",
+      "doc_number": "d2-005",
+      "source": "sources/d2-005.md",
+      "output": "files/d2-005.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-006",
+      "domain": "D2",
+      "format": "xlsx",
+      "title": "澜枢协同平台v4.0订阅许可SLA可用性与费用测算表（2025-07-01至2027-06-30）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "v4.0",
+      "role": "sla_and_fee_calculation_worksheet",
+      "doc_number": "YH-RG-2025-088-WS",
+      "source": "sources/d2-006.json",
+      "output": "files/d2-006.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-007",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《澜枢协同平台企业软件订阅许可协议（v3.0版）》签署文本（协议编号YH-RG-2023-061）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "v3.0",
+      "role": "old_signed_master_agreement",
+      "doc_number": "YH-RG-2023-061",
+      "source": "sources/d2-007.md",
+      "output": "files/d2-007.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-008",
+      "domain": "D2",
+      "format": "docx",
+      "title": "《澜枢协同平台企业软件订阅许可协议（v4.0修订版）》正式签署文本（协议编号YH-RG-2025-088）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "v4.0",
+      "role": "revised_signed_master_agreement",
+      "doc_number": "YH-RG-2025-088",
+      "source": "sources/d2-008.md",
+      "output": "files/d2-008.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-009",
+      "domain": "D2",
+      "format": "docx",
+      "title": "澜枢协同平台订阅许可协议v3.0至v4.0变更谈判纪要与逐条变更对照（2025-05-20）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "v4.0",
+      "role": "negotiation_minutes_and_change_log",
+      "doc_number": "YH-RG-2025-088-N",
+      "source": "sources/d2-009.md",
+      "output": "files/d2-009.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-010",
+      "domain": "D2",
+      "format": "md",
+      "title": "澜枢协同平台v4.0许可管理API使用与弹性席位合规操作指南",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "v4.0",
+      "role": "license_api_and_overage_user_guide",
+      "doc_number": "YH-RG-2025-088-GUIDE",
+      "source": "sources/d2-010.md",
+      "output": "files/d2-010.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-011",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《智能仓储设备采购与供货合同（2023版）》（合同编号LC-JC-2023-041）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2023",
+      "role": "contract_original",
+      "doc_number": "LC-JC-2023-041",
+      "source": "sources/d2-011.md",
+      "output": "files/d2-011.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-012",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《智能仓储设备采购与供货合同（2024修订版）》签署文本",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2024",
+      "role": "contract_revised",
+      "doc_number": "LC-JC-2023-041（2024修订重签）",
+      "source": "sources/d2-012.md",
+      "output": "files/d2-012.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-013",
+      "domain": "D2",
+      "format": "docx",
+      "title": "两版合同变更谈判纪要暨修订备忘录（2024）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2024",
+      "role": "amendment_memo",
+      "doc_number": "LC-JC-2023-041-BG-2024",
+      "source": "sources/d2-013.md",
+      "output": "files/d2-013.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-014",
+      "domain": "D2",
+      "format": "docx",
+      "title": "澜仓华东一号智能仓TC-800型堆垛机首批到货验收报告（2024）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2024",
+      "role": "acceptance_report",
+      "doc_number": "LC-JC-2023-041-YS01",
+      "source": "sources/d2-014.md",
+      "output": "files/d2-014.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-015",
+      "domain": "D2",
+      "format": "docx",
+      "title": "首批设备逾期交付违约金结算确认书（依据2024版合同）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2024",
+      "role": "breach_settlement_note",
+      "doc_number": "LC-JC-2023-041-JS01",
+      "source": "sources/d2-015.md",
+      "output": "files/d2-015.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-016",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《商业物业租赁合同（2024版）》（合同编号HY-JH-2024-117）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2024",
+      "role": "original_lease_contract_2024",
+      "doc_number": "HY-JH-2024-117",
+      "source": "sources/d2-016.md",
+      "output": "files/d2-016.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-017",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《商业物业租赁合同（2025版）》（合同编号HY-JH-2025-032）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2025",
+      "role": "revised_lease_contract_2025",
+      "doc_number": "HY-JH-2025-032",
+      "source": "sources/d2-017.md",
+      "output": "files/d2-017.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-018",
+      "domain": "D2",
+      "format": "docx",
+      "title": "《商业物业租赁合同2024版→2025版变更对照说明》",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2025",
+      "role": "version_change_summary",
+      "doc_number": "HY-BG-2025-006",
+      "source": "sources/d2-018.md",
+      "output": "files/d2-018.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-019",
+      "domain": "D2",
+      "format": "docx",
+      "title": "3F-08号商铺交接确认与装修验收单（2025版合同项下）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2025",
+      "role": "handover_and_acceptance_record",
+      "doc_number": "HY-JH-2025-JS-032",
+      "source": "sources/d2-019.md",
+      "output": "files/d2-019.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-020",
+      "domain": "D2",
+      "format": "docx",
+      "title": "恒远置业与澄枫商贸租赁条款谈判备忘录（2025版合同签署前）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "negotiation_memorandum",
+      "doc_number": "HY-JH-2025-NTB-01",
+      "source": "sources/d2-020.md",
+      "output": "files/d2-020.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-021",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《智能影像分析平台技术开发委托合同》（v1.0 原始签署版）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "v1.0",
+      "role": "original_signed_contract",
+      "doc_number": "QH-LC-2024-117",
+      "source": "sources/d2-021.md",
+      "output": "files/d2-021.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-022",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《智能影像分析平台技术开发委托合同》（v2.0 修订签署版）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "v2.0",
+      "role": "revised_signed_contract",
+      "doc_number": "d2-022",
+      "source": "sources/d2-022.md",
+      "output": "files/d2-022.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-023",
+      "domain": "D2",
+      "format": "docx",
+      "title": "慧影平台验收标准与可用性赔付附录（v2.0）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "v2.0",
+      "role": "acceptance_sla_appendix",
+      "doc_number": "QH-LC-2024-117-附二",
+      "source": "sources/d2-023.md",
+      "output": "files/d2-023.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-024",
+      "domain": "D2",
+      "format": "docx",
+      "title": "慧影平台开发里程碑付款计划表（v2.0）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "v2.0",
+      "role": "milestone_payment_schedule",
+      "doc_number": "QH-LC-2024-117-计划表",
+      "source": "sources/d2-024.md",
+      "output": "files/d2-024.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-025",
+      "domain": "D2",
+      "format": "md",
+      "title": "技术开发委托合同 v1.0→v2.0 两版差异对照与谈判备忘（2025）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "v2.0",
+      "role": "version_diff_memo",
+      "doc_number": "QH-LC-2024-117-BW",
+      "source": "sources/d2-025.md",
+      "output": "files/d2-025.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-026",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《物流运输服务框架协议（2025版）》正文（合同编号JD-WL-2025-018）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "framework_agreement",
+      "doc_number": "JD-WL-2025-018",
+      "source": "sources/d2-026.md",
+      "output": "files/d2-026.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-027",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《物流运输服务框架协议（2025版）》附件一：沪汉干线运价表",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2025",
+      "role": "rate_annex",
+      "doc_number": "JD-WL-2025-018-附件一",
+      "source": "sources/d2-027.md",
+      "output": "files/d2-027.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-028",
+      "domain": "D2",
+      "format": "docx",
+      "title": "《物流运输服务框架协议（2025版）》附件二：结算与平台服务条款",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "settlement_sla_annex",
+      "doc_number": "合同编号JD-WL-2025-018-附件二",
+      "source": "sources/d2-028.md",
+      "output": "files/d2-028.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-029",
+      "domain": "D2",
+      "format": "docx",
+      "title": "《物流运输服务框架协议（2025版）》附件三：货损理赔操作规程",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "claims_procedure",
+      "doc_number": "JD-WL-2025-018-附3",
+      "source": "sources/d2-029.md",
+      "output": "files/d2-029.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-030",
+      "domain": "D2",
+      "format": "md",
+      "title": "沪汉干线2025年度运输服务运营评审纪要（框架协议2025版履约首季）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "operations_review",
+      "doc_number": "JD-WL-2025-018 附件·评审纪要",
+      "source": "sources/d2-030.md",
+      "output": "files/d2-030.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-031",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《数据委托处理协议（2025版）》主文（协议编号QW-BL-DPA-2025-018）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "dpa_master_agreement",
+      "doc_number": "QW-BL-DPA-2025-018",
+      "source": "sources/d2-031.md",
+      "output": "files/d2-031.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-032",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "DPA附件二：数据处理服务SLA与违约金测算规则（2025版）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "2025",
+      "role": "sla_annex_schedule",
+      "doc_number": "QW-BL-DPA-2025-018-附件二",
+      "source": "sources/d2-032.md",
+      "output": "files/d2-032.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-033",
+      "domain": "D2",
+      "format": "docx",
+      "title": "DPA附件三：梧桐谷数据中心审计与安全控制说明（2025版）",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "version": "2025",
+      "role": "audit_security_control_document",
+      "doc_number": "QW-BL-DPA-2025-018-附件三",
+      "source": "sources/d2-033.md",
+      "output": "files/d2-033.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-034",
+      "domain": "D2",
+      "format": "docx",
+      "title": "DPA附件四：数据泄露通知应急预案与响应手册（2025版）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "breach_notification_playbook",
+      "doc_number": "QW-BL-DPA-2025-018-附件四",
+      "source": "sources/d2-034.md",
+      "output": "files/d2-034.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-035",
+      "domain": "D2",
+      "format": "md",
+      "title": "DPA执行备忘：会员数据保存期限与删除策略（24个月/30天/90天，2025版）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "retention_deletion_policy_memo",
+      "doc_number": "d2-035",
+      "source": "sources/d2-035.md",
+      "output": "files/d2-035.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-036",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "鲸屿咖啡（杭州）有限公司与栖梧文创（上海）有限公司品牌联名合作协议（2025）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "co_branding_agreement",
+      "doc_number": "JY-QW-XY-2025-001",
+      "source": "sources/d2-036.md",
+      "output": "files/d2-036.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-037",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "品牌联名合作协议宣传审批与联合推广附件（2025版）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "marketing_approval_annex",
+      "doc_number": "QW-JY-XC-2025-037",
+      "source": "sources/d2-037.md",
+      "output": "files/d2-037.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-038",
+      "domain": "D2",
+      "format": "docx",
+      "title": "联名期限、铺货与销售结算备忘录（2025）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "term_and_settlement_memo",
+      "doc_number": "JY-QW-MEMO-2025-038",
+      "source": "sources/d2-038.md",
+      "output": "files/d2-038.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-039",
+      "domain": "D2",
+      "format": "docx",
+      "title": "联名合作终止情形与违约金处理指引（2025版）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "termination_and_penalty_guide",
+      "doc_number": "d2-039",
+      "source": "sources/d2-039.md",
+      "output": "files/d2-039.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-040",
+      "domain": "D2",
+      "format": "md",
+      "title": "联名合作合规审批常见问题解答（2025，Markdown版）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "compliance_faq",
+      "doc_number": "d2-040",
+      "source": "sources/d2-040.md",
+      "output": "files/d2-040.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-041",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《澄江精密五轴加工中心融资租赁合同（2025）》（合同编号HY-RZ-2025-056）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2025",
+      "role": "master_lease_contract",
+      "doc_number": "HY-RZ-2025-056",
+      "source": "sources/d2-041.md",
+      "output": "files/d2-041.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-042",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "澄江精密融资租赁项目租金支付计划表（2025版，36期）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2025",
+      "role": "rent_payment_schedule",
+      "doc_number": "HY-RZ-2025-056-PM",
+      "source": "sources/d2-042.md",
+      "output": "files/d2-042.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-043",
+      "domain": "D2",
+      "format": "docx",
+      "title": "VX-5200五轴联动加工中心交付与验收确认书（2025）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2025",
+      "role": "delivery_acceptance_certificate",
+      "doc_number": "HY-JS-2025-043",
+      "source": "sources/d2-043.md",
+      "output": "files/d2-043.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-044",
+      "domain": "D2",
+      "format": "docx",
+      "title": "澄江精密融资租赁项目保险与维护补充协议（2025版）",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "version": "2025",
+      "role": "insurance_maintenance_addendum",
+      "doc_number": "HY-RZ-2025-056-BX",
+      "source": "sources/d2-044.md",
+      "output": "files/d2-044.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-045",
+      "domain": "D2",
+      "format": "md",
+      "title": "澄江精密融资租赁合同法务审查备忘录（2025）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "legal_review_memo",
+      "doc_number": "d2-045",
+      "source": "sources/d2-045.md",
+      "output": "files/d2-045.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-046",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《保密与竞业限制协议（2025版）》主协议（协议编号CH-NDA-2025-009）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "master_agreement",
+      "doc_number": "CH-NDA-2025-009",
+      "source": "sources/d2-046.md",
+      "output": "files/d2-046.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-047",
+      "domain": "D2",
+      "format": "pdf",
+      "title": "《保密与竞业限制协议（2025版）》附件一：保密信息清单",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "confidential_schedule",
+      "doc_number": "CH-NDA-2025-009-附件一",
+      "source": "sources/d2-047.md",
+      "output": "files/d2-047.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-048",
+      "domain": "D2",
+      "format": "docx",
+      "title": "《保密与竞业限制协议（2025版）》附件二：竞业补偿金支付与核算说明",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "compensation_annex",
+      "doc_number": "CH-NDA-2025-009-附件二",
+      "source": "sources/d2-048.md",
+      "output": "files/d2-048.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-049",
+      "domain": "D2",
+      "format": "docx",
+      "title": "《保密与竞业限制协议（2025版）》附件三：竞业限制义务履行指引",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "compliance_guide",
+      "doc_number": "CH-NDA-2025-009-A3",
+      "source": "sources/d2-049.md",
+      "output": "files/d2-049.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d2-050",
+      "domain": "D2",
+      "format": "md",
+      "title": "《保密与竞业限制协议（2025版）》签署与生效流程纪要（2025年3月）",
+      "sub_domain": "D2.3 合作与合规协议",
+      "version": "2025",
+      "role": "signing_minutes",
+      "doc_number": "d2-050",
+      "source": "sources/d2-050.md",
+      "output": "files/d2-050.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-001",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "舒衡平（盐酸维卡地平缓释片）说明书 v2.0（历史版本）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v2.0",
+      "role": "previous_drug_label",
+      "doc_number": "d3-001",
+      "source": "sources/d3-001.md",
+      "output": "files/d3-001.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-002",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "舒衡平（盐酸维卡地平缓释片）说明书 v3.0（修订版）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v3.0",
+      "role": "current_drug_label",
+      "doc_number": "国药准字H20231234",
+      "source": "sources/d3-002.md",
+      "output": "files/d3-002.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-003",
+      "domain": "D3",
+      "format": "docx",
+      "title": "舒衡平儿童用药补充说明（研究者参考版，随说明书 v3.0 同步）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v3.0",
+      "role": "pediatric_supplement_statement",
+      "doc_number": "HH-PED-2025-003",
+      "source": "sources/d3-003.md",
+      "output": "files/d3-003.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-004",
+      "domain": "D3",
+      "format": "md",
+      "title": "盐酸维卡地平缓释片治疗轻中度原发性高血压的多中心随机双盲 III 期临床研究（HH-VC-301，结果版 v3.0）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v3.0",
+      "role": "clinical_study_paper",
+      "doc_number": "HH-VC-301",
+      "source": "sources/d3-004.md",
+      "output": "files/d3-004.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-005",
+      "domain": "D3",
+      "format": "xlsx",
+      "title": "舒衡平 2024 年度不良反应监测数据汇总表（截至说明书 v3.0 修订前）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v3.0",
+      "role": "adverse_event_summary_table",
+      "doc_number": "HH-PV-2024-ADR-SUM",
+      "source": "sources/d3-005.json",
+      "output": "files/d3-005.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-006",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "童安舒（布洛芬氨酚口服混悬液）药品说明书 v1.1",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.1",
+      "role": "drug_insertion_main",
+      "doc_number": "国药准字H20235588（虚构）",
+      "source": "sources/d3-006.md",
+      "output": "files/d3-006.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-007",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "童安舒家长用药指导补充说明 v1.1",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.1",
+      "role": "patient_supplement",
+      "doc_number": "d3-007",
+      "source": "sources/d3-007.md",
+      "output": "files/d3-007.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-008",
+      "domain": "D3",
+      "format": "docx",
+      "title": "童安舒说明书 v1.0→v1.1 修订说明与风险评估报告",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.1",
+      "role": "revision_summary",
+      "doc_number": "D3-c2-d3-008",
+      "source": "sources/d3-008.md",
+      "output": "files/d3-008.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-009",
+      "domain": "D3",
+      "format": "md",
+      "title": "童安舒（布洛芬氨酚口服混悬液）儿童退热临床研究初版报告 v1.0",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "clinical_study_old",
+      "doc_number": "d3-009",
+      "source": "sources/d3-009.md",
+      "output": "files/d3-009.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-010",
+      "domain": "D3",
+      "format": "xlsx",
+      "title": "童安舒年龄分段剂量与成分摄入量对照表 v1.1（含API参数）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.1",
+      "role": "dosage_reference_table",
+      "doc_number": "d3-010",
+      "source": "sources/d3-010.json",
+      "output": "files/d3-010.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-011",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "诺特拉唑肠溶胶囊药品说明书（修订版 v2.0）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v2.0",
+      "role": "prescription_insert_revised",
+      "doc_number": "国药准字H20250876",
+      "source": "sources/d3-011.md",
+      "output": "files/d3-011.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-012",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "诺特拉唑肠溶胶囊药品说明书（初版 v1.0 存档）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v1.0",
+      "role": "prescription_insert_original",
+      "doc_number": "d3-012",
+      "source": "sources/d3-012.md",
+      "output": "files/d3-012.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-013",
+      "domain": "D3",
+      "format": "docx",
+      "title": "诺特拉唑肠溶胶囊儿童及青少年补充用药指导（v2.0 配套）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v2.0",
+      "role": "pediatric_medication_guide",
+      "doc_number": "YX-NZ-ET-2025-006",
+      "source": "sources/d3-013.md",
+      "output": "files/d3-013.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-014",
+      "domain": "D3",
+      "format": "md",
+      "title": "诺特拉唑肠溶胶囊药物相互作用速查表（v2.0）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v2.0",
+      "role": "interaction_reference_table",
+      "doc_number": "YX-NZ-2025-014",
+      "source": "sources/d3-014.md",
+      "output": "files/d3-014.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-015",
+      "domain": "D3",
+      "format": "xlsx",
+      "title": "诺特拉唑肠溶胶囊不良反应监测汇总数据表（截至2025年第三季度，v1.0存档口径）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "adverse_event_summary",
+      "doc_number": "YX-NZ-AE-2025-Q3",
+      "source": "sources/d3-015.json",
+      "output": "files/d3-015.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-016",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "瑞宁格汀片说明书（v2.2 修订版）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v2.2",
+      "role": "prescription_label",
+      "doc_number": "d3-016",
+      "source": "sources/d3-016.md",
+      "output": "files/d3-016.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-017",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "瑞宁格汀片说明书（v2.1 原版，已被v2.2替代）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v2.1",
+      "role": "previous_prescription_label",
+      "doc_number": "国药准字H20190367",
+      "source": "sources/d3-017.md",
+      "output": "files/d3-017.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-018",
+      "domain": "D3",
+      "format": "docx",
+      "title": "瑞宁格汀片合并用药与相互作用指导（v2.2 配套文件）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v2.2",
+      "role": "combination_therapy_guide",
+      "doc_number": "d3-018",
+      "source": "sources/d3-018.md",
+      "output": "files/d3-018.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-019",
+      "domain": "D3",
+      "format": "md",
+      "title": "瑞宁格汀片患者用药教育手册（v2.2 患者版）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v2.2",
+      "role": "patient_education_handbook",
+      "doc_number": "d3-019",
+      "source": "sources/d3-019.md",
+      "output": "files/d3-019.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-020",
+      "domain": "D3",
+      "format": "xlsx",
+      "title": "瑞宁格汀片CY-RN-201研究不良反应数据汇总表（v2.1 数据基线）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v2.1",
+      "role": "ae_data_workbook",
+      "doc_number": "d3-020",
+      "source": "sources/d3-020.json",
+      "output": "files/d3-020.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-021",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "枸橼酸艾沙康特罗吸入粉雾剂说明书（修订版 v1.1，2025-06-20）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v1.1",
+      "role": "drug_label_revised",
+      "doc_number": "d3-021",
+      "source": "sources/d3-021.md",
+      "output": "files/d3-021.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-022",
+      "domain": "D3",
+      "format": "docx",
+      "title": "宁舒宁（枸橼酸艾沙康特罗吸入粉雾剂）6–12岁儿童用药补充说明（v1.1）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v1.1",
+      "role": "pediatric_supplement",
+      "doc_number": "d3-022",
+      "source": "sources/d3-022.md",
+      "output": "files/d3-022.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-023",
+      "domain": "D3",
+      "format": "md",
+      "title": "枸橼酸艾沙康特罗吸入粉雾剂说明书（初版草案 v1.0，2024-03-15）",
+      "sub_domain": "D3.1 处方药说明书",
+      "version": "v1.0",
+      "role": "drug_label_draft",
+      "doc_number": "d3-023",
+      "source": "sources/d3-023.md",
+      "output": "files/d3-023.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-024",
+      "domain": "D3",
+      "format": "md",
+      "title": "艾沙康特罗吸入粉雾剂维持支气管舒张疗效与安全性的随机双盲安慰剂对照研究（论文修订稿 v1.1）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.1",
+      "role": "clinical_paper",
+      "doc_number": "d3-024",
+      "source": "sources/d3-024.md",
+      "output": "files/d3-024.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-025",
+      "domain": "D3",
+      "format": "xlsx",
+      "title": "宁舒宁处方与装置使用监测数据汇总表（2025年第二季度，v1.1）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.1",
+      "role": "prescription_data_workbook",
+      "doc_number": "d3-025",
+      "source": "sources/d3-025.json",
+      "output": "files/d3-025.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-026",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "愈清舒感冒颗粒说明书（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "drug_package_insert",
+      "doc_number": "d3-026",
+      "source": "sources/d3-026.md",
+      "output": "files/d3-026.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-027",
+      "domain": "D3",
+      "format": "docx",
+      "title": "愈清舒感冒颗粒患者用药指导手册（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "patient_medication_guide",
+      "doc_number": "d3-027",
+      "source": "sources/d3-027.md",
+      "output": "files/d3-027.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-028",
+      "domain": "D3",
+      "format": "md",
+      "title": "愈清舒儿童感冒颗粒儿童补充说明（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "pediatric_supplement_note",
+      "doc_number": "d3-028",
+      "source": "sources/d3-028.md",
+      "output": "files/d3-028.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-029",
+      "domain": "D3",
+      "format": "md",
+      "title": "药师培训纪要：愈清舒感冒颗粒说明书一致性核对（v1.0，顾砚秋整理）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "pharmacist_training_article",
+      "doc_number": "d3-029",
+      "source": "sources/d3-029.md",
+      "output": "files/d3-029.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-030",
+      "domain": "D3",
+      "format": "xlsx",
+      "title": "愈清舒系列2024年度生产质量与不良反应汇总表（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "quality_metrics_workbook",
+      "doc_number": "d3-030",
+      "source": "sources/d3-030.json",
+      "output": "files/d3-030.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-031",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "舒颐畅复合益生菌胶囊产品标签与使用说明书（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "product_label_instruction",
+      "doc_number": "d3-031",
+      "source": "sources/d3-031.md",
+      "output": "files/d3-031.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-032",
+      "domain": "D3",
+      "format": "docx",
+      "title": "舒颐畅复合益生菌胶囊家庭使用指导手册（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "usage_guideline_manual",
+      "doc_number": "d3-032",
+      "source": "sources/d3-032.md",
+      "output": "files/d3-032.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-033",
+      "domain": "D3",
+      "format": "md",
+      "title": "舒颐畅复合益生菌胶囊三菌株稳定性与耐胃酸特性研究摘要（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "stability_study_summary",
+      "doc_number": "d3-033",
+      "source": "sources/d3-033.md",
+      "output": "files/d3-033.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-034",
+      "domain": "D3",
+      "format": "md",
+      "title": "舒颐畅复合益生菌胶囊消费者健康问答与科普专辑（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "consumer_health_faq",
+      "doc_number": "d3-034",
+      "source": "sources/d3-034.md",
+      "output": "files/d3-034.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-035",
+      "domain": "D3",
+      "format": "xlsx",
+      "title": "舒颐畅复合益生菌胶囊质量规格与放行检验数据表（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "specification_data_sheet",
+      "doc_number": "d3-035",
+      "source": "sources/d3-035.json",
+      "output": "files/d3-035.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-036",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "温岚远红外理疗贴（WL-450）医疗器械使用说明书 v1.0",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.0",
+      "role": "medical_device_instruction_leaflet",
+      "doc_number": "AZT-WL-2023-450",
+      "source": "sources/d3-036.md",
+      "output": "files/d3-036.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-037",
+      "domain": "D3",
+      "format": "docx",
+      "title": "温岚远红外理疗贴居家使用指南与常见问题解答 v1.0",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "usage_guide_faq",
+      "doc_number": "d3-037",
+      "source": "sources/d3-037.md",
+      "output": "files/d3-037.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-038",
+      "domain": "D3",
+      "format": "md",
+      "title": "温岚远红外理疗贴用户随访观察总结（2024年5—8月，n=240）v1.0",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.0",
+      "role": "observation_summary_report",
+      "doc_number": "d3-038",
+      "source": "sources/d3-038.md",
+      "output": "files/d3-038.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-039",
+      "domain": "D3",
+      "format": "md",
+      "title": "慢性颈肩腰腿痛家庭辅助理疗科普：以温岚远红外理疗贴为例 v1.0",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "clinician_education_article",
+      "doc_number": "d3-039",
+      "source": "sources/d3-039.md",
+      "output": "files/d3-039.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-040",
+      "domain": "D3",
+      "format": "xlsx",
+      "title": "温岚远红外理疗贴2024年度售后随访统计表 v1.0",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.0",
+      "role": "after_sales_statistics_table",
+      "doc_number": "d3-040",
+      "source": "sources/d3-040.json",
+      "output": "files/d3-040.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-041",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "澜心安衡牌电子血压计 LX-BP320 型使用说明书（v1.0）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.0",
+      "role": "user_manual",
+      "doc_number": "d3-041",
+      "source": "sources/d3-041.md",
+      "output": "files/d3-041.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-042",
+      "domain": "D3",
+      "format": "docx",
+      "title": "安衡 LX-BP320 快速上手指南与袖带选型说明（v1.0）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.0",
+      "role": "quick_start_guide",
+      "doc_number": "d3-042",
+      "source": "sources/d3-042.md",
+      "output": "files/d3-042.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-043",
+      "domain": "D3",
+      "format": "md",
+      "title": "安衡 LX-BP320 整机校准服务政策（青云园区，24个月周期，v1.0）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.0",
+      "role": "calibration_service_policy",
+      "doc_number": "d3-043",
+      "source": "sources/d3-043.md",
+      "output": "files/d3-043.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-044",
+      "domain": "D3",
+      "format": "md",
+      "title": "闻柏舟谈家庭血压监测：安衡 LX-BP320 健康科普问答（v1.0）",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "version": "v1.0",
+      "role": "health_education_faq",
+      "doc_number": "d3-044",
+      "source": "sources/d3-044.md",
+      "output": "files/d3-044.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-045",
+      "domain": "D3",
+      "format": "docx",
+      "title": "安衡 LX-BP320 上臂式电子血压计临床验证数据汇总报告（LX-CV-2024-031，v1.0）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "v1.0",
+      "role": "clinical_validation_summary_report",
+      "doc_number": "LX-CV-2024-031",
+      "source": "sources/d3-045.md",
+      "output": "files/d3-045.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-046",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "澄悦便携式网式雾化器（CM-NE30型）使用说明书（2025版）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "2025",
+      "role": "device_manual",
+      "doc_number": "CM-NE30-IFU-2025",
+      "source": "sources/d3-046.md",
+      "output": "files/d3-046.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-047",
+      "domain": "D3",
+      "format": "pdf",
+      "title": "澄悦便携式网式雾化器清洁与消毒技术指南（2025版）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "2025",
+      "role": "cleaning_disinfection_guide",
+      "doc_number": "CM-JC-2025-047",
+      "source": "sources/d3-047.md",
+      "output": "files/d3-047.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-048",
+      "domain": "D3",
+      "format": "docx",
+      "title": "澄悦便携式网式雾化器家庭雾化使用适配性评估报告（2025版）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "2025",
+      "role": "clinical_usage_assessment_report",
+      "doc_number": "CM-CLIN-2025-048",
+      "source": "sources/d3-048.md",
+      "output": "files/d3-048.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-049",
+      "domain": "D3",
+      "format": "docx",
+      "title": "澄悦雾化药杯组件（CM-CUP-B1型）耗材更换与售后服务指南（2025版）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "2025",
+      "role": "consumable_replacement_service_guide",
+      "doc_number": "d3-049",
+      "source": "sources/d3-049.md",
+      "output": "files/d3-049.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d3-050",
+      "domain": "D3",
+      "format": "md",
+      "title": "澄悦便携式网式雾化器快速上手与常见问题解答（2025版）",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "version": "2025",
+      "role": "quick_start_faq",
+      "doc_number": "d3-050",
+      "source": "sources/d3-050.md",
+      "output": "files/d3-050.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-001",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "澈澜：稀疏与稠密检索融合重排方法（预印本 v1.0）",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "preprint_paper",
+      "doc_number": "d4-001",
+      "source": "sources/d4-001.md",
+      "output": "files/d4-001.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-002",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "澈澜：稀疏与稠密检索融合重排方法（正式发表版 v2.0，修订衡屿评测集规模与主指标）",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v2.0",
+      "role": "final_paper",
+      "doc_number": "d4-002",
+      "source": "sources/d4-002.md",
+      "output": "files/d4-002.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-003",
+      "domain": "D4",
+      "format": "docx",
+      "title": "澈澜论文审稿意见逐条回应与修订说明（v1.0→v2.0）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v2.0",
+      "role": "rebuttal_letter",
+      "doc_number": "d4-003",
+      "source": "sources/d4-003.md",
+      "output": "files/d4-003.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-004",
+      "domain": "D4",
+      "format": "md",
+      "title": "澈澜方法 v2.0 复现指南：环境、数据、脚本与指标核对清单",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v2.0",
+      "role": "reproduction_guide",
+      "doc_number": "d4-004",
+      "source": "sources/d4-004.md",
+      "output": "files/d4-004.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-005",
+      "domain": "D4",
+      "format": "xlsx",
+      "title": "澈澜 v2.0 结果工作簿：基线、主实验、消融与延迟明细",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v2.0",
+      "role": "results_workbook",
+      "doc_number": "d4-005",
+      "source": "sources/d4-005.json",
+      "output": "files/d4-005.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-006",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "《纹叠：中文长文档分块与重叠策略的系统性研究（预印本v1.0）》",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "preprint_paper",
+      "doc_number": "d4-006",
+      "source": "sources/d4-006.md",
+      "output": "files/d4-006.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-007",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "《纹叠：中文长文档分块与重叠策略的系统性研究（正式版v2.0）》",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v2.0",
+      "role": "camera_ready_paper",
+      "doc_number": "d4-007",
+      "source": "sources/d4-007.md",
+      "output": "files/d4-007.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-008",
+      "domain": "D4",
+      "format": "docx",
+      "title": "纹叠v2.0技术附录与复现说明：模块设计、延迟测量与消融细节",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v2.0",
+      "role": "technical_appendix",
+      "doc_number": "d4-008",
+      "source": "sources/d4-008.md",
+      "output": "files/d4-008.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-009",
+      "domain": "D4",
+      "format": "md",
+      "title": "沧简基准数据卡与使用指南（v2.0配套Markdown版）：构成、划分与标注协议",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v2.0",
+      "role": "dataset_card",
+      "doc_number": "d4-009",
+      "source": "sources/d4-009.md",
+      "output": "files/d4-009.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-010",
+      "domain": "D4",
+      "format": "xlsx",
+      "title": "纹叠实验结果明细表（v2.0，xlsx）：主实验、消融与延迟基准逐格数据",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v2.0",
+      "role": "experiment_results_table",
+      "doc_number": "d4-010",
+      "source": "sources/d4-010.json",
+      "output": "files/d4-010.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-011",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "《衍证：多跳问答证据图构建方法（预印本 v1.0）》",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "preprint",
+      "doc_number": "d4-011",
+      "source": "sources/d4-011.md",
+      "output": "files/d4-011.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-012",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "《衍证：多跳问答证据图构建方法（正式版 v2.0）》",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v2.0",
+      "role": "camera_ready_paper",
+      "doc_number": "d4-012",
+      "source": "sources/d4-012.md",
+      "output": "files/d4-012.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-013",
+      "domain": "D4",
+      "format": "md",
+      "title": "衍证方法 v2.0 消融实验补充材料：完整消融、延迟与增益复算",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v2.0",
+      "role": "ablation_supplement",
+      "doc_number": "d4-013",
+      "source": "sources/d4-013.md",
+      "output": "files/d4-013.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-014",
+      "domain": "D4",
+      "format": "md",
+      "title": "环桥多跳问答评测集 v2.0 复现协议：划分、随机种子与结果核对流程",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v2.0",
+      "role": "reproduction_protocol",
+      "doc_number": "d4-014",
+      "source": "sources/d4-014.md",
+      "output": "files/d4-014.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-015",
+      "domain": "D4",
+      "format": "md",
+      "title": "衍证方法 v1.0 实验日志摘编：训练、初步消融与延迟记录",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "experimental_log",
+      "doc_number": "d4-015",
+      "source": "sources/d4-015.md",
+      "output": "files/d4-015.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-016",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "数枢：表格问答数值推理方法（v1.0 预印本）",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "preprint_paper",
+      "doc_number": "d4-016",
+      "source": "sources/d4-016.md",
+      "output": "files/d4-016.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-017",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "数枢：表格问答数值推理方法（v2.0 正式版）",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v2.0",
+      "role": "camera_ready_paper",
+      "doc_number": "d4-017",
+      "source": "sources/d4-017.md",
+      "output": "files/d4-017.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-018",
+      "domain": "D4",
+      "format": "md",
+      "title": "数枢方法 v2.0 消融实验报告（按格算问答测试集复算）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v2.0",
+      "role": "ablation_report",
+      "doc_number": "d4-018",
+      "source": "sources/d4-018.md",
+      "output": "files/d4-018.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-019",
+      "domain": "D4",
+      "format": "md",
+      "title": "格算问答评测数据集附录（v1.0 论文配套版本）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "dataset_appendix",
+      "doc_number": "LT-GRIDCALCQA-APPENDIX-V1",
+      "source": "sources/d4-019.md",
+      "output": "files/d4-019.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-020",
+      "domain": "D4",
+      "format": "md",
+      "title": "数枢 v2.0 可复现性卡片（准确率与延迟复算指引）",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v2.0",
+      "role": "reproducibility_card",
+      "doc_number": "LT-EVAL-09",
+      "source": "sources/d4-020.md",
+      "output": "files/d4-020.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-021",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "徊询：面向对话式检索的上下文感知查询改写方法（预印本v1.0）",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "preprint_paper",
+      "doc_number": "LQ-CRL-PP-2024-021",
+      "source": "sources/d4-021.md",
+      "output": "files/d4-021.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-022",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "徊询：面向对话式检索的上下文感知查询改写方法（修订正式版v2.0）",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v2.0",
+      "role": "revised_published_paper",
+      "doc_number": "d4-022",
+      "source": "sources/d4-022.md",
+      "output": "files/d4-022.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-023",
+      "domain": "D4",
+      "format": "md",
+      "title": "徊询v2.0复现说明：环境配置、随机种子与指标复算流程",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v2.0",
+      "role": "reproduction_guide",
+      "doc_number": "d4-023",
+      "source": "sources/d4-023.md",
+      "output": "files/d4-023.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-024",
+      "domain": "D4",
+      "format": "md",
+      "title": "徊询v2.0消融实验附录：逐组件移除对改写质量的影响（v2.0）",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v2.0",
+      "role": "ablation_appendix",
+      "doc_number": "d4-024",
+      "source": "sources/d4-024.md",
+      "output": "files/d4-024.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-025",
+      "domain": "D4",
+      "format": "md",
+      "title": "徊询v2.0实验明细数据表：主实验、基线对比与延迟基准（v2.0）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v2.0",
+      "role": "result_data_tables",
+      "doc_number": "d4-025",
+      "source": "sources/d4-025.md",
+      "output": "files/d4-025.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-026",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "熵栎：向量索引残差量化与自适应码本压缩方法（v1.0正式论文）",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "main_research_paper",
+      "doc_number": "d4-026",
+      "source": "sources/d4-026.md",
+      "output": "files/d4-026.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-027",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "熵栎实验附录（v1.0）：含重排序精化的完整结果表、消融明细与复算公式",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "experimental_appendix",
+      "doc_number": "d4-027",
+      "source": "sources/d4-027.md",
+      "output": "files/d4-027.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-028",
+      "domain": "D4",
+      "format": "md",
+      "title": "熵栎可复现性指南（v1.0）：环境配置、随机种子与结果核对清单",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "reproducibility_guide",
+      "doc_number": "d4-028",
+      "source": "sources/d4-028.md",
+      "output": "files/d4-028.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-029",
+      "domain": "D4",
+      "format": "md",
+      "title": "峦枢网页向量检索基准数据卡（v1.0）：构成、标注协议与使用许可",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "dataset_card",
+      "doc_number": "d4-029",
+      "source": "sources/d4-029.md",
+      "output": "files/d4-029.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-030",
+      "domain": "D4",
+      "format": "md",
+      "title": "熵栎压缩比与内存占用技术报告（v1.0）：逐方法推导与权衡分析",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "technical_report",
+      "doc_number": "d4-030",
+      "source": "sources/d4-030.md",
+      "output": "files/d4-030.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-031",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "澄流：面向大规模语料去重与清洗的分层指纹方法（主论文 v1.0）",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "main_paper",
+      "doc_number": "d4-031",
+      "source": "sources/d4-031.md",
+      "output": "files/d4-031.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-032",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "澄流（v1.0）补充材料：完整结果表、逐层消融与复算公式",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "supplementary_appendix",
+      "doc_number": "d4-032",
+      "source": "sources/d4-032.md",
+      "output": "files/d4-032.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-033",
+      "domain": "D4",
+      "format": "md",
+      "title": "澄流预印本全文（v1.0）：方法细节与人工标注协议",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "preprint_text",
+      "doc_number": "d4-033",
+      "source": "sources/d4-033.md",
+      "output": "files/d4-033.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-034",
+      "domain": "D4",
+      "format": "md",
+      "title": "澄流（v1.0）独立复现报告：指标偏差与可复现性核查",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "replication_report",
+      "doc_number": "d4-034",
+      "source": "sources/d4-034.md",
+      "output": "files/d4-034.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-035",
+      "domain": "D4",
+      "format": "md",
+      "title": "净语集数据卡（v1.0）：构成、注入协议与使用许可",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "dataset_card",
+      "doc_number": "d4-035",
+      "source": "sources/d4-035.md",
+      "output": "files/d4-035.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-036",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "汐引：低资源领域下的检索模型适应方法（v1.0 正式论文）",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "main_paper",
+      "doc_number": "d4-036",
+      "source": "sources/d4-036.md",
+      "output": "files/d4-036.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-037",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "汐引论文技术附录（v1.0）：延迟、消融与复算细节",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "technical_appendix",
+      "doc_number": "d4-037",
+      "source": "sources/d4-037.md",
+      "output": "files/d4-037.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-038",
+      "domain": "D4",
+      "format": "md",
+      "title": "汐引复现指南（v1.0）：伪标签筛选与数据规模档位配置",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "reproduction_guide",
+      "doc_number": "d4-038",
+      "source": "sources/d4-038.md",
+      "output": "files/d4-038.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-039",
+      "domain": "D4",
+      "format": "md",
+      "title": "埠潮基准数据卡（v1.0）：领域子集、规模与标注协议",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "dataset_card",
+      "doc_number": "d4-039",
+      "source": "sources/d4-039.md",
+      "output": "files/d4-039.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-040",
+      "domain": "D4",
+      "format": "md",
+      "title": "汐引实验日志摘编（v1.0）：课程调度调参与档位观察",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "experiment_log",
+      "doc_number": "d4-040",
+      "source": "sources/d4-040.md",
+      "output": "files/d4-040.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-041",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "阅衡基准 v1.0：基于题目配额与难度分布的RAG评测基准构建（主论文）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "main_paper",
+      "doc_number": "d4-041",
+      "source": "sources/d4-041.md",
+      "output": "files/d4-041.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-042",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "阅衡基准 v1.0 补充材料：消融实验、分难度结果与逐格配额报告（附录）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "supplementary_appendix",
+      "doc_number": "d4-042",
+      "source": "sources/d4-042.md",
+      "output": "files/d4-042.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-043",
+      "domain": "D4",
+      "format": "md",
+      "title": "阅衡基准 v1.0 标注指南：题型判定、难度分层与一致性审计",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "annotation_guideline",
+      "doc_number": "d4-043",
+      "source": "sources/d4-043.md",
+      "output": "files/d4-043.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-044",
+      "domain": "D4",
+      "format": "md",
+      "title": "阅衡基准 v1.0 数据集卡：文档库构成、数据划分与许可说明",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "dataset_card",
+      "doc_number": "d4-044",
+      "source": "sources/d4-044.md",
+      "output": "files/d4-044.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-045",
+      "domain": "D4",
+      "format": "md",
+      "title": "阅衡基准 v1.0 复现说明：评测环境、随机种子与结果核对流程",
+      "sub_domain": "D4.1 信息检索与问答",
+      "version": "v1.0",
+      "role": "reproduction_notes",
+      "doc_number": "d4-045",
+      "source": "sources/d4-045.md",
+      "output": "files/d4-045.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-046",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "梯批：面向大模型推理的延迟优化与批处理调度方法（v1.0）",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "research_paper",
+      "doc_number": "d4-046",
+      "source": "sources/d4-046.md",
+      "output": "files/d4-046.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-047",
+      "domain": "D4",
+      "format": "pdf",
+      "title": "梯批扩展技术报告：批大小扫描、利用率与完整结果表（v1.0）",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "version": "v1.0",
+      "role": "technical_report",
+      "doc_number": "d4-047",
+      "source": "sources/d4-047.md",
+      "output": "files/d4-047.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-048",
+      "domain": "D4",
+      "format": "docx",
+      "title": "汛汀负载基准数据卡：构成、采集与回放规范（v1.0）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "dataset_documentation",
+      "doc_number": "d4-048",
+      "source": "sources/d4-048.md",
+      "output": "files/d4-048.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-049",
+      "domain": "D4",
+      "format": "docx",
+      "title": "屿舟-13B推理服务成本测算备忘录：梯批部署前后的单位成本对比（v1.0）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "cost_analysis_report",
+      "doc_number": "d4-049",
+      "source": "sources/d4-049.md",
+      "output": "files/d4-049.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d4-050",
+      "domain": "D4",
+      "format": "docx",
+      "title": "梯批与汛汀基准复现协议：环境、脚本与校验清单（v1.0）",
+      "sub_domain": "D4.3 评测方法与基准",
+      "version": "v1.0",
+      "role": "reproducibility_protocol",
+      "doc_number": "d4-050",
+      "source": "sources/d4-050.md",
+      "output": "files/d4-050.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-001",
+      "domain": "D5",
+      "format": "pdf",
+      "title": "《雾港旧信》（初版 v1.0）全文",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "novel_first_edition_manuscript",
+      "doc_number": "d5-001",
+      "source": "sources/d5-001.md",
+      "output": "files/d5-001.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-002",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《雾港旧信》（修订版 v2.0）全文",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "novel_revised_edition_manuscript",
+      "doc_number": "d5-002",
+      "source": "sources/d5-002.md",
+      "output": "files/d5-002.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-003",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《雾港旧信》初版与修订版对照表（文汇社，v2.0）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "publisher_revision_comparison_table",
+      "doc_number": "TH-BJ-2024-011",
+      "source": "sources/d5-003.md",
+      "output": "files/d5-003.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-004",
+      "domain": "D5",
+      "format": "md",
+      "title": "《雾港旧信》修订说明与变更清单（v1.0→v2.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v2.0",
+      "role": "revision_notes_changelog",
+      "doc_number": "d5-004",
+      "source": "sources/d5-004.md",
+      "output": "files/d5-004.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-005",
+      "domain": "D5",
+      "format": "md",
+      "title": "作者手记：我为《雾港旧信》改了什么（v2.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v2.0",
+      "role": "author_revision_memoir",
+      "doc_number": "d5-005",
+      "source": "sources/d5-005.md",
+      "output": "files/d5-005.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-006",
+      "domain": "D5",
+      "format": "pdf",
+      "title": "《潮汐轨道》（初版 v1.0）全文",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "novel_first_edition",
+      "doc_number": "d5-006",
+      "source": "sources/d5-006.md",
+      "output": "files/d5-006.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-007",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《潮汐轨道》初版设定集（创作底稿）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "setting_bible_draft",
+      "doc_number": "d5-007",
+      "source": "sources/d5-007.md",
+      "output": "files/d5-007.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-008",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《潮汐轨道》（修订版 v2.0）修订稿全文",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "revised_novel_manuscript",
+      "doc_number": "d5-008",
+      "source": "sources/d5-008.md",
+      "output": "files/d5-008.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-009",
+      "domain": "D5",
+      "format": "md",
+      "title": "《潮汐轨道》修订版（v2.0）出版定稿",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "revised_edition_publication_copy",
+      "doc_number": "d5-009",
+      "source": "sources/d5-009.md",
+      "output": "files/d5-009.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-010",
+      "domain": "D5",
+      "format": "md",
+      "title": "《潮汐轨道》v1.0→v2.0 修订对照表与作者手记",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v2.0",
+      "role": "revision_changelog_and_authors_note",
+      "doc_number": "d5-010",
+      "source": "sources/d5-010.md",
+      "output": "files/d5-010.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-011",
+      "domain": "D5",
+      "format": "pdf",
+      "title": "《铁马渡》初稿存档（v1.0 部分章节样稿 PDF）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "old_manuscript_draft",
+      "doc_number": "d5-011",
+      "source": "sources/d5-011.md",
+      "output": "files/d5-011.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-012",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《铁马渡》初版全书（v1.0，二十六章四卷）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "first_edition_full_text",
+      "doc_number": "d5-012",
+      "source": "sources/d5-012.md",
+      "output": "files/d5-012.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-013",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《铁马渡》修订版全书（v2.0，二十四章三卷）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "revised_edition_full_text",
+      "doc_number": "d5-013",
+      "source": "sources/d5-013.md",
+      "output": "files/d5-013.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-014",
+      "domain": "D5",
+      "format": "md",
+      "title": "《铁马渡》v1.0—v2.0 修订对照表（三十六条改动明细）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "revision_comparison_table",
+      "doc_number": "d5-014",
+      "source": "sources/d5-014.md",
+      "output": "files/d5-014.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-015",
+      "domain": "D5",
+      "format": "md",
+      "title": "作者手记：《铁马渡》从初版到修订版的三次修订（v2.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v2.0",
+      "role": "author_revision_note",
+      "doc_number": "d5-015",
+      "source": "sources/d5-015.md",
+      "output": "files/d5-015.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-016",
+      "domain": "D5",
+      "format": "pdf",
+      "title": "《同福里十九号》（初版 v1.0）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "first_edition_novel",
+      "doc_number": "d5-016",
+      "source": "sources/d5-016.md",
+      "output": "files/d5-016.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-017",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《同福里十九号》（修订版 v2.0）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "revised_edition_novel",
+      "doc_number": "d5-017",
+      "source": "sources/d5-017.md",
+      "output": "files/d5-017.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-018",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《同福里十九号》v1.0 与 v2.0 新旧对照表",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "revision_comparison_table",
+      "doc_number": "d5-018",
+      "source": "sources/d5-018.md",
+      "output": "files/d5-018.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-019",
+      "domain": "D5",
+      "format": "md",
+      "title": "修订手记：《同福里十九号》从 v1.0 到 v2.0 的十四个月",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "authors_revision_notes",
+      "doc_number": "d5-019",
+      "source": "sources/d5-019.md",
+      "output": "files/d5-019.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-020",
+      "domain": "D5",
+      "format": "md",
+      "title": "澄江文澜《同福里十九号》修订版出版发行报告",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v2.0",
+      "role": "publisher_release_report",
+      "doc_number": "d5-020",
+      "source": "sources/d5-020.md",
+      "output": "files/d5-020.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-021",
+      "domain": "D5",
+      "format": "pdf",
+      "title": "《云上图鉴》初版全文（v1.0，24章）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "novel_first_edition_fulltext",
+      "doc_number": "d5-021",
+      "source": "sources/d5-021.md",
+      "output": "files/d5-021.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-022",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《云上图鉴》修订版全文（v2.0，26章，附陆萤插画）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "novel_revised_edition_fulltext",
+      "doc_number": "d5-022",
+      "source": "sources/d5-022.md",
+      "output": "files/d5-022.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-023",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《云上图鉴》初版与修订版对照表及修订说明（v1.0→v2.0）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v2.0",
+      "role": "revision_changelog_and_comparison",
+      "doc_number": "d5-023",
+      "source": "sources/d5-023.md",
+      "output": "files/d5-023.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-024",
+      "domain": "D5",
+      "format": "md",
+      "title": "迟砚秋修订手记：《云上图鉴》v2.0 作者后记",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v2.0",
+      "role": "author_afterword_and_revision_notes",
+      "doc_number": "d5-024",
+      "source": "sources/d5-024.md",
+      "output": "files/d5-024.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-025",
+      "domain": "D5",
+      "format": "md",
+      "title": "《云上图鉴》初版导读手册（v1.0 配套阅读指南）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "first_edition_reading_guide",
+      "doc_number": "d5-025",
+      "source": "sources/d5-025.md",
+      "output": "files/d5-025.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-026",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《锈色星图》（短篇集，2025年定稿全本）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "2025",
+      "role": "short_story_collection",
+      "doc_number": "新芒短篇丛书第11种",
+      "source": "sources/d5-026.md",
+      "output": "files/d5-026.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-027",
+      "domain": "D5",
+      "format": "docx",
+      "title": "《锈色星图》编辑手记：选稿、结构与字数分布（霍叙宁，2025）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "2025",
+      "role": "editorial_note",
+      "doc_number": "d5-027",
+      "source": "sources/d5-027.md",
+      "output": "files/d5-027.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-028",
+      "domain": "D5",
+      "format": "md",
+      "title": "《锈色星图》三篇梗概与人物一览（2025年定稿口径）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "2025",
+      "role": "story_summary",
+      "doc_number": "d5-028",
+      "source": "sources/d5-028.md",
+      "output": "files/d5-028.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-029",
+      "domain": "D5",
+      "format": "md",
+      "title": "《锈色星图》篇目统计附录：字数、场景数与均值测算（2025）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "2025",
+      "role": "statistics_appendix",
+      "doc_number": "d5-029",
+      "source": "sources/d5-029.md",
+      "output": "files/d5-029.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-030",
+      "domain": "D5",
+      "format": "md",
+      "title": "乌栖迟创作年表与作者手记：从构思到三校（2023—2025）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "2025",
+      "role": "author_chronicle",
+      "doc_number": "d5-030",
+      "source": "sources/d5-030.md",
+      "output": "files/d5-030.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-031",
+      "domain": "D5",
+      "format": "md",
+      "title": "《第七码头》全文（v1.0，九章及尾声）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "novel_full_text",
+      "doc_number": "d5-031",
+      "source": "sources/d5-031.md",
+      "output": "files/d5-031.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-032",
+      "domain": "D5",
+      "format": "md",
+      "title": "《第七码头》线索索引与便签档案（v1.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "clue_index_appendix",
+      "doc_number": "d5-032",
+      "source": "sources/d5-032.md",
+      "output": "files/d5-032.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-033",
+      "domain": "D5",
+      "format": "md",
+      "title": "《第七码头》双线时间志：主线七日与旧案二十年（v1.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "timeline_chronicle",
+      "doc_number": "d5-033",
+      "source": "sources/d5-033.md",
+      "output": "files/d5-033.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-034",
+      "domain": "D5",
+      "format": "md",
+      "title": "《第七码头》人物档案：纪晏舟、阮棠、封鹤年与康白露（v1.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "character_dossier",
+      "doc_number": "d5-034",
+      "source": "sources/d5-034.md",
+      "output": "files/d5-034.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-035",
+      "domain": "D5",
+      "format": "md",
+      "title": "评《第七码头》：一座废码头如何撑起一部悬疑中篇（v1.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "critical_review_essay",
+      "doc_number": "d5-035",
+      "source": "sources/d5-035.md",
+      "output": "files/d5-035.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-036",
+      "domain": "D5",
+      "format": "md",
+      "title": "《稻浪与炊烟》（v1.0）完整目录与篇目说明",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "table_of_contents",
+      "doc_number": "d5-036",
+      "source": "sources/d5-036.md",
+      "output": "files/d5-036.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-037",
+      "domain": "D5",
+      "format": "md",
+      "title": "《稻浪与炊烟》（v1.0）代序：炊烟散了，稻香还在",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "author_preface",
+      "doc_number": "d5-037",
+      "source": "sources/d5-037.md",
+      "output": "files/d5-037.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-038",
+      "domain": "D5",
+      "format": "md",
+      "title": "《稻浪与炊烟》（v1.0）代表作全文：《晒场记》",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "essay_full_text",
+      "doc_number": "d5-038",
+      "source": "sources/d5-038.md",
+      "output": "files/d5-038.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-039",
+      "domain": "D5",
+      "format": "md",
+      "title": "《稻浪与炊烟》（v1.0）编辑手记：从手稿到付印",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "editors_note",
+      "doc_number": "d5-039",
+      "source": "sources/d5-039.md",
+      "output": "files/d5-039.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-040",
+      "domain": "D5",
+      "format": "md",
+      "title": "《稻浪与炊烟》（v1.0）书评：圩上的四季，纸上的家园",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "book_review",
+      "doc_number": "d5-040",
+      "source": "sources/d5-040.md",
+      "output": "files/d5-040.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-041",
+      "domain": "D5",
+      "format": "md",
+      "title": "《狐狸邮差》（童话寓言集，v1.0 全文）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "fairy_tale_collection_full_text",
+      "doc_number": "d5-041",
+      "source": "sources/d5-041.md",
+      "output": "files/d5-041.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-042",
+      "domain": "D5",
+      "format": "md",
+      "title": "《狐狸邮差》作者后记：分拣单背面的清晨（v1.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "author_afterword",
+      "doc_number": "d5-042",
+      "source": "sources/d5-042.md",
+      "output": "files/d5-042.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-043",
+      "domain": "D5",
+      "format": "md",
+      "title": "《狐狸邮差》篇目导读手册（v1.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "story_guide_companion",
+      "doc_number": "d5-043",
+      "source": "sources/d5-043.md",
+      "output": "files/d5-043.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-044",
+      "domain": "D5",
+      "format": "md",
+      "title": "评《狐狸邮差》：一枚邮戳里的寓言秩序（v1.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "literary_review",
+      "doc_number": "d5-044",
+      "source": "sources/d5-044.md",
+      "output": "files/d5-044.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-045",
+      "domain": "D5",
+      "format": "md",
+      "title": "《狐狸邮差》人物小传与设定附录（v1.0）",
+      "sub_domain": "D5.2 中短篇与散文",
+      "version": "v1.0",
+      "role": "character_appendix",
+      "doc_number": "d5-045",
+      "source": "sources/d5-045.md",
+      "output": "files/d5-045.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-046",
+      "domain": "D5",
+      "format": "md",
+      "title": "《操场边的风》（v1.0 全文）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "novel_full_text",
+      "doc_number": "d5-046",
+      "source": "sources/d5-046.md",
+      "output": "files/d5-046.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-047",
+      "domain": "D5",
+      "format": "md",
+      "title": "《操场边的风》人物档案（v1.0）：乔一苇、任清越、岑拓",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "character_dossier",
+      "doc_number": "d5-047",
+      "source": "sources/d5-047.md",
+      "output": "files/d5-047.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-048",
+      "domain": "D5",
+      "format": "md",
+      "title": "《操场边的风》世界观设定集（v1.0）：青槐中学与社团制度",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "world_setting_bible",
+      "doc_number": "d5-048",
+      "source": "sources/d5-048.md",
+      "output": "files/d5-048.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-049",
+      "domain": "D5",
+      "format": "md",
+      "title": "《槐风训练日志》——书中社团记录文本全录（v1.0）",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "in_story_artifact_text",
+      "doc_number": "d5-049",
+      "source": "sources/d5-049.md",
+      "output": "files/d5-049.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d5-050",
+      "domain": "D5",
+      "format": "md",
+      "title": "《操场边的风》作者手记（v1.0）：创作缘起与章节梗概",
+      "sub_domain": "D5.1 长篇小说",
+      "version": "v1.0",
+      "role": "authors_note",
+      "doc_number": "d5-050",
+      "source": "sources/d5-050.md",
+      "output": "files/d5-050.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-001",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "NimbusLedger API v2.0 Reference Manual",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v2.0",
+      "role": "api_reference_manual",
+      "doc_number": "d6-001",
+      "source": "sources/d6-001.md",
+      "output": "files/d6-001.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-002",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "NimbusLedger API v1.0 Legacy Reference (Frozen at Deprecation)",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.0",
+      "role": "legacy_api_reference",
+      "doc_number": "d6-002",
+      "source": "sources/d6-002.md",
+      "output": "files/d6-002.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-003",
+      "domain": "D6",
+      "format": "docx",
+      "title": "Migrating from NimbusLedger API v1.0 to v2.0: Developer Migration Guide",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v2.0",
+      "role": "migration_guide",
+      "doc_number": "d6-003",
+      "source": "sources/d6-003.md",
+      "output": "files/d6-003.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-004",
+      "domain": "D6",
+      "format": "md",
+      "title": "NimbusLedger v2.0 Developer FAQ: Auth, Pagination, and Error Handling",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v2.0",
+      "role": "developer_faq",
+      "doc_number": "d6-004",
+      "source": "sources/d6-004.md",
+      "output": "files/d6-004.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-005",
+      "domain": "D6",
+      "format": "xlsx",
+      "title": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v2.0",
+      "role": "release_notes_tracker",
+      "doc_number": "d6-005",
+      "source": "sources/d6-005.json",
+      "output": "files/d6-005.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-006",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "QuartzQueue REST API v2.0 Reference Manual (Legacy)",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v2.0",
+      "role": "api_reference_manual",
+      "doc_number": "d6-006",
+      "source": "sources/d6-006.md",
+      "output": "files/d6-006.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-007",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "QuartzQueue REST API v3.0 Reference Manual",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v3.0",
+      "role": "api_reference_manual",
+      "doc_number": "d6-007",
+      "source": "sources/d6-007.md",
+      "output": "files/d6-007.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-008",
+      "domain": "D6",
+      "format": "docx",
+      "title": "Migrating from QuartzQueue API v2.0 to v3.0: Developer Migration Guide",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v3.0",
+      "role": "migration_guide",
+      "doc_number": "d6-008",
+      "source": "sources/d6-008.md",
+      "output": "files/d6-008.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-009",
+      "domain": "D6",
+      "format": "md",
+      "title": "QuartzQueue v3.0 Developer FAQ: Pagination, Retries and Rate Limits",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v3.0",
+      "role": "developer_faq",
+      "doc_number": "d6-009",
+      "source": "sources/d6-009.md",
+      "output": "files/d6-009.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-010",
+      "domain": "D6",
+      "format": "xlsx",
+      "title": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v2.0",
+      "role": "operations_runbook",
+      "doc_number": "d6-010",
+      "source": "sources/d6-010.json",
+      "output": "files/d6-010.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-011",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "LumenAuth API Reference v1.4 (English)",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.4",
+      "role": "api_reference",
+      "doc_number": "d6-011",
+      "source": "sources/d6-011.md",
+      "output": "files/d6-011.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-012",
+      "domain": "D6",
+      "format": "docx",
+      "title": "LumenAuth Developer Guide v1.4: OAuth Tokens and Tier Quotas",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.4",
+      "role": "developer_guide",
+      "doc_number": "d6-012",
+      "source": "sources/d6-012.md",
+      "output": "files/d6-012.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-013",
+      "domain": "D6",
+      "format": "md",
+      "title": "LumenAuth Integration FAQ v1.4",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.4",
+      "role": "integration_faq",
+      "doc_number": "d6-013",
+      "source": "sources/d6-013.md",
+      "output": "files/d6-013.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-014",
+      "domain": "D6",
+      "format": "md",
+      "title": "LumenAuth Error Code Catalog v1.4",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.4",
+      "role": "error_code_catalog",
+      "doc_number": "d6-014",
+      "source": "sources/d6-014.md",
+      "output": "files/d6-014.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-015",
+      "domain": "D6",
+      "format": "xlsx",
+      "title": "LumenAuth Operations Workbook v1.4: Q1 2025 SLOs and Maintenance Windows",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v1.4",
+      "role": "operations_workbook",
+      "doc_number": "d6-015",
+      "source": "sources/d6-015.json",
+      "output": "files/d6-015.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-016",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "TerraSync Sync API v1.1 Reference (Legacy, PDF)",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.1",
+      "role": "legacy_api_reference",
+      "doc_number": "d6-016",
+      "source": "sources/d6-016.md",
+      "output": "files/d6-016.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-017",
+      "domain": "D6",
+      "format": "docx",
+      "title": "TerraSync Sync API v2.0 Reference (Official)",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v2.0",
+      "role": "api_reference",
+      "doc_number": "d6-017",
+      "source": "sources/d6-017.md",
+      "output": "files/d6-017.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-018",
+      "domain": "D6",
+      "format": "md",
+      "title": "Migrating from Sync API v1.1 to v2.0: Developer Migration Guide",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v2.0",
+      "role": "migration_guide",
+      "doc_number": "d6-018",
+      "source": "sources/d6-018.md",
+      "output": "files/d6-018.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-019",
+      "domain": "D6",
+      "format": "md",
+      "title": "TerraSync Sync API v2.0 FAQ for Integrators",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v2.0",
+      "role": "faq",
+      "doc_number": "d6-019",
+      "source": "sources/d6-019.md",
+      "output": "files/d6-019.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-020",
+      "domain": "D6",
+      "format": "md",
+      "title": "TerraSync Sync API v2.0 Release Notes and Adoption Report",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v2.0",
+      "role": "release_notes",
+      "doc_number": "d6-020",
+      "source": "sources/d6-020.md",
+      "output": "files/d6-020.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-021",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "PulseMetrics Observability API v1.0 Reference (Legacy Edition)",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.0",
+      "role": "legacy_api_reference",
+      "doc_number": "d6-021",
+      "source": "sources/d6-021.md",
+      "output": "files/d6-021.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-022",
+      "domain": "D6",
+      "format": "docx",
+      "title": "PulseMetrics Observability API v2.0 Reference",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v2.0",
+      "role": "api_reference",
+      "doc_number": "d6-022",
+      "source": "sources/d6-022.md",
+      "output": "files/d6-022.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-023",
+      "domain": "D6",
+      "format": "md",
+      "title": "Migrating from PulseMetrics API v1.0 to v2.0: A Developer Guide",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v2.0",
+      "role": "migration_guide",
+      "doc_number": "d6-023",
+      "source": "sources/d6-023.md",
+      "output": "files/d6-023.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-024",
+      "domain": "D6",
+      "format": "md",
+      "title": "PulseMetrics API Migration FAQ: v1.0 Deprecation and v2.0 Adoption",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v2.0",
+      "role": "faq",
+      "doc_number": "d6-024",
+      "source": "sources/d6-024.md",
+      "output": "files/d6-024.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-025",
+      "domain": "D6",
+      "format": "md",
+      "title": "PulseMetrics Platform Release Notes: v2.0 GA and v1.0 Deprecation Status",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v2.0",
+      "role": "release_notes",
+      "doc_number": "d6-025",
+      "source": "sources/d6-025.md",
+      "output": "files/d6-025.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-026",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "CinderCache REST API v1.0 Reference Manual",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.0",
+      "role": "api_reference_manual",
+      "doc_number": "d6-026",
+      "source": "sources/d6-026.md",
+      "output": "files/d6-026.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-027",
+      "domain": "D6",
+      "format": "md",
+      "title": "CinderCache v1.0 Developer Guide: Limits, Pagination and Client Integration",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.0",
+      "role": "developer_guide",
+      "doc_number": "d6-027",
+      "source": "sources/d6-027.md",
+      "output": "files/d6-027.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-028",
+      "domain": "D6",
+      "format": "md",
+      "title": "CinderCache v1.0 Architecture Deep Dive: Eviction Policies and Benchmark Results",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.0",
+      "role": "architecture_deep_dive",
+      "doc_number": "d6-028",
+      "source": "sources/d6-028.md",
+      "output": "files/d6-028.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-029",
+      "domain": "D6",
+      "format": "md",
+      "title": "CinderCache v1.0 Quickstart: First Requests Against Region kh-1",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.0",
+      "role": "quickstart_tutorial",
+      "doc_number": "d6-029",
+      "source": "sources/d6-029.md",
+      "output": "files/d6-029.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-030",
+      "domain": "D6",
+      "format": "md",
+      "title": "CinderCache v1.0 Operations Runbook and Release Notes",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v1.0",
+      "role": "operations_runbook_release_notes",
+      "doc_number": "d6-030",
+      "source": "sources/d6-030.md",
+      "output": "files/d6-030.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-031",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "AtlasSearch API v1.4.2 Reference: Endpoints, Authentication and Error Semantics",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.4.2",
+      "role": "api_reference",
+      "doc_number": "d6-031",
+      "source": "sources/d6-031.md",
+      "output": "files/d6-031.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-032",
+      "domain": "D6",
+      "format": "md",
+      "title": "Indexing Documents with AtlasSearch v1.4.2: Field Schema, Limits and Bulk Ingest",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.4.2",
+      "role": "indexing_guide",
+      "doc_number": "d6-032",
+      "source": "sources/d6-032.md",
+      "output": "files/d6-032.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-033",
+      "domain": "D6",
+      "format": "md",
+      "title": "Cursor Pagination and Multi-Key Sorting in AtlasSearch v1.4.2",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.4.2",
+      "role": "pagination_and_sorting_guide",
+      "doc_number": "d6-033",
+      "source": "sources/d6-033.md",
+      "output": "files/d6-033.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-034",
+      "domain": "D6",
+      "format": "md",
+      "title": "AtlasSearch v1.4.2 Error Code Catalog: HTTP Semantics and Remediation",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.4.2",
+      "role": "error_code_catalog",
+      "doc_number": "d6-034",
+      "source": "sources/d6-034.md",
+      "output": "files/d6-034.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-035",
+      "domain": "D6",
+      "format": "md",
+      "title": "AtlasSearch v1.4.2 Operations Handbook and Release Notes (Released 2025-03-18)",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v1.4.2",
+      "role": "operations_release_notes",
+      "doc_number": "d6-035",
+      "source": "sources/d6-035.md",
+      "output": "files/d6-035.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-036",
+      "domain": "D6",
+      "format": "pdf",
+      "title": "VegaPay Sandbox Payment API v1.4 — REST API Reference (PDF Edition)",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.4",
+      "role": "api_reference",
+      "doc_number": "d6-036",
+      "source": "sources/d6-036.md",
+      "output": "files/d6-036.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-037",
+      "domain": "D6",
+      "format": "md",
+      "title": "Getting Started with the VegaPay Sandbox Payment API v1.4",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.4",
+      "role": "developer_guide",
+      "doc_number": "d6-037",
+      "source": "sources/d6-037.md",
+      "output": "files/d6-037.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-038",
+      "domain": "D6",
+      "format": "md",
+      "title": "Webhook Integration Cookbook for VegaPay Sandbox API v1.4",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.4",
+      "role": "integration_cookbook",
+      "doc_number": "d6-038",
+      "source": "sources/d6-038.md",
+      "output": "files/d6-038.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-039",
+      "domain": "D6",
+      "format": "md",
+      "title": "VegaPay Sandbox Payment API v1.4 Error Code Catalog",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.4",
+      "role": "error_code_catalog",
+      "doc_number": "d6-039",
+      "source": "sources/d6-039.md",
+      "output": "files/d6-039.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-040",
+      "domain": "D6",
+      "format": "md",
+      "title": "VegaPay Sandbox Payment API v1.4 Release Notes and Service Status",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v1.4",
+      "role": "release_notes",
+      "doc_number": "d6-040",
+      "source": "sources/d6-040.md",
+      "output": "files/d6-040.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-041",
+      "domain": "D6",
+      "format": "md",
+      "title": "OrbitNotify Webhooks Quickstart: First Delivery in Fifteen Minutes (API v1.0)",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.0",
+      "role": "developer_quickstart_guide",
+      "doc_number": "d6-041",
+      "source": "sources/d6-041.md",
+      "output": "files/d6-041.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-042",
+      "domain": "D6",
+      "format": "md",
+      "title": "OrbitNotify Webhook API v1.0 Reference: Endpoints, Authentication, Rate Limits and Pagination",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.0",
+      "role": "api_reference",
+      "doc_number": "d6-042",
+      "source": "sources/d6-042.md",
+      "output": "files/d6-042.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-043",
+      "domain": "D6",
+      "format": "md",
+      "title": "OrbitNotify Webhooks FAQ: Signature Verification, Retry Behavior and Deduplication (v1.0)",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.0",
+      "role": "developer_faq",
+      "doc_number": "d6-043",
+      "source": "sources/d6-043.md",
+      "output": "files/d6-043.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-044",
+      "domain": "D6",
+      "format": "md",
+      "title": "OrbitNotify Webhook API v1.0 Error Catalog: 14 Codes with Retry Semantics and cURL Reproducers",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.0",
+      "role": "error_code_catalog",
+      "doc_number": "d6-044",
+      "source": "sources/d6-044.md",
+      "output": "files/d6-044.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-045",
+      "domain": "D6",
+      "format": "md",
+      "title": "OrbitNotify Operations Notes and Release Notes: Delivery SLA, Uptime and Change Policy (v1.0, 2025-03-18)",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v1.0",
+      "role": "operations_release_notes",
+      "doc_number": "d6-045",
+      "source": "sources/d6-045.md",
+      "output": "files/d6-045.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-046",
+      "domain": "D6",
+      "format": "md",
+      "title": "FluxGraph Workflow API v1.0 Reference: Endpoints, Parameters and Error Codes",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.0",
+      "role": "api_reference",
+      "doc_number": "d6-046",
+      "source": "sources/d6-046.md",
+      "output": "files/d6-046.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-047",
+      "domain": "D6",
+      "format": "md",
+      "title": "Designing Reliable Workflows on FluxGraph API v1.0: Limits, Retention and Polling",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.0",
+      "role": "developer_guide",
+      "doc_number": "d6-047",
+      "source": "sources/d6-047.md",
+      "output": "files/d6-047.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-048",
+      "domain": "D6",
+      "format": "md",
+      "title": "FluxGraph Workflow API v1.0 Operations Notes and Availability Report",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "version": "v1.0",
+      "role": "release_notes",
+      "doc_number": "d6-048",
+      "source": "sources/d6-048.md",
+      "output": "files/d6-048.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-049",
+      "domain": "D6",
+      "format": "md",
+      "title": "FluxGraph API v1.0 Node Type Specification: Task, Approval, Branch, Join and Webhook",
+      "sub_domain": "D6.1 API Reference",
+      "version": "v1.0",
+      "role": "node_type_specification",
+      "doc_number": "d6-049",
+      "source": "sources/d6-049.md",
+      "output": "files/d6-049.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d6-050",
+      "domain": "D6",
+      "format": "md",
+      "title": "Getting Started with FluxGraph API v1.0: A Quickstart with Threadwell CLI 1.4.0",
+      "sub_domain": "D6.2 Developer Guides",
+      "version": "v1.0",
+      "role": "quickstart_tutorial",
+      "doc_number": "d6-050",
+      "source": "sources/d6-050.md",
+      "output": "files/d6-050.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-001",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "泓川智能仓储设备股份有限公司2024年年度主要财务数据表（更正版 v1.1）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.1",
+      "role": "annual_financial_data_workbook",
+      "doc_number": "泓年报〔2025〕006号",
+      "source": "sources/d7-001.json",
+      "output": "files/d7-001.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-002",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "泓川智储2024年分季度主要财务数据表（初版 v1.0）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.0",
+      "role": "quarterly_data_workbook_initial",
+      "doc_number": "泓季报〔2025〕002号",
+      "source": "sources/d7-002.json",
+      "output": "files/d7-002.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-003",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "泓川智储2024年主营业务分产品收入成本与产能利用表（更正版 v1.1）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "v1.1",
+      "role": "segment_revenue_cost_table",
+      "doc_number": "泓年报〔2025〕006号-附表3",
+      "source": "sources/d7-003.json",
+      "output": "files/d7-003.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-004",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "泓川智能仓储设备股份有限公司2024年年度报告全文（初版 v1.0，报告编号泓年报〔2025〕006号）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.0",
+      "role": "annual_report_full_text_initial",
+      "doc_number": "d7-004",
+      "source": "sources/d7-004.md",
+      "output": "files/d7-004.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-005",
+      "domain": "D7",
+      "format": "docx",
+      "title": "泓川智能仓储设备股份有限公司2024年年度报告正文暨更正说明（更正版 v1.1）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.1",
+      "role": "annual_report_corrected_with_amendment_note",
+      "doc_number": "d7-005",
+      "source": "sources/d7-005.md",
+      "output": "files/d7-005.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-006",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "曜石新材 2024 年年度报告主要财务报表（v1.0 初版）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.0",
+      "role": "initial_financial_statements",
+      "doc_number": "NBR-2024-OBSD-002",
+      "source": "sources/d7-006.json",
+      "output": "files/d7-006.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-007",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "曜石新材 2024 年年度报告主要财务报表（v1.1 修订版）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.1",
+      "role": "revised_financial_statements",
+      "doc_number": "d7-007",
+      "source": "sources/d7-007.json",
+      "output": "files/d7-007.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-008",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "曜石新材 2024 年分季度收入与分部成本毛利明细表（v1.1）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "v1.1",
+      "role": "segment_cost_worksheet",
+      "doc_number": "NBR-2024-OBSD-SEG-001",
+      "source": "sources/d7-008.json",
+      "output": "files/d7-008.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-009",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "曜石新能源材料股份有限公司 2024 年年度报告（修订版 v1.1）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.1",
+      "role": "annual_report_revised",
+      "doc_number": "d7-009",
+      "source": "sources/d7-009.md",
+      "output": "files/d7-009.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-010",
+      "domain": "D7",
+      "format": "docx",
+      "title": "曜石新材 2024 年度经营分析暨 2025 年度经营计划与预算报告（v1.0）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v1.0",
+      "role": "operating_analysis_and_budget",
+      "doc_number": "d7-010",
+      "source": "sources/d7-010.md",
+      "output": "files/d7-010.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-011",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "栖梧医疗器械股份有限公司2024年度合并及母公司财务报表（v1.0 初版）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.0",
+      "role": "old_annual_financial_statements",
+      "doc_number": "QWMD-AR2024-FS-v1.0",
+      "source": "sources/d7-011.json",
+      "output": "files/d7-011.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-012",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "栖梧医疗器械股份有限公司2024年分季度财务数据表（v1.1 修订口径）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "v1.1",
+      "role": "revised_quarterly_breakdown",
+      "doc_number": "d7-012",
+      "source": "sources/d7-012.json",
+      "output": "files/d7-012.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-013",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "栖梧医疗器械股份有限公司2024年度合并及母公司财务报表（v1.1 修订版）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.1",
+      "role": "revised_annual_financial_statements",
+      "doc_number": "QWMD-FS-2024-V1.1",
+      "source": "sources/d7-013.json",
+      "output": "files/d7-013.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-014",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "栖梧医疗器械股份有限公司2024年年度报告（v1.1 修订版）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "v1.1",
+      "role": "revised_annual_report",
+      "doc_number": "栖梧医械年报2024-v1.1",
+      "source": "sources/d7-014.md",
+      "output": "files/d7-014.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-015",
+      "domain": "D7",
+      "format": "docx",
+      "title": "栖梧医疗器械股份有限公司2024年度经营分析与2025年预算工作底稿（v1.0 初版）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v1.0",
+      "role": "board_analysis_working_draft",
+      "doc_number": "QWMD-BUD-2025-DRAFT-015",
+      "source": "sources/d7-015.md",
+      "output": "files/d7-015.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-016",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "麦岭餐饮连锁集团 2025 年度全面预算报告（初版 v1.0）收入·成本·利润预算表",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v1.0",
+      "role": "initial_budget_workbook",
+      "doc_number": "麦岭预算〔2025〕014号",
+      "source": "sources/d7-016.json",
+      "output": "files/d7-016.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-017",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "麦岭餐饮连锁集团 2025 年度全面预算报告（调整版 v2.0）修订预算表",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v2.0",
+      "role": "revised_budget_workbook",
+      "doc_number": "d7-017",
+      "source": "sources/d7-017.json",
+      "output": "files/d7-017.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-018",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "麦岭餐饮 2025 年度资本性支出与门店开业计划附表（调整版 v2.0）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "v2.0",
+      "role": "capex_schedule_appendix",
+      "doc_number": "麦岭预算〔2025〕014号-附表B",
+      "source": "sources/d7-018.json",
+      "output": "files/d7-018.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-019",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "麦岭餐饮 2025 年度预算调整说明书（初版 v1.0 → 调整版 v2.0）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v2.0",
+      "role": "budget_revision_report",
+      "doc_number": "d7-019",
+      "source": "sources/d7-019.md",
+      "output": "files/d7-019.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-020",
+      "domain": "D7",
+      "format": "docx",
+      "title": "麦岭餐饮 2025 年度预算编制备忘录：经营假设与预算数据接口口径（调整版 v2.0）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "v2.0",
+      "role": "budget_assumptions_memo",
+      "doc_number": "d7-020",
+      "source": "sources/d7-020.md",
+      "output": "files/d7-020.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-021",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "岚桥软件股份有限公司三年财务预测模型（v1.0 初版，岚计〔2025〕第018号配套底稿）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v1.0",
+      "role": "financial_model_v1",
+      "doc_number": "岚计〔2025〕第018号配套底稿",
+      "source": "sources/d7-021.json",
+      "output": "files/d7-021.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-022",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "岚桥软件股份有限公司三年财务预测模型（v2.0 修订版，岚计〔2025〕第021号配套底稿）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v2.0",
+      "role": "financial_model_v2",
+      "doc_number": "岚计〔2025〕第021号配套底稿",
+      "source": "sources/d7-022.json",
+      "output": "files/d7-022.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-023",
+      "domain": "D7",
+      "format": "docx",
+      "title": "岚桥软件商业计划书（v1.0 初版，岚计〔2025〕第018号，2025-06-20）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v1.0",
+      "role": "business_plan_v1",
+      "doc_number": "岚计〔2025〕第018号",
+      "source": "sources/d7-023.md",
+      "output": "files/d7-023.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-024",
+      "domain": "D7",
+      "format": "docx",
+      "title": "岚桥软件商业计划书（v2.0 修订版，岚计〔2025〕第021号，2025-09-15）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "v2.0",
+      "role": "business_plan_v2",
+      "doc_number": "岚计〔2025〕第021号",
+      "source": "sources/d7-024.md",
+      "output": "files/d7-024.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-025",
+      "domain": "D7",
+      "format": "md",
+      "title": "岚桥软件 A 轮投资人常见问题解答（FAQ，v2.0 修订版口径，2025-09）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "v2.0",
+      "role": "investor_faq",
+      "doc_number": "岚计〔2025〕第021号（配套披露文件）",
+      "source": "sources/d7-025.md",
+      "output": "files/d7-025.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-026",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "晶岚封测2024年度主要产品单位成本明细表（2025年发布）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "unit_cost_worksheet",
+      "doc_number": "d7-026",
+      "source": "sources/d7-026.json",
+      "output": "files/d7-026.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-027",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "晶岚封测2024年度良率与产能利用率分析表（2025年发布）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "yield_capacity_analysis_table",
+      "doc_number": "d7-027",
+      "source": "sources/d7-027.json",
+      "output": "files/d7-027.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-028",
+      "domain": "D7",
+      "format": "docx",
+      "title": "晶岚半导体封测股份有限公司2024年年度报告（2025年4月披露版）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "2025",
+      "role": "annual_report",
+      "doc_number": "JLPT-AR-2024",
+      "source": "sources/d7-028.md",
+      "output": "files/d7-028.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-029",
+      "domain": "D7",
+      "format": "docx",
+      "title": "晶岚封测2025年度成本控制与降本商业计划书（2025年发布）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "2025",
+      "role": "cost_budget_plan",
+      "doc_number": "JLPT-BP-2025-01",
+      "source": "sources/d7-029.md",
+      "output": "files/d7-029.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-030",
+      "domain": "D7",
+      "format": "md",
+      "title": "晶岚封测2024年度封测成本分析报告备忘录（报告期2024-01-01至2024-12-31）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "cost_analysis_note",
+      "doc_number": "d7-030",
+      "source": "sources/d7-030.md",
+      "output": "files/d7-030.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-031",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "霜川冷链物流股份有限公司冷链运输线路运价与基础成本参数表（2025年，霜成价〔2025〕第021号）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "price_cost_parameter_table",
+      "doc_number": "霜成价〔2025〕第021号",
+      "source": "sources/d7-031.json",
+      "output": "files/d7-031.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-032",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "霜川冷链2025年月度发运量与收入成本毛利汇总表（云樟—珉溪干线与云樟—青埠支线）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "monthly_volume_revenue_summary",
+      "doc_number": "霜成价〔2025〕第021号（配套汇总表）",
+      "source": "sources/d7-032.json",
+      "output": "files/d7-032.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-033",
+      "domain": "D7",
+      "format": "docx",
+      "title": "云樟—珉溪冷链干线运输单车次成本与毛利分析备忘录（2025年）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "trunkline_cost_analysis_memo",
+      "doc_number": "d7-033",
+      "source": "sources/d7-033.md",
+      "output": "files/d7-033.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-034",
+      "domain": "D7",
+      "format": "docx",
+      "title": "霜川冷链运输服务定价说明与定价政策（2025年版）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "2025",
+      "role": "pricing_policy_statement",
+      "doc_number": "d7-034",
+      "source": "sources/d7-034.md",
+      "output": "files/d7-034.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-035",
+      "domain": "D7",
+      "format": "md",
+      "title": "霜川冷链两条线路成本与毛利测算说明（2025年Markdown底稿）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "2025",
+      "role": "gross_margin_calculation_notes",
+      "doc_number": "d7-035",
+      "source": "sources/d7-035.md",
+      "output": "files/d7-035.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-036",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "曜阳光伏2025年第三季度经营数据表（出货量与收入）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025Q3",
+      "role": "quarterly_data_sheet",
+      "doc_number": "YY-PV-2025-Q3-018",
+      "source": "sources/d7-036.json",
+      "output": "files/d7-036.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-037",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "曜阳光伏2025年第三季度组件价格与成本明细表",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025Q3",
+      "role": "price_cost_table",
+      "doc_number": "报告编号YY-PV-2025-Q3-018",
+      "source": "sources/d7-037.json",
+      "output": "files/d7-037.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-038",
+      "domain": "D7",
+      "format": "docx",
+      "title": "曜阳光伏2025年第三季度经营报告（报告编号YY-PV-2025-Q3-018）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "2025Q3",
+      "role": "quarterly_report",
+      "doc_number": "d7-038",
+      "source": "sources/d7-038.md",
+      "output": "files/d7-038.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-039",
+      "domain": "D7",
+      "format": "docx",
+      "title": "曜阳光伏2025年第三季度财务报表附注",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "2025Q3",
+      "role": "financial_notes",
+      "doc_number": "d7-039",
+      "source": "sources/d7-039.md",
+      "output": "files/d7-039.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-040",
+      "domain": "D7",
+      "format": "md",
+      "title": "曜阳光伏2025Q3成本与费用率分析备忘录",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "2025Q3",
+      "role": "analysis_memo",
+      "doc_number": "YY-PV-2025-Q3-040-MEMO",
+      "source": "sources/d7-040.md",
+      "output": "files/d7-040.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-041",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "鲸汐跨境电子商务股份有限公司2024年度财务数据工作簿（报告编号：鲸析〔2025〕第047号）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "2025",
+      "role": "annual_financial_workbook",
+      "doc_number": "鲸析〔2025〕第047号",
+      "source": "sources/d7-041.json",
+      "output": "files/d7-041.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-042",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "鲸汐跨境2024年度退货率专项分析表",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "returns_analysis_worksheet",
+      "doc_number": "鲸析〔2025〕第047号-附表B",
+      "source": "sources/d7-042.json",
+      "output": "files/d7-042.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-043",
+      "domain": "D7",
+      "format": "xlsx",
+      "title": "鲸汐跨境2024年度获客成本与投放效率分析表",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "marketing_cost_worksheet",
+      "doc_number": "鲸析〔2025〕第047号-附表C",
+      "source": "sources/d7-043.json",
+      "output": "files/d7-043.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-044",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "鲸汐跨境电子商务股份有限公司2024年度经营分析报告",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "2025",
+      "role": "annual_operation_analysis_report",
+      "doc_number": "d7-044",
+      "source": "sources/d7-044.md",
+      "output": "files/d7-044.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-045",
+      "domain": "D7",
+      "format": "md",
+      "title": "鲸汐跨境2025年度经营预算与商业计划备忘录（2025版）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "2025",
+      "role": "budget_planning_memo",
+      "doc_number": "鲸析〔2025〕第047号（预算备忘录关联编号）",
+      "source": "sources/d7-045.md",
+      "output": "files/d7-045.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-046",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "禾杉生物基材料股份有限公司融资商业计划书（2025年）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "2025",
+      "role": "business_plan",
+      "doc_number": "d7-046",
+      "source": "sources/d7-046.md",
+      "output": "files/d7-046.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-047",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "禾杉新材生物基薄膜材料市场与客户分析报告（2025年）",
+      "sub_domain": "D7.3 成本与经营分析",
+      "version": "2025",
+      "role": "market_analysis",
+      "doc_number": "d7-047",
+      "source": "sources/d7-047.md",
+      "output": "files/d7-047.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-048",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "禾杉新材2026—2028年财务预测与投资回收期测算（2025年）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "2025",
+      "role": "financial_forecast",
+      "doc_number": "d7-048",
+      "source": "sources/d7-048.md",
+      "output": "files/d7-048.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-049",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "青竹湖生物基材料产业园一期二期产线投资与产能规划书（2025年）",
+      "sub_domain": "D7.2 预算与商业计划",
+      "version": "2025",
+      "role": "capacity_investment_plan",
+      "doc_number": "d7-049",
+      "source": "sources/d7-049.md",
+      "output": "files/d7-049.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d7-050",
+      "domain": "D7",
+      "format": "pdf",
+      "title": "禾杉新材本轮融资风险披露与财务口径说明文件（2025年）",
+      "sub_domain": "D7.1 上市公司年报",
+      "version": "2025",
+      "role": "risk_disclosure",
+      "doc_number": "d7-050",
+      "source": "sources/d7-050.md",
+      "output": "files/d7-050.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-001",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "云栖智造园开园特别报道：首批 42 家企业入驻、签约投资 68 亿元（2024）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2024",
+      "role": "opening_news_report",
+      "doc_number": "LJ-NEWS-2024-001",
+      "source": "sources/d8-001.md",
+      "output": "files/d8-001.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-002",
+      "domain": "D8",
+      "format": "docx",
+      "title": "云栖智造园入驻企业扶持办法（2025 修订版）政策全文与修订说明",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025",
+      "role": "revised_policy_document",
+      "doc_number": "LJ-JYS-2025-007",
+      "source": "sources/d8-002.md",
+      "output": "files/d8-002.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-003",
+      "domain": "D8",
+      "format": "docx",
+      "title": "云栖智造园 2025 年度发展综述：产值 28.3 亿元、入驻企业 87 家、就业 6400 人",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "annual_review_report",
+      "doc_number": "d8-003",
+      "source": "sources/d8-003.md",
+      "output": "files/d8-003.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-004",
+      "domain": "D8",
+      "format": "md",
+      "title": "一家机器人公司眼中的云栖智造园：溪云机器人入驻一年记（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "industry_blog_post",
+      "doc_number": "d8-004",
+      "source": "sources/d8-004.md",
+      "output": "files/d8-004.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-005",
+      "domain": "D8",
+      "format": "md",
+      "title": "开园前的云栖智造园：2024 原版扶持办法解读与园区探访手记",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2024",
+      "role": "original_policy_snapshot_blog",
+      "doc_number": "d8-005",
+      "source": "sources/d8-005.md",
+      "output": "files/d8-005.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-006",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "星澜智造产业园开园新闻稿（2024年版，含首批36家入驻企业与扶持办法发布通报）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2024",
+      "role": "park_opening_news_release",
+      "doc_number": "XLXW-2024-0418",
+      "source": "sources/d8-006.md",
+      "output": "files/d8-006.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-007",
+      "domain": "D8",
+      "format": "docx",
+      "title": "《星澜新城智能制造产业扶持办法》全文（2024版，设备购置补贴8%、申报门槛3000万元、兑现周期90个工作日）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2024",
+      "role": "original_policy_text",
+      "doc_number": "星澜管发〔2024〕7号",
+      "source": "sources/d8-007.md",
+      "output": "files/d8-007.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-008",
+      "domain": "D8",
+      "format": "docx",
+      "title": "《星澜新城智能制造产业扶持办法》修订版全文（2025年）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025",
+      "role": "revised_policy_text",
+      "doc_number": "星澜管委规〔2025〕2号",
+      "source": "sources/d8-008.md",
+      "output": "files/d8-008.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-009",
+      "domain": "D8",
+      "format": "md",
+      "title": "星澜智造产业园2025年度产业综述：扶持资金增至8500万元、入驻企业达52家与产值就业目标",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "annual_industry_review",
+      "doc_number": "d8-009",
+      "source": "sources/d8-009.md",
+      "output": "files/d8-009.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-010",
+      "domain": "D8",
+      "format": "md",
+      "title": "博客解读：星澜扶持办法2024→2025修订到底改了什么——补贴、门槛与兑现周期逐项对比",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "policy_commentary_blog",
+      "doc_number": "d8-010",
+      "source": "sources/d8-010.md",
+      "output": "files/d8-010.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-011",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "《清河市轨道交通3号线建设方案》（2024版）批复要点报道",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2024",
+      "role": "old_plan_report",
+      "doc_number": "d8-011",
+      "source": "sources/d8-011.md",
+      "output": "files/d8-011.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-012",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "《清河市轨道交通3号线建设方案（调整版）》（2025）批复调整逐项解读",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025",
+      "role": "adjusted_plan_report",
+      "doc_number": "d8-012",
+      "source": "sources/d8-012.md",
+      "output": "files/d8-012.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-013",
+      "domain": "D8",
+      "format": "docx",
+      "title": "清河市轨道交通3号线建设攻坚纪实：11个标段与90天试运行演练",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "news_feature",
+      "doc_number": "d8-013",
+      "source": "sources/d8-013.md",
+      "output": "files/d8-013.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-014",
+      "domain": "D8",
+      "format": "md",
+      "title": "青蓝色的第三条线：清河轨道交通线网迈向91.4公里的城市观察",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "blog_overview",
+      "doc_number": "d8-014",
+      "source": "sources/d8-014.md",
+      "output": "files/d8-014.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-015",
+      "domain": "D8",
+      "format": "md",
+      "title": "12800份问卷里的3号线：公众意见调查中86.4%支持调整方案",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "public_comment_digest",
+      "doc_number": "d8-015",
+      "source": "sources/d8-015.md",
+      "output": "files/d8-015.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-016",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "澜洲国际食品博览会开幕：第三届食博会启幕（初版统计快报，v1.0）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "v1.0",
+      "role": "expo_opening_news_report_v1",
+      "doc_number": "d8-016",
+      "source": "sources/d8-016.md",
+      "output": "files/d8-016.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-017",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "第三届澜洲食博会闭幕成果发布：修订版统计公报（v2.0）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "v2.0",
+      "role": "expo_closing_statistical_bulletin_v2",
+      "doc_number": "d8-017",
+      "source": "sources/d8-017.md",
+      "output": "files/d8-017.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-018",
+      "domain": "D8",
+      "format": "docx",
+      "title": "会展经济促消费：澜洲市会展政策如何托举食博会（v2.0口径）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "v2.0",
+      "role": "policy_and_venue_feature",
+      "doc_number": "d8-018",
+      "source": "sources/d8-018.md",
+      "output": "files/d8-018.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-019",
+      "domain": "D8",
+      "format": "md",
+      "title": "连续三届参展之后：麦禾优选的跨境签约手记（澜洲食博会观察·v2.0）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "v2.0",
+      "role": "exhibitor_interview_blog",
+      "doc_number": "d8-019",
+      "source": "sources/d8-019.md",
+      "output": "files/d8-019.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-020",
+      "domain": "D8",
+      "format": "md",
+      "title": "从快报到公报：澜洲食博会数据复盘（v2.0）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "v2.0",
+      "role": "data_recap_blog",
+      "doc_number": "d8-020",
+      "source": "sources/d8-020.md",
+      "output": "files/d8-020.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-021",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "《青屿文旅小镇建设规划（2024年）》正式发布：总投资6.5亿元、民宿120家",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2024规划版",
+      "role": "policy_release_report_old",
+      "doc_number": "d8-021",
+      "source": "sources/d8-021.md",
+      "output": "files/d8-021.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-022",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "《青屿文旅小镇建设规划（2025年修订版）》发布：投资增至8.2亿元、民宿目标160家",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025修订版",
+      "role": "policy_revision_report_new",
+      "doc_number": "d8-022",
+      "source": "sources/d8-022.md",
+      "output": "files/d8-022.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-023",
+      "domain": "D8",
+      "format": "docx",
+      "title": "青屿文旅小镇2024年度综述：游客38万人次、开业民宿96家、综合收入1.9亿元",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025修订版",
+      "role": "annual_review_report",
+      "doc_number": "d8-023",
+      "source": "sources/d8-023.md",
+      "output": "files/d8-023.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-024",
+      "domain": "D8",
+      "format": "md",
+      "title": "住在沐澜：一个国庆假期的青屿小镇旅居观察（2024规划版背景）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2024规划版",
+      "role": "travel_blog_post",
+      "doc_number": "d8-024",
+      "source": "sources/d8-024.md",
+      "output": "files/d8-024.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-025",
+      "domain": "D8",
+      "format": "md",
+      "title": "青屿文旅小镇滨湖度假区2025年10月1日试运营：修订版规划首个里程碑落地",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025修订版",
+      "role": "grand_opening_news",
+      "doc_number": "d8-025",
+      "source": "sources/d8-025.md",
+      "output": "files/d8-025.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-026",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "南岬新能源产业园一期开园暨12个签约项目落地报道（2025）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "grand_opening_news_report",
+      "doc_number": "d8-026",
+      "source": "sources/d8-026.md",
+      "output": "files/d8-026.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-027",
+      "domain": "D8",
+      "format": "docx",
+      "title": "望海区投资促进局南岬园区招商政策要点说明（2025）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025",
+      "role": "investment_policy_brief",
+      "doc_number": "d8-027",
+      "source": "sources/d8-027.md",
+      "output": "files/d8-027.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-028",
+      "domain": "D8",
+      "format": "md",
+      "title": "南岬园区2025年度招商综述：86亿元投资与150亿元达产产值盘点",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "annual_review_article",
+      "doc_number": "d8-028",
+      "source": "sources/d8-028.md",
+      "output": "files/d8-028.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-029",
+      "domain": "D8",
+      "format": "md",
+      "title": "江雨眠·南岬产业观察：绿电直供65%目标背后的园区逻辑（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "industry_commentary_blog",
+      "doc_number": "d8-029",
+      "source": "sources/d8-029.md",
+      "output": "files/d8-029.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-030",
+      "domain": "D8",
+      "format": "xlsx",
+      "title": "南岬园区2025招商指标数据台账：签约、出租率与满意率（xlsx）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025",
+      "role": "investment_metrics_workbook",
+      "doc_number": "d8-030",
+      "source": "sources/d8-030.json",
+      "output": "files/d8-030.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-031",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "临溪镇东畴农业专业合作社2025年秋收丰收纪实（2025）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "harvest_news_feature",
+      "doc_number": "d8-031",
+      "source": "sources/d8-031.md",
+      "output": "files/d8-031.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-032",
+      "domain": "D8",
+      "format": "docx",
+      "title": "云岭县临溪镇秋粮生产农情简报（2025年丰收季）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025",
+      "role": "county_agriculture_briefing",
+      "doc_number": "云岭农情简报〔2025〕第32期",
+      "source": "sources/d8-032.md",
+      "output": "files/d8-032.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-033",
+      "domain": "D8",
+      "format": "md",
+      "title": "《云岭乡野观察》专栏：东畴合作社丰收年里的乡土账（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "rural_column_blog",
+      "doc_number": "d8-033",
+      "source": "sources/d8-033.md",
+      "output": "files/d8-033.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-034",
+      "domain": "D8",
+      "format": "md",
+      "title": "临溪晚粳稻绿色高产技术年度综述（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "farm_technology_review",
+      "doc_number": "d8-034",
+      "source": "sources/d8-034.md",
+      "output": "files/d8-034.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-035",
+      "domain": "D8",
+      "format": "xlsx",
+      "title": "东畴农业专业合作社2025年度生产统计表",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "cooperative_statistical_table",
+      "doc_number": "d8-035",
+      "source": "sources/d8-035.json",
+      "output": "files/d8-035.xlsx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-036",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "第三届沧屿数字经济峰会开幕：8600人参会、集中签约218.6亿元（2025）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "opening_day_news_report",
+      "doc_number": "d8-036",
+      "source": "sources/d8-036.md",
+      "output": "files/d8-036.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-037",
+      "domain": "D8",
+      "format": "docx",
+      "title": "分论坛观察：从智能制造到数字人才——沧屿数峰会六场分论坛全记录（2025）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "subforum_feature_article",
+      "doc_number": "d8-037",
+      "source": "sources/d8-037.md",
+      "output": "files/d8-037.docx",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-038",
+      "domain": "D8",
+      "format": "md",
+      "title": "沧屿数字经济峰会闭幕综述：签约额同比增长24.1%、新增就业岗位8600个（2025）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "closing_review_news",
+      "doc_number": "d8-038",
+      "source": "sources/d8-038.md",
+      "output": "files/d8-038.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-039",
+      "domain": "D8",
+      "format": "md",
+      "title": "一位参会者的峰会体验手记：接驳、问卷与满意率94.6%背后的会务细节（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "logistics_service_blog",
+      "doc_number": "d8-039",
+      "source": "sources/d8-039.md",
+      "output": "files/d8-039.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-040",
+      "domain": "D8",
+      "format": "md",
+      "title": "《沧屿数字经济发展白皮书（2025）》要点速读：产值486亿元、就业7.4万人（2025）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025",
+      "role": "white_paper_digest_blog",
+      "doc_number": "d8-040",
+      "source": "sources/d8-040.md",
+      "output": "files/d8-040.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-041",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "云州博物馆‘汐光遗珍——湖底沉船出水文物特展’开幕新闻通稿（2025）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "press_release",
+      "doc_number": "d8-041",
+      "source": "sources/d8-041.md",
+      "output": "files/d8-041.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-042",
+      "domain": "D8",
+      "format": "md",
+      "title": "云州博物馆特展参观预约公告与限流管理措施（2025）",
+      "sub_domain": "D8.2 政策与园区报道",
+      "version": "2025",
+      "role": "visit_notice",
+      "doc_number": "d8-042",
+      "source": "sources/d8-042.md",
+      "output": "files/d8-042.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-043",
+      "domain": "D8",
+      "format": "md",
+      "title": "云州博物馆‘汐光遗珍’特展运营半程数据综述（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "annual_review",
+      "doc_number": "d8-043",
+      "source": "sources/d8-043.md",
+      "output": "files/d8-043.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-044",
+      "domain": "D8",
+      "format": "md",
+      "title": "云州博物馆'汐光遗珍'特展讲解场次排期与讲解服务说明（2025）",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "tour_schedule",
+      "doc_number": "d8-044",
+      "source": "sources/d8-044.md",
+      "output": "files/d8-044.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-045",
+      "domain": "D8",
+      "format": "md",
+      "title": "《一件文物讲一段航程》：专访云州博物馆馆长程叙白与讲解员阮眠舟（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "interview_article",
+      "doc_number": "d8-045",
+      "source": "sources/d8-045.md",
+      "output": "files/d8-045.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-046",
+      "domain": "D8",
+      "format": "pdf",
+      "title": "2025滨川国际马拉松赛官方赛事公告",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "official_race_announcement",
+      "doc_number": "d8-046",
+      "source": "sources/d8-046.md",
+      "output": "files/d8-046.pdf",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-047",
+      "domain": "D8",
+      "format": "md",
+      "title": "滨川马拉松赛况报道：28000人穿越望江大道，祁慕野2小时14分36秒夺冠",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "news_race_report",
+      "doc_number": "d8-047",
+      "source": "sources/d8-047.md",
+      "output": "files/d8-047.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-048",
+      "domain": "D8",
+      "format": "md",
+      "title": "2025滨川国际马拉松赛后满意度调查报告摘要",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "version": "2025",
+      "role": "post_race_survey_summary",
+      "doc_number": "d8-048",
+      "source": "sources/d8-048.md",
+      "output": "files/d8-048.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-049",
+      "domain": "D8",
+      "format": "md",
+      "title": "冠军是怎样炼成的：祁慕野与滨川马拉松的12周备战手记（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "champion_feature_blog",
+      "doc_number": "d8-049",
+      "source": "sources/d8-049.md",
+      "output": "files/d8-049.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "d8-050",
+      "domain": "D8",
+      "format": "md",
+      "title": "我在滨川马拉松做志愿者：3600人服务配比背后的现场笔记（2025）",
+      "sub_domain": "D8.3 科技文化博客",
+      "version": "2025",
+      "role": "volunteer_experience_blog",
+      "doc_number": "d8-050",
+      "source": "sources/d8-050.md",
+      "output": "files/d8-050.md",
+      "l_primary": "L1",
+      "l_layers": [
+        "L1",
+        "L2",
+        "L3"
+      ]
+    }
+  ]
+}

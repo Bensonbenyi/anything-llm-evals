@@ -1,0 +1,581 @@
+{
+  "cluster_id": "D3-c8",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "安泽堂健康科技有限公司",
+      "short_name": "安泽堂",
+      "english_name": "Anzetang Health Technology Co., Ltd.",
+      "legal_name": "安泽堂健康科技有限公司",
+      "aliases": [
+        "安泽堂健康",
+        "Anzetang"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "简介": "虚构的二类医疗器械生产企业，专注于物理治疗类贴敷产品",
+        "注册地址": "清云市澜山医疗器械产业园博望三路18号",
+        "成立时间": "2011-06-20",
+        "生产许可": "医疗器械生产许可证编号：清药监械生产许20210056号（虚构）",
+        "质量体系": "通过ISO 13485质量管理体系认证（虚构描述）",
+        "业务板块": [
+          "远红外理疗贴系列",
+          "热敷贴系列",
+          "运动康复贴系列",
+          "售后与随访服务部"
+        ],
+        "企业理念": "物理温热疗法与居家康复管理相结合",
+        "免责声明要点": "全部对外文档均载明：本文档仅为产品信息介绍，不构成医疗建议；使用前请咨询医师或药师"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "温岚远红外理疗贴",
+      "short_name": "温岚理疗贴",
+      "english_name": "Wenlan Far-Infrared Therapy Patch",
+      "legal_name": "",
+      "aliases": [
+        "温岚",
+        "温岚远红外贴",
+        "型号WL-450"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "产品类别": "二类医疗器械（物理治疗类贴敷产品，虚构注册分类）",
+        "注册证编号": "清械注准20232140087（虚构）",
+        "结构组成": [
+          "医用无纺布背衬层",
+          "远红外陶瓷粉涂层",
+          "医用压敏胶层",
+          "聚乙烯防粘隔离膜"
+        ],
+        "适用范围": "促进局部血液循环、缓解肌肉劳损引起的酸胀与颈肩腰腿的慢性软组织疼痛的辅助理疗",
+        "用法要点": [
+          "清洁并干燥贴敷部位皮肤",
+          "沿易撕口撕开包装取出贴片",
+          "贴敷于疼痛部位并轻压抚平",
+          "单次贴敷不超过8小时",
+          "每日1-2次，贴敷间隔至少2小时"
+        ],
+        "禁忌": [
+          "皮肤破损、溃烂、感染处禁用",
+          "急性扭伤肿胀期（48小时内）禁用",
+          "对产品材料过敏者禁用",
+          "孕妇腹部及腰骶部禁用",
+          "感觉障碍与局部血循环障碍者慎用"
+        ],
+        "注意事项": [
+          "贴敷后出现明显红肿瘙痒应立即取下并咨询医师",
+          "不建议儿童在无监护情况下使用",
+          "勿在同一部位连续贴敷"
+        ],
+        "不良反应记录要点": "偶见局部轻度红斑与温热感增强，停用后多可自行消退",
+        "储存条件": "密封，置阴凉干燥处，避免阳光直射",
+        "声明": "本文档不构成用药建议"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "顾沛岚",
+      "short_name": "顾沛岚",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "顾工"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "安泽堂健康科技有限公司研发部技术负责人",
+        "小传": "生物医学工程专业背景，主持温岚远红外理疗贴的涂层配方与临床前评价工作",
+        "职责": [
+          "产品技术要求制定",
+          "型式检验对接",
+          "说明书技术内容审核"
+        ],
+        "章节主题": [
+          "远红外陶瓷粉的波长设计思路",
+          "贴敷时长的确定依据",
+          "温热感与安全性的平衡"
+        ],
+        "引语主题": "温热理疗的核心是把控剂量与时间，而非追求温度越高越好"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "祁若衡",
+      "short_name": "祁若衡",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "祁医生"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "清云市澜山康复医院康复医学科主治医师（虚构机构）",
+        "小传": "从事慢性软组织疼痛康复十余年，参与温岚理疗贴的用户随访方案设计",
+        "章节主题": [
+          "慢性颈肩腰腿痛的家庭辅助理疗路径",
+          "何时应就医而非依赖贴敷",
+          "过敏与皮肤不良反应的识别与处理"
+        ],
+        "引语主题": "理疗贴是辅助手段，持续加重的疼痛必须及时就诊"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "清云市澜山医疗器械产业园",
+      "short_name": "澜山园区",
+      "english_name": "Lanshan Medical Device Industrial Park",
+      "legal_name": "",
+      "aliases": [
+        "澜山产业园"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "简介": "虚构的医疗器械产业集聚园区，安泽堂生产注册地所在",
+        "位置要点": [
+          "清云市西南部",
+          "博望路与澜溪大道交汇片区"
+        ],
+        "园区配套": [
+          "共享检验检测中心",
+          "灭菌与包装车间",
+          "医疗器械审评辅导站"
+        ],
+        "产业活动": "园区每年举办物理治疗器械质量与合规交流会"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "温岚远红外理疗贴用户随访观察总结",
+      "short_name": "随访观察总结",
+      "english_name": "User Follow-up Observation Summary of Wenlan Far-Infrared Therapy Patch",
+      "legal_name": "",
+      "aliases": [
+        "随访总结",
+        "观察总结报告"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "文档性质": "企业内部随访观察资料整理（虚构），非注册临床试验报告",
+        "观察设计要点": [
+          "单组自身对照",
+          "主要观察项：疼痛酸胀缓解的自评",
+          "次要观察项：皮肤耐受性",
+          "随访节点：第3、7、14天"
+        ],
+        "论证结构": [
+          "背景与目的",
+          "观察对象与方法",
+          "结果",
+          "耐受性与不良反应",
+          "结论与局限"
+        ],
+        "结论要点": "辅助缓解满意度较高，皮肤耐受性良好，样本量有限结论需谨慎",
+        "声明": "本文不构成用药建议"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "注册证编号（虚构）",
+      "value": "清械注准20232140087",
+      "unit": "",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "型号",
+      "value": "WL-450",
+      "unit": "",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "单贴规格",
+      "value": 90,
+      "unit": "mm × 70 mm",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "单次贴敷时长上限",
+      "value": 8,
+      "unit": "小时",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "每日贴敷次数上限",
+      "value": 2,
+      "unit": "次",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "两次贴敷最小间隔",
+      "value": 2,
+      "unit": "小时",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "每日累计贴敷时长上限（按每日2次×8小时）",
+      "value": 16,
+      "unit": "小时",
+      "source_doc": "d3-036",
+      "derived_from": "2 × 8 = 16"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "远红外波长范围",
+      "value": "8–15",
+      "unit": "μm",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "包装规格",
+      "value": 6,
+      "unit": "贴/盒",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "建议单疗程贴敷天数",
+      "value": 7,
+      "unit": "天",
+      "source_doc": "d3-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "单疗程所需贴数（每日2次×7天）",
+      "value": 14,
+      "unit": "贴",
+      "source_doc": "d3-037",
+      "derived_from": "2 × 7 = 14"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "单疗程所需盒数（14贴÷6贴/盒，向上取整）",
+      "value": 3,
+      "unit": "盒",
+      "source_doc": "d3-037",
+      "derived_from": "ceil(14 / 6) = 3"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "急性扭伤禁用期",
+      "value": 48,
+      "unit": "小时",
+      "source_doc": "d3-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "安泽堂健康科技有限公司",
+      "predicate": "成立日期",
+      "value": "2011-06-20",
+      "unit": "",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "注册批准日期",
+      "value": "2023-09-05",
+      "unit": "",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "说明书生效日期",
+      "value": "2024-03-01",
+      "unit": "",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "注册证有效期至",
+      "value": "2028-09-04",
+      "unit": "",
+      "source_doc": "d3-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "入组观察人数",
+      "value": 240,
+      "unit": "人",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "完成14天随访人数",
+      "value": 228,
+      "unit": "人",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "随访完成率",
+      "value": 95.0,
+      "unit": "%",
+      "source_doc": "d3-038",
+      "derived_from": "228 / 240 * 100 = 95.0%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "第14天自评酸胀缓解人数",
+      "value": 187,
+      "unit": "人",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "第14天自评缓解比例",
+      "value": 82.0,
+      "unit": "%",
+      "source_doc": "d3-038",
+      "derived_from": "187 / 228 * 100 = 82.0%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "报告局部轻度红斑人数",
+      "value": 12,
+      "unit": "人",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "局部轻度红斑发生率",
+      "value": 5.3,
+      "unit": "%",
+      "source_doc": "d3-038",
+      "derived_from": "12 / 228 * 100 = 5.3%"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "第3天随访节点",
+      "value": 3,
+      "unit": "天",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "第7天随访节点",
+      "value": 7,
+      "unit": "天",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "第14天随访节点",
+      "value": 14,
+      "unit": "天",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "观察起始日期",
+      "value": "2024-05-08",
+      "unit": "",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "观察结束日期",
+      "value": "2024-08-16",
+      "unit": "",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "观察参与者最小年龄",
+      "value": 18,
+      "unit": "岁",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "温岚远红外理疗贴随访观察",
+      "predicate": "观察参与者最大年龄",
+      "value": 71,
+      "unit": "岁",
+      "source_doc": "d3-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "祁若衡",
+      "predicate": "康复医学科从业年限",
+      "value": 11,
+      "unit": "年",
+      "source_doc": "d3-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "安泽堂健康科技有限公司",
+      "predicate": "2024年度售后随访来电记录数",
+      "value": 1360,
+      "unit": "次",
+      "source_doc": "d3-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "安泽堂健康科技有限公司",
+      "predicate": "2024年度皮肤不适类来电数",
+      "value": 96,
+      "unit": "次",
+      "source_doc": "d3-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "安泽堂健康科技有限公司",
+      "predicate": "皮肤不适类来电占比",
+      "value": 7.1,
+      "unit": "%",
+      "source_doc": "d3-040",
+      "derived_from": "96 / 1360 * 100 = 7.1%"
+    },
+    {
+      "fact_id": "F36",
+      "subject": "安泽堂健康科技有限公司",
+      "predicate": "2024年度产品使用方法咨询来电数",
+      "value": 742,
+      "unit": "次",
+      "source_doc": "d3-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "安泽堂健康科技有限公司",
+      "predicate": "2024年度其他类来电数",
+      "value": 522,
+      "unit": "次",
+      "source_doc": "d3-040",
+      "derived_from": "1360 - 96 - 742 = 522"
+    },
+    {
+      "fact_id": "F38",
+      "subject": "安泽堂健康科技有限公司",
+      "predicate": "2024年度售后随访满意度",
+      "value": 93.5,
+      "unit": "%",
+      "source_doc": "d3-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F39",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "产品服务热线",
+      "value": "400-900-5218.example",
+      "unit": "",
+      "source_doc": "d3-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F40",
+      "subject": "温岚远红外理疗贴",
+      "predicate": "产品代码",
+      "value": "AZT-WL-2023-450",
+      "unit": "",
+      "source_doc": "d3-040",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d3-036",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "medical_device_instruction_leaflet"
+    },
+    {
+      "doc_id": "d3-037",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "usage_guide_faq"
+    },
+    {
+      "doc_id": "d3-038",
+      "format": "md",
+      "version": "v1.0",
+      "role": "observation_summary_report"
+    },
+    {
+      "doc_id": "d3-039",
+      "format": "md",
+      "version": "v1.0",
+      "role": "clinician_education_article"
+    },
+    {
+      "doc_id": "d3-040",
+      "format": "xlsx",
+      "version": "v1.0",
+      "role": "after_sales_statistics_table"
+    }
+  ]
+}

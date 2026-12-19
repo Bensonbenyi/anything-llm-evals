@@ -1,0 +1,467 @@
+{
+  "cluster_id": "D3-c3",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "云溪制药有限公司",
+      "short_name": "云溪制药",
+      "english_name": "Yunxi Pharmaceutical Co., Ltd.",
+      "legal_name": "云溪制药有限公司",
+      "aliases": [
+        "云溪"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "成立年份": "2004年",
+        "注册地": "虚构清源市高新技术产业园",
+        "生产范围": "口服固体制剂（肠溶胶囊、片剂）",
+        "质量体系": "符合药品生产质量管理规范（GMP）要求",
+        "联系邮箱": "medinfo@yunxipharma.example",
+        "本簇负责产品": "诺特拉唑肠溶胶囊"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "drug",
+      "canonical_name": "诺特拉唑肠溶胶囊",
+      "short_name": "诺特拉唑",
+      "english_name": "Notelrazole Enteric Capsules",
+      "legal_name": "",
+      "aliases": [
+        "胃宁泰",
+        "诺特拉唑钠",
+        "Nuotelazuo Changrong Jiaonang",
+        "国药准字H20250876"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "药物分类": "胃酸抑制剂（质子泵抑制剂类，肠溶胶囊剂型）",
+        "适应症要点": [
+          "反流性食管炎的短期治疗",
+          "十二指肠溃疡的短期治疗",
+          "联合抗菌方案用于幽门螺杆菌相关溃疡的根除治疗"
+        ],
+        "规格": "每粒含诺特拉唑钠 10mg（以诺特拉唑计）",
+        "用法要点": [
+          "晨起空腹整粒吞服",
+          "不得掰开、咀嚼或碾碎",
+          "疗程按适应症为 4–8 周"
+        ],
+        "禁忌要点": [
+          "对诺特拉唑或任一辅料过敏者",
+          "v2.0 起新增：妊娠期禁用"
+        ],
+        "相互作用要点": [
+          "避免与含艾力沙坦的产品合用",
+          "与氯吡格雷的相互作用警示在 v2.0 说明书新增",
+          "与酮康唑、伊曲康唑等需胃酸吸收药物合用可能降低其吸收"
+        ],
+        "常见不良反应": [
+          "头痛",
+          "腹泻",
+          "恶心",
+          "腹痛"
+        ],
+        "上市时间": "2025-03-15"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "沈知渝",
+      "short_name": "沈知渝医师",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "临床药理学负责人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "云溪制药临床药理学负责人",
+        "职责": "主持诺特拉唑药物相互作用研究与说明书修订论证",
+        "小传要点": [
+          "临床药理学专业背景",
+          "主导药物相互作用交叉试验设计",
+          "在说明书 v2.0 修订中提出氯吡格雷合用警示与妊娠期禁忌建议"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "work",
+      "canonical_name": "诺特拉唑药物相互作用与剂量安全性评估报告",
+      "short_name": "安全性评估报告",
+      "english_name": "Notelrazole Drug-Interaction and Dose Safety Assessment Report",
+      "legal_name": "",
+      "aliases": [
+        "评估报告",
+        "报告编号YX-NZ-2025-014"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "结构要点": [
+          "第一章 评估背景与依据",
+          "第二章 相互作用试验方法（开放交叉设计）",
+          "第三章 剂量与年龄分层分析",
+          "第四章 妊娠期暴露数据分析",
+          "第五章 说明书修订建议",
+          "附录 相互作用一览表"
+        ],
+        "结论要点": [
+          "支持将氯吡格雷警示写入 v2.0 说明书",
+          "支持妊娠期禁用条款",
+          "维持 10mg 单剂量上限的老年人推荐"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "每粒含诺特拉唑钠（以诺特拉唑计）",
+      "value": 10,
+      "unit": "mg",
+      "source_doc": "d3-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "成人反流性食管炎常用剂量（每日一次）",
+      "value": 10,
+      "unit": "mg",
+      "source_doc": "d3-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "十二指肠溃疡疗程",
+      "value": 4,
+      "unit": "周",
+      "source_doc": "d3-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "反流性食管炎最长疗程",
+      "value": 8,
+      "unit": "周",
+      "source_doc": "d3-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "v1.0 说明书推荐每日最大剂量",
+      "value": 20,
+      "unit": "mg",
+      "source_doc": "d3-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "v2.0 说明书每日最大剂量（下调）",
+      "value": 10,
+      "unit": "mg",
+      "source_doc": "d3-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "每日最大剂量降幅",
+      "value": 50,
+      "unit": "%",
+      "source_doc": "d3-011",
+      "derived_from": "(20 - 10) / 20 * 100 = 50%"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "v2.0 儿童适用年龄下限",
+      "value": 12,
+      "unit": "岁",
+      "source_doc": "d3-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "12–17 岁青少年每日剂量上限",
+      "value": 10,
+      "unit": "mg",
+      "source_doc": "d3-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "65 岁及以上老年人推荐每日剂量",
+      "value": 10,
+      "unit": "mg",
+      "source_doc": "d3-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "血药浓度达峰时间",
+      "value": 3.5,
+      "unit": "小时",
+      "source_doc": "d3-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "消除半衰期",
+      "value": 1.8,
+      "unit": "小时",
+      "source_doc": "d3-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "绝对生物利用度",
+      "value": 64,
+      "unit": "%",
+      "source_doc": "d3-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "与氯吡格雷合用时氯吡格雷活性代谢物暴露量下降幅度",
+      "value": 42,
+      "unit": "%",
+      "source_doc": "d3-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "相互作用交叉试验受试者人数",
+      "value": 36,
+      "unit": "人",
+      "source_doc": "d3-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "不良反应监测累计报告例数（截至 2025-09-30）",
+      "value": 214,
+      "unit": "例",
+      "source_doc": "d3-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "头痛报告例数",
+      "value": 68,
+      "unit": "例",
+      "source_doc": "d3-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "腹泻报告例数",
+      "value": 53,
+      "unit": "例",
+      "source_doc": "d3-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "恶心报告例数",
+      "value": 41,
+      "unit": "例",
+      "source_doc": "d3-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "腹痛报告例数",
+      "value": 29,
+      "unit": "例",
+      "source_doc": "d3-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "其余不良反应合计",
+      "value": 23,
+      "unit": "例",
+      "source_doc": "d3-015",
+      "derived_from": "214 - 68 - 53 - 41 - 29 = 23"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "头痛占不良反应报告比例",
+      "value": 31.8,
+      "unit": "%",
+      "source_doc": "d3-015",
+      "derived_from": "68 / 214 * 100 = 31.8%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "腹泻占不良反应报告比例",
+      "value": 24.8,
+      "unit": "%",
+      "source_doc": "d3-015",
+      "derived_from": "53 / 214 * 100 = 24.8%"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "严重不良反应报告例数",
+      "value": 6,
+      "unit": "例",
+      "source_doc": "d3-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "严重不良反应占报告比例",
+      "value": 2.8,
+      "unit": "%",
+      "source_doc": "d3-015",
+      "derived_from": "6 / 214 * 100 = 2.8%"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "药品上市许可获批日期",
+      "value": "2025-03-15",
+      "unit": "",
+      "source_doc": "d3-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "说明书 v2.0 修订生效日期",
+      "value": "2025-10-20",
+      "unit": "",
+      "source_doc": "d3-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "诺特拉唑药物相互作用与剂量安全性评估报告",
+      "predicate": "评估报告定稿日期",
+      "value": "2025-08-30",
+      "unit": "",
+      "source_doc": "d3-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "整粒吞服失败（掰开服用）时生物利用度下降幅度",
+      "value": 55,
+      "unit": "%",
+      "source_doc": "d3-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "不良反应监测覆盖例数（用药人次）",
+      "value": 15600,
+      "unit": "人次",
+      "source_doc": "d3-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "不良反应报告发生率",
+      "value": 1.4,
+      "unit": "%",
+      "source_doc": "d3-015",
+      "derived_from": "214 / 15600 * 100 = 1.4%"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "每日最大剂量",
+      "old_value": "20mg（每日一次，可用于重度反流性食管炎起始治疗）",
+      "new_value": "10mg（每日一次，所有适应症统一剂量，不再推荐 20mg）"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "禁忌",
+      "old_value": "对诺特拉唑或任一辅料过敏者禁用",
+      "new_value": "对诺特拉唑或任一辅料过敏者禁用；新增妊娠期禁用条款"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "药物相互作用表",
+      "old_value": "仅列出酮康唑、伊曲康唑等需胃酸吸收药物的相互作用提示",
+      "new_value": "新增氯吡格雷相互作用警示（活性代谢物暴露量下降约 42%，不建议常规合用）及含艾力沙坦产品避免合用条目"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "特殊人群用药",
+      "old_value": "老年人无需剂量调整；儿童用药安全性尚未确立",
+      "new_value": "老年人维持 10mg 推荐剂量；新增 12–17 岁青少年可使用、上限 10mg 的限定条款"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d3-011",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "prescription_insert_revised"
+    },
+    {
+      "doc_id": "d3-012",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "prescription_insert_original"
+    },
+    {
+      "doc_id": "d3-013",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "pediatric_medication_guide"
+    },
+    {
+      "doc_id": "d3-014",
+      "format": "md",
+      "version": "v2.0",
+      "role": "interaction_reference_table"
+    },
+    {
+      "doc_id": "d3-015",
+      "format": "xlsx",
+      "version": "v1.0",
+      "role": "adverse_event_summary"
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "title": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+  "subtitle": "虚构声明：This workbook is fictional corpus content for RAG evaluation only. 本文件为虚构语料，仅用于 RAG 评测，不构成任何运维或采购建议。",
+  "version": "v2.0",
+  "publisher": "d6-010",
+  "sheets": [
+    {
+      "name": "Service Overview",
+      "headers": [
+        "Item",
+        "Version",
+        "Value",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Service name",
+          "n/a",
+          "QuartzQueue",
+          "Managed message queue operated by Nexafrost Systems Ltd."
+        ],
+        [
+          "Runbook doc_id",
+          "n/a",
+          "d6-010",
+          "Operations runbook and conformance checklist"
+        ],
+        [
+          "Runbook version",
+          "n/a",
+          "v2.0",
+          "Aligned to QuartzQueue REST API v2.0"
+        ],
+        [
+          "API portal",
+          "n/a",
+          "https://api.quartzqueue.example",
+          "Fictional domain, used only for RAG evaluation"
+        ],
+        [
+          "Support contact",
+          "n/a",
+          "support@quartzqueue.example",
+          "Primary escalation channel for on-call engineers"
+        ],
+        [
+          "Delivery guarantee",
+          "v2.0",
+          "At-least-once delivery",
+          "Ordering per partition key; idempotency keys supported on publish"
+        ],
+        [
+          "Max message body size",
+          "v2.0",
+          "256 KiB",
+          "Publish requests above this size are rejected"
+        ],
+        [
+          "Max message retention",
+          "v2.0",
+          "7 days",
+          "Unacknowledged messages expire after the retention window"
+        ],
+        [
+          "Documented error codes",
+          "v2.0",
+          "9 codes",
+          "See d6-006 reference for the full v2.0 error table"
+        ],
+        [
+          "Disclaimer",
+          "n/a",
+          "Fictional corpus for RAG evaluation only",
+          "本工作簿为虚构语料，仅用于 RAG 评测，不构成任何建议"
+        ]
+      ]
+    },
+    {
+      "name": "On-Call Contacts",
+      "headers": [
+        "Role",
+        "Name",
+        "Responsibility",
+        "Escalation Path"
+      ],
+      "rows": [
+        [
+          "Developer Advocate",
+          "Marla Devane",
+          "Runs quarterly developer webinar; maintains curated error-code reference; authored the v3.0 migration guide and FAQ",
+          "First contact for customer-facing API migration questions"
+        ],
+        [
+          "On-Call Primary",
+          "Duty rotation (Nexafrost Systems Ltd.)",
+          "Triage 5xx spikes and rate-limit alerts on QuartzQueue REST API v2.0",
+          "Escalate to secondary after 15 minutes of unresolved 5xx"
+        ],
+        [
+          "On-Call Secondary",
+          "Duty rotation (Nexafrost Systems Ltd.)",
+          "Owns incident response playbook execution",
+          "Escalate to vendor management for customer-impacting outages"
+        ],
+        [
+          "Deprecation Owner",
+          "Duty rotation (Nexafrost Systems Ltd.)",
+          "Tracks v2.0 deprecation timeline towards v3.0",
+          "Coordinates with Marla Devane on FAQ updates"
+        ]
+      ]
+    },
+    {
+      "name": "API Health Checks",
+      "headers": [
+        "Check",
+        "Version",
+        "Method / Endpoint",
+        "Expected Result"
+      ],
+      "rows": [
+        [
+          "Topic creation",
+          "v2.0",
+          "POST /v2/topics",
+          "201 with topic_id in response body"
+        ],
+        [
+          "Topic detail read",
+          "v2.0",
+          "GET /v2/topics/{topic_id}",
+          "200 with topic_name metadata"
+        ],
+        [
+          "Publish message",
+          "v2.0",
+          "POST /v2/topics/{topic_id}/messages",
+          "201 with msg_body accepted up to 256 KiB"
+        ],
+        [
+          "Poll messages",
+          "v2.0",
+          "GET /v2/topics/{topic_id}/messages",
+          "200 with offset/limit pagination, default limit 50, max limit 200"
+        ],
+        [
+          "Acknowledge message",
+          "v2.0",
+          "DELETE /v2/messages/{message_id}",
+          "204 on successful acknowledgement"
+        ],
+        [
+          "Auth rejection",
+          "v2.0",
+          "Any endpoint without X-Api-Key",
+          "401 for missing or invalid static API key"
+        ],
+        [
+          "Scope rejection",
+          "v2.0",
+          "Valid key, restricted resource",
+          "403 when key lacks permission for the resource"
+        ],
+        [
+          "Not found",
+          "v2.0",
+          "Unknown topic or message",
+          "404 when topic or message not found"
+        ],
+        [
+          "Rate limit guard",
+          "v2.0",
+          "Sustained load above 600 requests/minute per API key",
+          "429 when rate limit exceeded"
+        ],
+        [
+          "5xx triage",
+          "v2.0",
+          "Internal service error",
+          "Client should retry with backoff; on-call logs cluster and inspects recent deploys"
+        ],
+        [
+          "Error code coverage",
+          "v2.0",
+          "Curated reference table",
+          "9 codes documented in v2.0; clients should map all 9 in monitoring dashboards"
+        ]
+      ]
+    },
+    {
+      "name": "Rate Limit Monitoring",
+      "headers": [
+        "Metric",
+        "Version",
+        "Target / Threshold",
+        "Alert Action"
+      ],
+      "rows": [
+        [
+          "Rate limit per key",
+          "v2.0",
+          "600 requests/minute",
+          "Alert at 90% sustained usage for 5 minutes"
+        ],
+        [
+          "Compliance target",
+          "v2.0",
+          "99.9% of requests within rate limit",
+          "Page on-call if compliance drops below 99.9% for 10 minutes"
+        ],
+        [
+          "Default page size",
+          "v2.0",
+          "50 items (limit parameter)",
+          "Watch for clients requesting limit values above default"
+        ],
+        [
+          "Max page size",
+          "v2.0",
+          "200 items",
+          "Reject and log any limit value above 200"
+        ],
+        [
+          "Retry budget",
+          "v2.0",
+          "Default retry count 3 retries",
+          "Flag clients whose backoff loops exceed 3 retries on 5xx"
+        ],
+        [
+          "429 handling",
+          "v2.0",
+          "HTTP 429 on exceed",
+          "Verify clients back off; v2.0 does not emit Retry-After header"
+        ],
+        [
+          "Dashboard note",
+          "v2.0",
+          "Per-key aggregation",
+          "Aggregate 429 counts by API key; investigate top offenders weekly"
+        ]
+      ]
+    },
+    {
+      "name": "Conformance Checklist",
+      "headers": [
+        "Case ID",
+        "Area",
+        "Expected Behavior",
+        "Status at v3.0 GA"
+      ],
+      "rows": [
+        [
+          "TC-01",
+          "Auth",
+          "Static API key via X-Api-Key accepted",
+          "Pass"
+        ],
+        [
+          "TC-02",
+          "Auth",
+          "401 on missing or invalid key",
+          "Pass"
+        ],
+        [
+          "TC-03",
+          "Auth",
+          "403 on valid key without permission",
+          "Pass"
+        ],
+        [
+          "TC-04",
+          "Topics",
+          "POST /v2/topics creates topic",
+          "Pass"
+        ],
+        [
+          "TC-05",
+          "Topics",
+          "GET /v2/topics/{topic_id} returns details",
+          "Pass"
+        ],
+        [
+          "TC-06",
+          "Publish",
+          "POST /v2/topics/{topic_id}/messages accepts msg_body",
+          "Pass"
+        ],
+        [
+          "TC-07",
+          "Publish",
+          "Body above 256 KiB rejected",
+          "Pass"
+        ],
+        [
+          "TC-08",
+          "Publish",
+          "Idempotency key deduplicates within 7 days retention",
+          "Pass"
+        ],
+        [
+          "TC-09",
+          "Consume",
+          "GET /v2/topics/{topic_id}/messages polls messages",
+          "Pass"
+        ],
+        [
+          "TC-10",
+          "Consume",
+          "offset/limit pagination, default limit 50",
+          "Pass"
+        ],
+        [
+          "TC-11",
+          "Consume",
+          "Max limit 200 enforced",
+          "Pass"
+        ],
+        [
+          "TC-12",
+          "Ack",
+          "DELETE /v2/messages/{message_id} acknowledges",
+          "Pass"
+        ],
+        [
+          "TC-13",
+          "Retries",
+          "Default retry count is 3 retries",
+          "Pass"
+        ],
+        [
+          "TC-14",
+          "Rate limit",
+          "600 requests/minute per API key enforced",
+          "Pass"
+        ],
+        [
+          "TC-15",
+          "Rate limit",
+          "429 returned on exceed",
+          "Pass"
+        ],
+        [
+          "TC-16",
+          "Errors",
+          "All 9 documented codes returned with correct semantics",
+          "Pass"
+        ],
+        [
+          "TC-17",
+          "Ordering",
+          "Ordering per partition key preserved",
+          "Pass"
+        ],
+        [
+          "TC-18",
+          "Retention",
+          "Messages expire after 7 days",
+          "Pass"
+        ],
+        [
+          "TC-19",
+          "Field names",
+          "retry_max honored on publish",
+          "Pass"
+        ],
+        [
+          "TC-20",
+          "Field names",
+          "topic_name validated on creation",
+          "Pass"
+        ],
+        [
+          "TC-21 to TC-48",
+          "Assorted",
+          "Remaining conformance cases covering pagination edges, 5xx backoff and error mapping (28 cases)",
+          "28 remaining cases total; 47 of 48 cases passing at v3.0 GA, a pass rate of 97.9%"
+        ]
+      ]
+    },
+    {
+      "name": "Deprecation Planning",
+      "headers": [
+        "Milestone",
+        "Version",
+        "Date / Value",
+        "Action"
+      ],
+      "rows": [
+        [
+          "v3.0 general availability",
+          "v3.0",
+          "2025-10-01",
+          "QuartzQueue REST API v3.0 becomes generally available"
+        ],
+        [
+          "Support window",
+          "v2.0 / v3.0",
+          "180 days after v3.0 GA",
+          "Old major versions remain reachable for 180 days per deprecation policy"
+        ],
+        [
+          "v2.0 deprecation date",
+          "v2.0",
+          "2026-03-31",
+          "Announce final deprecation; freeze v2.0 feature changes"
+        ],
+        [
+          "v2.0 shutdown date",
+          "v2.0",
+          "2026-09-28",
+          "v2.0 endpoints return HTTP 410 after shutdown"
+        ],
+        [
+          "Auth change",
+          "v2.0 to v3.0",
+          "Static API key via X-Api-Key header to Bearer token with optional scoped tokens (publish/receive/admin)",
+          "Guide customers to issue scoped tokens; publish tokens default expiry 3600 seconds, maximum scoped token lifetime 86400 seconds"
+        ],
+        [
+          "Pagination change",
+          "v2.0 to v3.0",
+          "offset/limit parameters, default limit 50, max 200 to cursor-based page_token, default page size 100, max 500",
+          "Migrate 5 endpoints in the sample project that use pagination out of 14 endpoints total, i.e. 35.7% of endpoints need a pagination rewrite"
+        ],
+        [
+          "Retry change",
+          "v2.0 to v3.0",
+          "Default retry count 3 retries to 5 retries",
+          "Update client backoff configs; increase is 2 retries"
+        ],
+        [
+          "Rate limit change",
+          "v2.0 to v3.0",
+          "600 requests/minute per API key to 1200 requests/minute per token",
+          "Update monitoring thresholds; increase is 100.0%"
+        ],
+        [
+          "Field renames",
+          "v2.0 to v3.0",
+          "msg_body / retry_max / topic_name to body / retry_limit / topic_id; acknowledge via DELETE /v2/messages/{message_id} to POST /v3/messages/{message_id}/ack",
+          "Sed-style find and replace across SDK samples"
+        ],
+        [
+          "Error code growth",
+          "v2.0 to v3.0",
+          "9 codes to 12 documented codes in v3.0",
+          "3 new error codes added; update curated table maintained by Marla Devane"
+        ],
+        [
+          "Migration effort",
+          "n/a",
+          "6 person-hours estimated for the sample project",
+          "Schedule migration window; point developers to the d6-008 migration guide and d6-009 FAQ"
+        ]
+      ]
+    },
+    {
+      "name": "Incident Playbook",
+      "headers": [
+        "Scenario",
+        "Severity",
+        "Immediate Steps",
+        "Follow-up"
+      ],
+      "rows": [
+        [
+          "Sustained 5xx spike",
+          "SEV1",
+          "Verify cluster health; roll back latest deploy; notify customers via status page",
+          "Post-incident review within 48 hours; update this runbook"
+        ],
+        [
+          "Rate limit breach storm",
+          "SEV2",
+          "Confirm 429 counts against 600 requests/minute per API key baseline; contact offending keys",
+          "Recommend v3.0 migration where higher 1200 requests/minute per token limits are needed"
+        ],
+        [
+          "Auth failures surge",
+          "SEV3",
+          "Distinguish 401 (missing or invalid static API key) from 403 (key lacks permission); check for leaked or revoked keys",
+          "Rotate compromised keys; document in error-code reference"
+        ],
+        [
+          "Message loss suspicion",
+          "SEV2",
+          "Check retention: unacknowledged messages expire after 7 days; verify acknowledgement paths (DELETE /v2/messages/{message_id})",
+          "Replay from producer idempotency logs where available"
+        ],
+        [
+          "Deprecation cutoff incident",
+          "SEV3",
+          "After 2026-09-28, v2.0 returns HTTP 410; route customers to v3.0 endpoints",
+          "Track migrated endpoints against the 14-endpoint sample inventory"
+        ],
+        [
+          "Customer migration support",
+          "SEV4",
+          "Forward questions to Marla Devane (migration guide, FAQ, quarterly webinar)",
+          "Log recurring questions into the developer FAQ"
+        ]
+      ]
+    }
+  ]
+}

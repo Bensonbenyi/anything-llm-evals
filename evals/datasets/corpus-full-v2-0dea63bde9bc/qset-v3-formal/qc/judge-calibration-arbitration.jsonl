@@ -1,0 +1,1 @@
+{"kind": "question", "question_id": "v3-t1-d6-0021", "A_verdict": "borderline", "B_verdict": "pass", "final_verdict": "borderline", "reviewer": "proxy-review", "reviewed_at": "2026-12-18", "decision": "A(borderline, naturalness=3) vs B(pass, naturalness=4)：代理复核认为题干“在文档状态方面”表述略显机械，采纳 A 的 borderline，不阻塞题集但记录自然度提醒"}

@@ -1,0 +1,442 @@
+{
+  "title": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+  "subtitle": "虚构声明：本工作簿为虚构语料（fictional content），仅用于 RAG 评测（evaluation only），不构成任何建议。All entities, dates, and metrics are fictional.",
+  "version": "v2.0",
+  "publisher": "d6-005",
+  "sheets": [
+    {
+      "name": "Release Timeline",
+      "headers": [
+        "Item",
+        "Detail",
+        "Date or Value",
+        "Source Doc"
+      ],
+      "rows": [
+        [
+          "Workbook Title",
+          "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+          "v2.0",
+          "d6-005"
+        ],
+        [
+          "Publisher",
+          "NimbusGrid Technologies Ltd. operates the NimbusLedger Ledger Service API",
+          "Headquarters: fictional city of Veldhavn",
+          "d6-005"
+        ],
+        [
+          "Disclaimer",
+          "Fictional corpus for RAG evaluation only. Not advice.",
+          "n/a",
+          "d6-005"
+        ],
+        [
+          "v1.0 GA Release",
+          "NimbusLedger API v1.0 (Legacy NimbusLedger API) general availability",
+          "2021-03-15",
+          "d6-001"
+        ],
+        [
+          "v2.0 GA Release",
+          "NimbusLedger API v2.0 general availability",
+          "2024-06-10",
+          "d6-001"
+        ],
+        [
+          "v1.0 Deprecation Announced",
+          "v1.0 deprecated at v2.0 GA; Deprecation and Sunset headers added to v1 responses",
+          "2024-06-10",
+          "d6-001"
+        ],
+        [
+          "v1.0 Sunset Date",
+          "v1.0 shutdown; base URL https://api.nimbusledger.example/v1 retired",
+          "2025-06-30",
+          "d6-001"
+        ],
+        [
+          "Migration Window",
+          "From v2.0 GA (2024-06-10) to v1.0 sunset (2025-06-30)",
+          "385 days",
+          "d6-003"
+        ],
+        [
+          "v2 Endpoint Count",
+          "Endpoints documented in the v2.0 API Reference Manual (d6-001): POST /v2/entries, GET /v2/entries, GET /v2/entries/{entry_id}, POST /v2/balances/query, DELETE /v2/entries/{entry_id}",
+          "5 endpoints",
+          "d6-001"
+        ],
+        [
+          "Change C1 authentication",
+          "v1.0: Static API key in X-Api-Key header -> v2.0: OAuth2 client-credentials bearer token in Authorization header",
+          "v1.0 to v2.0",
+          "C1"
+        ],
+        [
+          "Change C2 field naming",
+          "v1.0 snake_case fields: amount_minor, account_id, currency_code, posted_at -> v2.0 camelCase fields: amountMinor, accountId, currencyCode, postedAt",
+          "4 fields renamed",
+          "C2"
+        ],
+        [
+          "Change C3 pagination",
+          "v1.0: page-number pagination, default page_size=50, max 200 -> v2.0: cursor pagination, default page_size=100, max 500",
+          "v1.0 to v2.0",
+          "C3"
+        ],
+        [
+          "Change C4 rate limit",
+          "v1.0: 600 requests per minute per API key -> v2.0: 1200 requests per minute per API key",
+          "v1.0 to v2.0",
+          "C4"
+        ],
+        [
+          "Change C5 deprecation timeline",
+          "v1.0 supported with no sunset date -> v1.0 deprecated on 2024-06-10 with sunset on 2025-06-30",
+          "v1.0 to v2.0",
+          "C5"
+        ],
+        [
+          "Related Documents",
+          "d6-001 v2.0 API Reference Manual; d6-002 Legacy v1.0 Reference; d6-003 Migration Guide; d6-004 Developer FAQ",
+          "4 related docs",
+          "d6-005"
+        ]
+      ]
+    },
+    {
+      "name": "Summit Announcement Metrics",
+      "headers": [
+        "Metric",
+        "Detail",
+        "Value",
+        "Unit",
+        "Source Doc"
+      ],
+      "rows": [
+        [
+          "Summit Name",
+          "Veldhavn Developer Summit, Convention Hall, fictional city of Veldhavn",
+          "n/a",
+          "event",
+          "d6-005"
+        ],
+        [
+          "Summit Date",
+          "Date the v2.0 migration timeline was announced",
+          "2024-05-22",
+          "date",
+          "d6-005"
+        ],
+        [
+          "Attendees",
+          "Total attendees at the summit",
+          "640",
+          "attendees",
+          "d6-005"
+        ],
+        [
+          "Keynote",
+          "Keynote: The Road to NimbusLedger v2.0, delivered with Principal API Architect Marta Kellwyn",
+          "n/a",
+          "session",
+          "d6-005"
+        ],
+        [
+          "Workshop",
+          "Workshop: Migrating Pagination and Field Names",
+          "180",
+          "seats",
+          "d6-005"
+        ],
+        [
+          "Workshop Registrations",
+          "Registrations received for the migration workshop",
+          "176",
+          "registrations",
+          "d6-005"
+        ],
+        [
+          "Workshop Fill Rate",
+          "176 registrations / 180 seats = 97.8%",
+          "97.8",
+          "%",
+          "d6-005"
+        ],
+        [
+          "Office Hours",
+          "Office Hours with the API Platform Team",
+          "n/a",
+          "session",
+          "d6-005"
+        ]
+      ]
+    },
+    {
+      "name": "Pilot Migration Cohort",
+      "headers": [
+        "Metric",
+        "Detail",
+        "Value",
+        "Unit",
+        "Source Doc"
+      ],
+      "rows": [
+        [
+          "Cohort Size",
+          "Pilot integrators in the migration cohort",
+          "90",
+          "integrators",
+          "d6-003"
+        ],
+        [
+          "Successful Migrations",
+          "Pilot integrators that completed migration to NimbusLedger v2.0",
+          "85",
+          "integrators",
+          "d6-003"
+        ],
+        [
+          "Failed Migrations",
+          "90 - 85 = 5",
+          "5",
+          "integrators",
+          "d6-003"
+        ],
+        [
+          "Integration Success Rate",
+          "Reported post-migration integration success rate in the pilot cohort (ledger value)",
+          "94.4",
+          "%",
+          "d6-003"
+        ],
+        [
+          "Median Migration Effort",
+          "Median engineer-hours per integrator",
+          "12",
+          "engineer-hours",
+          "d6-003"
+        ],
+        [
+          "Renamed Fields",
+          "amount_minor to amountMinor; account_id to accountId; currency_code to currencyCode; posted_at to postedAt",
+          "4",
+          "fields",
+          "d6-003"
+        ],
+        [
+          "Migration Notes",
+          "High-volume integrators advised to switch from X-Api-Key to OAuth2 bearer tokens first, then update field names, then move from page-number to cursor pagination",
+          "n/a",
+          "guidance",
+          "d6-003"
+        ]
+      ]
+    },
+    {
+      "name": "Reminder Email Schedule",
+      "headers": [
+        "Step",
+        "Detail",
+        "Date",
+        "Owner",
+        "Source Doc"
+      ],
+      "rows": [
+        [
+          "First Reminder",
+          "First reminder email to v1 integrators before the sunset",
+          "2025-03-31",
+          "NimbusGrid developer notifications team",
+          "d6-005"
+        ],
+        [
+          "Final Reminder",
+          "Final reminder email before the v1.0 sunset",
+          "2025-06-16",
+          "NimbusGrid developer notifications team",
+          "d6-005"
+        ],
+        [
+          "Sunset",
+          "NimbusLedger API v1.0 shut down; Deprecation header example Sunset value also 2025-06-30",
+          "2025-06-30",
+          "NimbusGrid API Platform Team",
+          "d6-002"
+        ]
+      ]
+    },
+    {
+      "name": "Latency and Rate Limit Benchmarks",
+      "headers": [
+        "Benchmark",
+        "Version",
+        "Value",
+        "Unit",
+        "Source Doc"
+      ],
+      "rows": [
+        [
+          "p95 GET entries latency",
+          "NimbusLedger API v1.0 (GET /v1/entries)",
+          "210",
+          "ms",
+          "d6-003"
+        ],
+        [
+          "p95 GET entries latency",
+          "NimbusLedger API v2.0 (GET /v2/entries)",
+          "140",
+          "ms",
+          "d6-003"
+        ],
+        [
+          "p95 latency reduction",
+          "v1.0 to v2.0: (210-140)/210 = 33.3%",
+          "33.3",
+          "%",
+          "d6-003"
+        ],
+        [
+          "Rate limit per API key",
+          "NimbusLedger API v1.0",
+          "600",
+          "requests/minute",
+          "d6-002"
+        ],
+        [
+          "Rate limit per API key",
+          "NimbusLedger API v2.0",
+          "1200",
+          "requests/minute",
+          "d6-001"
+        ],
+        [
+          "Rate limit increase",
+          "(1200-600)/600 = 100%",
+          "100",
+          "%",
+          "d6-003"
+        ],
+        [
+          "Default page size",
+          "NimbusLedger API v1.0",
+          "50",
+          "items",
+          "d6-002"
+        ],
+        [
+          "Default page size",
+          "NimbusLedger API v2.0",
+          "100",
+          "items",
+          "d6-001"
+        ],
+        [
+          "Default page size increase",
+          "(100-50)/50 = 100%",
+          "100",
+          "%",
+          "d6-003"
+        ],
+        [
+          "Maximum page size",
+          "NimbusLedger API v1.0",
+          "200",
+          "items",
+          "d6-002"
+        ],
+        [
+          "Maximum page size",
+          "NimbusLedger API v2.0",
+          "500",
+          "items",
+          "d6-001"
+        ],
+        [
+          "Example guide page size",
+          "Page size used in the Migration Guide request example (d6-003)",
+          "250",
+          "items",
+          "d6-004"
+        ],
+        [
+          "Sandbox token lifetime",
+          "NimbusLedger API v2.0 sandbox access token",
+          "3600",
+          "seconds",
+          "d6-001"
+        ],
+        [
+          "Production token lifetime",
+          "NimbusLedger API v2.0 production access token",
+          "7200",
+          "seconds",
+          "d6-001"
+        ],
+        [
+          "Example bearer token length",
+          "Example bearer token string length in FAQ examples",
+          "32",
+          "characters",
+          "d6-004"
+        ]
+      ]
+    },
+    {
+      "name": "Open Items and Post-GA Fixes",
+      "headers": [
+        "Item ID",
+        "Detail",
+        "Status",
+        "Related Metric",
+        "Source Doc"
+      ],
+      "rows": [
+        [
+          "OI-001",
+          "429 responses must honor the Retry-After header; guidance window documented in FAQ",
+          "Documented",
+          "60 seconds",
+          "d6-004"
+        ],
+        [
+          "OI-002",
+          "Error semantics confirmed: 401 missing or invalid bearer token; 403 scope insufficient; 404 entry_id not found; 429 rate limit exceeded; 5xx safe to retry with backoff",
+          "Closed",
+          "v2.0",
+          "d6-001"
+        ],
+        [
+          "OI-003",
+          "Sandbox base URL https://sandbox.api.nimbusledger.example/v2 and production base URL https://api.nimbusledger.example/v2 verified",
+          "Closed",
+          "v2.0",
+          "d6-001"
+        ],
+        [
+          "OI-004",
+          "Reminder email schedule aligned: first reminder 2025-03-31, final reminder 2025-06-16, sunset 2025-06-30",
+          "Closed",
+          "schedule",
+          "d6-005"
+        ],
+        [
+          "OI-005",
+          "Pilot cohort follow-up for the 5 failed migrations; typical cause was residual snake_case field usage such as amount_minor instead of amountMinor",
+          "In Progress",
+          "5 integrators",
+          "d6-003"
+        ],
+        [
+          "OI-006",
+          "Deprecation and Sunset headers verified on all Legacy NimbusLedger API responses",
+          "Closed",
+          "v1.0",
+          "d6-002"
+        ]
+      ]
+    }
+  ]
+}

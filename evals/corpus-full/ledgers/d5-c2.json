@@ -1,0 +1,416 @@
+{
+  "cluster_id": "D5-c2",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "《潮汐轨道》",
+      "short_name": "潮轨",
+      "english_name": "Tidal Orbit",
+      "legal_name": "",
+      "aliases": [
+        "潮汐轨道（修订版）",
+        "TidalOrbit"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "类型": "软科幻长篇小说",
+        "篇幅设定": "共三卷，初版二十八章，修订版三十章",
+        "核心设定": "近地轨道潮汐发电站网络与轨道货运环线",
+        "主线梗概": "空间站工程师在潮汐能源调度危机中发现轨道数据被篡改，逐步揭开能源财团与轨道管理局的博弈",
+        "修订说明": "修订版统一主角年龄与职业设定，新增序章与终章，重命名空间站",
+        "出版信息": "由虚构出版社'星潮文学社'出版，电子版与纸质版同步发行"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "陆望舒",
+      "short_name": "陆望舒",
+      "english_name": "Lu Wangshu",
+      "legal_name": "",
+      "aliases": [
+        "望舒"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "轨道动力学出身的空间站值班工程师，性格沉稳，擅长在数据异常中寻找规律",
+        "初版设定_v1.0": "二十八岁，深空货运飞船领航员，隶属货运环线调度中心",
+        "修订版设定_v2.0": "三十二岁，潮汐站'环屿'的结构与能源系统工程师",
+        "关键行动": [
+          "发现潮汐预测模型残差异常",
+          "质疑轨道配重数据的真实性",
+          "联合站内医生向轨道管理局提交复核申请"
+        ],
+        "人物关系": "与站长裴叙之亦师亦友，与数据分析师简岑形成证据链同盟"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "place",
+      "canonical_name": "环屿站",
+      "short_name": "环屿",
+      "english_name": "Huanyu Station",
+      "legal_name": "",
+      "aliases": [
+        "旧名·玄潮站（仅初版v1.0）"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": "近地轨道潮汐发电实验站，位于倾角53度的环轨",
+        "板块": [
+          "潮汐能采集舱段",
+          "居住与医疗舱段",
+          "数据中枢舱段",
+          "应急脱离坞"
+        ],
+        "修订说明": "初版名为'玄潮站'，修订版更名为'环屿站'并重写舱段布局描写",
+        "事故背景": "书中高潮事件为一次潮汐阵列过载引发的局部失压"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "裴叙之",
+      "short_name": "裴叙之",
+      "english_name": "Pei Xuzhi",
+      "legal_name": "",
+      "aliases": [
+        "站长",
+        "老裴"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "环屿站站长，五十岁上下，曾在地面潮汐电站工作十五年",
+        "立场": "在安全报告与财团压力之间摇摆，最终选择支持公开数据",
+        "关键情节": [
+          "压下初版复核申请",
+          "在终章听证会上作证"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "简岑",
+      "short_name": "简岑",
+      "english_name": "Jian Cen",
+      "legal_name": "",
+      "aliases": [
+        "数据分析师"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "环屿站数据中枢分析师，二十九岁，习惯用冗余校验追踪数据篡改痕迹",
+        "关键情节": [
+          "重建被覆盖的预测残差序列",
+          "与陆望舒比对三套日志副本"
+        ],
+        "修订说明": "修订版新增其视角的中插章（第二十七章）"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《潮汐轨道》",
+      "predicate": "初版章节数",
+      "value": 28,
+      "unit": "章",
+      "source_doc": "d5-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《潮汐轨道》",
+      "predicate": "修订版章节数",
+      "value": 30,
+      "unit": "章",
+      "source_doc": "d5-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《潮汐轨道》",
+      "predicate": "修订版较初版新增章节数",
+      "value": 2,
+      "unit": "章",
+      "source_doc": "d5-010",
+      "derived_from": "(30 - 28) = 2"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《潮汐轨道》",
+      "predicate": "初版出版日期",
+      "value": "2023-05-18",
+      "unit": "",
+      "source_doc": "d5-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《潮汐轨道》",
+      "predicate": "修订版出版日期",
+      "value": "2025-03-12",
+      "unit": "",
+      "source_doc": "d5-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "陆望舒",
+      "predicate": "初版年龄",
+      "value": 28,
+      "unit": "岁",
+      "source_doc": "d5-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "陆望舒",
+      "predicate": "修订版年龄",
+      "value": 32,
+      "unit": "岁",
+      "source_doc": "d5-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "陆望舒",
+      "predicate": "修订版较初版增加年龄",
+      "value": 4,
+      "unit": "岁",
+      "source_doc": "d5-010",
+      "derived_from": "(32 - 28) = 4"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "简岑",
+      "predicate": "年龄",
+      "value": 29,
+      "unit": "岁",
+      "source_doc": "d5-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "裴叙之",
+      "predicate": "地面潮汐电站工作年限",
+      "value": 15,
+      "unit": "年",
+      "source_doc": "d5-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "环屿站",
+      "predicate": "轨道倾角",
+      "value": 53,
+      "unit": "度",
+      "source_doc": "d5-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "环屿站",
+      "predicate": "舱段数量",
+      "value": 4,
+      "unit": "个",
+      "source_doc": "d5-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "环屿站",
+      "predicate": "常驻人员编制",
+      "value": 36,
+      "unit": "人",
+      "source_doc": "d5-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "环屿站",
+      "predicate": "潮汐阵列设计峰值功率",
+      "value": 480,
+      "unit": "兆瓦",
+      "source_doc": "d5-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "环屿站",
+      "predicate": "过载事故时实际输出功率",
+      "value": 552,
+      "unit": "兆瓦",
+      "source_doc": "d5-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "环屿站",
+      "predicate": "过载事故超出设计峰值比例",
+      "value": 15.0,
+      "unit": "%",
+      "source_doc": "d5-009",
+      "derived_from": "(552 - 480) / 480 * 100 = 15.0%"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "环屿站",
+      "predicate": "过载事故日期",
+      "value": "2024-11-07",
+      "unit": "",
+      "source_doc": "d5-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "环屿站",
+      "predicate": "事故局部失压持续时间",
+      "value": 47,
+      "unit": "分钟",
+      "source_doc": "d5-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "简岑",
+      "predicate": "比对的日志副本套数",
+      "value": 3,
+      "unit": "套",
+      "source_doc": "d5-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《潮汐轨道》",
+      "predicate": "初版字数",
+      "value": 268000,
+      "unit": "字",
+      "source_doc": "d5-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《潮汐轨道》",
+      "predicate": "修订版字数",
+      "value": 296000,
+      "unit": "字",
+      "source_doc": "d5-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《潮汐轨道》",
+      "predicate": "修订版新增字数",
+      "value": 28000,
+      "unit": "字",
+      "source_doc": "d5-010",
+      "derived_from": "(296000 - 268000) = 28000"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《潮汐轨道》",
+      "predicate": "修订版字数增幅",
+      "value": 10.4,
+      "unit": "%",
+      "source_doc": "d5-010",
+      "derived_from": "(296000 - 268000) / 268000 * 100 = 10.4%"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "陆望舒",
+      "predicate": "提交复核申请的延迟天数",
+      "value": 6,
+      "unit": "天",
+      "source_doc": "d5-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "环屿站",
+      "predicate": "轨道高度",
+      "value": 540,
+      "unit": "千米",
+      "source_doc": "d5-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《潮汐轨道》",
+      "predicate": "修订记录条目数",
+      "value": 4,
+      "unit": "条",
+      "source_doc": "d5-010",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主角陆望舒的职业",
+      "old_value": "深空货运飞船领航员",
+      "new_value": "潮汐站结构与能源系统工程师"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主角陆望舒的年龄",
+      "old_value": "28岁",
+      "new_value": "32岁"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "空间站名称",
+      "old_value": "玄潮站",
+      "new_value": "环屿站"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "章节数量",
+      "old_value": "二十八章",
+      "new_value": "三十章（新增序章与简岑视角中插章）"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d5-006",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "novel_first_edition"
+    },
+    {
+      "doc_id": "d5-007",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "setting_bible_draft"
+    },
+    {
+      "doc_id": "d5-008",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "revised_novel_manuscript"
+    },
+    {
+      "doc_id": "d5-009",
+      "format": "md",
+      "version": "v2.0",
+      "role": "revised_edition_publication_copy"
+    },
+    {
+      "doc_id": "d5-010",
+      "format": "md",
+      "version": "v2.0",
+      "role": "revision_changelog_and_authors_note"
+    }
+  ]
+}

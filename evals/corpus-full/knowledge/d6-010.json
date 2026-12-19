@@ -1,0 +1,1485 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d6-010",
+    "title": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+    "domain": "D6",
+    "sub_domain": "D6.3 Operations and Release Notes",
+    "format": "xlsx",
+    "doc_version": "v2.0",
+    "summary": "本文件是 QuartzQueue v2.0 的运维手册与符合性检查清单（Operations Runbook and Conformance Checklist），为虚构语料，仅用于 RAG 评测。本批 chunk 覆盖事故处理剧本（Incident Playbook）、值班联系人（On-Call Contacts）和 API 健康检查（API Health Checks）三个工作表标题。",
+    "topics": [
+      "QuartzQueue v2.0",
+      "运维手册",
+      "符合性检查清单",
+      "Incident Playbook",
+      "On-Call Contacts",
+      "API Health Checks",
+      "QuartzQueue",
+      "一致性检查清单",
+      "Rate Limit Monitoring",
+      "API 检查",
+      "故障处置",
+      "运维运行手册",
+      "速率限制",
+      "合规测试用例",
+      "QuartzQueue REST API v2.0 弃用时间表",
+      "v3.0 GA",
+      "运维职责与升级路径",
+      "认证方式变更",
+      "作用域令牌",
+      "一致性测试用例",
+      "API 响应行为",
+      "限流与重试",
+      "运维角色职责",
+      "投递保证",
+      "消息保留",
+      "重试策略",
+      "429 处理",
+      "故障排查",
+      "运维 Runbook",
+      "弃用与迁移支持",
+      "一致性测试清单",
+      "错误码覆盖",
+      "5xx 排障",
+      "API 版本迁移",
+      "分页变更",
+      "重试策略变更",
+      "限流变更",
+      "字段重命名",
+      "错误码",
+      "迁移工作量"
+    ],
+    "entities": [
+      {
+        "name": "QuartzQueue",
+        "type": "product",
+        "aliases": [
+          "QuartzQueue v2.0"
+        ]
+      },
+      {
+        "name": "Conformance Checklist",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "Operations Runbook",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "Nexafrost Systems Ltd.",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "QuartzQueue REST API v2.0",
+        "type": "product",
+        "aliases": [
+          "v2.0"
+        ]
+      },
+      {
+        "name": "QuartzQueue REST API v3.0",
+        "type": "product",
+        "aliases": [
+          "v3.0"
+        ]
+      },
+      {
+        "name": "Marla Devane",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "Developer Advocate",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "On-Call Primary",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "Bearer token",
+        "type": "term",
+        "aliases": [
+          "scoped tokens"
+        ]
+      },
+      {
+        "name": "On-Call Secondary",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "Deprecation Owner",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "DELETE /v2/messages/{message_id}",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "d6-008 migration guide",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "d6-009 FAQ",
+        "type": "publication",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "Incident Playbook",
+        "chunk_ids": [
+          "08e85d3b-8fa3-4627-8ae3-867d0d5b7fdd"
+        ]
+      },
+      {
+        "heading": "On-Call Contacts",
+        "chunk_ids": [
+          "0ba2dd40-486c-4329-8250-0da7c4a6bf74"
+        ]
+      },
+      {
+        "heading": "API Health Checks",
+        "chunk_ids": [
+          "2a95a91c-ca82-407f-b2cc-245bca42c15d"
+        ]
+      },
+      {
+        "heading": "Rate Limit Monitoring",
+        "chunk_ids": [
+          "3354cf84-edf1-4a35-97b8-1af5f32a530c"
+        ]
+      },
+      {
+        "heading": "Conformance Checklist",
+        "chunk_ids": [
+          "a12fbfa2-e888-4c15-94b1-ff094163e781",
+          "1594be44-442f-43db-bb84-eacd6441daff"
+        ]
+      },
+      {
+        "heading": "Service Overview",
+        "chunk_ids": [
+          "aa2e7513-2d3b-4eaa-8ffc-03890a903a23"
+        ]
+      },
+      {
+        "heading": "Deprecation Planning",
+        "chunk_ids": [
+          "d82abbe3-243e-4044-9a98-65a3d4e9f0a4"
+        ]
+      },
+      {
+        "heading": "Incident Scenarios",
+        "chunk_ids": [
+          "2bfb77a6-3b66-4269-89cc-cb3a1029e724"
+        ]
+      },
+      {
+        "heading": "Service information",
+        "chunk_ids": [
+          "736e2983-a121-4899-a597-ed987d7a0a03"
+        ]
+      },
+      {
+        "heading": "Conformance test cases",
+        "chunk_ids": [
+          "74d158ff-d7e2-4b7c-8f89-340b13eadba1"
+        ]
+      },
+      {
+        "heading": "Metrics and thresholds",
+        "chunk_ids": [
+          "90c48eae-d2cd-45cc-9fc2-89476807ef2a"
+        ]
+      },
+      {
+        "heading": "Milestone / Support window / Deprecation / Shutdown",
+        "chunk_ids": [
+          "a1962e2e-a0e5-4615-975f-58f2eab67405"
+        ]
+      },
+      {
+        "heading": "Roles and Escalation Path",
+        "chunk_ids": [
+          "bf117466-9b6c-4b63-9190-3c693d644230"
+        ]
+      },
+      {
+        "heading": "Auth change (v2.0 to v3.0)",
+        "chunk_ids": [
+          "2f6bfd33-9e34-4ea7-a0a7-004f39903414"
+        ]
+      },
+      {
+        "heading": "Conformance Checklist 测试用例",
+        "chunk_ids": [
+          "35248aa8-45bd-4fae-b921-d297165e4d70"
+        ]
+      },
+      {
+        "heading": "API 响应行为规范",
+        "chunk_ids": [
+          "3ca6b144-3ef3-4150-a265-e6edef7b54de"
+        ]
+      },
+      {
+        "heading": "运维角色职责",
+        "chunk_ids": [
+          "443d0118-e5b4-4f7a-b648-0702ac97be03"
+        ]
+      },
+      {
+        "heading": "Conformance checklist（投递保证、消息限制、错误代码）",
+        "chunk_ids": [
+          "6a705d0e-24b4-47b5-85f4-45802e49f734"
+        ]
+      },
+      {
+        "heading": "Conformance checklist（重试与 429 处理）",
+        "chunk_ids": [
+          "777cbb74-7b18-49c9-a3fa-35aaa1a5c6bd"
+        ]
+      },
+      {
+        "heading": "Incident runbook（认证故障与消息丢失）",
+        "chunk_ids": [
+          "ea79893c-a6c3-43cc-af82-9b81fe277ff3"
+        ]
+      },
+      {
+        "heading": "Deprecation cutoff incident / Customer migration support",
+        "chunk_ids": [
+          "05a12480-80bc-4466-ba7b-d75b27a96ec1"
+        ]
+      },
+      {
+        "heading": "Conformance test cases TC-16 to TC-48",
+        "chunk_ids": [
+          "cfe72f5a-cdc5-4fc1-ac96-6e5f514dd756"
+        ]
+      },
+      {
+        "heading": "5xx triage / Error code coverage",
+        "chunk_ids": [
+          "e472605a-d0d3-4e12-8e62-01d2d7d15237"
+        ]
+      },
+      {
+        "heading": "Pagination change",
+        "chunk_ids": [
+          "fd1931cc-b8e2-4cc9-b82f-71c7495c9bf3"
+        ]
+      },
+      {
+        "heading": "Retry change",
+        "chunk_ids": [
+          "fd1931cc-b8e2-4cc9-b82f-71c7495c9bf3"
+        ]
+      },
+      {
+        "heading": "Rate limit change",
+        "chunk_ids": [
+          "fdb6c7d1-4740-40ec-93e4-ebccb8970539"
+        ]
+      },
+      {
+        "heading": "Field renames",
+        "chunk_ids": [
+          "fdb6c7d1-4740-40ec-93e4-ebccb8970539"
+        ]
+      },
+      {
+        "heading": "Error code growth",
+        "chunk_ids": [
+          "aa319eef-ce95-4194-81c8-d6b57d883032"
+        ]
+      },
+      {
+        "heading": "Migration effort",
+        "chunk_ids": [
+          "aa319eef-ce95-4194-81c8-d6b57d883032"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d6-010-c001",
+      "doc_id": "d6-010",
+      "chunk_id": "08e85d3b-8fa3-4627-8ae3-867d0d5b7fdd",
+      "claim_type": "fact",
+      "section": "Incident Playbook",
+      "subject": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+      "predicate": "包含的工作表（工作表一）",
+      "object": "Incident Playbook",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c002",
+      "doc_id": "d6-010",
+      "chunk_id": "08e85d3b-8fa3-4627-8ae3-867d0d5b7fdd",
+      "claim_type": "fact",
+      "section": "Incident Playbook",
+      "subject": "本文件（QuartzQueue v2.0 Operations Runbook and Conformance Checklist）",
+      "predicate": "语料性质声明",
+      "object": "虚构语料，仅用于 RAG 评测，不构成任何运维或采购建议",
+      "confidence": "high",
+      "notes": "三个 chunk 均含相同虚构声明，主 chunk 绑定首个 chunk。"
+    },
+    {
+      "claim_id": "d6-010-c003",
+      "doc_id": "d6-010",
+      "chunk_id": "08e85d3b-8fa3-4627-8ae3-867d0d5b7fdd",
+      "claim_type": "fact",
+      "section": "Incident Playbook",
+      "subject": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+      "predicate": "文档版本",
+      "object": "v2.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c004",
+      "doc_id": "d6-010",
+      "chunk_id": "0ba2dd40-486c-4329-8250-0da7c4a6bf74",
+      "claim_type": "fact",
+      "section": "On-Call Contacts",
+      "subject": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+      "predicate": "包含的工作表（工作表二）",
+      "object": "On-Call Contacts",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c005",
+      "doc_id": "d6-010",
+      "chunk_id": "2a95a91c-ca82-407f-b2cc-245bca42c15d",
+      "claim_type": "fact",
+      "section": "API Health Checks",
+      "subject": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+      "predicate": "包含的工作表（工作表三）",
+      "object": "API Health Checks",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c006",
+      "doc_id": "d6-010",
+      "chunk_id": "d82abbe3-243e-4044-9a98-65a3d4e9f0a4",
+      "claim_type": "fact",
+      "section": "Deprecation Planning",
+      "subject": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+      "predicate": "文档用途声明",
+      "object": "本文件为虚构语料，仅用于 RAG 评测，不构成任何运维或采购建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c007",
+      "doc_id": "d6-010",
+      "chunk_id": "1594be44-442f-43db-bb84-eacd6441daff",
+      "claim_type": "fact",
+      "section": "Conformance Checklist",
+      "subject": "Topic creation（v2.0 一致性检查项）",
+      "predicate": "检查方法与预期结果",
+      "object": "POST /v2/topics，预期返回 201 且响应体包含 topic_id",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c008",
+      "doc_id": "d6-010",
+      "chunk_id": "1594be44-442f-43db-bb84-eacd6441daff",
+      "claim_type": "fact",
+      "section": "Conformance Checklist",
+      "subject": "Topic detail read（v2.0 一致性检查项）",
+      "predicate": "检查方法与预期结果",
+      "object": "GET /v2/topics/{topic_id}，预期返回 200 且包含 topic_name 元数据",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c009",
+      "doc_id": "d6-010",
+      "chunk_id": "1594be44-442f-43db-bb84-eacd6441daff",
+      "claim_type": "fact",
+      "section": "Conformance Checklist",
+      "subject": "Publish message（v2.0 一致性检查项）",
+      "predicate": "检查方法与预期结果",
+      "object": "POST /v2/topics/{topic_id}/messages，预期返回 201 且接受最大 256 KiB 的 msg_body",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c010",
+      "doc_id": "d6-010",
+      "chunk_id": "1594be44-442f-43db-bb84-eacd6441daff",
+      "claim_type": "numeric",
+      "section": "Conformance Checklist",
+      "subject": "Publish message（v2.0）",
+      "predicate": "msg_body 接受的最大消息体大小",
+      "object": "256 KiB",
+      "normalized": {
+        "value": "256",
+        "unit": "KiB"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c011",
+      "doc_id": "d6-010",
+      "chunk_id": "1594be44-442f-43db-bb84-eacd6441daff",
+      "claim_type": "fact",
+      "section": "Conformance Checklist",
+      "subject": "Poll messages（v2.0 一致性检查项）",
+      "predicate": "检查方法与预期结果",
+      "object": "GET /v2/topics/{topic_id}/messages，预期返回 200 且支持 offset/limit 分页，默认 limit 50，最大 limit 200",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c012",
+      "doc_id": "d6-010",
+      "chunk_id": "1594be44-442f-43db-bb84-eacd6441daff",
+      "claim_type": "numeric",
+      "section": "Conformance Checklist",
+      "subject": "Poll messages（v2.0）",
+      "predicate": "分页 limit 默认值",
+      "object": "50",
+      "normalized": {
+        "value": "50"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c013",
+      "doc_id": "d6-010",
+      "chunk_id": "1594be44-442f-43db-bb84-eacd6441daff",
+      "claim_type": "numeric",
+      "section": "Conformance Checklist",
+      "subject": "Poll messages（v2.0）",
+      "predicate": "分页 limit 最大值",
+      "object": "200",
+      "normalized": {
+        "value": "200"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c014",
+      "doc_id": "d6-010",
+      "chunk_id": "2bfb77a6-3b66-4269-89cc-cb3a1029e724",
+      "claim_type": "procedure",
+      "section": "Incident Scenarios",
+      "subject": "Sustained 5xx spike（SEV1 场景）",
+      "predicate": "立即处置步骤与后续跟进",
+      "object": "立即步骤：验证集群健康；回滚最近一次部署；通过状态页通知客户。跟进：48 小时内完成复盘并更新本 runbook",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c015",
+      "doc_id": "d6-010",
+      "chunk_id": "2bfb77a6-3b66-4269-89cc-cb3a1029e724",
+      "claim_type": "procedure",
+      "section": "Incident Scenarios",
+      "subject": "Rate limit breach storm（SEV2 场景）",
+      "predicate": "立即处置步骤与后续跟进",
+      "object": "立即步骤：对照每 API key 600 requests/minute 基线确认 429 计数；联系违规 key。跟进：建议向 v3.0 迁移以获得每 token 1200 requests/minute 的更高限额",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c016",
+      "doc_id": "d6-010",
+      "chunk_id": "2bfb77a6-3b66-4269-89cc-cb3a1029e724",
+      "claim_type": "numeric",
+      "section": "Incident Scenarios",
+      "subject": "Rate limit breach storm（SEV2）",
+      "predicate": "v2.0 每 API key 的限流基线",
+      "object": "600 requests/minute per API key",
+      "normalized": {
+        "value": "600",
+        "unit": "requests/minute per API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c017",
+      "doc_id": "d6-010",
+      "chunk_id": "2bfb77a6-3b66-4269-89cc-cb3a1029e724",
+      "claim_type": "numeric",
+      "section": "Incident Scenarios",
+      "subject": "v3.0",
+      "predicate": "每 token 的限流上限",
+      "object": "1200 requests/minute per token",
+      "normalized": {
+        "value": "1200",
+        "unit": "requests/minute per token"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c018",
+      "doc_id": "d6-010",
+      "chunk_id": "736e2983-a121-4899-a597-ed987d7a0a03",
+      "claim_type": "fact",
+      "section": "Service information",
+      "subject": "QuartzQueue",
+      "predicate": "服务名称",
+      "object": "QuartzQueue",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c019",
+      "doc_id": "d6-010",
+      "chunk_id": "736e2983-a121-4899-a597-ed987d7a0a03",
+      "claim_type": "relation",
+      "section": "Service information",
+      "subject": "QuartzQueue",
+      "predicate": "运营方",
+      "object": "Nexafrost Systems Ltd.",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c020",
+      "doc_id": "d6-010",
+      "chunk_id": "736e2983-a121-4899-a597-ed987d7a0a03",
+      "claim_type": "fact",
+      "section": "Service information",
+      "subject": "QuartzQueue runbook (d6-010)",
+      "predicate": "运行手册版本",
+      "object": "v2.0",
+      "normalized": {
+        "value": "v2.0"
+      },
+      "confidence": "high",
+      "notes": "对齐 QuartzQueue REST API v2.0"
+    },
+    {
+      "claim_id": "d6-010-c021",
+      "doc_id": "d6-010",
+      "chunk_id": "736e2983-a121-4899-a597-ed987d7a0a03",
+      "claim_type": "fact",
+      "section": "Service information",
+      "subject": "QuartzQueue API portal",
+      "predicate": "API 门户地址",
+      "object": "https://api.quartzqueue.example",
+      "confidence": "high",
+      "notes": "文档注明为虚构域名，仅用于 RAG 评测"
+    },
+    {
+      "claim_id": "d6-010-c022",
+      "doc_id": "d6-010",
+      "chunk_id": "736e2983-a121-4899-a597-ed987d7a0a03",
+      "claim_type": "fact",
+      "section": "Service information",
+      "subject": "QuartzQueue support contact",
+      "predicate": "支持联系方式",
+      "object": "support@quartzqueue.example",
+      "confidence": "high",
+      "notes": "值班工程师的主要升级通道"
+    },
+    {
+      "claim_id": "d6-010-c023",
+      "doc_id": "d6-010",
+      "chunk_id": "74d158ff-d7e2-4b7c-8f89-340b13eadba1",
+      "claim_type": "fact",
+      "section": "Conformance test cases",
+      "subject": "TC-01 (Auth)",
+      "predicate": "v3.0 GA 时状态",
+      "object": "Pass",
+      "confidence": "high",
+      "notes": "预期行为：通过 X-Api-Key 接受静态 API key"
+    },
+    {
+      "claim_id": "d6-010-c024",
+      "doc_id": "d6-010",
+      "chunk_id": "74d158ff-d7e2-4b7c-8f89-340b13eadba1",
+      "claim_type": "numeric",
+      "section": "Conformance test cases",
+      "subject": "TC-01 至 TC-07 合规测试用例",
+      "predicate": "v3.0 GA 时通过数量",
+      "object": "7 个用例全部 Pass",
+      "normalized": {
+        "value": "7"
+      },
+      "confidence": "high",
+      "notes": "涵盖 Auth、Topics、Publish 三个领域"
+    },
+    {
+      "claim_id": "d6-010-c025",
+      "doc_id": "d6-010",
+      "chunk_id": "74d158ff-d7e2-4b7c-8f89-340b13eadba1",
+      "claim_type": "fact",
+      "section": "Conformance test cases",
+      "subject": "TC-07 (Publish)",
+      "predicate": "预期行为",
+      "object": "Body above 256 KiB rejected",
+      "confidence": "high",
+      "notes": "超过 256 KiB 的请求体被拒绝，v3.0 GA 时状态为 Pass"
+    },
+    {
+      "claim_id": "d6-010-c026",
+      "doc_id": "d6-010",
+      "chunk_id": "90c48eae-d2cd-45cc-9fc2-89476807ef2a",
+      "claim_type": "numeric",
+      "section": "Metrics and thresholds",
+      "subject": "Rate limit per key (v2.0)",
+      "predicate": "目标/阈值",
+      "object": "600 requests/minute",
+      "normalized": {
+        "value": "600",
+        "unit": "requests/minute"
+      },
+      "confidence": "high",
+      "notes": "警报动作：持续 5 分钟使用率达到 90% 时报警"
+    },
+    {
+      "claim_id": "d6-010-c027",
+      "doc_id": "d6-010",
+      "chunk_id": "90c48eae-d2cd-45cc-9fc2-89476807ef2a",
+      "claim_type": "numeric",
+      "section": "Metrics and thresholds",
+      "subject": "Compliance target (v2.0)",
+      "predicate": "目标/阈值",
+      "object": "99.9% of requests within rate limit",
+      "normalized": {
+        "value": "99.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "低于 99.9% 持续 10 分钟时呼叫值班人员"
+    },
+    {
+      "claim_id": "d6-010-c028",
+      "doc_id": "d6-010",
+      "chunk_id": "90c48eae-d2cd-45cc-9fc2-89476807ef2a",
+      "claim_type": "numeric",
+      "section": "Metrics and thresholds",
+      "subject": "Default page size (v2.0)",
+      "predicate": "目标/阈值",
+      "object": "50 items (limit parameter)",
+      "normalized": {
+        "value": "50",
+        "unit": "items"
+      },
+      "confidence": "high",
+      "notes": "关注请求超过默认 limit 值的客户端"
+    },
+    {
+      "claim_id": "d6-010-c029",
+      "doc_id": "d6-010",
+      "chunk_id": "90c48eae-d2cd-45cc-9fc2-89476807ef2a",
+      "claim_type": "numeric",
+      "section": "Metrics and thresholds",
+      "subject": "Max page size (v2.0)",
+      "predicate": "目标/阈值",
+      "object": "200 items",
+      "normalized": {
+        "value": "200",
+        "unit": "items"
+      },
+      "confidence": "high",
+      "notes": "拒绝并记录任何超过 200 的 limit 值"
+    },
+    {
+      "claim_id": "d6-010-c030",
+      "doc_id": "d6-010",
+      "chunk_id": "a1962e2e-a0e5-4615-975f-58f2eab67405",
+      "claim_type": "temporal",
+      "section": "Milestone / Support window / Deprecation / Shutdown",
+      "subject": "QuartzQueue REST API v3.0",
+      "predicate": "general availability 日期",
+      "object": "2025-10-01",
+      "normalized": {
+        "value": "2025-10-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c031",
+      "doc_id": "d6-010",
+      "chunk_id": "a1962e2e-a0e5-4615-975f-58f2eab67405",
+      "claim_type": "numeric",
+      "section": "Milestone / Support window / Deprecation / Shutdown",
+      "subject": "旧 major 版本（v2.0 / v3.0）",
+      "predicate": "v3.0 GA 后按弃用策略保持可达的时长",
+      "object": "180 days",
+      "normalized": {
+        "value": "180",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c032",
+      "doc_id": "d6-010",
+      "chunk_id": "a1962e2e-a0e5-4615-975f-58f2eab67405",
+      "claim_type": "temporal",
+      "section": "Milestone / Support window / Deprecation / Shutdown",
+      "subject": "QuartzQueue REST API v2.0",
+      "predicate": "最终弃用公告日期（冻结 v2.0 功能变更）",
+      "object": "2026-03-31",
+      "normalized": {
+        "value": "2026-03-31"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c033",
+      "doc_id": "d6-010",
+      "chunk_id": "a1962e2e-a0e5-4615-975f-58f2eab67405",
+      "claim_type": "temporal",
+      "section": "Milestone / Support window / Deprecation / Shutdown",
+      "subject": "QuartzQueue REST API v2.0",
+      "predicate": "停用日期（停用后 v2.0 端点返回 HTTP 410）",
+      "object": "2026-09-28",
+      "normalized": {
+        "value": "2026-09-28"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c034",
+      "doc_id": "d6-010",
+      "chunk_id": "bf117466-9b6c-4b63-9190-3c693d644230",
+      "claim_type": "fact",
+      "section": "Roles and Escalation Path",
+      "subject": "Developer Advocate（Marla Devane）",
+      "predicate": "职责",
+      "object": "每季度举办开发者网络研讨会；维护错误码参考；编写 v3.0 迁移指南与 FAQ；是客户侧 API 迁移问题的第一联系人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c035",
+      "doc_id": "d6-010",
+      "chunk_id": "bf117466-9b6c-4b63-9190-3c693d644230",
+      "claim_type": "numeric",
+      "section": "Roles and Escalation Path",
+      "subject": "On-Call Primary",
+      "predicate": "未解决的 5xx 升级到 secondary 的时限",
+      "object": "15 minutes",
+      "normalized": {
+        "value": "15",
+        "unit": "minutes"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c036",
+      "doc_id": "d6-010",
+      "chunk_id": "bf117466-9b6c-4b63-9190-3c693d644230",
+      "claim_type": "fact",
+      "section": "Roles and Escalation Path",
+      "subject": "On-Call Primary（Nexafrost Systems Ltd. 值班轮换）",
+      "predicate": "职责",
+      "object": "对 QuartzQueue REST API v2.0 的 5xx 尖峰与限流告警进行分诊",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c037",
+      "doc_id": "d6-010",
+      "chunk_id": "2f6bfd33-9e34-4ea7-a0a7-004f39903414",
+      "claim_type": "fact",
+      "section": "Auth change (v2.0 to v3.0)",
+      "subject": "QuartzQueue REST API 认证方式（v2.0 到 v3.0）",
+      "predicate": "变更内容",
+      "object": "从 X-Api-Key 头的静态 API key 变为 Bearer token（可选 publish/receive/admin 作用域令牌）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c038",
+      "doc_id": "d6-010",
+      "chunk_id": "2f6bfd33-9e34-4ea7-a0a7-004f39903414",
+      "claim_type": "numeric",
+      "section": "Auth change (v2.0 to v3.0)",
+      "subject": "publish 作用域令牌",
+      "predicate": "默认过期时间",
+      "object": "3600 seconds",
+      "normalized": {
+        "value": "3600",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c039",
+      "doc_id": "d6-010",
+      "chunk_id": "2f6bfd33-9e34-4ea7-a0a7-004f39903414",
+      "claim_type": "numeric",
+      "section": "Auth change (v2.0 to v3.0)",
+      "subject": "作用域令牌（scoped token）",
+      "predicate": "最长生命周期",
+      "object": "86400 seconds",
+      "normalized": {
+        "value": "86400",
+        "unit": "seconds"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c040",
+      "doc_id": "d6-010",
+      "chunk_id": "35248aa8-45bd-4fae-b921-d297165e4d70",
+      "claim_type": "fact",
+      "section": "Conformance Checklist 测试用例",
+      "subject": "TC-08（Publish）",
+      "predicate": "一致性测试结果（幂等键去重保留期）",
+      "object": "幂等键在 7 天保留期内去重，测试结果 Pass",
+      "normalized": {
+        "value": "7",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c041",
+      "doc_id": "d6-010",
+      "chunk_id": "35248aa8-45bd-4fae-b921-d297165e4d70",
+      "claim_type": "fact",
+      "section": "Conformance Checklist 测试用例",
+      "subject": "TC-09（Consume）",
+      "predicate": "消费消息轮询接口",
+      "object": "GET /v2/topics/{topic_id}/messages 轮询消息，测试结果 Pass",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c042",
+      "doc_id": "d6-010",
+      "chunk_id": "35248aa8-45bd-4fae-b921-d297165e4d70",
+      "claim_type": "numeric",
+      "section": "Conformance Checklist 测试用例",
+      "subject": "TC-10（Consume）",
+      "predicate": "分页默认 limit",
+      "object": "默认 limit 为 50",
+      "normalized": {
+        "value": "50",
+        "unit": "default limit"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c043",
+      "doc_id": "d6-010",
+      "chunk_id": "35248aa8-45bd-4fae-b921-d297165e4d70",
+      "claim_type": "numeric",
+      "section": "Conformance Checklist 测试用例",
+      "subject": "TC-11（Consume）",
+      "predicate": "最大 limit 上限",
+      "object": "200",
+      "normalized": {
+        "value": "200",
+        "unit": "max limit"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c044",
+      "doc_id": "d6-010",
+      "chunk_id": "35248aa8-45bd-4fae-b921-d297165e4d70",
+      "claim_type": "fact",
+      "section": "Conformance Checklist 测试用例",
+      "subject": "TC-12（Ack）",
+      "predicate": "消息确认接口",
+      "object": "DELETE /v2/messages/{message_id} 用于确认消息，测试结果 Pass",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c045",
+      "doc_id": "d6-010",
+      "chunk_id": "35248aa8-45bd-4fae-b921-d297165e4d70",
+      "claim_type": "numeric",
+      "section": "Conformance Checklist 测试用例",
+      "subject": "TC-13（Retries）",
+      "predicate": "默认重试次数",
+      "object": "3 次",
+      "normalized": {
+        "value": "3",
+        "unit": "retries"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c046",
+      "doc_id": "d6-010",
+      "chunk_id": "35248aa8-45bd-4fae-b921-d297165e4d70",
+      "claim_type": "numeric",
+      "section": "Conformance Checklist 测试用例",
+      "subject": "TC-14（Rate limit）",
+      "predicate": "每个 API key 的限流阈值",
+      "object": "600 requests/minute",
+      "normalized": {
+        "value": "600",
+        "unit": "requests/minute per API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c047",
+      "doc_id": "d6-010",
+      "chunk_id": "35248aa8-45bd-4fae-b921-d297165e4d70",
+      "claim_type": "fact",
+      "section": "Conformance Checklist 测试用例",
+      "subject": "TC-15（Rate limit）",
+      "predicate": "超限返回状态码",
+      "object": "429",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c048",
+      "doc_id": "d6-010",
+      "chunk_id": "3ca6b144-3ef3-4150-a265-e6edef7b54de",
+      "claim_type": "fact",
+      "section": "API 响应行为规范",
+      "subject": "Acknowledge message（v2.0）",
+      "predicate": "确认成功响应",
+      "object": "DELETE /v2/messages/{message_id} 确认成功返回 204",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c049",
+      "doc_id": "d6-010",
+      "chunk_id": "3ca6b144-3ef3-4150-a265-e6edef7b54de",
+      "claim_type": "fact",
+      "section": "API 响应行为规范",
+      "subject": "Auth rejection（v2.0）",
+      "predicate": "缺少或无效 X-Api-Key 的响应",
+      "object": "401",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c050",
+      "doc_id": "d6-010",
+      "chunk_id": "3ca6b144-3ef3-4150-a265-e6edef7b54de",
+      "claim_type": "fact",
+      "section": "API 响应行为规范",
+      "subject": "Scope rejection（v2.0）",
+      "predicate": "key 缺少资源权限时的响应",
+      "object": "403",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c051",
+      "doc_id": "d6-010",
+      "chunk_id": "3ca6b144-3ef3-4150-a265-e6edef7b54de",
+      "claim_type": "fact",
+      "section": "API 响应行为规范",
+      "subject": "Not found（v2.0）",
+      "predicate": "topic 或 message 未找到时的响应",
+      "object": "404",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c052",
+      "doc_id": "d6-010",
+      "chunk_id": "3ca6b144-3ef3-4150-a265-e6edef7b54de",
+      "claim_type": "fact",
+      "section": "API 响应行为规范",
+      "subject": "Rate limit guard（v2.0）",
+      "predicate": "限流超限时的响应",
+      "object": "持续负载超过每 API key 600 requests/minute 时返回 429",
+      "normalized": {
+        "value": "600",
+        "unit": "requests/minute per API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c053",
+      "doc_id": "d6-010",
+      "chunk_id": "443d0118-e5b4-4f7a-b648-0702ac97be03",
+      "claim_type": "fact",
+      "section": "运维角色职责",
+      "subject": "On-Call Secondary",
+      "predicate": "职责（Nexafrost Systems Ltd. 值班轮换）",
+      "object": "负责执行事件响应 playbook，客户影响级故障时上报至 vendor management",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c054",
+      "doc_id": "d6-010",
+      "chunk_id": "443d0118-e5b4-4f7a-b648-0702ac97be03",
+      "claim_type": "relation",
+      "section": "运维角色职责",
+      "subject": "Deprecation Owner",
+      "predicate": "职责与协作对象（Nexafrost Systems Ltd. 值班轮换）",
+      "object": "跟踪 v2.0 向 v3.0 的弃用时间线，并与 Marla Devane 协调 FAQ 更新",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c055",
+      "doc_id": "d6-010",
+      "chunk_id": "6a705d0e-24b4-47b5-85f4-45802e49f734",
+      "claim_type": "fact",
+      "section": "Conformance checklist（投递保证、消息限制、错误代码）",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "投递保证",
+      "object": "At-least-once delivery，按 partition key 保证顺序；发布支持幂等键",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c056",
+      "doc_id": "d6-010",
+      "chunk_id": "6a705d0e-24b4-47b5-85f4-45802e49f734",
+      "claim_type": "numeric",
+      "section": "Conformance checklist（投递保证、消息限制、错误代码）",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "最大消息体大小",
+      "object": "256 KiB",
+      "normalized": {
+        "value": "256",
+        "unit": "KiB"
+      },
+      "confidence": "high",
+      "notes": "超过该大小的发布请求会被拒绝"
+    },
+    {
+      "claim_id": "d6-010-c057",
+      "doc_id": "d6-010",
+      "chunk_id": "6a705d0e-24b4-47b5-85f4-45802e49f734",
+      "claim_type": "numeric",
+      "section": "Conformance checklist（投递保证、消息限制、错误代码）",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "最大消息保留期限",
+      "object": "7 days",
+      "normalized": {
+        "value": "7",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": "未确认消息在保留窗口后过期"
+    },
+    {
+      "claim_id": "d6-010-c058",
+      "doc_id": "d6-010",
+      "chunk_id": "6a705d0e-24b4-47b5-85f4-45802e49f734",
+      "claim_type": "numeric",
+      "section": "Conformance checklist（投递保证、消息限制、错误代码）",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "文档化错误代码数量",
+      "object": "9 codes",
+      "normalized": {
+        "value": "9",
+        "unit": "codes"
+      },
+      "confidence": "high",
+      "notes": "完整 v2.0 错误表见 d6-006 参考"
+    },
+    {
+      "claim_id": "d6-010-c059",
+      "doc_id": "d6-010",
+      "chunk_id": "6a705d0e-24b4-47b5-85f4-45802e49f734",
+      "claim_type": "fact",
+      "section": "Conformance checklist（投递保证、消息限制、错误代码）",
+      "subject": "本工作簿",
+      "predicate": "用途声明",
+      "object": "虚构语料，仅用于 RAG 评测，不构成任何建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c060",
+      "doc_id": "d6-010",
+      "chunk_id": "777cbb74-7b18-49c9-a3fa-35aaa1a5c6bd",
+      "claim_type": "numeric",
+      "section": "Conformance checklist（重试与 429 处理）",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "默认重试次数",
+      "object": "3 retries",
+      "normalized": {
+        "value": "3",
+        "unit": "retries"
+      },
+      "confidence": "high",
+      "notes": "对 5xx 的退避循环超过 3 次的客户端应被标记"
+    },
+    {
+      "claim_id": "d6-010-c061",
+      "doc_id": "d6-010",
+      "chunk_id": "777cbb74-7b18-49c9-a3fa-35aaa1a5c6bd",
+      "claim_type": "fact",
+      "section": "Conformance checklist（重试与 429 处理）",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "429 处理方式",
+      "object": "超出时返回 HTTP 429；v2.0 不发出 Retry-After 头，客户端应退避",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c062",
+      "doc_id": "d6-010",
+      "chunk_id": "777cbb74-7b18-49c9-a3fa-35aaa1a5c6bd",
+      "claim_type": "fact",
+      "section": "Conformance checklist（重试与 429 处理）",
+      "subject": "Dashboard note",
+      "predicate": "429 计数聚合方式",
+      "object": "按 API key 聚合，每周排查最严重的违规者",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c063",
+      "doc_id": "d6-010",
+      "chunk_id": "ea79893c-a6c3-43cc-af82-9b81fe277ff3",
+      "claim_type": "fact",
+      "section": "Incident runbook（认证故障与消息丢失）",
+      "subject": "认证失败激增（Auth failures surge）",
+      "predicate": "严重级别",
+      "object": "SEV3",
+      "confidence": "high",
+      "notes": "401 表示静态 API key 缺失或无效，403 表示 key 无权限"
+    },
+    {
+      "claim_id": "d6-010-c064",
+      "doc_id": "d6-010",
+      "chunk_id": "ea79893c-a6c3-43cc-af82-9b81fe277ff3",
+      "claim_type": "fact",
+      "section": "Incident runbook（认证故障与消息丢失）",
+      "subject": "消息丢失嫌疑（Message loss suspicion）",
+      "predicate": "严重级别",
+      "object": "SEV2",
+      "confidence": "high",
+      "notes": "排查保留期（未确认消息 7 天后过期）、确认路径 DELETE /v2/messages/{message_id}，可从生产者幂等日志重放"
+    },
+    {
+      "claim_id": "d6-010-c065",
+      "doc_id": "d6-010",
+      "chunk_id": "05a12480-80bc-4466-ba7b-d75b27a96ec1",
+      "claim_type": "temporal",
+      "section": "Deprecation cutoff incident",
+      "subject": "QuartzQueue v2.0",
+      "predicate": "弃用截止日期后的行为",
+      "object": "2026-09-28 之后返回 HTTP 410",
+      "normalized": {
+        "value": "2026-09-28",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c066",
+      "doc_id": "d6-010",
+      "chunk_id": "05a12480-80bc-4466-ba7b-d75b27a96ec1",
+      "claim_type": "procedure",
+      "section": "Deprecation cutoff incident",
+      "subject": "弃用截止事件（Deprecation cutoff incident，SEV3）",
+      "predicate": "处置措施",
+      "object": "将客户路由到 v3.0 endpoints，并对照 14 个端点样本清单跟踪已迁移端点",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c067",
+      "doc_id": "d6-010",
+      "chunk_id": "05a12480-80bc-4466-ba7b-d75b27a96ec1",
+      "claim_type": "numeric",
+      "section": "Deprecation cutoff incident",
+      "subject": "端点样本清单",
+      "predicate": "端点数量",
+      "object": "14",
+      "normalized": {
+        "value": "14",
+        "unit": "个端点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c068",
+      "doc_id": "d6-010",
+      "chunk_id": "05a12480-80bc-4466-ba7b-d75b27a96ec1",
+      "claim_type": "relation",
+      "section": "Customer migration support",
+      "subject": "客户迁移支持（Customer migration support，SEV4）",
+      "predicate": "问题转交对象",
+      "object": "Marla Devane（迁移指南、FAQ、季度网络研讨会）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c069",
+      "doc_id": "d6-010",
+      "chunk_id": "cfe72f5a-cdc5-4fc1-ac96-6e5f514dd756",
+      "claim_type": "fact",
+      "section": "Conformance checklist",
+      "subject": "TC-16（Errors）",
+      "predicate": "测试结果",
+      "object": "全部 9 个已文档化错误码以正确语义返回，Pass",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c070",
+      "doc_id": "d6-010",
+      "chunk_id": "cfe72f5a-cdc5-4fc1-ac96-6e5f514dd756",
+      "claim_type": "fact",
+      "section": "Conformance checklist",
+      "subject": "TC-17（Ordering）",
+      "predicate": "测试结果",
+      "object": "按 partition key 的消息顺序保持，Pass",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c071",
+      "doc_id": "d6-010",
+      "chunk_id": "cfe72f5a-cdc5-4fc1-ac96-6e5f514dd756",
+      "claim_type": "numeric",
+      "section": "Conformance checklist",
+      "subject": "TC-18（Retention）",
+      "predicate": "消息过期时间（测试通过）",
+      "object": "7 天后过期，Pass",
+      "normalized": {
+        "value": "7",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c072",
+      "doc_id": "d6-010",
+      "chunk_id": "cfe72f5a-cdc5-4fc1-ac96-6e5f514dd756",
+      "claim_type": "numeric",
+      "section": "Conformance checklist",
+      "subject": "一致性测试总体结果（v3.0 GA 时）",
+      "predicate": "通过率",
+      "object": "48 例中 47 例通过，通过率 97.9%",
+      "normalized": {
+        "value": "97.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c073",
+      "doc_id": "d6-010",
+      "chunk_id": "e472605a-d0d3-4e12-8e62-01d2d7d15237",
+      "claim_type": "procedure",
+      "section": "5xx triage",
+      "subject": "5xx 排障（v2.0，Internal service error）",
+      "predicate": "客户端处理措施",
+      "object": "客户端应以 backoff 重试；on-call 记录集群日志并检查近期部署",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c074",
+      "doc_id": "d6-010",
+      "chunk_id": "e472605a-d0d3-4e12-8e62-01d2d7d15237",
+      "claim_type": "numeric",
+      "section": "Error code coverage",
+      "subject": "QuartzQueue v2.0 错误码参考表",
+      "predicate": "已文档化错误码数量",
+      "object": "9 个",
+      "normalized": {
+        "value": "9",
+        "unit": "个错误码"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c075",
+      "doc_id": "d6-010",
+      "chunk_id": "e472605a-d0d3-4e12-8e62-01d2d7d15237",
+      "claim_type": "procedure",
+      "section": "Error code coverage",
+      "subject": "v2.0 客户端监控",
+      "predicate": "错误码映射要求",
+      "object": "客户端应在监控面板中映射全部 9 个错误码",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c076",
+      "doc_id": "d6-010",
+      "chunk_id": "fd1931cc-b8e2-4cc9-b82f-71c7495c9bf3",
+      "claim_type": "relation",
+      "section": "Pagination change",
+      "subject": "分页机制（v2.0 到 v3.0）",
+      "predicate": "变更内容",
+      "object": "从 offset/limit parameters（default limit 50, max 200）改为 cursor-based page_token（default page size 100, max 500）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c077",
+      "doc_id": "d6-010",
+      "chunk_id": "fd1931cc-b8e2-4cc9-b82f-71c7495c9bf3",
+      "claim_type": "numeric",
+      "section": "Pagination change",
+      "subject": "样例项目中需要分页重写的端点",
+      "predicate": "数量",
+      "object": "5 个端点（共 14 个端点，即 35.7%）",
+      "normalized": {
+        "value": "5",
+        "unit": "endpoints"
+      },
+      "confidence": "high",
+      "notes": "总端点数 14，占比 35.7%"
+    },
+    {
+      "claim_id": "d6-010-c078",
+      "doc_id": "d6-010",
+      "chunk_id": "fd1931cc-b8e2-4cc9-b82f-71c7495c9bf3",
+      "claim_type": "numeric",
+      "section": "Retry change",
+      "subject": "默认重试次数（v2.0 到 v3.0）",
+      "predicate": "变更",
+      "object": "从 3 retries 到 5 retries",
+      "normalized": {
+        "value": "5",
+        "unit": "retries"
+      },
+      "confidence": "high",
+      "notes": "增加 2 retries"
+    },
+    {
+      "claim_id": "d6-010-c079",
+      "doc_id": "d6-010",
+      "chunk_id": "fdb6c7d1-4740-40ec-93e4-ebccb8970539",
+      "claim_type": "relation",
+      "section": "Rate limit change",
+      "subject": "限流阈值（v2.0 到 v3.0）",
+      "predicate": "变更",
+      "object": "从 600 requests/minute per API key 到 1200 requests/minute per token",
+      "confidence": "high",
+      "notes": "增加 100.0%"
+    },
+    {
+      "claim_id": "d6-010-c080",
+      "doc_id": "d6-010",
+      "chunk_id": "fdb6c7d1-4740-40ec-93e4-ebccb8970539",
+      "claim_type": "relation",
+      "section": "Field renames",
+      "subject": "字段重命名（v2.0 到 v3.0）",
+      "predicate": "变更内容",
+      "object": "msg_body / retry_max / topic_name 重命名为 body / retry_limit / topic_id",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c081",
+      "doc_id": "d6-010",
+      "chunk_id": "fdb6c7d1-4740-40ec-93e4-ebccb8970539",
+      "claim_type": "relation",
+      "section": "Field renames",
+      "subject": "消息确认接口（v2.0 到 v3.0）",
+      "predicate": "变更",
+      "object": "从 DELETE /v2/messages/{message_id} 改为 POST /v3/messages/{message_id}/ack",
+      "confidence": "high",
+      "notes": "需在 SDK 样例中做 Sed 式查找替换"
+    },
+    {
+      "claim_id": "d6-010-c082",
+      "doc_id": "d6-010",
+      "chunk_id": "aa319eef-ce95-4194-81c8-d6b57d883032",
+      "claim_type": "numeric",
+      "section": "Error code growth",
+      "subject": "文档化错误码数量（v2.0 到 v3.0）",
+      "predicate": "变更",
+      "object": "从 9 codes 到 12 documented codes in v3.0",
+      "normalized": {
+        "value": "12",
+        "unit": "codes"
+      },
+      "confidence": "high",
+      "notes": "新增 3 个错误码"
+    },
+    {
+      "claim_id": "d6-010-c083",
+      "doc_id": "d6-010",
+      "chunk_id": "aa319eef-ce95-4194-81c8-d6b57d883032",
+      "claim_type": "fact",
+      "section": "Error code growth",
+      "subject": "错误码 curated table",
+      "predicate": "维护人",
+      "object": "Marla Devane",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c084",
+      "doc_id": "d6-010",
+      "chunk_id": "aa319eef-ce95-4194-81c8-d6b57d883032",
+      "claim_type": "numeric",
+      "section": "Migration effort",
+      "subject": "样例项目的迁移工作量",
+      "predicate": "估算",
+      "object": "6 person-hours",
+      "normalized": {
+        "value": "6",
+        "unit": "person-hours"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-010-c085",
+      "doc_id": "d6-010",
+      "chunk_id": "aa319eef-ce95-4194-81c8-d6b57d883032",
+      "claim_type": "fact",
+      "section": "Migration effort",
+      "subject": "迁移指引",
+      "predicate": "指向的参考资料",
+      "object": "d6-008 migration guide 和 d6-009 FAQ",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

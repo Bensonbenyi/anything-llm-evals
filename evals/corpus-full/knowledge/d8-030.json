@@ -1,0 +1,928 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-030",
+    "title": "南岬园区2025招商指标数据台账：签约、出租率与满意率（xlsx）",
+    "domain": "D8",
+    "sub_domain": "D8.2 政策与园区报道",
+    "format": "xlsx",
+    "doc_version": "2025",
+    "summary": "该文档为南岬新能源产业园2025年招商指标数据台账，以表格形式记录园区规划面积、标准厂房出租率、绿电占比目标、各季度签约项目数量与结构，以及签约项目总投资、达产产值、新增就业等核心指标，责任主体为南岬半岛开发建设有限公司，数据由望海区投资促进局核验。",
+    "topics": [
+      "招商指标",
+      "签约",
+      "出租率",
+      "满意率",
+      "指标口径与复算",
+      "企业服务满意度调查",
+      "招商政策支持门槛",
+      "审核流程",
+      "签约与开园时间线",
+      "核心指标发布口径",
+      "业务板块",
+      "南岬新能源产业园",
+      "招商签约",
+      "标准厂房出租率",
+      "绿电占比目标",
+      "签约项目投资与就业",
+      "企业服务满意度",
+      "签约项目",
+      "产业集群"
+    ],
+    "entities": [
+      {
+        "name": "南岬园区",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "望海区投资促进局",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "南岬半岛开发建设有限公司",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "江雨眠",
+        "type": "person",
+        "aliases": [
+          "南岬产业观察专栏作者"
+        ]
+      },
+      {
+        "name": "企业服务满意度调查满意率",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "南岬新能源产业园",
+        "type": "location",
+        "aliases": [
+          "南岬园区"
+        ]
+      },
+      {
+        "name": "蓝屿潮光储能科技有限公司",
+        "type": "organization",
+        "aliases": [
+          "蓝屿潮光"
+        ]
+      },
+      {
+        "name": "海澄光伏装备制造有限公司",
+        "type": "organization",
+        "aliases": [
+          "海澄"
+        ]
+      },
+      {
+        "name": "魏澜舟",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "临港",
+        "type": "location",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2025"
+    },
+    "sections": [
+      {
+        "heading": "指标口径与复算说明",
+        "chunk_ids": [
+          "2d9db2ea-1f18-40a5-b505-d5669b18fcaa"
+        ]
+      },
+      {
+        "heading": "总投资与产值指标明细",
+        "chunk_ids": [
+          "9cc44aee-f304-42c3-bd72-a314e728208f"
+        ]
+      },
+      {
+        "heading": "标准厂房出租率核算",
+        "chunk_ids": [
+          "dab23bae-c03d-46cc-8465-2002408c39ff"
+        ]
+      },
+      {
+        "heading": "企业服务满意度调查",
+        "chunk_ids": [
+          "fd3f5255-8abd-4d64-8b83-e09ff3aec3be"
+        ]
+      },
+      {
+        "heading": "数据整理与核心指标口径",
+        "chunk_ids": [
+          "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e"
+        ]
+      },
+      {
+        "heading": "园区规划与厂房出租指标",
+        "chunk_ids": [
+          "25236246-f223-482b-9b75-553293e3151c"
+        ]
+      },
+      {
+        "heading": "2025年签约项目统计与重点企业",
+        "chunk_ids": [
+          "7a6c31aa-f468-42b8-a916-bb69c5b51f89"
+        ]
+      },
+      {
+        "heading": "签约项目投资与就业指标",
+        "chunk_ids": [
+          "7ddaf8a7-a2cb-4d07-bb5a-83638edfae9c"
+        ]
+      },
+      {
+        "heading": "选址考量与随迁落户",
+        "chunk_ids": [
+          "837f93aa-7dbc-4595-9c77-bd3c4cfec01f"
+        ]
+      },
+      {
+        "heading": "指标复算与关联文档",
+        "chunk_ids": [
+          "a44f55b7-5f5f-4773-9676-318f80722288"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-030-c001",
+      "doc_id": "d8-030",
+      "chunk_id": "2d9db2ea-1f18-40a5-b505-d5669b18fcaa",
+      "claim_type": "fact",
+      "section": "指标口径与复算说明",
+      "subject": "南岬园区2025招商指标数据台账",
+      "predicate": "包含的章节之一",
+      "object": "指标口径与复算说明",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c002",
+      "doc_id": "d8-030",
+      "chunk_id": "2d9db2ea-1f18-40a5-b505-d5669b18fcaa",
+      "claim_type": "fact",
+      "section": "指标口径与复算说明",
+      "subject": "南岬园区2025招商指标数据台账",
+      "predicate": "文档性质",
+      "object": "虚构语料，园区、企业、人物与数据均为虚构，仅用于 RAG 评测，不构成任何投资或政策建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c003",
+      "doc_id": "d8-030",
+      "chunk_id": "9cc44aee-f304-42c3-bd72-a314e728208f",
+      "claim_type": "fact",
+      "section": "总投资与产值指标明细",
+      "subject": "南岬园区2025招商指标数据台账",
+      "predicate": "包含的章节之一",
+      "object": "总投资与产值指标明细",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c004",
+      "doc_id": "d8-030",
+      "chunk_id": "dab23bae-c03d-46cc-8465-2002408c39ff",
+      "claim_type": "fact",
+      "section": "标准厂房出租率核算",
+      "subject": "南岬园区2025招商指标数据台账",
+      "predicate": "包含的章节之一",
+      "object": "标准厂房出租率核算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c005",
+      "doc_id": "d8-030",
+      "chunk_id": "fd3f5255-8abd-4d64-8b83-e09ff3aec3be",
+      "claim_type": "numeric",
+      "section": "企业服务满意度调查",
+      "subject": "受访入驻及意向企业数",
+      "predicate": "数值",
+      "object": "40 家",
+      "normalized": {
+        "value": "40",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": "望海区投资促进局年度组织，覆盖入驻及意向企业"
+    },
+    {
+      "claim_id": "d8-030-c006",
+      "doc_id": "d8-030",
+      "chunk_id": "fd3f5255-8abd-4d64-8b83-e09ff3aec3be",
+      "claim_type": "numeric",
+      "section": "企业服务满意度调查",
+      "subject": "表示满意的企业数",
+      "predicate": "数值",
+      "object": "37 家",
+      "normalized": {
+        "value": "37",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": "37/40×100=92.5%"
+    },
+    {
+      "claim_id": "d8-030-c007",
+      "doc_id": "d8-030",
+      "chunk_id": "fd3f5255-8abd-4d64-8b83-e09ff3aec3be",
+      "claim_type": "numeric",
+      "section": "企业服务满意度调查",
+      "subject": "年度企业服务满意度调查满意率",
+      "predicate": "数值",
+      "object": "92.5 %",
+      "normalized": {
+        "value": "92.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "处于0-100%合法区间，可复算"
+    },
+    {
+      "claim_id": "d8-030-c008",
+      "doc_id": "d8-030",
+      "chunk_id": "fd3f5255-8abd-4d64-8b83-e09ff3aec3be",
+      "claim_type": "fact",
+      "section": "企业服务满意度调查",
+      "subject": "年度企业服务满意度调查组织方",
+      "predicate": "调查组织方",
+      "object": "望海区投资促进局",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c009",
+      "doc_id": "d8-030",
+      "chunk_id": "fd3f5255-8abd-4d64-8b83-e09ff3aec3be",
+      "claim_type": "numeric",
+      "section": "企业服务满意度调查",
+      "subject": "落户奖励门槛（固定资产投资）",
+      "predicate": "门槛数值",
+      "object": "5 亿元",
+      "normalized": {
+        "value": "5",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": "对固定资产投资超5亿元的项目给予落户奖励"
+    },
+    {
+      "claim_id": "d8-030-c010",
+      "doc_id": "d8-030",
+      "chunk_id": "fd3f5255-8abd-4d64-8b83-e09ff3aec3be",
+      "claim_type": "numeric",
+      "section": "企业服务满意度调查",
+      "subject": "稳岗补贴门槛（达产当年新增就业）",
+      "predicate": "门槛数值",
+      "object": "500 人",
+      "normalized": {
+        "value": "500",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": "对达产当年新增就业超过500人的企业给予稳岗补贴"
+    },
+    {
+      "claim_id": "d8-030-c011",
+      "doc_id": "d8-030",
+      "chunk_id": "fd3f5255-8abd-4d64-8b83-e09ff3aec3be",
+      "claim_type": "numeric",
+      "section": "企业服务满意度调查",
+      "subject": "研发中试平台建设最高配套支持比例",
+      "predicate": "数值",
+      "object": "30 %",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c012",
+      "doc_id": "d8-030",
+      "chunk_id": "fd3f5255-8abd-4d64-8b83-e09ff3aec3be",
+      "claim_type": "procedure",
+      "section": "企业服务满意度调查",
+      "subject": "审核流程",
+      "predicate": "执行方",
+      "object": "望海区投资促进局",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "流程为项目接洽→联合评审→协议签署→开工督导→达产核验"
+    },
+    {
+      "claim_id": "d8-030-c013",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "fact",
+      "section": "数据整理与核心指标口径",
+      "subject": "本台账数据整理人",
+      "predicate": "身份",
+      "object": "南岬产业观察专栏作者江雨眠",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "依据园区与主管部门公开口径整理"
+    },
+    {
+      "claim_id": "d8-030-c014",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "fact",
+      "section": "数据整理与核心指标口径",
+      "subject": "南岬半岛开发建设有限公司核心指标发布口径",
+      "predicate": "统一对外发布的核心指标",
+      "object": "签约项目数、总投资额与达产产值三项核心指标",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "联系邮箱press@njpeninsula.example"
+    },
+    {
+      "claim_id": "d8-030-c015",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "fact",
+      "section": "数据整理与核心指标口径",
+      "subject": "南岬半岛开发建设有限公司",
+      "predicate": "业务板块",
+      "object": "土地整备与基础设施、标准厂房招商与租赁、园区物业服务与能源管理、产业基金联动投资四大板块",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c016",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "temporal",
+      "section": "数据整理与核心指标口径",
+      "subject": "招商签约仪式",
+      "predicate": "举行日期",
+      "object": "2025-03-20",
+      "normalized": {
+        "value": "2025-03-20",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c017",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "temporal",
+      "section": "数据整理与核心指标口径",
+      "subject": "首批签约项目集中开工",
+      "predicate": "日期",
+      "object": "2025-05-10",
+      "normalized": {
+        "value": "2025-05-10",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c018",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "temporal",
+      "section": "数据整理与核心指标口径",
+      "subject": "园区一期正式开园",
+      "predicate": "日期",
+      "object": "2025-06-18",
+      "normalized": {
+        "value": "2025-06-18",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c019",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "temporal",
+      "section": "数据整理与核心指标口径",
+      "subject": "二期研发中试区桩基完成",
+      "predicate": "日期",
+      "object": "2025-09-30",
+      "normalized": {
+        "value": "2025-09-30",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c020",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "numeric",
+      "section": "数据整理与核心指标口径",
+      "subject": "签约仪式至开园间隔",
+      "predicate": "天数",
+      "object": "90 天",
+      "normalized": {
+        "value": "90",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": "2025-06-18减2025-03-20=90天"
+    },
+    {
+      "claim_id": "d8-030-c021",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "numeric",
+      "section": "数据整理与核心指标口径",
+      "subject": "平均单项总投资（86亿元/12个）",
+      "predicate": "数值",
+      "object": "7.17 亿元",
+      "normalized": {
+        "value": "7.17",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c022",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "numeric",
+      "section": "数据整理与核心指标口径",
+      "subject": "新能源制造类项目占比（7个/12个）",
+      "predicate": "占比",
+      "object": "58.3 %",
+      "normalized": {
+        "value": "58.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c023",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "numeric",
+      "section": "数据整理与核心指标口径",
+      "subject": "达产产值对总投资的倍数（150亿元/86亿元）",
+      "predicate": "倍数",
+      "object": "1.74 倍",
+      "normalized": {
+        "value": "1.74",
+        "unit": "倍"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c024",
+      "doc_id": "d8-030",
+      "chunk_id": "1fd74fca-57cb-4c3c-b7ad-d60d0a83eb1e",
+      "claim_type": "numeric",
+      "section": "数据整理与核心指标口径",
+      "subject": "人均达产产值（1500000万元/4800人）",
+      "predicate": "数值",
+      "object": "312.5 万元/岗位",
+      "normalized": {
+        "value": "312.5",
+        "unit": "万元/岗位"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c025",
+      "doc_id": "d8-030",
+      "chunk_id": "25236246-f223-482b-9b75-553293e3151c",
+      "claim_type": "numeric",
+      "section": "园区规划与厂房出租指标",
+      "subject": "园区规划总面积",
+      "predicate": "面积",
+      "object": "3.6 平方公里",
+      "normalized": {
+        "value": "3.6",
+        "unit": "平方公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c026",
+      "doc_id": "d8-030",
+      "chunk_id": "25236246-f223-482b-9b75-553293e3151c",
+      "claim_type": "numeric",
+      "section": "园区规划与厂房出租指标",
+      "subject": "一期核心制造区面积",
+      "predicate": "占园区规划总面积比例",
+      "object": "41.7%",
+      "normalized": {
+        "value": "41.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "计算式：1.5/3.6×100=41.7%"
+    },
+    {
+      "claim_id": "d8-030-c027",
+      "doc_id": "d8-030",
+      "chunk_id": "25236246-f223-482b-9b75-553293e3151c",
+      "claim_type": "numeric",
+      "section": "园区规划与厂房出租指标",
+      "subject": "标准厂房一期建成面积",
+      "predicate": "面积",
+      "object": "32 万平方米",
+      "normalized": {
+        "value": "32",
+        "unit": "万平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c028",
+      "doc_id": "d8-030",
+      "chunk_id": "25236246-f223-482b-9b75-553293e3151c",
+      "claim_type": "numeric",
+      "section": "园区规划与厂房出租指标",
+      "subject": "一期标准厂房出租率",
+      "predicate": "出租率",
+      "object": "85.0%",
+      "normalized": {
+        "value": "85.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "计算式：27.2/32×100=85.0%"
+    },
+    {
+      "claim_id": "d8-030-c029",
+      "doc_id": "d8-030",
+      "chunk_id": "25236246-f223-482b-9b75-553293e3151c",
+      "claim_type": "numeric",
+      "section": "园区规划与厂房出租指标",
+      "subject": "年综合能耗中绿电占比目标",
+      "predicate": "目标占比",
+      "object": "65%",
+      "normalized": {
+        "value": "65",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c030",
+      "doc_id": "d8-030",
+      "chunk_id": "25236246-f223-482b-9b75-553293e3151c",
+      "claim_type": "fact",
+      "section": "园区规划与厂房出租指标",
+      "subject": "一期核心制造区",
+      "predicate": "功能定位",
+      "object": "储能系统与光伏组件制造",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c031",
+      "doc_id": "d8-030",
+      "chunk_id": "7a6c31aa-f468-42b8-a916-bb69c5b51f89",
+      "claim_type": "numeric",
+      "section": "2025年签约项目统计与重点企业",
+      "subject": "南岬新能源产业园2025年一季度签约项目",
+      "predicate": "数量",
+      "object": "8 个",
+      "normalized": {
+        "value": "8",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "2025-03-20招商签约仪式在南岬园区展示中心集中签约，由望海区投资促进局组织"
+    },
+    {
+      "claim_id": "d8-030-c032",
+      "doc_id": "d8-030",
+      "chunk_id": "7a6c31aa-f468-42b8-a916-bb69c5b51f89",
+      "claim_type": "numeric",
+      "section": "2025年签约项目统计与重点企业",
+      "subject": "南岬新能源产业园2025年度签约项目合计",
+      "predicate": "数量",
+      "object": "12 个",
+      "normalized": {
+        "value": "12",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "一季度8个+二季度4个=12个"
+    },
+    {
+      "claim_id": "d8-030-c033",
+      "doc_id": "d8-030",
+      "chunk_id": "7a6c31aa-f468-42b8-a916-bb69c5b51f89",
+      "claim_type": "numeric",
+      "section": "2025年签约项目统计与重点企业",
+      "subject": "南岬新能源产业园新能源制造类签约项目",
+      "predicate": "占比",
+      "object": "58.3%",
+      "normalized": {
+        "value": "58.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "7/12×100=58.3%"
+    },
+    {
+      "claim_id": "d8-030-c034",
+      "doc_id": "d8-030",
+      "chunk_id": "7a6c31aa-f468-42b8-a916-bb69c5b51f89",
+      "claim_type": "numeric",
+      "section": "2025年签约项目统计与重点企业",
+      "subject": "南岬新能源产业园入驻意向储备项目",
+      "predicate": "数量",
+      "object": "9 个",
+      "normalized": {
+        "value": "9",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "口径：已递交意向材料、通过初步接洽但尚未签署协议"
+    },
+    {
+      "claim_id": "d8-030-c035",
+      "doc_id": "d8-030",
+      "chunk_id": "7a6c31aa-f468-42b8-a916-bb69c5b51f89",
+      "claim_type": "fact",
+      "section": "2025年签约项目统计与重点企业",
+      "subject": "蓝屿潮光储能科技有限公司",
+      "predicate": "一期核心制造区建设内容",
+      "object": "储能系统集成总装车间，配套电池Pack产线与整机测试区",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c036",
+      "doc_id": "d8-030",
+      "chunk_id": "7a6c31aa-f468-42b8-a916-bb69c5b51f89",
+      "claim_type": "fact",
+      "section": "2025年签约项目统计与重点企业",
+      "subject": "海澄光伏装备制造有限公司",
+      "predicate": "一期核心制造区建设内容",
+      "object": "装备总装基地，覆盖层压机与光学检测设备",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c037",
+      "doc_id": "d8-030",
+      "chunk_id": "7ddaf8a7-a2cb-4d07-bb5a-83638edfae9c",
+      "claim_type": "numeric",
+      "section": "签约项目投资与就业指标",
+      "subject": "南岬新能源产业园签约项目总投资",
+      "predicate": "总投资",
+      "object": "86 亿元",
+      "normalized": {
+        "value": "86",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": "望海区投资促进局核验投资协议后确定"
+    },
+    {
+      "claim_id": "d8-030-c038",
+      "doc_id": "d8-030",
+      "chunk_id": "7ddaf8a7-a2cb-4d07-bb5a-83638edfae9c",
+      "claim_type": "numeric",
+      "section": "签约项目投资与就业指标",
+      "subject": "蓝屿潮光储能科技有限公司",
+      "predicate": "签约项目总投资",
+      "object": "18 亿元",
+      "normalized": {
+        "value": "18",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": "占总投资比重20.9%"
+    },
+    {
+      "claim_id": "d8-030-c039",
+      "doc_id": "d8-030",
+      "chunk_id": "7ddaf8a7-a2cb-4d07-bb5a-83638edfae9c",
+      "claim_type": "numeric",
+      "section": "签约项目投资与就业指标",
+      "subject": "南岬新能源产业园全部项目达产后年产值",
+      "predicate": "年产值",
+      "object": "150 亿元",
+      "normalized": {
+        "value": "150",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": "达产口径由望海区投资促进局局长魏澜舟解读"
+    },
+    {
+      "claim_id": "d8-030-c040",
+      "doc_id": "d8-030",
+      "chunk_id": "7ddaf8a7-a2cb-4d07-bb5a-83638edfae9c",
+      "claim_type": "numeric",
+      "section": "签约项目投资与就业指标",
+      "subject": "南岬新能源产业园",
+      "predicate": "预计新增就业岗位",
+      "object": "4800 个",
+      "normalized": {
+        "value": "4800",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "按签约协议约定口径统计"
+    },
+    {
+      "claim_id": "d8-030-c041",
+      "doc_id": "d8-030",
+      "chunk_id": "7ddaf8a7-a2cb-4d07-bb5a-83638edfae9c",
+      "claim_type": "numeric",
+      "section": "签约项目投资与就业指标",
+      "subject": "南岬新能源产业园",
+      "predicate": "每岗位对应达产产值",
+      "object": "312.5 万元/岗位",
+      "normalized": {
+        "value": "312.5",
+        "unit": "万元/岗位"
+      },
+      "confidence": "high",
+      "notes": "1500000万元/4800人=312.5万元/岗位"
+    },
+    {
+      "claim_id": "d8-030-c042",
+      "doc_id": "d8-030",
+      "chunk_id": "837f93aa-7dbc-4595-9c77-bd3c4cfec01f",
+      "claim_type": "numeric",
+      "section": "选址考量与随迁落户",
+      "subject": "随迁落户上游供应商数",
+      "predicate": "本期数量",
+      "object": "4 家",
+      "normalized": {
+        "value": "4",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c043",
+      "doc_id": "d8-030",
+      "chunk_id": "837f93aa-7dbc-4595-9c77-bd3c4cfec01f",
+      "claim_type": "fact",
+      "section": "选址考量与随迁落户",
+      "subject": "随迁落户上游供应商方向",
+      "predicate": "包括的方向",
+      "object": "伺服驱动供应商、光学检测模组供应商、线束与机架加工供应商、工业软件集成商",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c044",
+      "doc_id": "d8-030",
+      "chunk_id": "837f93aa-7dbc-4595-9c77-bd3c4cfec01f",
+      "claim_type": "fact",
+      "section": "选址考量与随迁落户",
+      "subject": "选址考量备注",
+      "predicate": "内容",
+      "object": "临港降低设备运输成本；园区绿电直供降低运营能耗；二期检测平台就近服务",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c045",
+      "doc_id": "d8-030",
+      "chunk_id": "837f93aa-7dbc-4595-9c77-bd3c4cfec01f",
+      "claim_type": "fact",
+      "section": "选址考量与随迁落户",
+      "subject": "以链招商备注",
+      "predicate": "策略表述",
+      "object": "以链招商，装备总装带动上游伺服与光学检测供应商随迁落户",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c046",
+      "doc_id": "d8-030",
+      "chunk_id": "837f93aa-7dbc-4595-9c77-bd3c4cfec01f",
+      "claim_type": "fact",
+      "section": "选址考量与随迁落户",
+      "subject": "选址考量备注来源",
+      "predicate": "出处",
+      "object": "摘自签约仪式上企业代表发言主题",
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c047",
+      "doc_id": "d8-030",
+      "chunk_id": "a44f55b7-5f5f-4773-9676-318f80722288",
+      "claim_type": "numeric",
+      "section": "指标复算与关联文档",
+      "subject": "一期标准厂房出租率",
+      "predicate": "复算值",
+      "object": "27.2万平方米/32万平方米×100=85.0%",
+      "normalized": {
+        "value": "85.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c048",
+      "doc_id": "d8-030",
+      "chunk_id": "a44f55b7-5f5f-4773-9676-318f80722288",
+      "claim_type": "numeric",
+      "section": "指标复算与关联文档",
+      "subject": "复算五中的比值",
+      "predicate": "数值",
+      "object": "1.5平方公里/3.6平方公里×100=41.7%",
+      "normalized": {
+        "value": "41.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c049",
+      "doc_id": "d8-030",
+      "chunk_id": "a44f55b7-5f5f-4773-9676-318f80722288",
+      "claim_type": "numeric",
+      "section": "指标复算与关联文档",
+      "subject": "年度企业服务满意度调查满意率",
+      "predicate": "复算值",
+      "object": "37家/40家×100=92.5%",
+      "normalized": {
+        "value": "92.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c050",
+      "doc_id": "d8-030",
+      "chunk_id": "a44f55b7-5f5f-4773-9676-318f80722288",
+      "claim_type": "numeric",
+      "section": "指标复算与关联文档",
+      "subject": "签约项目数（一季度8个+二季度4个）",
+      "predicate": "合计",
+      "object": "12 个",
+      "normalized": {
+        "value": "12",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "复算六：与年度合计一致"
+    },
+    {
+      "claim_id": "d8-030-c051",
+      "doc_id": "d8-030",
+      "chunk_id": "a44f55b7-5f5f-4773-9676-318f80722288",
+      "claim_type": "fact",
+      "section": "指标复算与关联文档",
+      "subject": "引语主题索引",
+      "predicate": "主题内容",
+      "object": "魏澜舟谈签约项目结构解读、达产产值测算依据、后续二期招商方向；企业代表谈产业集群配套优势与绿电成本；专家学者谈产业集群效应",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-030-c052",
+      "doc_id": "d8-030",
+      "chunk_id": "a44f55b7-5f5f-4773-9676-318f80722288",
+      "claim_type": "relation",
+      "section": "指标复算与关联文档",
+      "subject": "本台账",
+      "predicate": "关联文档",
+      "object": "开园报道（d8-026，2025-06-19发布）、投资政策简报（d8-027）、年度综述（d8-028，2025-10-15发布）、产业评论博客（d8-029）各项指标口径一致",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "cluster_id": "D4-c2",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "《纹叠：中文长文档分块与重叠策略的系统性研究》",
+      "short_name": "纹叠论文",
+      "english_name": "Wendie: A Systematic Study of Chunking and Overlap Strategies for Long Chinese Documents",
+      "legal_name": "",
+      "aliases": [
+        "纹叠论文",
+        "纹叠v1.0预印本",
+        "纹叠v2.0正式版"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "研究问题": [
+          "固定分块长度对中文长文档检索召回的影响",
+          "重叠窗口大小与位置的权衡",
+          "句界对齐与动态重叠能否同时改善召回与延迟"
+        ],
+        "论证结构": [
+          "问题定义与分块形式化",
+          "固定窗口与滑动窗口基线",
+          "纹叠动态重叠方法",
+          "沧简基准主实验",
+          "逐项消融与延迟分析",
+          "结论与局限"
+        ],
+        "方法要点": [
+          "以句子为最小切分单元再聚合到目标token数",
+          "重叠窗口在句界处动态伸缩（64–128 token）",
+          "重叠预算与相邻块信息增益挂钩",
+          "无需训练新增参数，仅在索引阶段生效"
+        ],
+        "版本关系": [
+          "v1.0为预印本，采用固定64 token重叠",
+          "v2.0为正式版，改为句界对齐的动态重叠并扩充测试集"
+        ],
+        "投稿信息": [
+          "拟投虚构期刊《文本检索与信息系统学报》",
+          "通讯作者涂婉书",
+          "主要实验由棠浦大学文本检索实验室完成"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "纹叠分块框架",
+      "short_name": "纹叠",
+      "english_name": "Wendie Chunking Framework",
+      "legal_name": "",
+      "aliases": [
+        "Wendie",
+        "纹叠方法",
+        "纹叠v2.0动态重叠策略"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "模块构成": [
+          "句法切分器（基于虚构开源分句器“断川”）",
+          "块聚合器（贪心聚合到目标token数）",
+          "动态重叠决策器（句界增益评分）",
+          "索引适配层（支持稠密与稀疏双路）"
+        ],
+        "配置要点": [
+          "目标块长512 token",
+          "重叠下限64 token、上限128 token",
+          "增益评分阈值0.15",
+          "批量索引每批1000文档"
+        ],
+        "行为语义": [
+          "重叠不足时回退到固定64 token重叠",
+          "超短文档（<256 token）不切分、不重叠",
+          "延迟开销集中在索引阶段，查询阶段零额外开销"
+        ],
+        "消融设计": [
+          "移除动态重叠退化为固定64重叠",
+          "移除句界对齐退化为词级切分",
+          "移除增益评分退化为均匀重叠"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "work",
+      "canonical_name": "沧简长文档检索评测基准",
+      "short_name": "沧简基准",
+      "english_name": "Cangjian Long-Document Retrieval Benchmark",
+      "legal_name": "",
+      "aliases": [
+        "沧简",
+        "沧简数据集",
+        "CangjianBench"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "构成": [
+          "120000篇中文长文档语料",
+          "8个领域子集（法律、医疗科普、政务、学术论文、新闻、百科、产品手册、访谈实录）",
+          "平均文档长度3200字"
+        ],
+        "划分协议": [
+          "开发集1600条查询",
+          "测试集v1.0为2400条查询",
+          "测试集v2.0扩充至2800条查询",
+          "按领域分层抽样，禁止跨集泄漏"
+        ],
+        "标注规范": [
+          "每条查询标注3–8个相关块",
+          "双人标注，仲裁由资深标注员裁决",
+          "一致性审计报告随数据卡发布"
+        ],
+        "许可说明": [
+          "仅限学术评测使用",
+          "禁止将语料用于训练商业检索模型"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "蓝聿修",
+      "short_name": "",
+      "english_name": "Yuxiu Lan",
+      "legal_name": "",
+      "aliases": [
+        "第一作者蓝聿修",
+        "Lan Yuxiu"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": [
+          "棠浦大学文本检索实验室博士研究生",
+          "纹叠论文第一作者"
+        ],
+        "分工": [
+          "提出动态重叠决策器设计",
+          "主导主实验与消融实验执行",
+          "负责延迟测量与结果表复核"
+        ],
+        "小传": [
+          "研究方向为中文文档检索与语料工程",
+          "曾在虚构会议“东南信息检索论坛”做基准评测报告"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "涂婉书",
+      "short_name": "",
+      "english_name": "Wanshu Tu",
+      "legal_name": "",
+      "aliases": [
+        "通讯作者涂婉书",
+        "Tu Wanshu"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": [
+          "棠浦大学文本检索实验室负责人、副教授",
+          "纹叠论文通讯作者"
+        ],
+        "分工": [
+          "研究问题定义与实验设计把关",
+          "修订v2.0的扩充测试集方案",
+          "论文最终审定与投稿决策"
+        ],
+        "小传": [
+          "长期研究中文长文本表示与检索评测",
+          "主持虚构项目“长文档检索质量保障”课题"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "company",
+      "canonical_name": "棠浦大学文本检索实验室",
+      "short_name": "棠浦实验室",
+      "english_name": "Tangpu Text Retrieval Laboratory",
+      "legal_name": "棠浦大学（虚构）文本检索实验室",
+      "aliases": [
+        "TangpuIRLab",
+        "棠浦IR实验室"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "机构要点": [
+          "隶属于棠浦大学计算机学院（虚构）",
+          "研究方向：中文检索、语料构建、评测方法",
+          "自建标注团队约12人",
+          "为沧简基准与纹叠框架的发布主体"
+        ],
+        "实验环境": [
+          "8张虚构加速卡，单卡显存80GB",
+          "索引服务与检索服务分离部署",
+          "延迟测量统一记录P50/P95"
+        ],
+        "发布渠道": [
+          "预印本经虚构平台“简澜预印”发布",
+          "正式版投稿《文本检索与信息系统学报》"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "沧简长文档检索评测基准",
+      "predicate": "语料文档总数",
+      "value": 120000,
+      "unit": "篇",
+      "source_doc": "d4-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "沧简长文档检索评测基准",
+      "predicate": "平均文档长度",
+      "value": 3200,
+      "unit": "字",
+      "source_doc": "d4-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "沧简长文档检索评测基准",
+      "predicate": "评测领域子集数",
+      "value": 8,
+      "unit": "个",
+      "source_doc": "d4-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "沧简长文档检索评测基准",
+      "predicate": "开发集查询数",
+      "value": 1600,
+      "unit": "条",
+      "source_doc": "d4-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "沧简长文档检索评测基准",
+      "predicate": "v1.0测试集查询数",
+      "value": 2400,
+      "unit": "条",
+      "source_doc": "d4-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "沧简长文档检索评测评测基准",
+      "predicate": "v2.0测试集查询数",
+      "value": 2800,
+      "unit": "条",
+      "source_doc": "d4-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "沧简长文档检索评测基准",
+      "predicate": "v2.0新增测试查询数",
+      "value": 400,
+      "unit": "条",
+      "source_doc": "d4-007",
+      "derived_from": "(2800 - 2400) = 400"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "纹叠分块框架",
+      "predicate": "固定基线Recall@5",
+      "value": 65.1,
+      "unit": "%",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "纹叠分块框架",
+      "predicate": "v1.0配置Recall@5（固定64 token重叠）",
+      "value": 68.2,
+      "unit": "%",
+      "source_doc": "d4-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0配置Recall@5（动态重叠）",
+      "value": 70.6,
+      "unit": "%",
+      "source_doc": "d4-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0较固定基线Recall@5提升",
+      "value": 5.5,
+      "unit": "个百分点",
+      "source_doc": "d4-007",
+      "derived_from": "(70.6 - 65.1) = 5.5"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0较v1.0配置Recall@5提升",
+      "value": 2.4,
+      "unit": "个百分点",
+      "source_doc": "d4-007",
+      "derived_from": "(70.6 - 68.2) = 2.4"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "纹叠分块框架",
+      "predicate": "固定基线nDCG@10",
+      "value": 54.9,
+      "unit": "%",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "纹叠分块框架",
+      "predicate": "v1.0配置nDCG@10",
+      "value": 57.4,
+      "unit": "%",
+      "source_doc": "d4-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0配置nDCG@10",
+      "value": 59.8,
+      "unit": "%",
+      "source_doc": "d4-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0较固定基线nDCG@10提升",
+      "value": 4.9,
+      "unit": "个百分点",
+      "source_doc": "d4-007",
+      "derived_from": "(59.8 - 54.9) = 4.9"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "纹叠分块框架",
+      "predicate": "固定基线MRR",
+      "value": 48.2,
+      "unit": "%",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0配置MRR",
+      "value": 52.3,
+      "unit": "%",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0较固定基线MRR提升",
+      "value": 4.1,
+      "unit": "个百分点",
+      "source_doc": "d4-010",
+      "derived_from": "(52.3 - 48.2) = 4.1"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "纹叠分块框架",
+      "predicate": "固定基线Recall@100",
+      "value": 88.3,
+      "unit": "%",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0配置Recall@100",
+      "value": 91.2,
+      "unit": "%",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "纹叠分块框架",
+      "predicate": "固定基线P95端到端延迟",
+      "value": 386,
+      "unit": "ms",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "纹叠分块框架",
+      "predicate": "v1.0配置P95端到端延迟",
+      "value": 412,
+      "unit": "ms",
+      "source_doc": "d4-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0配置P95端到端延迟",
+      "value": 428,
+      "unit": "ms",
+      "source_doc": "d4-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0较固定基线P95延迟增幅",
+      "value": 10.9,
+      "unit": "%",
+      "source_doc": "d4-007",
+      "derived_from": "(428 - 386) / 386 * 100 = 10.9%"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "纹叠分块框架",
+      "predicate": "v2.0较v1.0配置P95延迟增幅",
+      "value": 3.9,
+      "unit": "%",
+      "source_doc": "d4-008",
+      "derived_from": "(428 - 412) / 412 * 100 = 3.9%"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "纹叠分块框架",
+      "predicate": "消融：移除动态重叠后Recall@5",
+      "value": 68.9,
+      "unit": "%",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "纹叠分块框架",
+      "predicate": "消融：移除动态重叠的Recall@5降幅",
+      "value": 1.7,
+      "unit": "个百分点",
+      "source_doc": "d4-010",
+      "derived_from": "(70.6 - 68.9) = 1.7"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "纹叠分块框架",
+      "predicate": "消融：移除句界对齐后Recall@5",
+      "value": 69.4,
+      "unit": "%",
+      "source_doc": "d4-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "纹叠分块框架",
+      "predicate": "消融：移除句界对齐的Recall@5降幅",
+      "value": 1.2,
+      "unit": "个百分点",
+      "source_doc": "d4-010",
+      "derived_from": "(70.6 - 69.4) = 1.2"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "纹叠分块框架",
+      "predicate": "目标分块长度",
+      "value": 512,
+      "unit": "token",
+      "source_doc": "d4-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "纹叠分块框架",
+      "predicate": "动态重叠窗口下限",
+      "value": 64,
+      "unit": "token",
+      "source_doc": "d4-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "纹叠分块框架",
+      "predicate": "动态重叠窗口上限",
+      "value": 128,
+      "unit": "token",
+      "source_doc": "d4-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "纹叠分块框架",
+      "predicate": "索引阶段预处理耗时",
+      "value": 96,
+      "unit": "ms/千文档",
+      "source_doc": "d4-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "棠浦大学文本检索实验室",
+      "predicate": "检索编码器参数量（冻结使用）",
+      "value": 110000000,
+      "unit": "个",
+      "source_doc": "d4-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "棠浦大学文本检索实验室",
+      "predicate": "实验随机种子",
+      "value": 42,
+      "unit": "",
+      "source_doc": "d4-008",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "重叠策略",
+      "old_value": "固定64 token重叠",
+      "new_value": "句界对齐的动态重叠（64–128 token，增益评分驱动）"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "测试集查询数",
+      "old_value": "2400条",
+      "new_value": "2800条（新增400条跨领域查询）"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "Recall@5",
+      "old_value": "68.2%",
+      "new_value": "70.6%"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "P95端到端延迟",
+      "old_value": "412 ms",
+      "new_value": "428 ms"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "消融实验项数",
+      "old_value": "3项（去重叠、去句界对齐、换分句器）",
+      "new_value": "4项（新增移除增益评分的消融）"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d4-006",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "preprint_paper"
+    },
+    {
+      "doc_id": "d4-007",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "camera_ready_paper"
+    },
+    {
+      "doc_id": "d4-008",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "technical_appendix"
+    },
+    {
+      "doc_id": "d4-009",
+      "format": "md",
+      "version": "v2.0",
+      "role": "dataset_card"
+    },
+    {
+      "doc_id": "d4-010",
+      "format": "xlsx",
+      "version": "v2.0",
+      "role": "experiment_results_table"
+    }
+  ]
+}

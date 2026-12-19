@@ -1,0 +1,235 @@
+{
+  "report_type": "p5-judge-calibration-report",
+  "generated_at": "2026-12-18",
+  "dataset_version": "formal-v3.0",
+  "calibration_set": {
+    "path": "judge-calibration-set.jsonl",
+    "records": 20,
+    "ratio_of_200": 0.1,
+    "coverage": {
+      "tasks": {
+        "T1": 2,
+        "T2": 2,
+        "T3": 2,
+        "T4": 2,
+        "T5": 2,
+        "T6": 2,
+        "T7": 5,
+        "T8": 2,
+        "T9": 1
+      },
+      "domains": {
+        "D5": 2,
+        "D6": 2,
+        "D7": 2,
+        "D8": 2,
+        "D1": 3,
+        "D2": 3,
+        "D3": 3,
+        "D4": 3
+      },
+      "t7_negative_types": {
+        "absolute": 1,
+        "near_miss": 1,
+        "temporal": 1,
+        "entity_absent": 1,
+        "out_of_scope": 1
+      }
+    }
+  },
+  "annotators": {
+    "A": "glm-5.3-flash",
+    "B": "glm-4-flash",
+    "prompt_question": "judge-question.v1",
+    "prompt_answer": "judge-answer.v2",
+    "temperature": 0.0,
+    "reasoning_effort": "low"
+  },
+  "dual_llm_agreement": {
+    "question": {
+      "n": 20,
+      "verdict_exact": 19,
+      "verdict_accuracy": 0.95,
+      "verdict_cohen_kappa": 0.0,
+      "fact_status_exact": 20,
+      "fact_status_agreement": 1.0,
+      "scores": {
+        "correctness": {
+          "exact": 20,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 5.0,
+          "mean_B": 5.0
+        },
+        "answerability": {
+          "exact": 19,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 4.95,
+          "mean_B": 5.0
+        },
+        "evidence_sufficiency": {
+          "exact": 19,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 4.95,
+          "mean_B": 5.0
+        },
+        "task_fit": {
+          "exact": 19,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 4.95,
+          "mean_B": 5.0
+        },
+        "naturalness": {
+          "exact": 15,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 4.3,
+          "mean_B": 4.15
+        },
+        "difficulty_accuracy": {
+          "exact": 13,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 4.25,
+          "mean_B": 4.6
+        }
+      }
+    },
+    "answer_reference_control": {
+      "n": 20,
+      "verdict_exact": 20,
+      "verdict_accuracy": 1.0,
+      "verdict_cohen_kappa": 1.0,
+      "fact_status_exact": 20,
+      "fact_status_agreement": 1.0,
+      "scores": {
+        "answer_evidence_consistency": {
+          "exact": 20,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 5.0,
+          "mean_B": 5.0
+        },
+        "key_points_coverage": {
+          "exact": 20,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 5.0,
+          "mean_B": 5.0
+        },
+        "citation_source_support": {
+          "exact": 20,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 5.0,
+          "mean_B": 5.0
+        },
+        "citation_explicit_accuracy": {
+          "exact": 20,
+          "within1": 20,
+          "n": 20,
+          "mean_A": 5.0,
+          "mean_B": 5.0
+        }
+      }
+    }
+  },
+  "agreement_vs_arbitrated_gold": {
+    "question-A": {
+      "verdict_accuracy": 1.0,
+      "verdict_cohen_kappa": 1.0,
+      "key_fact_status_agreement": 1.0,
+      "score_dims": {
+        "correctness": 1.0,
+        "answerability": 1.0,
+        "evidence_sufficiency": 1.0,
+        "task_fit": 1.0,
+        "naturalness": 1.0,
+        "difficulty_accuracy": 1.0
+      },
+      "validation_ok": 20,
+      "validation_failed": 0
+    },
+    "question-B": {
+      "verdict_accuracy": 0.95,
+      "verdict_cohen_kappa": 0.0,
+      "key_fact_status_agreement": 1.0,
+      "score_dims": {
+        "correctness": 1.0,
+        "answerability": 0.95,
+        "evidence_sufficiency": 0.95,
+        "task_fit": 0.95,
+        "naturalness": 0.75,
+        "difficulty_accuracy": 0.65
+      },
+      "validation_ok": 20,
+      "validation_failed": 0
+    },
+    "answer-A": {
+      "verdict_accuracy": 1.0,
+      "verdict_cohen_kappa": 1.0,
+      "key_fact_status_agreement": 1.0,
+      "score_dims": {
+        "answer_evidence_consistency": 1.0,
+        "key_points_coverage": 1.0,
+        "citation_source_support": 1.0,
+        "citation_explicit_accuracy": 1.0
+      },
+      "validation_ok": 20,
+      "validation_failed": 0
+    },
+    "answer-B": {
+      "verdict_accuracy": 1.0,
+      "verdict_cohen_kappa": 1.0,
+      "key_fact_status_agreement": 1.0,
+      "score_dims": {
+        "answer_evidence_consistency": 1.0,
+        "key_points_coverage": 1.0,
+        "citation_source_support": 1.0,
+        "citation_explicit_accuracy": 1.0
+      },
+      "validation_ok": 20,
+      "validation_failed": 0
+    }
+  },
+  "arbitration": {
+    "count": 1,
+    "reviewer": "proxy-review",
+    "note": "代理复核仲裁（非人类双标）；1 条 verdict 分歧（v3-t1-d6-0021：A borderline / B pass → 采纳 A borderline，题干“在文档状态方面”自然度提醒）；另发现并修复 1 道题源数据矛盾 v3-t3-d7-0031（已重审 A/B 均 pass）",
+    "records": [
+      {
+        "kind": "question",
+        "question_id": "v3-t1-d6-0021",
+        "A_verdict": "borderline",
+        "B_verdict": "pass",
+        "final_verdict": "borderline",
+        "reviewer": "proxy-review",
+        "reviewed_at": "2026-12-18",
+        "decision": "A(borderline, naturalness=3) vs B(pass, naturalness=4)：代理复核认为题干“在文档状态方面”表述略显机械，采纳 A 的 borderline，不阻塞题集但记录自然度提醒"
+      }
+    ]
+  },
+  "validation": {
+    "question_A_valid": 20,
+    "question_B_valid": 20,
+    "answer_A_valid": 20,
+    "answer_B_valid": 20
+  },
+  "result": {
+    "passed": true,
+    "criteria": "20/20 JSON 合法；双 LLM verdict 一致 ≥95%（question 19/20=95%），key_fact 状态一致 100%，reference control verdict 20/20 一致；分歧均有仲裁记录",
+    "notes": "sample=20（10%）；双 LLM 为 glm-5.3-flash 与 glm-4-flash 两路独立标注；仲裁由 assistant proxy-review 完成，不冒充人类审核。"
+  },
+  "artifacts": {
+    "A_question": "evals/artifacts/p5-judge/judge-question-A.jsonl",
+    "B_question": "evals/artifacts/p5-judge/judge-question-B.jsonl",
+    "A_answer": "evals/artifacts/p5-judge/judge-answer-A.jsonl",
+    "B_answer": "evals/artifacts/p5-judge/judge-answer-B.jsonl",
+    "agreements": "evals/artifacts/p5-judge/agreement-*.json",
+    "arbitration_log": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/qc/judge-calibration-arbitration.jsonl",
+    "prompt_freeze": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/judge-prompts-freeze.json"
+  }
+}

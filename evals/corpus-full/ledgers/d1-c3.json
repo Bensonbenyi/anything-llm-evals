@@ -1,0 +1,422 @@
+{
+  "cluster_id": "D1-c3",
+  "domain": "D1",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "product",
+      "canonical_name": "砚露 A2",
+      "short_name": "A2",
+      "english_name": "Yanlu A2",
+      "legal_name": "",
+      "aliases": [
+        "YL-A2P"
+      ],
+      "version": "v3.1",
+      "attributes": {
+        "category": "家用空气净化器",
+        "key_features": [
+          "H13 级复合滤网",
+          "颗粒物与甲醛双数显",
+          "四档风速",
+          "睡眠模式",
+          "童锁",
+          "滤网寿命提醒"
+        ],
+        "included_items": [
+          "净化器主机一台",
+          "复合滤网一只",
+          "电源线一条",
+          "使用说明书",
+          "保修卡"
+        ],
+        "usage_steps": [
+          "将机器放置在平稳地面并留出进出风空间",
+          "接通电源后按电源键开机",
+          "按风速键选择自动、睡眠、中速、高速",
+          "可开启童锁防止误触",
+          "使用定时键设置 1 至 8 小时关机"
+        ],
+        "maintenance": [
+          "每两周用干布擦拭进风格栅",
+          "每两周检查初效滤网并清理毛发",
+          "滤网寿命到期后更换复合滤网",
+          "长期不用时断电并罩防尘布"
+        ],
+        "safety_notes": [
+          "禁止在潮湿或油烟浓重环境使用",
+          "禁止自行拆解机内电路",
+          "出风口不得覆盖物品",
+          "清洁前必须拔掉电源",
+          "不要把机器靠在发热源旁边"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "砚露 A2 上一代",
+      "short_name": "A2 上一代",
+      "english_name": "Yanlu A2 Gen2",
+      "legal_name": "",
+      "aliases": [
+        "YL-A2N"
+      ],
+      "version": "v3.0",
+      "attributes": {
+        "category": "家用空气净化器（旧版）",
+        "key_features": [
+          "H13 级复合滤网",
+          "颗粒物数显",
+          "三档风速",
+          "睡眠模式",
+          "童锁"
+        ],
+        "included_items": [
+          "净化器主机一台",
+          "复合滤网一只",
+          "电源线一条",
+          "说明书"
+        ],
+        "usage_steps": [
+          "平稳放置后开机",
+          "按风速键切换风档"
+        ],
+        "maintenance": [
+          "擦拭进风格栅",
+          "滤网到期更换"
+        ],
+        "safety_notes": [
+          "禁止覆盖出风口",
+          "清洁前拔掉电源"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "复合滤网 FL-A2",
+      "short_name": "FL-A2",
+      "english_name": "Filter FL-A2",
+      "legal_name": "",
+      "aliases": [
+        "FL-A2"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "category": "替换滤网",
+        "key_features": [
+          "H13 级高效过滤层",
+          "活性炭层",
+          "初效层"
+        ],
+        "included_items": [
+          "复合滤网一只"
+        ],
+        "usage_steps": [
+          "断电后打开后盖取出旧滤网",
+          "按箭头方向装入新滤网"
+        ],
+        "maintenance": [
+          "不可水洗",
+          "每两周清理表面浮尘"
+        ],
+        "safety_notes": [
+          "更换后按滤网复位键"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "砚露健康科技",
+      "short_name": "砚露科技",
+      "english_name": "Yanlu Health",
+      "legal_name": "砚露健康科技（虚构）有限公司",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "address": "虚构市清源路 9 号",
+        "service_hotline": "400-800-0303",
+        "service_hours": "每日 08:30 至 20:30",
+        "website": "yanlu.example",
+        "after_sales_policy": "提供上门检修与寄修服务；保修期内非人为故障免费维修。"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "砚露 A2",
+      "predicate": "颗粒物 CADR（v3.1）",
+      "value": 420,
+      "unit": "m³/h",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "砚露 A2",
+      "predicate": "颗粒物 CADR（v3.0）",
+      "value": 380,
+      "unit": "m³/h",
+      "source_doc": "d1-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "砚露 A2",
+      "predicate": "甲醛 CADR",
+      "value": 180,
+      "unit": "m³/h",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "砚露 A2",
+      "predicate": "适用面积（v3.1）",
+      "value": "28–48",
+      "unit": "平方米",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "砚露 A2",
+      "predicate": "适用面积（v3.0）",
+      "value": "26–42",
+      "unit": "平方米",
+      "source_doc": "d1-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "砚露 A2",
+      "predicate": "最低运行噪声（v3.1）",
+      "value": 24,
+      "unit": "dB(A)",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "砚露 A2",
+      "predicate": "最低运行噪声（v3.0）",
+      "value": 26,
+      "unit": "dB(A)",
+      "source_doc": "d1-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "砚露 A2",
+      "predicate": "最高运行噪声",
+      "value": 62,
+      "unit": "dB(A)",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "砚露 A2",
+      "predicate": "额定功率",
+      "value": 55,
+      "unit": "W",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "砚露 A2",
+      "predicate": "额定电压",
+      "value": 220,
+      "unit": "V",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "砚露 A2",
+      "predicate": "整机质量",
+      "value": 9.8,
+      "unit": "kg",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "砚露 A2",
+      "predicate": "外形尺寸",
+      "value": "360×360×680",
+      "unit": "mm",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "砚露 A2",
+      "predicate": "复合滤网建议寿命（v3.1）",
+      "value": 8,
+      "unit": "个月",
+      "source_doc": "d1-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "砚露 A2",
+      "predicate": "复合滤网建议寿命（v3.0）",
+      "value": 6,
+      "unit": "个月",
+      "source_doc": "d1-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "砚露 A2",
+      "predicate": "滤网重置确认时长",
+      "value": 5,
+      "unit": "秒",
+      "source_doc": "d1-013",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "砚露 A2",
+      "predicate": "定时关机最长时长",
+      "value": 8,
+      "unit": "小时",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "砚露 A2",
+      "predicate": "进风格栅清洁周期",
+      "value": 14,
+      "unit": "天",
+      "source_doc": "d1-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "砚露 A2",
+      "predicate": "整机保修期限",
+      "value": 2,
+      "unit": "年",
+      "source_doc": "d1-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "砚露 A2",
+      "predicate": "电机保修期限",
+      "value": 3,
+      "unit": "年",
+      "source_doc": "d1-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "复合滤网 FL-A2",
+      "predicate": "滤网建议更换周期",
+      "value": 8,
+      "unit": "个月",
+      "source_doc": "d1-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "砚露 A2",
+      "predicate": "CADR 提升值",
+      "value": 40,
+      "unit": "m³/h",
+      "source_doc": "d1-013",
+      "derived_from": "(420 - 380) = 40 m³/h"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "砚露 A2",
+      "predicate": "发布日期（v3.1）",
+      "value": "2025-11",
+      "unit": "",
+      "source_doc": "d1-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "砚露 A2",
+      "predicate": "发布日期（v3.0）",
+      "value": "2025-03",
+      "unit": "",
+      "source_doc": "d1-012",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v3.0",
+      "new_version": "v3.1",
+      "field": "颗粒物 CADR",
+      "old_value": "380 m³/h",
+      "new_value": "420 m³/h"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v3.0",
+      "new_version": "v3.1",
+      "field": "适用面积",
+      "old_value": "26–42 平方米",
+      "new_value": "28–48 平方米"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v3.0",
+      "new_version": "v3.1",
+      "field": "最低运行噪声",
+      "old_value": "26 dB(A)",
+      "new_value": "24 dB(A)"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v3.0",
+      "new_version": "v3.1",
+      "field": "复合滤网建议寿命",
+      "old_value": "6 个月",
+      "new_value": "8 个月"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d1-011",
+      "format": "pdf",
+      "version": "v3.1",
+      "role": "manual_new"
+    },
+    {
+      "doc_id": "d1-012",
+      "format": "docx",
+      "version": "v3.0",
+      "role": "manual_old"
+    },
+    {
+      "doc_id": "d1-013",
+      "format": "xlsx",
+      "version": "v3.1",
+      "role": "spec_table_both_versions"
+    },
+    {
+      "doc_id": "d1-014",
+      "format": "md",
+      "version": "v3.1",
+      "role": "filter_maintenance"
+    },
+    {
+      "doc_id": "d1-015",
+      "format": "md",
+      "version": "v3.1",
+      "role": "faq_and_warranty"
+    }
+  ]
+}

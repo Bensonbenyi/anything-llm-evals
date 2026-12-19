@@ -1,0 +1,531 @@
+{
+  "cluster_id": "D4-c4",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "澜庭数据智能实验室",
+      "short_name": "澜庭实验室",
+      "english_name": "Lanting Data Intelligence Lab",
+      "legal_name": "澜庭数据智能实验室（虚构）",
+      "aliases": [
+        "澜庭实验室"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "机构定位": "专注表格数据问答与数值推理的虚构研究机构",
+        "研究方向要点": [
+          "表格结构理解",
+          "数值符号推理",
+          "可复现评测协议",
+          "推理效率优化"
+        ],
+        "发表序列": [
+          "格算问答基准数据集技术备忘",
+          "数枢表格数值推理方法论文 v1.0 预印本",
+          "数枢方法 v2.0 正式版"
+        ],
+        "可复现承诺": "公开评测脚本编号 LT-EVAL-09，允许第三方按表复算全部准确率与延迟指标"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "秦朗曦",
+      "short_name": "",
+      "english_name": "Langxi Qin",
+      "legal_name": "",
+      "aliases": [
+        "第一作者秦朗曦"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "澜庭实验室研究员，负责方法总体设计与模型架构",
+        "章节梗概贡献": [
+          "提出单元格符号对齐模块",
+          "主导 v1.0 到 v2.0 的架构修订",
+          "撰写结果分析与消融设计"
+        ],
+        "引语主题": [
+          "数值推理必须显式建模表格行列语义",
+          "提升要经得起逐格复算"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "柯睿铭",
+      "short_name": "",
+      "english_name": "Ruiming Ke",
+      "legal_name": "",
+      "aliases": [
+        "通信作者柯睿铭"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "澜庭实验室资深研究员，负责评测协议与可复现性",
+        "章节梗概贡献": [
+          "设计格算问答数据集划分协议",
+          "制定延迟测量口径",
+          "撰写可复现性卡片与附录复算说明"
+        ],
+        "引语主题": [
+          "所有百分点提升都应能从结果表直接算出",
+          "固定评测脚本优于口头声明"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "work",
+      "canonical_name": "数枢：表格问答数值推理方法",
+      "short_name": "数枢",
+      "english_name": "NumPivot: Numerical Reasoning over Tables for Question Answering",
+      "legal_name": "",
+      "aliases": [
+        "NumPivot",
+        "数枢方法",
+        "NumPivot 方法"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "模块要点": [
+          "单元格符号对齐模块",
+          "数值分桶嵌入模块",
+          "单元格排序模块（v2.0 新增）",
+          "推理头解码器"
+        ],
+        "v1.0 架构": "符号对齐 + 数值分桶 + 推理头，共 3 个核心模块",
+        "v2.0 架构": "v1.0 基础上新增单元格排序模块，共 4 个核心模块",
+        "论证结构": [
+          "问题定义：表格问答中的数值比较与聚合",
+          "方法：符号对齐与排序增强",
+          "实验：与三类基线对比并按表复算",
+          "消融：逐模块移除验证贡献",
+          "局限与伦理声明"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "格算问答评测数据集",
+      "short_name": "格算问答",
+      "english_name": "GridCalcQA",
+      "legal_name": "",
+      "aliases": [
+        "GridCalcQA",
+        "格算数据集",
+        "格算基准"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "数据形态": "半结构化表格配自然语言问题与数值答案",
+        "问题类型": [
+          "单元格取值",
+          "跨行数值比较",
+          "列内求和与均值",
+          "比率计算"
+        ],
+        "划分协议": "训练、开发、测试三段固定划分，划分种子公开",
+        "构建要点": [
+          "表格来源为虚构公开年报与统计摘要改写",
+          "问题由规则模板加人工改写生成",
+          "答案需通过独立脚本复核"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "表链推理基线方法",
+      "short_name": "表链",
+      "english_name": "TabChain Baseline",
+      "legal_name": "",
+      "aliases": [
+        "TabChain",
+        "表链基线"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": "数枢论文使用的代表性对比方法（虚构）",
+        "三类基线体系": [
+          "表链推理（结构化逐步推理基线）",
+          "规则模板基线（无需训练）",
+          "大模型零样本基线（直接读表作答）"
+        ],
+        "弱点": [
+          "长表跨行比较易错位",
+          "聚合类问题无显式数值模块"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "格算问答评测数据集",
+      "predicate": "问题总数",
+      "value": 16500,
+      "unit": "个",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "格算问答评测数据集",
+      "predicate": "训练集问题数",
+      "value": 10500,
+      "unit": "个",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "格算问答评测数据集",
+      "predicate": "开发集问题数",
+      "value": 1200,
+      "unit": "个",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "格算问答评测数据集",
+      "predicate": "测试集问题数",
+      "value": 4800,
+      "unit": "个",
+      "source_doc": "d4-017",
+      "derived_from": "16500 - 10500 - 1200 = 4800"
+    },
+    {
+      "fact_id": "F5",
+      "subject": "格算问答评测数据集",
+      "predicate": "表格总数",
+      "value": 1650,
+      "unit": "张",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "格算问答评测数据集",
+      "predicate": "表格平均行数",
+      "value": 26,
+      "unit": "行",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "格算问答评测数据集",
+      "predicate": "表格平均列数",
+      "value": 9,
+      "unit": "列",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "模型参数量",
+      "value": 1100000000,
+      "unit": "个",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v1.0 测试集准确率",
+      "value": 62.4,
+      "unit": "%",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 测试集准确率",
+      "value": 68.9,
+      "unit": "%",
+      "source_doc": "d4-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 相对 v1.0 准确率提升（百分点）",
+      "value": 6.5,
+      "unit": "个百分点",
+      "source_doc": "d4-017",
+      "derived_from": "(68.9 - 62.4) = 6.5"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 相对 v1.0 准确率相对增长率",
+      "value": 10.4,
+      "unit": "%",
+      "source_doc": "d4-017",
+      "derived_from": "(68.9 - 62.4) / 62.4 * 100 = 10.4%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "表链推理基线方法",
+      "predicate": "表链基线测试集准确率",
+      "value": 51.6,
+      "unit": "%",
+      "source_doc": "d4-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "表链推理基线方法",
+      "predicate": "规则模板基线测试集准确率",
+      "value": 48.7,
+      "unit": "%",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "表链推理基线方法",
+      "predicate": "大模型零样本基线测试集准确率",
+      "value": 55.3,
+      "unit": "%",
+      "source_doc": "d4-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 跨行比较子集准确率",
+      "value": 71.2,
+      "unit": "%",
+      "source_doc": "d4-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "格算问答评测数据集",
+      "predicate": "跨行比较子集问题数",
+      "value": 960,
+      "unit": "个",
+      "source_doc": "d4-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v1.0 平均推理延迟",
+      "value": 340,
+      "unit": "ms",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 平均推理延迟",
+      "value": 255,
+      "unit": "ms",
+      "source_doc": "d4-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 相对 v1.0 延迟降低百分比",
+      "value": 25.0,
+      "unit": "%",
+      "source_doc": "d4-017",
+      "derived_from": "(340 - 255) / 340 * 100 = 25.0%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "移除符号对齐模块后准确率",
+      "value": 66.1,
+      "unit": "%",
+      "source_doc": "d4-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "移除数值分桶模块后准确率",
+      "value": 65.3,
+      "unit": "%",
+      "source_doc": "d4-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "移除单元格排序模块后准确率",
+      "value": 64.0,
+      "unit": "%",
+      "source_doc": "d4-018",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "移除单元格排序模块相对完整模型准确率下降",
+      "value": 4.9,
+      "unit": "个百分点",
+      "source_doc": "d4-018",
+      "derived_from": "(68.9 - 64.0) = 4.9"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 相对零样本基线准确率提升",
+      "value": 13.6,
+      "unit": "个百分点",
+      "source_doc": "d4-017",
+      "derived_from": "(68.9 - 55.3) = 13.6"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 相对表链基线准确率提升",
+      "value": 17.3,
+      "unit": "个百分点",
+      "source_doc": "d4-017",
+      "derived_from": "(68.9 - 51.6) = 17.3"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v1.0 预印本发布日期",
+      "value": "2025-03-18",
+      "unit": "",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 正式版发布日期",
+      "value": "2025-07-02",
+      "unit": "",
+      "source_doc": "d4-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "预印本到正式版间隔天数",
+      "value": 106,
+      "unit": "天",
+      "source_doc": "d4-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v2.0 方法核心模块数",
+      "value": 4,
+      "unit": "个",
+      "source_doc": "d4-017",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "数枢：表格问答数值推理方法",
+      "predicate": "v1.0 方法核心模块数",
+      "value": 3,
+      "unit": "个",
+      "source_doc": "d4-016",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "格算问答评测数据集",
+      "predicate": "比率计算类问题占比",
+      "value": 21.8,
+      "unit": "%",
+      "source_doc": "d4-019",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "格算问答评测数据集",
+      "predicate": "比率计算类问题数",
+      "value": 3597,
+      "unit": "个",
+      "source_doc": "d4-019",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "测试集准确率",
+      "old_value": "62.4%",
+      "new_value": "68.9%（提升 6.5 个百分点）"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "平均推理延迟",
+      "old_value": "340 ms",
+      "new_value": "255 ms（降低 25.0%）"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "方法架构",
+      "old_value": "符号对齐 + 数值分桶 + 推理头，共 3 个核心模块",
+      "new_value": "新增单元格排序模块，共 4 个核心模块"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "实验与消融内容",
+      "old_value": "仅三类基线对比，无逐模块消融",
+      "new_value": "增加跨行比较子集分析与逐模块消融（66.1% / 65.3% / 64.0%）"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d4-016",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "preprint_paper"
+    },
+    {
+      "doc_id": "d4-017",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "camera_ready_paper"
+    },
+    {
+      "doc_id": "d4-018",
+      "format": "md",
+      "version": "v2.0",
+      "role": "ablation_report"
+    },
+    {
+      "doc_id": "d4-019",
+      "format": "md",
+      "version": "v1.0",
+      "role": "dataset_appendix"
+    },
+    {
+      "doc_id": "d4-020",
+      "format": "md",
+      "version": "v2.0",
+      "role": "reproducibility_card"
+    }
+  ]
+}

@@ -1,0 +1,1122 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d5-005",
+    "title": "作者手记：我为《雾港旧信》改了什么（v2.0）",
+    "domain": "D5",
+    "sub_domain": "D5.2 中短篇与散文",
+    "format": "md",
+    "doc_version": "v2.0",
+    "summary": "本文是作者关于小说《雾港旧信》v2.0 修订版的手记，说明初版与修订版的主要改动：主人公闻岸的年龄由 42 岁改为 38 岁，职业由报纸资料室管理员改为航运公司档案部职员；发现旧信的地点由灯塔街十七号祖宅夹墙移至三号码头仓库，并阐述这些改动带来的动机链、时间线与空间线索的改善。",
+    "topics": [
+      "雾港旧信",
+      "修订版",
+      "作者手记",
+      "闻岸",
+      "悬疑长篇",
+      "小说修订",
+      "人物设定改动",
+      "动机链",
+      "时间线自洽",
+      "关键地点调整",
+      "《雾港旧信》修订版",
+      "章节标题意象统一",
+      "旧信编号体系",
+      "编辑审校",
+      "字数变化",
+      "首印册数",
+      "定价变化",
+      "初版与修订版对比"
+    ],
+    "entities": [
+      {
+        "name": "裴叙白",
+        "type": "person",
+        "aliases": [
+          "Pei Xubai",
+          "雾中渡者"
+        ]
+      },
+      {
+        "name": "《雾港旧信》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "汀洲文汇出版社",
+        "type": "organization",
+        "aliases": [
+          "文汇社"
+        ]
+      },
+      {
+        "name": "《潮线之下》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "闻岸",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "雾港市",
+        "type": "location",
+        "aliases": [
+          "雾港"
+        ]
+      },
+      {
+        "name": "覃照棠",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "雾港",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "三号码头仓库",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "灯塔街十七号",
+        "type": "location",
+        "aliases": [
+          "祖宅"
+        ]
+      },
+      {
+        "name": "潮声巷邮局旧址",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "汀洲文汇出版社悬疑文学编辑室",
+        "type": "organization",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2024-11-05",
+      "effective_date": "not-stated",
+      "supersedes": "v1.0",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "修订记录",
+        "chunk_ids": [
+          "28a44729-9b16-43db-af5f-395607342762"
+        ]
+      },
+      {
+        "heading": "一、初版写完之后的不安",
+        "chunk_ids": [
+          "28a44729-9b16-43db-af5f-395607342762",
+          "9a34ab24-2bee-4d5c-8258-c09231a74780",
+          "de903654-f049-4334-94b2-72dadb8f9783"
+        ]
+      },
+      {
+        "heading": "二、年龄与职业为何要改",
+        "chunk_ids": [
+          "de903654-f049-4334-94b2-72dadb8f9783"
+        ]
+      },
+      {
+        "heading": "（人物年龄与职业修订，章节标题未在本批出现）",
+        "chunk_ids": [
+          "9709c0db-431d-44fa-b24b-d0f1f3d38325",
+          "7b30f150-4215-49d5-bc76-ef8de5a9d3af"
+        ]
+      },
+      {
+        "heading": "三、把夹墙搬到三号码头",
+        "chunk_ids": [
+          "7b30f150-4215-49d5-bc76-ef8de5a9d3af",
+          "b87604f7-248d-4aac-a5c6-38763bfa384e"
+        ]
+      },
+      {
+        "heading": "四、章节标题的意象统一",
+        "chunk_ids": [
+          "b87604f7-248d-4aac-a5c6-38763bfa384e",
+          "10774e94-9fff-409b-a467-88aebe262b3c"
+        ]
+      },
+      {
+        "heading": "五、与编辑的三轮往返",
+        "chunk_ids": [
+          "30d25b21-62ed-48f2-909a-c7b40fdda55b"
+        ]
+      },
+      {
+        "heading": "六、给初版读者的一封信",
+        "chunk_ids": [
+          "6bf3b2af-252d-4f62-bde9-cfec70311593"
+        ]
+      },
+      {
+        "heading": "not-stated",
+        "chunk_ids": [
+          "77f9abec-cb64-4f75-8307-340d0cfda62c"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d5-005-c001",
+      "doc_id": "d5-005",
+      "chunk_id": "28a44729-9b16-43db-af5f-395607342762",
+      "claim_type": "fact",
+      "section": "修订记录",
+      "subject": "《雾港旧信》作者手记",
+      "predicate": "对应版本",
+      "object": "修订版 v2.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c002",
+      "doc_id": "d5-005",
+      "chunk_id": "28a44729-9b16-43db-af5f-395607342762",
+      "claim_type": "fact",
+      "section": "修订记录",
+      "subject": "裴叙白",
+      "predicate": "笔名",
+      "object": "雾中渡者",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c003",
+      "doc_id": "d5-005",
+      "chunk_id": "28a44729-9b16-43db-af5f-395607342762",
+      "claim_type": "temporal",
+      "section": "修订记录",
+      "subject": "修订版手记",
+      "predicate": "随修订版出版收录日期",
+      "object": "2024-11-05",
+      "normalized": {
+        "value": "2024-11-05",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c004",
+      "doc_id": "d5-005",
+      "chunk_id": "28a44729-9b16-43db-af5f-395607342762",
+      "claim_type": "numeric",
+      "section": "修订记录",
+      "subject": "作者手记篇幅",
+      "predicate": "字数",
+      "object": "约 3200 字",
+      "normalized": {
+        "value": "3200",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c005",
+      "doc_id": "d5-005",
+      "chunk_id": "28a44729-9b16-43db-af5f-395607342762",
+      "claim_type": "numeric",
+      "section": "修订记录",
+      "subject": "出版社出具的对照表",
+      "predicate": "条数",
+      "object": "共 12 条",
+      "normalized": {
+        "value": "12",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c006",
+      "doc_id": "d5-005",
+      "chunk_id": "28a44729-9b16-43db-af5f-395607342762",
+      "claim_type": "numeric",
+      "section": "修订记录",
+      "subject": "修订说明",
+      "predicate": "条数",
+      "object": "共 4 条",
+      "normalized": {
+        "value": "4",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c007",
+      "doc_id": "d5-005",
+      "chunk_id": "9a34ab24-2bee-4d5c-8258-c09231a74780",
+      "claim_type": "temporal",
+      "section": "一、初版写完之后的不安",
+      "subject": "《潮线之下》",
+      "predicate": "出版年份",
+      "object": "2016 年",
+      "normalized": {
+        "value": "2016",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c008",
+      "doc_id": "d5-005",
+      "chunk_id": "9a34ab24-2bee-4d5c-8258-c09231a74780",
+      "claim_type": "temporal",
+      "section": "一、初版写完之后的不安",
+      "subject": "《雾港旧信》",
+      "predicate": "开始构思时间",
+      "object": "2021 年",
+      "normalized": {
+        "value": "2021",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c009",
+      "doc_id": "d5-005",
+      "chunk_id": "9a34ab24-2bee-4d5c-8258-c09231a74780",
+      "claim_type": "fact",
+      "section": "一、初版写完之后的不安",
+      "subject": "《雾港旧信》",
+      "predicate": "体裁",
+      "object": "悬疑长篇，单线叙事加插叙旧信，以旧信编号串联线索",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c010",
+      "doc_id": "d5-005",
+      "chunk_id": "de903654-f049-4334-94b2-72dadb8f9783",
+      "claim_type": "temporal",
+      "section": "一、初版写完之后的不安",
+      "subject": "《雾港旧信》初版",
+      "predicate": "写完日期",
+      "object": "2023-05-20",
+      "normalized": {
+        "value": "2023-05-20",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c011",
+      "doc_id": "d5-005",
+      "chunk_id": "de903654-f049-4334-94b2-72dadb8f9783",
+      "claim_type": "numeric",
+      "section": "一、初版写完之后的不安",
+      "subject": "《雾港旧信》初版",
+      "predicate": "全书章数",
+      "object": "18 章",
+      "normalized": {
+        "value": "18",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c012",
+      "doc_id": "d5-005",
+      "chunk_id": "de903654-f049-4334-94b2-72dadb8f9783",
+      "claim_type": "numeric",
+      "section": "一、初版写完之后的不安",
+      "subject": "《雾港旧信》初版正文",
+      "predicate": "字数",
+      "object": "约 268000 字",
+      "normalized": {
+        "value": "268000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c013",
+      "doc_id": "d5-005",
+      "chunk_id": "de903654-f049-4334-94b2-72dadb8f9783",
+      "claim_type": "temporal",
+      "section": "一、初版写完之后的不安",
+      "subject": "《雾港旧信》初版",
+      "predicate": "付印日期",
+      "object": "2023-08-12",
+      "normalized": {
+        "value": "2023-08-12",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c014",
+      "doc_id": "d5-005",
+      "chunk_id": "de903654-f049-4334-94b2-72dadb8f9783",
+      "claim_type": "numeric",
+      "section": "一、初版写完之后的不安",
+      "subject": "《雾港旧信》初版",
+      "predicate": "初印册数",
+      "object": "8000 册",
+      "normalized": {
+        "value": "8000",
+        "unit": "册"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c015",
+      "doc_id": "d5-005",
+      "chunk_id": "de903654-f049-4334-94b2-72dadb8f9783",
+      "claim_type": "numeric",
+      "section": "一、初版写完之后的不安",
+      "subject": "《雾港旧信》初版",
+      "predicate": "定价",
+      "object": "56 元",
+      "normalized": {
+        "value": "56",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c016",
+      "doc_id": "d5-005",
+      "chunk_id": "de903654-f049-4334-94b2-72dadb8f9783",
+      "claim_type": "fact",
+      "section": "二、年龄与职业为何要改",
+      "subject": "闻岸人物不安的根源",
+      "predicate": "原因",
+      "object": "闻岸的年龄、职业、回雾港的时机三者之间时间对不上",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c017",
+      "doc_id": "d5-005",
+      "chunk_id": "9709c0db-431d-44fa-b24b-d0f1f3d38325",
+      "claim_type": "numeric",
+      "section": "（人物年龄与职业修订，章节标题未在本批出现）",
+      "subject": "初版中的闻岸",
+      "predicate": "年龄",
+      "object": "42 岁",
+      "normalized": {
+        "value": "42",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c018",
+      "doc_id": "d5-005",
+      "chunk_id": "9709c0db-431d-44fa-b24b-d0f1f3d38325",
+      "claim_type": "numeric",
+      "section": "（人物年龄与职业修订，章节标题未在本批出现）",
+      "subject": "修订版中的闻岸",
+      "predicate": "年龄",
+      "object": "38 岁",
+      "normalized": {
+        "value": "38",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": "由 42 岁改为 38 岁"
+    },
+    {
+      "claim_id": "d5-005-c019",
+      "doc_id": "d5-005",
+      "chunk_id": "9709c0db-431d-44fa-b24b-d0f1f3d38325",
+      "claim_type": "fact",
+      "section": "（人物年龄与职业修订，章节标题未在本批出现）",
+      "subject": "初版中的闻岸",
+      "predicate": "职业",
+      "object": "报纸资料室管理员",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c020",
+      "doc_id": "d5-005",
+      "chunk_id": "9709c0db-431d-44fa-b24b-d0f1f3d38325",
+      "claim_type": "fact",
+      "section": "（人物年龄与职业修订，章节标题未在本批出现）",
+      "subject": "修订版中的闻岸",
+      "predicate": "职业",
+      "object": "航运公司档案部职员",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c021",
+      "doc_id": "d5-005",
+      "chunk_id": "9709c0db-431d-44fa-b24b-d0f1f3d38325",
+      "claim_type": "fact",
+      "section": "（人物年龄与职业修订，章节标题未在本批出现）",
+      "subject": "初版中的闻岸",
+      "predicate": "回雾港的目的",
+      "object": "处理祖宅",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c022",
+      "doc_id": "d5-005",
+      "chunk_id": "9709c0db-431d-44fa-b24b-d0f1f3d38325",
+      "claim_type": "fact",
+      "section": "（人物年龄与职业修订，章节标题未在本批出现）",
+      "subject": "闻岸（人物性格要点，初版与修订版共有）",
+      "predicate": "性格与行为特征",
+      "object": "谨慎、习惯按编号归档；对父亲当年离开雾港的原因讳莫如深；以旧信编号重建时间线",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c023",
+      "doc_id": "d5-005",
+      "chunk_id": "7b30f150-4215-49d5-bc76-ef8de5a9d3af",
+      "claim_type": "fact",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "初版中闻岸发现旧信的地点",
+      "predicate": "地点",
+      "object": "灯塔街十七号的祖宅夹墙",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c024",
+      "doc_id": "d5-005",
+      "chunk_id": "7b30f150-4215-49d5-bc76-ef8de5a9d3af",
+      "claim_type": "fact",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "修订版中闻岸发现旧信的地点",
+      "predicate": "地点",
+      "object": "三号码头仓库",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c025",
+      "doc_id": "d5-005",
+      "chunk_id": "7b30f150-4215-49d5-bc76-ef8de5a9d3af",
+      "claim_type": "fact",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "修订版中闻岸回雾港的原因",
+      "predicate": "回雾港方式",
+      "object": "被航运公司派回雾港清点老码头仓库",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c026",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "temporal",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "雾港的老港",
+      "predicate": "停用年份",
+      "object": "2019 年",
+      "normalized": {
+        "value": "2019",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c027",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "temporal",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "仓库清点工作",
+      "predicate": "启动年份",
+      "object": "2023 年",
+      "normalized": {
+        "value": "2023",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c028",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "temporal",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "《雾港旧信》中的旧信",
+      "predicate": "寄出年份",
+      "object": "1989 年",
+      "normalized": {
+        "value": "1989",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c029",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "temporal",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "《雾港旧信》中的搬运工失踪案",
+      "predicate": "发生年份",
+      "object": "1993 年",
+      "normalized": {
+        "value": "1993",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c030",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "numeric",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "旧信寄出与搬运工失踪案发生",
+      "predicate": "时间间隔",
+      "object": "4 年",
+      "normalized": {
+        "value": "4",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c031",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "fact",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "旧信的寄出地点",
+      "predicate": "地点",
+      "object": "潮声巷邮局旧址",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c032",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "fact",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "灯塔街十七号",
+      "predicate": "现状与归属",
+      "object": "如今是灯塔看守后人覃照棠的旧宅",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c033",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "fact",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "覃照棠",
+      "predicate": "身份",
+      "object": "雾港灯塔看守人的孙女",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c034",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "fact",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "覃照棠的父亲",
+      "predicate": "接任灯塔看守与调离时间",
+      "object": "1989 年接任灯塔看守，1993 年失踪案发生后被调离，2023 年与闻岸重逢",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c035",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "fact",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "修订版藏信夹墙的位置",
+      "predicate": "位置",
+      "object": "仓库的墙体夹层",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c036",
+      "doc_id": "d5-005",
+      "chunk_id": "b87604f7-248d-4aac-a5c6-38763bfa384e",
+      "claim_type": "summary",
+      "section": "三、把夹墙搬到三号码头",
+      "subject": "《雾港旧信》修订版的三个关键地点",
+      "predicate": "地点构成",
+      "object": "灯塔街十七号、三号码头仓库、潮声巷邮局旧址，三个关键地点隔湾相望，各自承担一条线索",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c037",
+      "doc_id": "d5-005",
+      "chunk_id": "10774e94-9fff-409b-a467-88aebe262b3c",
+      "claim_type": "numeric",
+      "section": "四、章节标题的意象统一",
+      "subject": "《雾港旧信》初版",
+      "predicate": "章节数",
+      "object": "18 章",
+      "normalized": {
+        "value": "18",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c038",
+      "doc_id": "d5-005",
+      "chunk_id": "10774e94-9fff-409b-a467-88aebe262b3c",
+      "claim_type": "numeric",
+      "section": "四、章节标题的意象统一",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "章节数",
+      "object": "20 章加尾声",
+      "normalized": {
+        "value": "20",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": "另有尾声"
+    },
+    {
+      "claim_id": "d5-005-c039",
+      "doc_id": "d5-005",
+      "chunk_id": "10774e94-9fff-409b-a467-88aebe262b3c",
+      "claim_type": "numeric",
+      "section": "四、章节标题的意象统一",
+      "subject": "《雾港旧信》初版",
+      "predicate": "旧信数量",
+      "object": "5 封",
+      "normalized": {
+        "value": "5",
+        "unit": "封"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c040",
+      "doc_id": "d5-005",
+      "chunk_id": "10774e94-9fff-409b-a467-88aebe262b3c",
+      "claim_type": "numeric",
+      "section": "四、章节标题的意象统一",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "旧信数量",
+      "object": "7 封",
+      "normalized": {
+        "value": "7",
+        "unit": "封"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c041",
+      "doc_id": "d5-005",
+      "chunk_id": "10774e94-9fff-409b-a467-88aebe262b3c",
+      "claim_type": "fact",
+      "section": "四、章节标题的意象统一",
+      "subject": "《雾港旧信》修订版章节标题",
+      "predicate": "统一使用的四个意象",
+      "object": "雾、灯、信、潮",
+      "normalized": {
+        "value": "雾、灯、信、潮"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c042",
+      "doc_id": "d5-005",
+      "chunk_id": "10774e94-9fff-409b-a467-88aebe262b3c",
+      "claim_type": "fact",
+      "section": "四、章节标题的意象统一",
+      "subject": "《雾港旧信》第十二章标题",
+      "predicate": "初版到修订版的变化",
+      "object": "初版《夹墙里的纸灰》，修订版改为《仓库第七排的暗码》",
+      "normalized": {
+        "value": "《夹墙里的纸灰》→《仓库第七排的暗码》"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c043",
+      "doc_id": "d5-005",
+      "chunk_id": "10774e94-9fff-409b-a467-88aebe262b3c",
+      "claim_type": "fact",
+      "section": "四、章节标题的意象统一",
+      "subject": "修订版中藏信地点与暗码破解地点",
+      "predicate": "迁移后的位置",
+      "object": "三号码头仓库，暗码破解发生在仓库第七排的货架之后",
+      "normalized": {
+        "value": "三号码头仓库第七排"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c044",
+      "doc_id": "d5-005",
+      "chunk_id": "30d25b21-62ed-48f2-909a-c7b40fdda55b",
+      "claim_type": "fact",
+      "section": "五、与编辑的三轮往返",
+      "subject": "《雾港旧信》修订",
+      "predicate": "合作的编辑机构",
+      "object": "汀洲文汇出版社悬疑文学编辑室",
+      "normalized": {
+        "value": "汀洲文汇出版社悬疑文学编辑室"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c045",
+      "doc_id": "d5-005",
+      "chunk_id": "30d25b21-62ed-48f2-909a-c7b40fdda55b",
+      "claim_type": "fact",
+      "section": "五、与编辑的三轮往返",
+      "subject": "《雾港旧信》修订二审",
+      "predicate": "提出的问题",
+      "object": "人物年龄与前史不自洽",
+      "normalized": {
+        "value": "人物年龄与前史不自洽"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c046",
+      "doc_id": "d5-005",
+      "chunk_id": "30d25b21-62ed-48f2-909a-c7b40fdda55b",
+      "claim_type": "numeric",
+      "section": "五、与编辑的三轮往返",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "随修订版附带的初版与修订版对照表条目数",
+      "object": "12 条",
+      "normalized": {
+        "value": "12",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": "三审要求附对照表"
+    },
+    {
+      "claim_id": "d5-005-c047",
+      "doc_id": "d5-005",
+      "chunk_id": "30d25b21-62ed-48f2-909a-c7b40fdda55b",
+      "claim_type": "numeric",
+      "section": "五、与编辑的三轮往返",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "修订说明条数",
+      "object": "4 条",
+      "normalized": {
+        "value": "4",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c048",
+      "doc_id": "d5-005",
+      "chunk_id": "6bf3b2af-252d-4f62-bde9-cfec70311593",
+      "claim_type": "temporal",
+      "section": "六、给初版读者的一封信",
+      "subject": "《雾港旧信》修订稿",
+      "predicate": "完成日期",
+      "object": "2024-09-18",
+      "normalized": {
+        "value": "2024-09-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c049",
+      "doc_id": "d5-005",
+      "chunk_id": "6bf3b2af-252d-4f62-bde9-cfec70311593",
+      "claim_type": "temporal",
+      "section": "六、给初版读者的一封信",
+      "subject": "《雾港旧信》初版",
+      "predicate": "出版日期",
+      "object": "2023-08-12",
+      "normalized": {
+        "value": "2023-08-12"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c050",
+      "doc_id": "d5-005",
+      "chunk_id": "6bf3b2af-252d-4f62-bde9-cfec70311593",
+      "claim_type": "temporal",
+      "section": "六、给初版读者的一封信",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "出版日期",
+      "object": "2024-11-05",
+      "normalized": {
+        "value": "2024-11-05"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c051",
+      "doc_id": "d5-005",
+      "chunk_id": "6bf3b2af-252d-4f62-bde9-cfec70311593",
+      "claim_type": "numeric",
+      "section": "六、给初版读者的一封信",
+      "subject": "《雾港旧信》修订版正文",
+      "predicate": "字数",
+      "object": "约 292000 字",
+      "normalized": {
+        "value": "292000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c052",
+      "doc_id": "d5-005",
+      "chunk_id": "6bf3b2af-252d-4f62-bde9-cfec70311593",
+      "claim_type": "numeric",
+      "section": "六、给初版读者的一封信",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "比初版多出的字数与增幅",
+      "object": "多出 24000 字，增幅约 9.0%",
+      "normalized": {
+        "value": "24000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c053",
+      "doc_id": "d5-005",
+      "chunk_id": "6bf3b2af-252d-4f62-bde9-cfec70311593",
+      "claim_type": "fact",
+      "section": "六、给初版读者的一封信",
+      "subject": "《雾港旧信》核心谜题涉及的两个年份",
+      "predicate": "旧信与失踪案的年份",
+      "object": "旧信为 1989 年，失踪案为 1993 年",
+      "normalized": {
+        "value": "1989 年旧信、1993 年失踪案"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c054",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "temporal",
+      "section": "not-stated",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "出版日期",
+      "object": "2024-11-05",
+      "normalized": {
+        "value": "2024-11-05"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c055",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "首印册数",
+      "object": "12000 册",
+      "normalized": {
+        "value": "12000",
+        "unit": "册"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c056",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "《雾港旧信》初版",
+      "predicate": "首印册数",
+      "object": "8000 册",
+      "normalized": {
+        "value": "8000",
+        "unit": "册"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c057",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "比初版多印的册数",
+      "object": "4000 册",
+      "normalized": {
+        "value": "4000",
+        "unit": "册"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c058",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "首印数相比初版的增幅",
+      "object": "50.0%",
+      "normalized": {
+        "value": "50.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c059",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "定价",
+      "object": "62 元",
+      "normalized": {
+        "value": "62",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c060",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "《雾港旧信》初版",
+      "predicate": "定价",
+      "object": "56 元",
+      "normalized": {
+        "value": "56",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c061",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "定价比初版上涨的金额",
+      "object": "6 元",
+      "normalized": {
+        "value": "6",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c062",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "numeric",
+      "section": "not-stated",
+      "subject": "《雾港旧信》修订版",
+      "predicate": "定价相比初版的涨幅",
+      "object": "约 10.7%",
+      "normalized": {
+        "value": "10.7",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c063",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "fact",
+      "section": "not-stated",
+      "subject": "印数与定价的变化",
+      "predicate": "决定主体",
+      "object": "出版社",
+      "confidence": "high",
+      "notes": "作者表示印数与定价的变化是出版社根据市场情况决定的"
+    },
+    {
+      "claim_id": "d5-005-c064",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "fact",
+      "section": "not-stated",
+      "subject": "本文作者裴叙白",
+      "predicate": "笔名",
+      "object": "雾中渡者",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-005-c065",
+      "doc_id": "d5-005",
+      "chunk_id": "77f9abec-cb64-4f75-8307-340d0cfda62c",
+      "claim_type": "fact",
+      "section": "not-stated",
+      "subject": "裴叙白的这篇手记",
+      "predicate": "写作地点",
+      "object": "雾港",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "cluster_id": "D5-c6",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "临屿星弧文化发展有限公司",
+      "short_name": "星弧文化",
+      "english_name": "Linyu StarArc Culture Co., Ltd.",
+      "legal_name": "临屿星弧文化发展有限公司",
+      "aliases": [
+        "星弧编辑部"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "出版业务要点": [
+          "专营科幻与幻想类型文学",
+          "设有'新芒短篇'丛书线",
+          "内部三审三校流程",
+          "短篇集统一采用底本—校记—年表体例"
+        ],
+        "编辑部构成": {
+          "主编": "霍叙宁",
+          "责编": "艾原",
+          "校对": "桂一鸣",
+          "装帧": "柏知许"
+        },
+        "联系要点": [
+          "投稿邮箱 submissions@stararc.example",
+          "版权事务 rights@stararc.example"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "霍叙宁",
+      "short_name": "霍主编",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "霍主编",
+        "笔名'锈下人'"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": [
+          "42岁，科幻编辑出身，主持《锈色星图》编选",
+          "主张'硬设定、软人心'的选稿标准",
+          "为集子撰写总序与各篇题解"
+        ],
+        "编选原则": [
+          "篇目按主题而非发表时间排序",
+          "每篇附创作札记",
+          "保留作者方校订痕迹并加编注"
+        ],
+        "引语主题": [
+          "关于科幻短篇的'密度'主张",
+          "对新兴作者叙事节奏的评价"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "work",
+      "canonical_name": "《锈色星图》",
+      "short_name": "《星图》",
+      "english_name": "The Rust-Colored Starmap",
+      "legal_name": "",
+      "aliases": [
+        "锈色星图（短篇集）",
+        "新芒短篇丛书第11种"
+      ],
+      "version": "2025",
+      "attributes": {
+        "成书结构": [
+          "全书收录3个短篇",
+          "卷首总序一篇",
+          "卷末附创作年表与篇目统计表"
+        ],
+        "主题脉络": [
+          "废弃机械与记忆",
+          "轨道废墟中的身份",
+          "测绘与告别"
+        ],
+        "统计体例": [
+          "每篇登记字数、场景数、主要人物数",
+          "字数统计口径为正文含对话不含注释"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "work",
+      "canonical_name": "《铆钉之下》",
+      "short_name": "",
+      "english_name": "Beneath the Rivets",
+      "legal_name": "",
+      "aliases": [
+        "锈色星图第一篇",
+        "篇目编号S1"
+      ],
+      "version": "2025",
+      "attributes": {
+        "情节梗概": [
+          "拆船厂技工发现旧舰体内刻满陌生姓名",
+          "追查姓名来源牵出被抹除的船员名册",
+          "结尾技工将姓名重新焊回船壳"
+        ],
+        "主要人物": [
+          "拆船技工季铁杉",
+          "厂档案员贾槟",
+          "无名船员'编号77'"
+        ],
+        "场景设定": [
+          "澜尾拆船厂",
+          "退役货舰'远桅号'舱段"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "《空轨拾荒者》",
+      "short_name": "",
+      "english_name": "The Empty-Orbit Scavenger",
+      "legal_name": "",
+      "aliases": [
+        "锈色星图第二篇",
+        "篇目编号S2"
+      ],
+      "version": "2025",
+      "attributes": {
+        "情节梗概": [
+          "轨道拾荒者误拾一只仍在广播的旧信标",
+          "信标内容指向她自己被更正过的身份档案",
+          "她选择把信标抛入大气层烧毁以保留自我"
+        ],
+        "主要人物": [
+          "拾荒者应棠",
+          "空间站调度员乌彬",
+          "信标语音'备份人格K-9'"
+        ],
+        "场景设定": [
+          "废弃环轨带",
+          "拾荒船'野鹜号'驾驶舱"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "《测绘员的冬天》",
+      "short_name": "",
+      "english_name": "The Surveyor's Winter",
+      "legal_name": "",
+      "aliases": [
+        "锈色星图第三篇",
+        "篇目编号S3"
+      ],
+      "version": "2025",
+      "attributes": {
+        "情节梗概": [
+          "行星测绘员在极夜期独自复核一张有锈斑的星图",
+          "锈斑对应的位置每夜偏移一分",
+          "开春前她把修正后的星图寄往故乡并启程返航"
+        ],
+        "主要人物": [
+          "测绘员殷芦",
+          "地面中继站值守员罗乙",
+          "殷芦的祖母（回忆中出现）"
+        ],
+        "场景设定": [
+          "极夜观测站'霜环站'",
+          "行星北纬观测扇区"
+        ]
+      }
+    },
+    {
+      "entity_id": "E7",
+      "kind": "person",
+      "canonical_name": "乌栖迟",
+      "short_name": "栖迟",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "笔名'栖迟'"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "作者小传": [
+          "31岁，短篇科幻写作者，本集三篇均出自其手",
+          "此前仅在网络刊物发表过中短篇",
+          "自述受'拆船与测绘'两类意象驱动"
+        ],
+        "创作年表要点": [
+          "2023年构思《铆钉之下》",
+          "2024年完成《空轨拾荒者》与《测绘员的冬天》",
+          "2025年交稿并完成三校"
+        ],
+        "创作自述主题": [
+          "为何反复书写'被遗忘的名字'",
+          "'锈'作为记忆载体的隐喻"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《锈色星图》",
+      "predicate": "收录短篇数量",
+      "value": 3,
+      "unit": "篇",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《铆钉之下》",
+      "predicate": "正文字数",
+      "value": 18400,
+      "unit": "字",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《空轨拾荒者》",
+      "predicate": "正文字数",
+      "value": 21700,
+      "unit": "字",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《测绘员的冬天》",
+      "predicate": "正文字数",
+      "value": 16300,
+      "unit": "字",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《锈色星图》",
+      "predicate": "全书正文字数合计",
+      "value": 56400,
+      "unit": "字",
+      "source_doc": "d5-026",
+      "derived_from": "18400 + 21700 + 16300 = 56400"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《空轨拾荒者》",
+      "predicate": "占全书正文比例",
+      "value": 38.5,
+      "unit": "%",
+      "source_doc": "d5-027",
+      "derived_from": "21700 / 56400 * 100 = 38.5%"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《铆钉之下》",
+      "predicate": "占全书正文比例",
+      "value": 32.6,
+      "unit": "%",
+      "source_doc": "d5-027",
+      "derived_from": "18400 / 56400 * 100 = 32.6%"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《测绘员的冬天》",
+      "predicate": "占全书正文比例",
+      "value": 28.9,
+      "unit": "%",
+      "source_doc": "d5-027",
+      "derived_from": "16300 / 56400 * 100 = 28.9%"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《空轨拾荒者》",
+      "predicate": "相对《铆钉之下》字数多出",
+      "value": 3300,
+      "unit": "字",
+      "source_doc": "d5-027",
+      "derived_from": "21700 - 18400 = 3300"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《空轨拾荒者》",
+      "predicate": "相对《铆钉之下》字数增幅",
+      "value": 17.9,
+      "unit": "%",
+      "source_doc": "d5-027",
+      "derived_from": "(21700 - 18400) / 18400 * 100 = 17.9%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《铆钉之下》",
+      "predicate": "场景数量",
+      "value": 6,
+      "unit": "个",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《空轨拾荒者》",
+      "predicate": "场景数量",
+      "value": 8,
+      "unit": "个",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《测绘员的冬天》",
+      "predicate": "场景数量",
+      "value": 5,
+      "unit": "个",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《锈色星图》",
+      "predicate": "三篇场景数量合计",
+      "value": 19,
+      "unit": "个",
+      "source_doc": "d5-028",
+      "derived_from": "6 + 8 + 5 = 19"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《铆钉之下》",
+      "predicate": "主要人物数量",
+      "value": 3,
+      "unit": "人",
+      "source_doc": "d5-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《空轨拾荒者》",
+      "predicate": "主要人物数量",
+      "value": 3,
+      "unit": "人",
+      "source_doc": "d5-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《测绘员的冬天》",
+      "predicate": "主要人物数量",
+      "value": 3,
+      "unit": "人",
+      "source_doc": "d5-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《锈色星图》",
+      "predicate": "三篇主要人物数量合计",
+      "value": 9,
+      "unit": "人",
+      "source_doc": "d5-028",
+      "derived_from": "3 + 3 + 3 = 9"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《铆钉之下》",
+      "predicate": "平均每场景字数",
+      "value": 3067,
+      "unit": "字",
+      "source_doc": "d5-029",
+      "derived_from": "18400 / 6 ≈ 3067"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《空轨拾荒者》",
+      "predicate": "平均每场景字数",
+      "value": 2713,
+      "unit": "字",
+      "source_doc": "d5-029",
+      "derived_from": "21700 / 8 ≈ 2713"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《测绘员的冬天》",
+      "predicate": "平均每场景字数",
+      "value": 3260,
+      "unit": "字",
+      "source_doc": "d5-029",
+      "derived_from": "16300 / 5 = 3260"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《铆钉之下》",
+      "predicate": "交稿日期",
+      "value": "2025-01-17",
+      "unit": "",
+      "source_doc": "d5-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《空轨拾荒者》",
+      "predicate": "交稿日期",
+      "value": "2025-02-08",
+      "unit": "",
+      "source_doc": "d5-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《测绘员的冬天》",
+      "predicate": "交稿日期",
+      "value": "2025-02-28",
+      "unit": "",
+      "source_doc": "d5-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《锈色星图》",
+      "predicate": "首次与末次交稿间隔天数",
+      "value": 42,
+      "unit": "天",
+      "source_doc": "d5-030",
+      "derived_from": "2025-02-28 - 2025-01-17 = 42天"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《锈色星图》",
+      "predicate": "定稿日期",
+      "value": "2025-04-11",
+      "unit": "",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《测绘员的冬天》",
+      "predicate": "交稿至定稿间隔天数",
+      "value": 42,
+      "unit": "天",
+      "source_doc": "d5-030",
+      "derived_from": "2025-04-11 - 2025-02-28 = 42天"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《锈色星图》",
+      "predicate": "编选校次",
+      "value": 3,
+      "unit": "轮",
+      "source_doc": "d5-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《铆钉之下》",
+      "predicate": "无名船员编号",
+      "value": 77,
+      "unit": "",
+      "source_doc": "d5-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《测绘员的冬天》",
+      "predicate": "锈斑位置每夜偏移",
+      "value": 1,
+      "unit": "角分",
+      "source_doc": "d5-029",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d5-026",
+      "format": "docx",
+      "version": "2025",
+      "role": "short_story_collection"
+    },
+    {
+      "doc_id": "d5-027",
+      "format": "docx",
+      "version": "2025",
+      "role": "editorial_note"
+    },
+    {
+      "doc_id": "d5-028",
+      "format": "md",
+      "version": "2025",
+      "role": "story_summary"
+    },
+    {
+      "doc_id": "d5-029",
+      "format": "md",
+      "version": "2025",
+      "role": "statistics_appendix"
+    },
+    {
+      "doc_id": "d5-030",
+      "format": "md",
+      "version": "2025",
+      "role": "author_chronicle"
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "cluster_id": "D5-c1",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "person",
+      "canonical_name": "裴叙白",
+      "short_name": "裴叙白",
+      "english_name": "Pei Xubai",
+      "legal_name": "",
+      "aliases": [
+        "笔名'雾中渡者'"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "虚构悬疑作家，长期在南岭省滨海城市生活，擅长以港口旧城为背景写封闭社区罪案",
+        "创作经历": [
+          "2016年首部短篇集《潮线之下》",
+          "2021年开始构思《雾港旧信》",
+          "2023-05完成初版",
+          "2024-09完成修订版"
+        ],
+        "修订理念": "修订版强化人物前史的时间自洽，调整主角职业使旧信往来动机成立，并统一章节标题意象"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "work",
+      "canonical_name": "《雾港旧信》",
+      "short_name": "雾港旧信",
+      "english_name": "Old Letters from the Mist Harbor",
+      "legal_name": "",
+      "aliases": [
+        "雾港旧信（修订版）",
+        "雾港旧信（初版）"
+      ],
+      "version": "v1.0→v2.0",
+      "attributes": {
+        "体裁": "悬疑长篇小说，单线叙事加插叙旧信",
+        "结构": "正文约二十章加尾声，以旧信编号串联线索",
+        "核心谜题": "一封1989年寄往雾港灯塔街的旧信，牵出三十年前搬运工失踪案与灯塔看守家族的隐秘",
+        "叙事视角": "第一人称回忆视角，辅以旧信原文引文",
+        "修订范围": "人物年龄、主角职业、关键地点、部分章节标题、修订记录"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "闻岸",
+      "short_name": "闻岸",
+      "english_name": "Wen An",
+      "legal_name": "",
+      "aliases": [
+        "旧信整理者"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "初版设定": "42岁，报纸资料室管理员，回雾港处理祖宅",
+        "修订版设定": "38岁，航运公司档案部职员，回雾港清点老码头仓库",
+        "动机": "在祖宅夹墙中发现1989年的旧信，追查寄信人与收信人的下落",
+        "性格要点": [
+          "谨慎、习惯按编号归档",
+          "对父亲当年离开雾港的原因讳莫如深",
+          "以旧信编号重建时间线"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "覃照棠",
+      "short_name": "覃照棠",
+      "english_name": "Qin Zhaotang",
+      "legal_name": "",
+      "aliases": [
+        "灯塔看守后人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "雾港灯塔看守人的孙女，与闻岸共同追查旧信",
+        "时间线": [
+          "1989年父亲接任灯塔看守",
+          "1993年搬运工失踪案后被调离",
+          "2023年与闻岸重逢"
+        ],
+        "引语主题": [
+          "'雾散之前，灯不能灭'",
+          "'有些信寄出去，就再没人敢拆'"
+        ],
+        "作用": "提供灯塔值班记录与家族口述，是破解信中暗码的关键人物"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "雾港",
+      "short_name": "雾港",
+      "english_name": "Mist Harbor",
+      "legal_name": "",
+      "aliases": [
+        "雾港市"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地理": "虚构南岭省滨海小城，多雾，老港区与灯塔隔湾相望",
+        "关键地点": [
+          "灯塔街十七号（覃家旧宅）",
+          "三号码头仓库",
+          "潮声巷邮局旧址"
+        ],
+        "背景事件": [
+          "1989年旧信寄出",
+          "1993年搬运工失踪案",
+          "2019年老港停用",
+          "2023年仓库清点启动"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "company",
+      "canonical_name": "汀洲文汇出版社",
+      "short_name": "文汇社",
+      "english_name": "Tingzhou Wenhui Publishing House",
+      "legal_name": "汀洲文汇出版传媒有限公司",
+      "aliases": [
+        "文汇社"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "业务": "虚构地方出版社，设悬疑文学编辑室",
+        "出版安排": [
+          "2023-08出版《雾港旧信》初版v1.0",
+          "2024-11出版修订版v2.0"
+        ],
+        "编辑流程": [
+          "一审初稿",
+          "二审提出人物年龄与前史不自洽问题",
+          "三审通过修订版并附对照表"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《雾港旧信》",
+      "predicate": "初版章节数",
+      "value": 18,
+      "unit": "章",
+      "source_doc": "d5-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版章节数",
+      "value": 20,
+      "unit": "章",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《雾港旧信》",
+      "predicate": "初版正文字数",
+      "value": 268000,
+      "unit": "字",
+      "source_doc": "d5-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版正文字数",
+      "value": 292000,
+      "unit": "字",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版较初版新增字数",
+      "value": 24000,
+      "unit": "字",
+      "source_doc": "d5-002",
+      "derived_from": "(292000 - 268000) = 24000"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版增幅",
+      "value": 9.0,
+      "unit": "%",
+      "source_doc": "d5-002",
+      "derived_from": "(292000 - 268000) / 268000 * 100 = 9.0%"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《雾港旧信》",
+      "predicate": "初版出版日期",
+      "value": "2023-08-12",
+      "unit": "",
+      "source_doc": "d5-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版出版日期",
+      "value": "2024-11-05",
+      "unit": "",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《雾港旧信》",
+      "predicate": "初版到修订版间隔月数",
+      "value": 15,
+      "unit": "个月",
+      "source_doc": "d5-002",
+      "derived_from": "2023-08-12 至 2024-11-05 约 15 个月"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "闻岸",
+      "predicate": "初版年龄",
+      "value": 42,
+      "unit": "岁",
+      "source_doc": "d5-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "闻岸",
+      "predicate": "修订版年龄",
+      "value": 38,
+      "unit": "岁",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《雾港旧信》",
+      "predicate": "旧信寄出年份",
+      "value": 1989,
+      "unit": "年",
+      "source_doc": "d5-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《雾港旧信》",
+      "predicate": "搬运工失踪案发生年份",
+      "value": 1993,
+      "unit": "年",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《雾港旧信》",
+      "predicate": "旧信寄出至案发间隔年数",
+      "value": 4,
+      "unit": "年",
+      "source_doc": "d5-002",
+      "derived_from": "1993 - 1989 = 4"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《雾港旧信》",
+      "predicate": "老港停用年份",
+      "value": 2019,
+      "unit": "年",
+      "source_doc": "d5-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《雾港旧信》",
+      "predicate": "仓库清点启动年份",
+      "value": 2023,
+      "unit": "年",
+      "source_doc": "d5-003",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《雾港旧信》",
+      "predicate": "旧信编号总数",
+      "value": 7,
+      "unit": "封",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《雾港旧信》",
+      "predicate": "修订说明条目数",
+      "value": 4,
+      "unit": "条",
+      "source_doc": "d5-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《雾港旧信》",
+      "predicate": "初版印刷册数",
+      "value": 8000,
+      "unit": "册",
+      "source_doc": "d5-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版首印册数",
+      "value": 12000,
+      "unit": "册",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版首印较初版增量",
+      "value": 4000,
+      "unit": "册",
+      "source_doc": "d5-002",
+      "derived_from": "(12000 - 8000) = 4000"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版首印增幅",
+      "value": 50.0,
+      "unit": "%",
+      "source_doc": "d5-002",
+      "derived_from": "(12000 - 8000) / 8000 * 100 = 50.0%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《雾港旧信》",
+      "predicate": "初版定价",
+      "value": 56,
+      "unit": "元",
+      "source_doc": "d5-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版定价",
+      "value": 62,
+      "unit": "元",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版较初版涨价",
+      "value": 6,
+      "unit": "元",
+      "source_doc": "d5-002",
+      "derived_from": "(62 - 56) = 6"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《雾港旧信》",
+      "predicate": "涨价幅度",
+      "value": 10.7,
+      "unit": "%",
+      "source_doc": "d5-002",
+      "derived_from": "(62 - 56) / 56 * 100 = 10.7%"
+    },
+    {
+      "fact_id": "F27",
+      "subject": "裴叙白",
+      "predicate": "初版完成日期",
+      "value": "2023-05-20",
+      "unit": "",
+      "source_doc": "d5-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "裴叙白",
+      "predicate": "修订版完成日期",
+      "value": "2024-09-18",
+      "unit": "",
+      "source_doc": "d5-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "裴叙白",
+      "predicate": "首部短篇集出版年份",
+      "value": 2016,
+      "unit": "年",
+      "source_doc": "d5-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "覃照棠",
+      "predicate": "父亲接任灯塔看守年份",
+      "value": 1989,
+      "unit": "年",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "覃照棠",
+      "predicate": "灯塔看守家族调离年份",
+      "value": 1993,
+      "unit": "年",
+      "source_doc": "d5-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "《雾港旧信》",
+      "predicate": "修订版对照表条目数",
+      "value": 12,
+      "unit": "条",
+      "source_doc": "d5-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "《雾港旧信》",
+      "predicate": "作者手记篇幅",
+      "value": 3200,
+      "unit": "字",
+      "source_doc": "d5-005",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主角闻岸年龄",
+      "old_value": "42岁",
+      "new_value": "38岁"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "主角闻岸职业",
+      "old_value": "报纸资料室管理员",
+      "new_value": "航运公司档案部职员"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "发现旧信的关键地点",
+      "old_value": "灯塔街十七号祖宅",
+      "new_value": "三号码头仓库"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "第十二章章节标题",
+      "old_value": "《夹墙里的纸灰》",
+      "new_value": "《仓库第七排的暗码》"
+    },
+    {
+      "change_id": "C5",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "章节数与旧信编号体系",
+      "old_value": "18章，5封旧信",
+      "new_value": "20章，7封旧信"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d5-001",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "novel_first_edition_manuscript"
+    },
+    {
+      "doc_id": "d5-002",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "novel_revised_edition_manuscript"
+    },
+    {
+      "doc_id": "d5-003",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "publisher_revision_comparison_table"
+    },
+    {
+      "doc_id": "d5-004",
+      "format": "md",
+      "version": "v2.0",
+      "role": "revision_notes_changelog"
+    },
+    {
+      "doc_id": "d5-005",
+      "format": "md",
+      "version": "v2.0",
+      "role": "author_revision_memoir"
+    }
+  ]
+}

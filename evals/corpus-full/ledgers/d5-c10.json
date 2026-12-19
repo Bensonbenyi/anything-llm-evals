@@ -1,0 +1,494 @@
+{
+  "cluster_id": "D5-c10",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "《操场边的风》",
+      "short_name": "操场边的风",
+      "english_name": "Wind by the Playground",
+      "legal_name": "",
+      "aliases": [
+        "校园青春长篇小说"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "体裁": "校园青春长篇小说",
+        "出版方": "南栀雨巷文化传媒有限公司（虚构）",
+        "总章节数": 24,
+        "主线": "高一新生乔一苇加入即将被解散的田径社，与社员一起在一年内重新证明社团价值",
+        "叙事结构": "以四季为四部分：秋·起跑、冬·低谷、春·复苏、夏·决战",
+        "主题要点": [
+          "被边缘化社团的存续危机",
+          "少年间的竞争与和解",
+          "家庭教育期待与自我选择的冲突",
+          "体育精神与集体记忆"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "乔一苇",
+      "short_name": "一苇",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "苇子"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "青槐中学高一（3）班学生，田径社新任记录员",
+        "年龄": 15,
+        "性格": "内向敏感，擅长观察与记录",
+        "人物小传": "小学时练过短跑，初中因膝盖轻伤退队，进入高中后以旁观者身份加入田径社，用训练日志串联全社故事",
+        "成长线": "从旁观记录者成长为敢于在校务听证会上发言的社团代言人",
+        "关键章节梗概": [
+          "第2章：偶然翻到社史手册决定加入",
+          "第10章：膝盖旧伤复发后学习与局限共处",
+          "第19章：在听证会上朗读三年训练日志",
+          "第23章：区中学生运动会现场播报"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "任清越",
+      "short_name": "清越",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "任队"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "青槐中学高二（1）班学生，田径社社长兼中长跑主力",
+        "年龄": 16,
+        "性格": "固执要强，把社团荣誉看得比个人成绩重",
+        "人物小传": "初三时曾代表学校拿过区运会八百米铜牌，高一接手濒临解散的田径社，独自维持晨训两年",
+        "冲突点": "母亲要求她退出社团全力备战理科实验班选拔",
+        "关键章节梗概": [
+          "第1章：雨天独自绕操场跑第十圈",
+          "第8章：与母亲摊牌失败",
+          "第16章：把社长职务暂时交给一苇",
+          "第22章：区运会八百米决赛"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "岑拓",
+      "short_name": "阿拓",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "岑同学"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "青槐中学高一（7）班学生，跳高与接力主力",
+        "年龄": 15,
+        "性格": "大大咧咧，天然凝聚气氛",
+        "人物小传": "从体校转学回普通高中，因训练理念与体育老师冲突，成为田径社最坚定的支持者",
+        "关键章节梗概": [
+          "第4章：带全社翻出仓库里蒙尘的跳高架",
+          "第12章：与校队成员的接力摩擦",
+          "第20章：在校运会上刷新个人最好成绩"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "青槐中学",
+      "short_name": "青槐",
+      "english_name": "Green Locust High School",
+      "legal_name": "青槐市青槐中学",
+      "aliases": [
+        "青槐市立中学"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地点": "虚构城市青槐市城南青槐路117号",
+        "建校年份": 1958,
+        "关键场所": [
+          "东操场（煤渣跑道）",
+          "田径器材仓库",
+          "社团活动楼三楼305室",
+          "校史陈列室"
+        ],
+        "制度背景": [
+          "社团年度评估制度：连续两年评估末位将被合并",
+          "每年4月举办春季运动会",
+          "每年6月校务委员会审议社团存续"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "《槐风训练日志》",
+      "short_name": "训练日志",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "社史手册续篇"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "性质": "书中虚构的社团记录文本",
+        "内容要点": [
+          "1996年田径社建社记录",
+          "三名已毕业学长留下的训练笔记",
+          "乔一苇接手后写的每日观察",
+          "任清越母亲年轻时在该校田径社的合影线索"
+        ],
+        "叙事功能": "作为证据在听证会上挽救社团，并揭示两代人的联系"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《操场边的风》",
+      "predicate": "总章节数",
+      "value": 24,
+      "unit": "章",
+      "source_doc": "d5-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《操场边的风》",
+      "predicate": "正文总页数",
+      "value": 384,
+      "unit": "页",
+      "source_doc": "d5-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《操场边的风》",
+      "predicate": "出版年份",
+      "value": "2024-03-12",
+      "unit": "",
+      "source_doc": "d5-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《操场边的风》",
+      "predicate": "首印册数",
+      "value": 12000,
+      "unit": "册",
+      "source_doc": "d5-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《操场边的风》",
+      "predicate": "四部分划分（每部分章节数）",
+      "value": 6,
+      "unit": "章/部",
+      "source_doc": "d5-046",
+      "derived_from": "24 / 4 = 6"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "乔一苇",
+      "predicate": "年龄",
+      "value": 15,
+      "unit": "岁",
+      "source_doc": "d5-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "任清越",
+      "predicate": "年龄",
+      "value": 16,
+      "unit": "岁",
+      "source_doc": "d5-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "岑拓",
+      "predicate": "年龄",
+      "value": 15,
+      "unit": "岁",
+      "source_doc": "d5-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "任清越",
+      "predicate": "区运会八百米铜牌成绩",
+      "value": 137,
+      "unit": "秒（2分17秒，书中记为137秒）",
+      "source_doc": "d5-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "任清越",
+      "predicate": "第22章决赛成绩",
+      "value": 133,
+      "unit": "秒",
+      "source_doc": "d5-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "任清越",
+      "predicate": "八百米成绩提升",
+      "value": 2.92,
+      "unit": "%",
+      "source_doc": "d5-047",
+      "derived_from": "(137 - 133) / 137 * 100 = 2.9%"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "青槐中学",
+      "predicate": "建校年份",
+      "value": 1958,
+      "unit": "年",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "青槐中学",
+      "predicate": "校址门牌号",
+      "value": 117,
+      "unit": "号",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "青槐中学",
+      "predicate": "社团年度评估满分",
+      "value": 100,
+      "unit": "分",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "青槐中学",
+      "predicate": "合并线（评估分数）",
+      "value": 60,
+      "unit": "分",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "青槐中学",
+      "predicate": "田径社上年评估得分",
+      "value": 52,
+      "unit": "分",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "青槐中学",
+      "predicate": "田径社本年评估得分",
+      "value": 78,
+      "unit": "分",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "青槐中学",
+      "predicate": "评估分提升",
+      "value": 26,
+      "unit": "分",
+      "source_doc": "d5-048",
+      "derived_from": "78 - 52 = 26"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "青槐中学",
+      "predicate": "评估分提升率",
+      "value": 50,
+      "unit": "%",
+      "source_doc": "d5-048",
+      "derived_from": "(78 - 52) / 52 * 100 = 50.0%"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《槐风训练日志》",
+      "predicate": "建社记录年份",
+      "value": 1996,
+      "unit": "年",
+      "source_doc": "d5-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《槐风训练日志》",
+      "predicate": "已毕业学长人数",
+      "value": 3,
+      "unit": "人",
+      "source_doc": "d5-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《槐风训练日志》",
+      "predicate": "乔一苇记录的训练天数",
+      "value": 210,
+      "unit": "天",
+      "source_doc": "d5-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "青槐中学",
+      "predicate": "春季运动会举办月份",
+      "value": "2023-04-21",
+      "unit": "",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "青槐中学",
+      "predicate": "校务委员会社团审议日期",
+      "value": "2023-06-09",
+      "unit": "",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "青槐中学",
+      "predicate": "东操场煤渣跑道周长",
+      "value": 300,
+      "unit": "米",
+      "source_doc": "d5-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "任清越",
+      "predicate": "第1章雨天绕跑圈数",
+      "value": 10,
+      "unit": "圈",
+      "source_doc": "d5-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "任清越",
+      "predicate": "雨天绕跑总距离",
+      "value": 3000,
+      "unit": "米",
+      "source_doc": "d5-047",
+      "derived_from": "10 * 300 = 3000"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "岑拓",
+      "predicate": "校运会跳高个人最好成绩",
+      "value": 1.71,
+      "unit": "米",
+      "source_doc": "d5-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "岑拓",
+      "predicate": "校运会跳高原个人最好成绩",
+      "value": 1.65,
+      "unit": "米",
+      "source_doc": "d5-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "岑拓",
+      "predicate": "跳高成绩提升",
+      "value": 0.06,
+      "unit": "米",
+      "source_doc": "d5-047",
+      "derived_from": "1.71 - 1.65 = 0.06"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "《操场边的风》",
+      "predicate": "读者年龄段定位",
+      "value": 14,
+      "unit": "岁起（14—18岁）",
+      "source_doc": "d5-050",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "《操场边的风》",
+      "predicate": "章节梗概覆盖章节数（作者手记所列）",
+      "value": 8,
+      "unit": "章",
+      "source_doc": "d5-050",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "《操场边的风",
+      "predicate": "实体书定价",
+      "value": 36,
+      "unit": "元",
+      "source_doc": "d5-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "《操场边的风》",
+      "predicate": "第2章所在部分",
+      "value": 1,
+      "unit": "部（秋·起跑）",
+      "source_doc": "d5-046",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d5-046",
+      "format": "md",
+      "version": "v1.0",
+      "role": "novel_full_text"
+    },
+    {
+      "doc_id": "d5-047",
+      "format": "md",
+      "version": "v1.0",
+      "role": "character_dossier"
+    },
+    {
+      "doc_id": "d5-048",
+      "format": "md",
+      "version": "v1.0",
+      "role": "world_setting_bible"
+    },
+    {
+      "doc_id": "d5-049",
+      "format": "md",
+      "version": "v1.0",
+      "role": "in_story_artifact_text"
+    },
+    {
+      "doc_id": "d5-050",
+      "format": "md",
+      "version": "v1.0",
+      "role": "authors_note"
+    }
+  ]
+}

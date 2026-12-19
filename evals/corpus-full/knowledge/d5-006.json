@@ -1,0 +1,1072 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d5-006",
+    "title": "《潮汐轨道》（初版 v1.0）全文",
+    "domain": "D5",
+    "sub_domain": "D5.1 长篇小说",
+    "format": "pdf",
+    "doc_version": "v1.0",
+    "summary": "《潮汐轨道》是一部软科幻长篇小说，初版 v1.0 由星潮文学社于 2023-05-18 出版，共三卷二十八章，268000 字。故事围绕近地轨道潮汐发电实验站玄潮站展开，主角陆望舒是深空货运飞船领航员，她发现潮汐预测模型的残差存在方向性偏移。文档为虚构语料，仅用于 RAG 检索与评测。",
+    "topics": [
+      "潮汐发电空间站",
+      "软科幻长篇小说",
+      "深空货运领航员",
+      "潮汐预测模型残差",
+      "版本对照",
+      "货运环线",
+      "领航员",
+      "轨道配重数据篡改",
+      "潮汐阵列",
+      "玄潮站",
+      "过载风险",
+      "玄潮站过载事故",
+      "日志被覆盖",
+      "复核申请",
+      "人物设定",
+      "玄潮站设定",
+      "潮汐阵列过载事件",
+      "修订版更名",
+      "版权页出版信息"
+    ],
+    "entities": [
+      {
+        "name": "潮汐轨道",
+        "type": "publication",
+        "aliases": [
+          "Tidal Orbit",
+          "潮轨"
+        ]
+      },
+      {
+        "name": "星潮文学社",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "陆望舒",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "裴叙之",
+        "type": "person",
+        "aliases": [
+          "老裴"
+        ]
+      },
+      {
+        "name": "简岑",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "玄潮站",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "货运环线调度中心",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "货运环线",
+        "type": "term",
+        "aliases": [
+          "近地轨道能源物资通道"
+        ]
+      },
+      {
+        "name": "潮汐阵列",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "《潮汐轨道》",
+        "type": "publication",
+        "aliases": []
+      },
+      {
+        "name": "轨道管理局",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "望舒",
+        "type": "person",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2023-05-18",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "初版 v1.0"
+    },
+    "sections": [
+      {
+        "heading": "出版说明·版本对照表",
+        "chunk_ids": [
+          "41b0c8bb-1182-4300-975e-3f234e8edac1"
+        ]
+      },
+      {
+        "heading": "卷一·玄潮站的清晨",
+        "chunk_ids": [
+          "41b0c8bb-1182-4300-975e-3f234e8edac1",
+          "5f62e2d8-5156-49df-94e0-692ccb08f8c5",
+          "f9b11ef3-8826-4b7c-87be-54b5ac2b81c1"
+        ]
+      },
+      {
+        "heading": "卷二·货运环线上的领航员",
+        "chunk_ids": [
+          "f9b11ef3-8826-4b7c-87be-54b5ac2b81c1",
+          "6af3bd71-5428-42a4-8b36-786bb433a1d1",
+          "a1f8b440-e98c-49f8-9cc5-fd2f8ae8ca27",
+          "9c6a3e98-1c91-499e-b4d8-fd3f72b884bc"
+        ]
+      },
+      {
+        "heading": "卷三·过载之夜",
+        "chunk_ids": [
+          "9c6a3e98-1c91-499e-b4d8-fd3f72b884bc"
+        ]
+      },
+      {
+        "heading": "第二十八章（事故与复核申请）",
+        "chunk_ids": [
+          "28b00a4e-5515-4bbc-8495-f514dc03e754",
+          "91f82470-717a-4687-b8ab-16a335b1aef2",
+          "0f4851e5-b481-4ca4-80c2-c22d9c2aeb0c"
+        ]
+      },
+      {
+        "heading": "附录·初版人物设定",
+        "chunk_ids": [
+          "0f4851e5-b481-4ca4-80c2-c22d9c2aeb0c"
+        ]
+      },
+      {
+        "heading": "玄潮站设定与高潮事件",
+        "chunk_ids": [
+          "c106bedc-63f8-4c34-890d-a67810715e31"
+        ]
+      },
+      {
+        "heading": "版权页",
+        "chunk_ids": [
+          "c106bedc-63f8-4c34-890d-a67810715e31"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d5-006-c001",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "fact",
+      "section": "出版说明·版本对照表",
+      "subject": "《潮汐轨道》",
+      "predicate": "英文名称",
+      "object": "Tidal Orbit",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c002",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "fact",
+      "section": "出版说明·版本对照表",
+      "subject": "《潮汐轨道》",
+      "predicate": "出版方",
+      "object": "星潮文学社",
+      "confidence": "high",
+      "notes": "虚构出版机构，电子版与纸质版同步发行"
+    },
+    {
+      "claim_id": "d5-006-c003",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "temporal",
+      "section": "出版说明·版本对照表",
+      "subject": "《潮汐轨道》初版 v1.0",
+      "predicate": "初版出版日期",
+      "object": "2023-05-18",
+      "normalized": {
+        "value": "2023-05-18",
+        "unit": "date"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c004",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "numeric",
+      "section": "出版说明·版本对照表",
+      "subject": "《潮汐轨道》（初版 v1.0）",
+      "predicate": "篇幅字数",
+      "object": "268000 字",
+      "normalized": {
+        "value": "268000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c005",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "fact",
+      "section": "出版说明·版本对照表",
+      "subject": "《潮汐轨道》（初版 v1.0）",
+      "predicate": "篇幅结构",
+      "object": "共三卷，二十八章",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c006",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "fact",
+      "section": "出版说明·版本对照表",
+      "subject": "《潮汐轨道》",
+      "predicate": "类型",
+      "object": "软科幻长篇小说",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c007",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "fact",
+      "section": "出版说明·版本对照表",
+      "subject": "修订版 v2.0 中主角陆望舒的职业",
+      "predicate": "相对于初版的改动",
+      "object": "由深空货运飞船领航员改为潮汐站结构与能源系统工程师",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c008",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "numeric",
+      "section": "出版说明·版本对照表",
+      "subject": "修订版 v2.0 中主角陆望舒的年龄",
+      "predicate": "相对于初版的改动",
+      "object": "由28岁改为32岁",
+      "normalized": {
+        "value": "32",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c009",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "fact",
+      "section": "出版说明·版本对照表",
+      "subject": "修订版 v2.0 中的空间站名称",
+      "predicate": "相对于初版的改动",
+      "object": "由玄潮站改为环屿站",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c010",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "numeric",
+      "section": "出版说明·版本对照表",
+      "subject": "修订版 v2.0 的章节数量",
+      "predicate": "相对于初版的改动",
+      "object": "由二十八章改为三十章（新增序章与简岑视角中插章）",
+      "normalized": {
+        "value": "30",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c011",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "numeric",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "玄潮站",
+      "predicate": "轨道倾角",
+      "object": "53 度",
+      "normalized": {
+        "value": "53",
+        "unit": "度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c012",
+      "doc_id": "d5-006",
+      "chunk_id": "41b0c8bb-1182-4300-975e-3f234e8edac1",
+      "claim_type": "numeric",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "玄潮站",
+      "predicate": "轨道高度",
+      "object": "540 千米",
+      "normalized": {
+        "value": "540",
+        "unit": "千米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c013",
+      "doc_id": "d5-006",
+      "chunk_id": "5f62e2d8-5156-49df-94e0-692ccb08f8c5",
+      "claim_type": "fact",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "玄潮站",
+      "predicate": "站点定位与舱段构成",
+      "object": "近地轨道潮汐发电实验站，由潮汐能采集舱段、居住与医疗舱段、数据中枢舱段以及应急脱离坞 4 个舱段构成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c014",
+      "doc_id": "d5-006",
+      "chunk_id": "5f62e2d8-5156-49df-94e0-692ccb08f8c5",
+      "claim_type": "numeric",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "玄潮站",
+      "predicate": "常驻编制人数",
+      "object": "36 人",
+      "normalized": {
+        "value": "36",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c015",
+      "doc_id": "d5-006",
+      "chunk_id": "5f62e2d8-5156-49df-94e0-692ccb08f8c5",
+      "claim_type": "numeric",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "玄潮站潮汐阵列",
+      "predicate": "设计峰值功率",
+      "object": "480 兆瓦",
+      "normalized": {
+        "value": "480",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c016",
+      "doc_id": "d5-006",
+      "chunk_id": "5f62e2d8-5156-49df-94e0-692ccb08f8c5",
+      "claim_type": "fact",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "陆望舒",
+      "predicate": "首次到访玄潮站时的职业与隶属",
+      "object": "二十八岁的深空货运飞船领航员，隶属货运环线调度中心",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c017",
+      "doc_id": "d5-006",
+      "chunk_id": "f9b11ef3-8826-4b7c-87be-54b5ac2b81c1",
+      "claim_type": "numeric",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "站长裴叙之",
+      "predicate": "在地面潮汐电站工作的年限",
+      "object": "15 年",
+      "normalized": {
+        "value": "15",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c018",
+      "doc_id": "d5-006",
+      "chunk_id": "f9b11ef3-8826-4b7c-87be-54b5ac2b81c1",
+      "claim_type": "fact",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "潮汐预测模型输出报表的残差",
+      "predicate": "异常表现",
+      "object": "连续七个调度周期，残差都朝同一个方向偏移",
+      "normalized": {
+        "value": "7",
+        "unit": "个调度周期"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c019",
+      "doc_id": "d5-006",
+      "chunk_id": "f9b11ef3-8826-4b7c-87be-54b5ac2b81c1",
+      "claim_type": "fact",
+      "section": "卷一·玄潮站的清晨",
+      "subject": "陆望舒",
+      "predicate": "对残差方向性偏移的判断并记录于个人终端备忘的结论",
+      "object": "误差有方向性，就不是误差",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c020",
+      "doc_id": "d5-006",
+      "chunk_id": "6af3bd71-5428-42a4-8b36-786bb433a1d1",
+      "claim_type": "definition",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "货运环线",
+      "predicate": "定义",
+      "object": "一条绕近地轨道闭合的能源物资通道",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c021",
+      "doc_id": "d5-006",
+      "chunk_id": "6af3bd71-5428-42a4-8b36-786bb433a1d1",
+      "claim_type": "fact",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "玄潮站的潮汐阵列维护件、备用变流模块、数据存储介质",
+      "predicate": "运输途径",
+      "object": "经由货运环线运送",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c022",
+      "doc_id": "d5-006",
+      "chunk_id": "6af3bd71-5428-42a4-8b36-786bb433a1d1",
+      "claim_type": "fact",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "陆望舒",
+      "predicate": "年龄",
+      "object": "二十八岁",
+      "normalized": {
+        "value": "28",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c023",
+      "doc_id": "d5-006",
+      "chunk_id": "6af3bd71-5428-42a4-8b36-786bb433a1d1",
+      "claim_type": "fact",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "简岑",
+      "predicate": "年龄与职务",
+      "object": "二十九岁，数据中枢的分析师",
+      "normalized": {
+        "value": "29",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c024",
+      "doc_id": "d5-006",
+      "chunk_id": "6af3bd71-5428-42a4-8b36-786bb433a1d1",
+      "claim_type": "fact",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "简岑对残差偏移的判断",
+      "predicate": "结论",
+      "object": "方向一致、幅度递增，更像有人沿着模型的老化曲线人为地补了一层平滑",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c025",
+      "doc_id": "d5-006",
+      "chunk_id": "6af3bd71-5428-42a4-8b36-786bb433a1d1",
+      "claim_type": "fact",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "人为平滑数据的篡改位置",
+      "predicate": "所在数据",
+      "object": "配重数据",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c026",
+      "doc_id": "d5-006",
+      "chunk_id": "6af3bd71-5428-42a4-8b36-786bb433a1d1",
+      "claim_type": "relation",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "轨道配重被改动",
+      "predicate": "导致后果",
+      "object": "潮汐阵列的受力预测整体偏移，偏移可被用来掩藏过载风险",
+      "confidence": "high",
+      "notes": "该事实跨 chunk，后半句在 chunk a1f8b440 开头",
+      "support_chunk_ids": [
+        "a1f8b440-e98c-49f8-9cc5-fd2f8ae8ca27"
+      ]
+    },
+    {
+      "claim_id": "d5-006-c027",
+      "doc_id": "d5-006",
+      "chunk_id": "a1f8b440-e98c-49f8-9cc5-fd2f8ae8ca27",
+      "claim_type": "numeric",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "潮汐阵列",
+      "predicate": "满功率运行输出",
+      "object": "480 兆瓦",
+      "normalized": {
+        "value": "480",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c028",
+      "doc_id": "d5-006",
+      "chunk_id": "a1f8b440-e98c-49f8-9cc5-fd2f8ae8ca27",
+      "claim_type": "numeric",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "玄潮站",
+      "predicate": "常驻人数",
+      "object": "36 个人",
+      "normalized": {
+        "value": "36",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c029",
+      "doc_id": "d5-006",
+      "chunk_id": "a1f8b440-e98c-49f8-9cc5-fd2f8ae8ca27",
+      "claim_type": "temporal",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "裴叙之",
+      "predicate": "地面潮汐电站经历的时距",
+      "object": "十五年前",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c030",
+      "doc_id": "d5-006",
+      "chunk_id": "9c6a3e98-1c91-499e-b4d8-fd3f72b884bc",
+      "claim_type": "fact",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "陆望舒的核查结论",
+      "predicate": "日志记录",
+      "object": "这不是模型的问题，是人的问题",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c031",
+      "doc_id": "d5-006",
+      "chunk_id": "9c6a3e98-1c91-499e-b4d8-fd3f72b884bc",
+      "claim_type": "temporal",
+      "section": "卷三·过载之夜",
+      "subject": "玄潮站迎来潮汐大潮窗口",
+      "predicate": "书中时间",
+      "object": "2024-11-07",
+      "normalized": {
+        "value": "2024-11-07",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c032",
+      "doc_id": "d5-006",
+      "chunk_id": "9c6a3e98-1c91-499e-b4d8-fd3f72b884bc",
+      "claim_type": "fact",
+      "section": "卷三·过载之夜",
+      "subject": "采集舱段遥测读数",
+      "predicate": "窗口中段爬升序列",
+      "object": "491 兆瓦、503 兆瓦、517 兆瓦",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c033",
+      "doc_id": "d5-006",
+      "chunk_id": "9c6a3e98-1c91-499e-b4d8-fd3f72b884bc",
+      "claim_type": "fact",
+      "section": "卷三·过载之夜",
+      "subject": "实际输出曲线",
+      "predicate": "与预测曲线的对比",
+      "object": "预测曲线依旧平稳，实际曲线却在挣脱（突破设计峰值）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c034",
+      "doc_id": "d5-006",
+      "chunk_id": "9c6a3e98-1c91-499e-b4d8-fd3f72b884bc",
+      "claim_type": "fact",
+      "section": "卷二·货运环线上的领航员",
+      "subject": "陆望舒核对的三份预测模型摘要与冗余校验记录",
+      "predicate": "比对发现",
+      "object": "三条曲线同一处拐点、同一个被抹平的尖峰",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c035",
+      "doc_id": "d5-006",
+      "chunk_id": "28b00a4e-5515-4bbc-8495-f514dc03e754",
+      "claim_type": "numeric",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "潮汐阵列实际输出",
+      "predicate": "过载时冲到的输出值",
+      "object": "552 兆瓦",
+      "normalized": {
+        "value": "552",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c036",
+      "doc_id": "d5-006",
+      "chunk_id": "28b00a4e-5515-4bbc-8495-f514dc03e754",
+      "claim_type": "numeric",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "潮汐阵列",
+      "predicate": "设计峰值",
+      "object": "480 兆瓦",
+      "normalized": {
+        "value": "480",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c037",
+      "doc_id": "d5-006",
+      "chunk_id": "28b00a4e-5515-4bbc-8495-f514dc03e754",
+      "claim_type": "numeric",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "实际输出超出设计峰值的幅度",
+      "predicate": "超出幅度",
+      "object": "15.0%",
+      "normalized": {
+        "value": "15.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c038",
+      "doc_id": "d5-006",
+      "chunk_id": "28b00a4e-5515-4bbc-8495-f514dc03e754",
+      "claim_type": "numeric",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "居住与医疗舱段与采集舱段之间过渡段失压持续时间",
+      "predicate": "持续时间",
+      "object": "47 分钟",
+      "normalized": {
+        "value": "47",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c039",
+      "doc_id": "d5-006",
+      "chunk_id": "28b00a4e-5515-4bbc-8495-f514dc03e754",
+      "claim_type": "numeric",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "玄潮站常驻人员封闭转移人数",
+      "predicate": "转移人数",
+      "object": "36 名",
+      "normalized": {
+        "value": "36",
+        "unit": "名"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c040",
+      "doc_id": "d5-006",
+      "chunk_id": "28b00a4e-5515-4bbc-8495-f514dc03e754",
+      "claim_type": "fact",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "简岑比对的三套日志副本",
+      "predicate": "包括",
+      "object": "站内主日志、环线中转日志、外置存储介质里的冷备副本",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c041",
+      "doc_id": "d5-006",
+      "chunk_id": "91f82470-717a-4687-b8ab-16a335b1aef2",
+      "claim_type": "fact",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "删除日志者",
+      "predicate": "删除行为特征",
+      "object": "抹掉了主日志，却漏算了环线上的冗余",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c042",
+      "doc_id": "d5-006",
+      "chunk_id": "91f82470-717a-4687-b8ab-16a335b1aef2",
+      "claim_type": "procedure",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "轨道管理局",
+      "predicate": "复核申请受理流程",
+      "object": "这类申请须先经站长签批转交",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c043",
+      "doc_id": "d5-006",
+      "chunk_id": "91f82470-717a-4687-b8ab-16a335b1aef2",
+      "claim_type": "fact",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "裴叙之",
+      "predicate": "在复核申请中添加的备注内容",
+      "object": "本站 2024-11-07 过载事故的实际输出超出设计峰值 15.0%，与申请所述数据吻合，本人对此前未及时上报负有责任",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c044",
+      "doc_id": "d5-006",
+      "chunk_id": "91f82470-717a-4687-b8ab-16a335b1aef2",
+      "claim_type": "temporal",
+      "section": "第二十八章（事故与复核申请）",
+      "subject": "复核申请",
+      "predicate": "提交时间",
+      "object": "事故后第 6 天提交给轨道管理局",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c045",
+      "doc_id": "d5-006",
+      "chunk_id": "0f4851e5-b481-4ca4-80c2-c22d9c2aeb0c",
+      "claim_type": "fact",
+      "section": "附录·初版人物设定",
+      "subject": "陆望舒（初版设定）",
+      "predicate": "年龄与职业",
+      "object": "二十八岁，深空货运飞船领航员，隶属货运环线调度中心",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c046",
+      "doc_id": "d5-006",
+      "chunk_id": "0f4851e5-b481-4ca4-80c2-c22d9c2aeb0c",
+      "claim_type": "relation",
+      "section": "附录·初版人物设定",
+      "subject": "陆望舒",
+      "predicate": "与裴叙之、简岑的关系",
+      "object": "与站长裴叙之亦师亦友，与数据分析师简岑结成证据链同盟",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c047",
+      "doc_id": "d5-006",
+      "chunk_id": "0f4851e5-b481-4ca4-80c2-c22d9c2aeb0c",
+      "claim_type": "fact",
+      "section": "附录·初版人物设定",
+      "subject": "修订版中的陆望舒",
+      "predicate": "职业与年龄改动",
+      "object": "职业改为潮汐站结构与能源系统工程师，年龄改为 32 岁",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c048",
+      "doc_id": "d5-006",
+      "chunk_id": "0f4851e5-b481-4ca4-80c2-c22d9c2aeb0c",
+      "claim_type": "fact",
+      "section": "附录·初版人物设定",
+      "subject": "裴叙之",
+      "predicate": "身份与经历",
+      "object": "玄潮站站长，五十岁上下，曾在地面潮汐电站工作 15 年",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c049",
+      "doc_id": "d5-006",
+      "chunk_id": "0f4851e5-b481-4ca4-80c2-c22d9c2aeb0c",
+      "claim_type": "numeric",
+      "section": "附录·初版人物设定",
+      "subject": "简岑",
+      "predicate": "年龄",
+      "object": "二十九岁",
+      "normalized": {
+        "value": "29",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c050",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "fact",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "望舒",
+      "predicate": "比对 3 套日志副本",
+      "object": "比对 3 套日志副本，是证据链的关键一环",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c051",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "definition",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "玄潮站",
+      "predicate": "性质",
+      "object": "近地轨道潮汐发电实验站",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c052",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "numeric",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "玄潮站",
+      "predicate": "环轨倾角",
+      "object": "53 度",
+      "normalized": {
+        "value": "53",
+        "unit": "度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c053",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "numeric",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "玄潮站",
+      "predicate": "轨道高度",
+      "object": "540 千米",
+      "normalized": {
+        "value": "540",
+        "unit": "千米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c054",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "numeric",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "玄潮站",
+      "predicate": "舱段构成数量",
+      "object": "4 个舱段",
+      "normalized": {
+        "value": "4",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c055",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "numeric",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "玄潮站",
+      "predicate": "常驻人员编制",
+      "object": "36 人",
+      "normalized": {
+        "value": "36",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c056",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "numeric",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "玄潮站",
+      "predicate": "潮汐阵列设计峰值功率",
+      "object": "480 兆瓦",
+      "normalized": {
+        "value": "480",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c057",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "temporal",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "书中高潮事件",
+      "predicate": "事件日期",
+      "object": "2024-11-07",
+      "normalized": {
+        "value": "2024-11-07"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c058",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "fact",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "书中高潮事件",
+      "predicate": "起因",
+      "object": "2024-11-07 潮汐阵列过载引发的局部失压",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c059",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "numeric",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "2024-11-07 高潮事件中的实际输出",
+      "predicate": "实际输出功率",
+      "object": "552 兆瓦",
+      "normalized": {
+        "value": "552",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c060",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "numeric",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "2024-11-07 高潮事件的实际输出",
+      "predicate": "超出设计峰值的幅度",
+      "object": "15.0%",
+      "normalized": {
+        "value": "15.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c061",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "numeric",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "2024-11-07 高潮事件中的局部失压",
+      "predicate": "失压持续时长",
+      "object": "47 分钟",
+      "normalized": {
+        "value": "47",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c062",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "fact",
+      "section": "玄潮站设定与高潮事件",
+      "subject": "修订版中的玄潮站",
+      "predicate": "更名情况",
+      "object": "更名为环屿站，舱段布局描写亦随之重写",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c063",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "fact",
+      "section": "版权页",
+      "subject": "《潮汐轨道》（Tidal Orbit）初版 v1.0",
+      "predicate": "出版社",
+      "object": "星潮文学社",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c064",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "temporal",
+      "section": "版权页",
+      "subject": "《潮汐轨道》（Tidal Orbit）初版 v1.0",
+      "predicate": "发行日期",
+      "object": "2023-05-18",
+      "normalized": {
+        "value": "2023-05-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-006-c065",
+      "doc_id": "d5-006",
+      "chunk_id": "c106bedc-63f8-4c34-890d-a67810715e31",
+      "claim_type": "fact",
+      "section": "版权页",
+      "subject": "《潮汐轨道》（Tidal Orbit）初版 v1.0",
+      "predicate": "发行形式",
+      "object": "电子版与纸质版同步",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,1116 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d7-010",
+    "title": "曜石新材 2024 年度经营分析暨 2025 年度经营计划与预算报告（v1.0）",
+    "domain": "D7",
+    "sub_domain": "D7.2 预算与商业计划",
+    "format": "docx",
+    "doc_version": "v1.0",
+    "summary": "曜石新能源材料股份有限公司（证券代码 688327）编制的 2024 年度经营分析暨 2025 年度经营计划与预算报告，供董事会审议。报告覆盖 2024 年度经营回顾、收入结构与盈利能力分析、2025 年度经营目标、收入与研发预算、产能建设与回收业务规划及风险应对。报告以《曜石新材 2024 年年度报告》v1.1 修订版口径为基准编制。",
+    "topics": [
+      "2024 年度经营回顾",
+      "年报数据修订口径",
+      "收入结构与盈利能力",
+      "2025 年度经营计划与预算",
+      "三大业务板块",
+      "2024 年度经营分析",
+      "分季度营业收入",
+      "收入结构",
+      "盈利能力与财务结构",
+      "2025 年度经营目标",
+      "收入预算分解",
+      "研发预算",
+      "电池回收业务",
+      "表面包覆工艺",
+      "产能建设",
+      "回收业务",
+      "风险与应对",
+      "2025 年度经营计划",
+      "年度经营分析",
+      "2025年度经营计划",
+      "预算报告",
+      "数据一致性说明"
+    ],
+    "entities": [
+      {
+        "name": "曜石新能源材料股份有限公司",
+        "type": "organization",
+        "aliases": [
+          "曜石新材",
+          "Obsidian New Energy Materials Co., Ltd."
+        ]
+      },
+      {
+        "name": "曜石新材 2024 年年度报告",
+        "type": "publication",
+        "aliases": [
+          "2024 年年度报告"
+        ]
+      },
+      {
+        "name": "高镍正极材料",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "隔膜涂层材料",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "电池回收",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "曜石新材",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "ONM-820 高镍正极材料",
+        "type": "product",
+        "aliases": [
+          "ONM-820"
+        ]
+      },
+      {
+        "name": "OCF-35 隔膜涂层材料",
+        "type": "product",
+        "aliases": [
+          "OCF-35"
+        ]
+      },
+      {
+        "name": "星洲新能源材料产业园",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "ONM-820",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "OCF-35",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "沈砚清",
+        "type": "person",
+        "aliases": [
+          "董事长兼总经理"
+        ]
+      },
+      {
+        "name": "电池回收与材料再生服务",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "中衡诚联合会计师事务所",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "《曜石新材 2024 年年度报告》v1.1 修订版",
+        "type": "publication",
+        "aliases": [
+          "年报 v1.1 修订版",
+          "NBR-2024-OBSD-002"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2024-01-01 至 2024-12-31"
+    },
+    "sections": [
+      {
+        "heading": "一、编制说明与数据口径",
+        "chunk_ids": [
+          "5ec5cf42-6665-4164-b81a-d994ed4d65fe",
+          "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+          "1a0fba82-3e57-430a-92e6-ca5b795d07a6"
+        ]
+      },
+      {
+        "heading": "二、2024 年度经营回顾（初版口径与修订口径对照）",
+        "chunk_ids": [
+          "1a0fba82-3e57-430a-92e6-ca5b795d07a6"
+        ]
+      },
+      {
+        "heading": "季度营业收入",
+        "chunk_ids": [
+          "0d87570b-7ef1-40f5-af26-f7bb9a76cf63"
+        ]
+      },
+      {
+        "heading": "三、收入结构与盈利能力分析",
+        "chunk_ids": [
+          "9a73b1ae-ce86-47b8-8758-03542b76850d",
+          "d3b334d9-8dc0-4064-b6d7-a18ce6b4211a"
+        ]
+      },
+      {
+        "heading": "3.3 人员与研发",
+        "chunk_ids": [
+          "85f2eae1-4940-40ea-b2d9-f42611180f5d"
+        ]
+      },
+      {
+        "heading": "四、2025 年度经营目标",
+        "chunk_ids": [
+          "85f2eae1-4940-40ea-b2d9-f42611180f5d",
+          "6d50b15e-43c6-40e0-b5ea-f3916d9df72d"
+        ]
+      },
+      {
+        "heading": "五、2025 年度收入与研发预算",
+        "chunk_ids": [
+          "6d50b15e-43c6-40e0-b5ea-f3916d9df72d"
+        ]
+      },
+      {
+        "heading": "5.1 收入预算分解",
+        "chunk_ids": [
+          "6d50b15e-43c6-40e0-b5ea-f3916d9df72d",
+          "56a65172-aad5-4278-80f1-dc46cde2746f"
+        ]
+      },
+      {
+        "heading": "5.2 研发预算安排",
+        "chunk_ids": [
+          "56a65172-aad5-4278-80f1-dc46cde2746f",
+          "4733dd31-e217-4d47-8c9f-b4a7cb203867"
+        ]
+      },
+      {
+        "heading": "六、产能建设与回收业务规划",
+        "chunk_ids": [
+          "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+          "e1e2194e-8136-4fe5-ad77-7a5d345fe13f"
+        ]
+      },
+      {
+        "heading": "七、主要风险与应对措施",
+        "chunk_ids": [
+          "e1e2194e-8136-4fe5-ad77-7a5d345fe13f",
+          "3fd3f0fe-ee47-4b9d-9450-eb1dabb46734"
+        ]
+      },
+      {
+        "heading": "八、附则",
+        "chunk_ids": [
+          "3fd3f0fe-ee47-4b9d-9450-eb1dabb46734",
+          "10574449-c95c-45f4-af3c-00c7b4710d5d"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d7-010-c001",
+      "doc_id": "d7-010",
+      "chunk_id": "5ec5cf42-6665-4164-b81a-d994ed4d65fe",
+      "claim_type": "fact",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材",
+      "predicate": "证券代码",
+      "object": "688327",
+      "normalized": {
+        "value": "688327"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c002",
+      "doc_id": "d7-010",
+      "chunk_id": "5ec5cf42-6665-4164-b81a-d994ed4d65fe",
+      "claim_type": "fact",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材",
+      "predicate": "英文名称",
+      "object": "Obsidian New Energy Materials Co., Ltd.",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c003",
+      "doc_id": "d7-010",
+      "chunk_id": "5ec5cf42-6665-4164-b81a-d994ed4d65fe",
+      "claim_type": "temporal",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年度经营分析暨 2025 年度经营计划与预算报告",
+      "predicate": "报告期",
+      "object": "2024-01-01 至 2024-12-31",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c004",
+      "doc_id": "d7-010",
+      "chunk_id": "5ec5cf42-6665-4164-b81a-d994ed4d65fe",
+      "claim_type": "relation",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年度经营分析暨 2025 年度经营计划与预算报告",
+      "predicate": "编制依据",
+      "object": "《曜石新材 2024 年年度报告》（v1.1 修订版）",
+      "confidence": "high",
+      "notes": "由公司经营管理部依据年报 v1.1 修订版编制"
+    },
+    {
+      "claim_id": "d7-010-c005",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "temporal",
+      "section": "一、编制说明与数据口径",
+      "subject": "《曜石新材 2024 年年度报告》v1.0 初版",
+      "predicate": "披露日期",
+      "object": "2025-03-28",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c006",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "temporal",
+      "section": "一、编制说明与数据口径",
+      "subject": "《曜石新材 2024 年年度报告》v1.1 修订版",
+      "predicate": "披露日期",
+      "object": "2025-04-18",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c007",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "numeric",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年度营业收入（v1.1 修订后）",
+      "predicate": "修订后金额",
+      "object": "1086000000 元",
+      "normalized": {
+        "value": "1086000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c008",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "numeric",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年度营业收入（v1.0 初版）",
+      "predicate": "初版金额",
+      "object": "1020000000 元",
+      "normalized": {
+        "value": "1020000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c009",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "numeric",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年度营业收入",
+      "predicate": "修订调增金额",
+      "object": "66000000 元（调整幅度 6.47%）",
+      "normalized": {
+        "value": "66000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c010",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "numeric",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年度研发投入（v1.1 修订后）",
+      "predicate": "修订后金额",
+      "object": "72500000 元",
+      "normalized": {
+        "value": "72500000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c011",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "numeric",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年度研发投入（v1.0 初版）",
+      "predicate": "初版金额",
+      "object": "61200000 元",
+      "normalized": {
+        "value": "61200000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c012",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "numeric",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年末资产负债率（v1.1 修订后）",
+      "predicate": "修订后数值",
+      "object": "46.3%",
+      "normalized": {
+        "value": "46.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "初版为 48.6%"
+    },
+    {
+      "claim_id": "d7-010-c013",
+      "doc_id": "d7-010",
+      "chunk_id": "038c8b93-9c12-4938-8e16-3c8c82e2d5a1",
+      "claim_type": "numeric",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 2024 年末总负债（v1.1 修订后）",
+      "predicate": "修订后金额",
+      "object": "995450000 元",
+      "normalized": {
+        "value": "995450000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c014",
+      "doc_id": "d7-010",
+      "chunk_id": "1a0fba82-3e57-430a-92e6-ca5b795d07a6",
+      "claim_type": "numeric",
+      "section": "一、编制说明与数据口径",
+      "subject": "曜石新材 修订后研发投入占营业收入比重",
+      "predicate": "占比",
+      "object": "6.68%（初版口径为 6.0%）",
+      "normalized": {
+        "value": "6.68",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c015",
+      "doc_id": "d7-010",
+      "chunk_id": "1a0fba82-3e57-430a-92e6-ca5b795d07a6",
+      "claim_type": "numeric",
+      "section": "二、2024 年度经营回顾（初版口径与修订口径对照）",
+      "subject": "曜石新材",
+      "predicate": "2024 年全年净利润",
+      "object": "92000000 元",
+      "normalized": {
+        "value": "92000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c016",
+      "doc_id": "d7-010",
+      "chunk_id": "1a0fba82-3e57-430a-92e6-ca5b795d07a6",
+      "claim_type": "numeric",
+      "section": "二、2024 年度经营回顾（初版口径与修订口径对照）",
+      "subject": "曜石新材",
+      "predicate": "2024 年基本每股收益（按总股本 400000000 股计算）",
+      "object": "0.23 元/股",
+      "normalized": {
+        "value": "0.23",
+        "unit": "元/股"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c017",
+      "doc_id": "d7-010",
+      "chunk_id": "1a0fba82-3e57-430a-92e6-ca5b795d07a6",
+      "claim_type": "fact",
+      "section": "二、2024 年度经营回顾（初版口径与修订口径对照）",
+      "subject": "曜石新材",
+      "predicate": "三大业务板块",
+      "object": "高镍正极材料、隔膜涂层材料与电池回收",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c018",
+      "doc_id": "d7-010",
+      "chunk_id": "0d87570b-7ef1-40f5-af26-f7bb9a76cf63",
+      "claim_type": "numeric",
+      "section": "季度营业收入",
+      "subject": "2024 年第一季度",
+      "predicate": "营业收入",
+      "object": "231000000 元",
+      "normalized": {
+        "value": "231000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c019",
+      "doc_id": "d7-010",
+      "chunk_id": "0d87570b-7ef1-40f5-af26-f7bb9a76cf63",
+      "claim_type": "numeric",
+      "section": "季度营业收入",
+      "subject": "2024 年第二季度",
+      "predicate": "营业收入",
+      "object": "262000000 元",
+      "normalized": {
+        "value": "262000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c020",
+      "doc_id": "d7-010",
+      "chunk_id": "0d87570b-7ef1-40f5-af26-f7bb9a76cf63",
+      "claim_type": "numeric",
+      "section": "季度营业收入",
+      "subject": "2024 年第三季度",
+      "predicate": "营业收入",
+      "object": "285000000 元",
+      "normalized": {
+        "value": "285000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c021",
+      "doc_id": "d7-010",
+      "chunk_id": "0d87570b-7ef1-40f5-af26-f7bb9a76cf63",
+      "claim_type": "numeric",
+      "section": "季度营业收入",
+      "subject": "2024 年第四季度",
+      "predicate": "营业收入",
+      "object": "308000000 元",
+      "normalized": {
+        "value": "308000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c022",
+      "doc_id": "d7-010",
+      "chunk_id": "0d87570b-7ef1-40f5-af26-f7bb9a76cf63",
+      "claim_type": "numeric",
+      "section": "季度营业收入",
+      "subject": "2024 年四个季度营业收入合计",
+      "predicate": "营业收入合计",
+      "object": "1086000000 元",
+      "normalized": {
+        "value": "1086000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "与年度修订口径营业收入完全一致，数据勾稽关系成立"
+    },
+    {
+      "claim_id": "d7-010-c023",
+      "doc_id": "d7-010",
+      "chunk_id": "0d87570b-7ef1-40f5-af26-f7bb9a76cf63",
+      "claim_type": "numeric",
+      "section": "季度营业收入",
+      "subject": "2024 年第二季度营业收入较第一季度增加额",
+      "predicate": "环比增加额",
+      "object": "31000000 元",
+      "normalized": {
+        "value": "31000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c024",
+      "doc_id": "d7-010",
+      "chunk_id": "0d87570b-7ef1-40f5-af26-f7bb9a76cf63",
+      "claim_type": "numeric",
+      "section": "季度营业收入",
+      "subject": "2024 年第三季度营业收入较第二季度增加额",
+      "predicate": "环比增加额",
+      "object": "23000000 元",
+      "normalized": {
+        "value": "23000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c025",
+      "doc_id": "d7-010",
+      "chunk_id": "0d87570b-7ef1-40f5-af26-f7bb9a76cf63",
+      "claim_type": "temporal",
+      "section": "季度营业收入",
+      "subject": "回收中试线",
+      "predicate": "内部验收通过时间",
+      "object": "2024-09-15",
+      "normalized": {
+        "value": "2024-09-15",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": "在星洲新能源材料产业园通过内部验收"
+    },
+    {
+      "claim_id": "d7-010-c026",
+      "doc_id": "d7-010",
+      "chunk_id": "9a73b1ae-ce86-47b8-8758-03542b76850d",
+      "claim_type": "fact",
+      "section": "三、收入结构与盈利能力分析",
+      "subject": "ONM-820",
+      "predicate": "配套电池形态",
+      "object": "圆柱与软包电池两类形态",
+      "confidence": "high",
+      "notes": "面向高能量密度动力电池，主要客户为头部动力电池厂商（虚构）"
+    },
+    {
+      "claim_id": "d7-010-c027",
+      "doc_id": "d7-010",
+      "chunk_id": "9a73b1ae-ce86-47b8-8758-03542b76850d",
+      "claim_type": "fact",
+      "section": "三、收入结构与盈利能力分析",
+      "subject": "OCF-35",
+      "predicate": "产品属性",
+      "object": "无机陶瓷隔膜涂层材料，采用水性体系、排放较低",
+      "confidence": "high",
+      "notes": "客户集中于隔膜与电池一体化厂商（虚构）"
+    },
+    {
+      "claim_id": "d7-010-c028",
+      "doc_id": "d7-010",
+      "chunk_id": "9a73b1ae-ce86-47b8-8758-03542b76850d",
+      "claim_type": "numeric",
+      "section": "三、收入结构与盈利能力分析",
+      "subject": "高镍正极材料板块（ONM-820）",
+      "predicate": "2024 年收入及占比",
+      "object": "612000000 元，占比 56.36%",
+      "normalized": {
+        "value": "612000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "占比 56.36%"
+    },
+    {
+      "claim_id": "d7-010-c029",
+      "doc_id": "d7-010",
+      "chunk_id": "9a73b1ae-ce86-47b8-8758-03542b76850d",
+      "claim_type": "numeric",
+      "section": "三、收入结构与盈利能力分析",
+      "subject": "隔膜涂层材料板块（OCF-35）",
+      "predicate": "2024 年收入及占比",
+      "object": "289000000 元，占比 26.61%",
+      "normalized": {
+        "value": "289000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "占比 26.61%"
+    },
+    {
+      "claim_id": "d7-010-c030",
+      "doc_id": "d7-010",
+      "chunk_id": "9a73b1ae-ce86-47b8-8758-03542b76850d",
+      "claim_type": "numeric",
+      "section": "三、收入结构与盈利能力分析",
+      "subject": "电池回收与材料再生服务板块",
+      "predicate": "2024 年收入及占比",
+      "object": "185000000 元，占比 17.04%",
+      "normalized": {
+        "value": "185000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "占比 17.04%"
+    },
+    {
+      "claim_id": "d7-010-c031",
+      "doc_id": "d7-010",
+      "chunk_id": "d3b334d9-8dc0-4064-b6d7-a18ce6b4211a",
+      "claim_type": "numeric",
+      "section": "3.2 盈利能力与财务结构",
+      "subject": "2024 年度营业成本",
+      "predicate": "营业成本",
+      "object": "776490000 元",
+      "normalized": {
+        "value": "776490000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c032",
+      "doc_id": "d7-010",
+      "chunk_id": "d3b334d9-8dc0-4064-b6d7-a18ce6b4211a",
+      "claim_type": "numeric",
+      "section": "3.2 盈利能力与财务结构",
+      "subject": "2024 年度综合毛利率",
+      "predicate": "综合毛利率",
+      "object": "28.5%",
+      "normalized": {
+        "value": "28.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "按修订口径营业收入 1086000000 元计算"
+    },
+    {
+      "claim_id": "d7-010-c033",
+      "doc_id": "d7-010",
+      "chunk_id": "d3b334d9-8dc0-4064-b6d7-a18ce6b4211a",
+      "claim_type": "numeric",
+      "section": "3.2 盈利能力与财务结构",
+      "subject": "2024 年年末总资产",
+      "predicate": "总资产",
+      "object": "2150000000 元",
+      "normalized": {
+        "value": "2150000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c034",
+      "doc_id": "d7-010",
+      "chunk_id": "d3b334d9-8dc0-4064-b6d7-a18ce6b4211a",
+      "claim_type": "numeric",
+      "section": "3.2 盈利能力与财务结构",
+      "subject": "2024 年年末总负债（修订口径）",
+      "predicate": "总负债",
+      "object": "995450000 元",
+      "normalized": {
+        "value": "995450000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "初版口径为 1044900000 元"
+    },
+    {
+      "claim_id": "d7-010-c035",
+      "doc_id": "d7-010",
+      "chunk_id": "d3b334d9-8dc0-4064-b6d7-a18ce6b4211a",
+      "claim_type": "numeric",
+      "section": "3.2 盈利能力与财务结构",
+      "subject": "2024 年年末资产负债率（修订口径）",
+      "predicate": "资产负债率",
+      "object": "46.3%",
+      "normalized": {
+        "value": "46.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "初版口径 48.6%"
+    },
+    {
+      "claim_id": "d7-010-c036",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "numeric",
+      "section": "5.2 研发预算安排",
+      "subject": "2025 年度研发投入预算",
+      "predicate": "金额",
+      "object": "88000000 元",
+      "normalized": {
+        "value": "88000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c037",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "numeric",
+      "section": "5.2 研发预算安排",
+      "subject": "2024 年研发投入",
+      "predicate": "金额",
+      "object": "72500000 元",
+      "normalized": {
+        "value": "72500000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c038",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "numeric",
+      "section": "5.2 研发预算安排",
+      "subject": "2025 年度研发投入预算较 2024 年的增长率",
+      "predicate": "增长率",
+      "object": "21.38%",
+      "normalized": {
+        "value": "21.38",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c039",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "numeric",
+      "section": "5.2 研发预算安排",
+      "subject": "收入预算增速",
+      "predicate": "增速",
+      "object": "15.1%",
+      "normalized": {
+        "value": "15.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "研发预算增速高于该收入预算增速"
+    },
+    {
+      "claim_id": "d7-010-c040",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "fact",
+      "section": "5.2 研发预算安排",
+      "subject": "研发预算重点投向方向",
+      "predicate": "包含",
+      "object": "高镍正极材料下一代工艺开发、OCF-35 涂层材料性能迭代、回收工艺放大验证",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c041",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "numeric",
+      "section": "5.2 研发预算安排",
+      "subject": "2024 年研发强度",
+      "predicate": "水平",
+      "object": "6.68%",
+      "normalized": {
+        "value": "6.68",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "沈砚清提出 2025 年研发强度继续高于该水平"
+    },
+    {
+      "claim_id": "d7-010-c042",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "fact",
+      "section": "六、产能建设与回收业务规划",
+      "subject": "星洲新能源材料产业园",
+      "predicate": "位置",
+      "object": "临江市星洲新区",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "又称星洲基地，园区内设有正极材料车间、涂层材料车间与回收中试线"
+    },
+    {
+      "claim_id": "d7-010-c043",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "temporal",
+      "section": "六、产能建设与回收业务规划",
+      "subject": "正极一期投产",
+      "predicate": "时间",
+      "object": "2022-05-20",
+      "normalized": {
+        "value": "2022-05-20",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c044",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "temporal",
+      "section": "六、产能建设与回收业务规划",
+      "subject": "涂层二期投产",
+      "predicate": "时间",
+      "object": "2023-11-08",
+      "normalized": {
+        "value": "2023-11-08",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c045",
+      "doc_id": "d7-010",
+      "chunk_id": "4733dd31-e217-4d47-8c9f-b4a7cb203867",
+      "claim_type": "temporal",
+      "section": "六、产能建设与回收业务规划",
+      "subject": "回收中试线通过内部验收",
+      "predicate": "时间",
+      "object": "2024-09-15",
+      "normalized": {
+        "value": "2024-09-15",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c046",
+      "doc_id": "d7-010",
+      "chunk_id": "e1e2194e-8136-4fe5-ad77-7a5d345fe13f",
+      "claim_type": "numeric",
+      "section": "六、产能建设与回收业务规划",
+      "subject": "ONM-820 正极业务收入占比",
+      "predicate": "占比",
+      "object": "56.36%",
+      "normalized": {
+        "value": "56.36",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "2025 年正极方向目标巩固该收入基本盘"
+    },
+    {
+      "claim_id": "d7-010-c047",
+      "doc_id": "d7-010",
+      "chunk_id": "e1e2194e-8136-4fe5-ad77-7a5d345fe13f",
+      "claim_type": "numeric",
+      "section": "六、产能建设与回收业务规划",
+      "subject": "OCF-35 涂层业务占比",
+      "predicate": "占比",
+      "object": "26.61%",
+      "normalized": {
+        "value": "26.61",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "力争在 26.61% 占比基础上继续提升"
+    },
+    {
+      "claim_id": "d7-010-c048",
+      "doc_id": "d7-010",
+      "chunk_id": "e1e2194e-8136-4fe5-ad77-7a5d345fe13f",
+      "claim_type": "numeric",
+      "section": "六、产能建设与回收业务规划",
+      "subject": "回收板块 2024 年收入",
+      "predicate": "金额",
+      "object": "185000000 元",
+      "normalized": {
+        "value": "185000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "2025 年支撑回收板块收入在此基础上继续增长"
+    },
+    {
+      "claim_id": "d7-010-c049",
+      "doc_id": "d7-010",
+      "chunk_id": "e1e2194e-8136-4fe5-ad77-7a5d345fe13f",
+      "claim_type": "numeric",
+      "section": "六、产能建设与回收业务规划",
+      "subject": "回收板块目前收入占比",
+      "predicate": "占比",
+      "object": "17.04%",
+      "normalized": {
+        "value": "17.04",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "2025 年逐步改变该占比结构"
+    },
+    {
+      "claim_id": "d7-010-c050",
+      "doc_id": "d7-010",
+      "chunk_id": "e1e2194e-8136-4fe5-ad77-7a5d345fe13f",
+      "claim_type": "numeric",
+      "section": "七、主要风险与应对措施",
+      "subject": "综合毛利率",
+      "predicate": "比例",
+      "object": "28.5%",
+      "normalized": {
+        "value": "28.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "原材料价格波动风险可能挤压该毛利率"
+    },
+    {
+      "claim_id": "d7-010-c051",
+      "doc_id": "d7-010",
+      "chunk_id": "3fd3f0fe-ee47-4b9d-9450-eb1dabb46734",
+      "claim_type": "numeric",
+      "section": "七、主要风险与应对措施",
+      "subject": "2025 年预算收入目标",
+      "predicate": "金额",
+      "object": "1250000000 元",
+      "normalized": {
+        "value": "1250000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "隐含 15.1% 的增长"
+    },
+    {
+      "claim_id": "d7-010-c052",
+      "doc_id": "d7-010",
+      "chunk_id": "3fd3f0fe-ee47-4b9d-9450-eb1dabb46734",
+      "claim_type": "fact",
+      "section": "七、主要风险与应对措施",
+      "subject": "2024 年季度收入基数监控区间",
+      "predicate": "范围",
+      "object": "231000000 元至 308000000 元",
+      "normalized": {
+        "value": "231000000-308000000",
+        "unit": "元"
+      },
+      "confidence": "high",
+      "notes": "按季度滚动监控收入进度"
+    },
+    {
+      "claim_id": "d7-010-c053",
+      "doc_id": "d7-010",
+      "chunk_id": "3fd3f0fe-ee47-4b9d-9450-eb1dabb46734",
+      "claim_type": "numeric",
+      "section": "七、主要风险与应对措施",
+      "subject": "资产负债率约束",
+      "predicate": "比例",
+      "object": "46.3%",
+      "normalized": {
+        "value": "46.3",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "确保该资产负债率约束不被突破"
+    },
+    {
+      "claim_id": "d7-010-c054",
+      "doc_id": "d7-010",
+      "chunk_id": "3fd3f0fe-ee47-4b9d-9450-eb1dabb46734",
+      "claim_type": "numeric",
+      "section": "七、主要风险与应对措施",
+      "subject": "研发团队人数",
+      "predicate": "人数",
+      "object": "186 人",
+      "normalized": {
+        "value": "186",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": "保持研发团队的稳定与扩充"
+    },
+    {
+      "claim_id": "d7-010-c055",
+      "doc_id": "d7-010",
+      "chunk_id": "3fd3f0fe-ee47-4b9d-9450-eb1dabb46734",
+      "claim_type": "fact",
+      "section": "七、主要风险与应对措施",
+      "subject": "审计工作承担机构",
+      "predicate": "为",
+      "object": "中衡诚联合会计师事务所",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c056",
+      "doc_id": "d7-010",
+      "chunk_id": "10574449-c95c-45f4-af3c-00c7b4710d5d",
+      "claim_type": "relation",
+      "section": "八、附则",
+      "subject": "曜石新材 2024 年度经营分析暨 2025 年度经营计划与预算报告（v1.0）",
+      "predicate": "数据与《曜石新材 2024 年年度报告》v1.1 修订版的关系",
+      "object": "保持一致",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c057",
+      "doc_id": "d7-010",
+      "chunk_id": "10574449-c95c-45f4-af3c-00c7b4710d5d",
+      "claim_type": "fact",
+      "section": "八、附则",
+      "subject": "《曜石新材 2024 年年度报告》v1.1 修订版",
+      "predicate": "报告编号",
+      "object": "NBR-2024-OBSD-002",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c058",
+      "doc_id": "d7-010",
+      "chunk_id": "10574449-c95c-45f4-af3c-00c7b4710d5d",
+      "claim_type": "fact",
+      "section": "八、附则",
+      "subject": "年报 v1.0 初版相关数据",
+      "predicate": "引用位置",
+      "object": "第一、二章对照说明",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c059",
+      "doc_id": "d7-010",
+      "chunk_id": "10574449-c95c-45f4-af3c-00c7b4710d5d",
+      "claim_type": "fact",
+      "section": "八、附则",
+      "subject": "本报告数据",
+      "predicate": "若后续披露文件调整时的处理原则",
+      "object": "以最新披露为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d7-010-c060",
+      "doc_id": "d7-010",
+      "chunk_id": "10574449-c95c-45f4-af3c-00c7b4710d5d",
+      "claim_type": "fact",
+      "section": "八、附则",
+      "subject": "本报告的预算目标",
+      "predicate": "性质",
+      "object": "虚构经营情景下的计划安排，仅用于语料评测，不构成业绩承诺或投资建议",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "cluster_id": "D7-c5",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "岚桥软件股份有限公司",
+      "short_name": "岚桥软件",
+      "english_name": "Lanqiao Software Co., Ltd.",
+      "legal_name": "岚桥软件股份有限公司",
+      "aliases": [
+        "岚桥智软",
+        "LQSW"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "公司概况": [
+          "成立于2018-05-14，注册于鹭洲软件园",
+          "主营业务：企业级低代码开发平台与行业应用订阅服务",
+          "创始人兼总经理：闻嘉树",
+          "融资阶段：A轮（v1.0 计划募资8000万元，v2.0 调整为12000万元）",
+          "商业计划书编号：v1.0 为 岚计〔2025〕第018号，v2.0 为 岚计〔2025〕第021号"
+        ],
+        "业务板块": [
+          "岚帆低代码平台订阅（PaaS 授权）",
+          "行业解决方案实施与交付",
+          "开发者生态与培训服务"
+        ],
+        "竞争要点": [
+          "可视化建模引擎自研，支持复杂流程编排",
+          "金融与制造行业标杆客户复购率高",
+          "生态伙伴联合交付模式降低获客成本"
+        ],
+        "里程碑时间线": [
+          "2018-05-14 公司成立",
+          "2020年发布岚帆平台首个商用版本",
+          "2023年签约首批金融行业标杆客户",
+          "2025-06-20 发布商业计划书 v1.0",
+          "2025-09-15 发布商业计划书 v2.0"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "岚帆低代码开发平台",
+      "short_name": "岚帆平台",
+      "english_name": "LanFan Low-Code Platform",
+      "legal_name": "",
+      "aliases": [
+        "LanFan-500",
+        "岚帆500"
+      ],
+      "version": "v3.2",
+      "attributes": {
+        "产品要点": [
+          "核心模块：表单建模、流程引擎、集成网关、权限中心",
+          "定价模式：按开发者席位年费订阅，席位单价 2.4 万元/席/年",
+          "目标客户：中大型制造与金融企业数字化部门",
+          "部署形态：专有云与私有化部署并重"
+        ],
+        "技术亮点": [
+          "单集群支撑并发建模用户 8000 人",
+          "支持与主流 ERP/CRM 系统双向集成",
+          "内置合规审计日志满足金融行业监管要求"
+        ],
+        "产品定位": [
+          "面向中大型客户的高复杂度业务系统快速交付",
+          "与通用轻量级工具差异化竞争，强调流程编排与合规能力"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "闻嘉树",
+      "short_name": "闻总",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "创始人兼总经理"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "人物小传": [
+          "40岁，企业服务领域连续创业者",
+          "曾主导大型制造企业信息化平台建设",
+          "负责公司战略、融资与核心客户关系"
+        ],
+        "对外观点主题": [
+          "低代码不是取代程序员而是重塑交付链路",
+          "v2.0 侧重研发投入以巩固引擎壁垒",
+          "对 2027-2028 年收入结构中订阅占比提升的判断"
+        ],
+        "路演分工": [
+          "对外路演主讲人与融资谈判负责人",
+          "负责向投资人解释 v1.0→v2.0 修订逻辑"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "鹭洲软件园",
+      "short_name": "鹭洲园",
+      "english_name": "Luzhou Software Park",
+      "legal_name": "",
+      "aliases": [
+        "鹭洲数字产业园"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "园区信息": [
+          "公司注册地与总部办公地",
+          "园区产业定位：企业软件、云计算与人工智能应用",
+          "提供云基础设施对接、人才引进与租金补贴政策"
+        ],
+        "生态资源": [
+          "与园区共建低代码行业联合实验室",
+          "定期举办开发者社区活动，为公司提供人才储备",
+          "园区内聚集软件外包与集成商伙伴，便于联合交付"
+        ],
+        "对融资叙事的作用": [
+          "总部与研发中心均设于园区，作为 v2.0 研发加码后扩招办公规划的基础",
+          "在商业计划书'公司概况'与'风险因素'章节中作为经营稳定性的支撑性描述"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "岚桥软件商业计划书",
+      "short_name": "商业计划书",
+      "english_name": "Lanqiao Software Business Plan",
+      "legal_name": "",
+      "aliases": [
+        "岚计〔2025〕第018号",
+        "岚计〔2025〕第021号"
+      ],
+      "version": "v1.0→v2.0",
+      "attributes": {
+        "文档结构": [
+          "执行摘要",
+          "行业与市场规模分析",
+          "产品与技术路线",
+          "三年财务预测",
+          "融资方案与资金用途",
+          "风险因素与应对"
+        ],
+        "修订主线": [
+          "市场规模：182亿元上调至215亿元（2026年中国低代码平台市场）",
+          "收入预测：2026-2028 三年预测整体上调",
+          "融资额：8000万元上调至12000万元",
+          "研发占比：营收的38%上调至45%"
+        ],
+        "论证结构": [
+          "市场规模测算自下而上（目标客户数×渗透率×客单价）",
+          "财务预测与资金用途、里程碑一一对应",
+          "敏感性分析覆盖客单价与流失率双变量"
+        ],
+        "修订理由要点": [
+          "行业渗透率数据更新带来市场规模上调",
+          "标杆客户续约与生态订单验证支撑收入预测上调",
+          "研发加码以巩固引擎壁垒，需更大融资额匹配"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026年中国低代码平台市场规模（v1.0 预测）",
+      "value": 182,
+      "unit": "亿元",
+      "source_doc": "d7-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026年中国低代码平台市场规模（v2.0 修订预测）",
+      "value": 215,
+      "unit": "亿元",
+      "source_doc": "d7-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "市场规模修订增幅",
+      "value": 18.1,
+      "unit": "%",
+      "source_doc": "d7-024",
+      "derived_from": "(215 - 182) / 182 * 100 = 18.1%"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026年公司营业收入预测（v1.0）",
+      "value": 6000,
+      "unit": "万元",
+      "source_doc": "d7-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026年公司营业收入预测（v2.0）",
+      "value": 6800,
+      "unit": "万元",
+      "source_doc": "d7-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2027年公司营业收入预测（v1.0）",
+      "value": 13500,
+      "unit": "万元",
+      "source_doc": "d7-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2027年公司营业收入预测（v2.0）",
+      "value": 16200,
+      "unit": "万元",
+      "source_doc": "d7-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2028年公司营业收入预测（v1.0）",
+      "value": 26000,
+      "unit": "万元",
+      "source_doc": "d7-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2028年公司营业收入预测（v2.0）",
+      "value": 31000,
+      "unit": "万元",
+      "source_doc": "d7-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026→2027 收入增长率（v1.0）",
+      "value": 125,
+      "unit": "%",
+      "source_doc": "d7-021",
+      "derived_from": "(13500 - 6000) / 6000 * 100 = 125.0%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2027→2028 收入增长率（v1.0）",
+      "value": 92.6,
+      "unit": "%",
+      "source_doc": "d7-021",
+      "derived_from": "(26000 - 13500) / 13500 * 100 = 92.6%"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026→2027 收入增长率（v2.0）",
+      "value": 138.2,
+      "unit": "%",
+      "source_doc": "d7-022",
+      "derived_from": "(16200 - 6800) / 6800 * 100 = 138.2%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2027→2028 收入增长率（v2.0）",
+      "value": 91.4,
+      "unit": "%",
+      "source_doc": "d7-022",
+      "derived_from": "(31000 - 16200) / 16200 * 100 = 91.4%"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2028年收入预测修订幅度",
+      "value": 19.2,
+      "unit": "%",
+      "source_doc": "d7-024",
+      "derived_from": "(31000 - 26000) / 26000 * 100 = 19.2%"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "A轮融资额（v1.0 方案）",
+      "value": 8000,
+      "unit": "万元",
+      "source_doc": "d7-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "A轮融资额（v2.0 方案）",
+      "value": 12000,
+      "unit": "万元",
+      "source_doc": "d7-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "融资额增加额",
+      "value": 4000,
+      "unit": "万元",
+      "source_doc": "d7-024",
+      "derived_from": "12000 - 8000 = 4000"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "融资额增长率",
+      "value": 50,
+      "unit": "%",
+      "source_doc": "d7-024",
+      "derived_from": "(12000 - 8000) / 8000 * 100 = 50.0%"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "研发投入占营收比例（v1.0）",
+      "value": 38,
+      "unit": "%",
+      "source_doc": "d7-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "研发投入占营收比例（v2.0）",
+      "value": 45,
+      "unit": "%",
+      "source_doc": "d7-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "研发占比提升幅度",
+      "value": 7,
+      "unit": "个百分点",
+      "source_doc": "d7-024",
+      "derived_from": "45 - 38 = 7"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "岚帆低代码开发平台",
+      "predicate": "席位订阅单价",
+      "value": 2.4,
+      "unit": "万元/席/年",
+      "source_doc": "d7-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026年付费客户数目标（v1.0）",
+      "value": 120,
+      "unit": "家",
+      "source_doc": "d7-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026年付费客户数目标（v2.0）",
+      "value": 150,
+      "unit": "家",
+      "source_doc": "d7-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "2026年预计平均客单价（v2.0）",
+      "value": 45.3,
+      "unit": "万元",
+      "source_doc": "d7-022",
+      "derived_from": "6800 / 150 = 45.3"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "岚帆低代码开发平台",
+      "predicate": "综合毛利率（v2.0 预测）",
+      "value": 74,
+      "unit": "%",
+      "source_doc": "d7-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "岚帆低代码开发平台",
+      "predicate": "综合毛利率（v1.0 预测）",
+      "value": 72,
+      "unit": "%",
+      "source_doc": "d7-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "2028年末员工总数规划（v2.0）",
+      "value": 210,
+      "unit": "人",
+      "source_doc": "d7-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "2028年末员工总数规划（v1.0）",
+      "value": 180,
+      "unit": "人",
+      "source_doc": "d7-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "融资资金中研发投入比例（v2.0）",
+      "value": 40,
+      "unit": "%",
+      "source_doc": "d7-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "融资资金中市场与生态投入比例（v2.0）",
+      "value": 30,
+      "unit": "%",
+      "source_doc": "d7-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "融资资金中交付与运营投入比例（v2.0）",
+      "value": 20,
+      "unit": "%",
+      "source_doc": "d7-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "融资资金中储备金比例（v2.0）",
+      "value": 10,
+      "unit": "%",
+      "source_doc": "d7-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "岚帆低代码开发平台",
+      "predicate": "单集群并发建模用户上限",
+      "value": 8000,
+      "unit": "人",
+      "source_doc": "d7-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "商业计划书 v1.0 发布日期",
+      "value": "2025-06-20",
+      "unit": "",
+      "source_doc": "d7-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "商业计划书 v2.0 修订日期",
+      "value": "2025-09-15",
+      "unit": "",
+      "source_doc": "d7-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "岚桥软件股份有限公司",
+      "predicate": "公司成立日期",
+      "value": "2018-05-14",
+      "unit": "",
+      "source_doc": "d7-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "岚桥软件商业计划书",
+      "predicate": "客户年流失率上限假设（v2.0）",
+      "value": 8,
+      "unit": "%",
+      "source_doc": "d7-022",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "2026年中国低代码平台市场规模预测",
+      "old_value": "182亿元",
+      "new_value": "215亿元"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "2026-2028年营业收入预测",
+      "old_value": "6000万元 / 13500万元 / 26000万元",
+      "new_value": "6800万元 / 16200万元 / 31000万元"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "A轮融资额",
+      "old_value": "8000万元",
+      "new_value": "12000万元"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "研发投入占营收比例",
+      "old_value": "38%",
+      "new_value": "45%"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d7-021",
+      "format": "xlsx",
+      "version": "v1.0",
+      "role": "financial_model_v1"
+    },
+    {
+      "doc_id": "d7-022",
+      "format": "xlsx",
+      "version": "v2.0",
+      "role": "financial_model_v2"
+    },
+    {
+      "doc_id": "d7-023",
+      "format": "docx",
+      "version": "v1.0",
+      "role": "business_plan_v1"
+    },
+    {
+      "doc_id": "d7-024",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "business_plan_v2"
+    },
+    {
+      "doc_id": "d7-025",
+      "format": "md",
+      "version": "v2.0",
+      "role": "investor_faq"
+    }
+  ]
+}

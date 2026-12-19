@@ -1,0 +1,1025 @@
+{
+  "checked_at": "2026-12-18T02:21:59.300842+00:00",
+  "evidence_mode": "chunk_level_with_adjacent_support_chunks",
+  "corpus_id": "corpus-full-v2-0dea63bde9bc",
+  "knowledge_dir": "evals/corpus-full/knowledge",
+  "chunks_source": "evals/datasets/corpus-full-v2-0dea63bde9bc/chunks.jsonl",
+  "summary": {
+    "docs_expected": 80,
+    "docs_present": 80,
+    "docs_ok": 80,
+    "docs_failed": 0,
+    "claims_total": 5744,
+    "errors_total": 0,
+    "warnings_total": 12,
+    "cross_chunk_claims_total": 46
+  },
+  "rejected_claims": [],
+  "cross_chunk_claims": [
+    "d1-002-c034",
+    "d1-002-c052",
+    "d1-005-c043",
+    "d1-005-c044",
+    "d1-042-c021",
+    "d1-047-c027",
+    "d2-002-c034",
+    "d2-005-c047",
+    "d2-011-c016",
+    "d2-011-c017",
+    "d3-011-c030",
+    "d4-001-c066",
+    "d4-002-c078",
+    "d4-003-c090",
+    "d4-011-c005",
+    "d4-011-c025",
+    "d4-011-c063",
+    "d4-019-c033",
+    "d5-006-c026",
+    "d6-002-c023",
+    "d6-002-c047",
+    "d6-003-c056",
+    "d6-003-c085",
+    "d6-004-c042",
+    "d6-004-c053",
+    "d6-006-c001",
+    "d6-006-c018",
+    "d6-006-c077",
+    "d6-008-c016",
+    "d6-008-c025",
+    "d6-008-c040",
+    "d6-008-c064",
+    "d6-009-c062",
+    "d6-016-c019",
+    "d6-016-c038",
+    "d6-016-c061",
+    "d7-004-c029",
+    "d7-004-c030",
+    "d7-009-c014",
+    "d8-001-c022",
+    "d8-003-c049",
+    "d8-006-c015",
+    "d8-012-c014",
+    "d8-012-c046",
+    "d8-012-c047",
+    "d8-012-c048"
+  ],
+  "docs": [
+    {
+      "doc_id": "d1-001",
+      "file": "evals/corpus-full/knowledge/d1-001.json",
+      "status": "ok",
+      "claims": 71,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d1-002",
+      "file": "evals/corpus-full/knowledge/d1-002.json",
+      "status": "ok",
+      "claims": 58,
+      "cross_chunk_claims": [
+        "d1-002-c034",
+        "d1-002-c052"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d1-003",
+      "file": "evals/corpus-full/knowledge/d1-003.json",
+      "status": "ok",
+      "claims": 48,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d1-003-c016",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.25 / 字符 1.00）: '均为 1.5 匹'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d1-005",
+      "file": "evals/corpus-full/knowledge/d1-005.json",
+      "status": "ok",
+      "claims": 83,
+      "cross_chunk_claims": [
+        "d1-005-c043",
+        "d1-005-c044"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d1-042",
+      "file": "evals/corpus-full/knowledge/d1-042.json",
+      "status": "ok",
+      "claims": 57,
+      "cross_chunk_claims": [
+        "d1-042-c021"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d1-043",
+      "file": "evals/corpus-full/knowledge/d1-043.json",
+      "status": "ok",
+      "claims": 64,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d1-044",
+      "file": "evals/corpus-full/knowledge/d1-044.json",
+      "status": "ok",
+      "claims": 57,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d1-045",
+      "file": "evals/corpus-full/knowledge/d1-045.json",
+      "status": "ok",
+      "claims": 53,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d1-047",
+      "file": "evals/corpus-full/knowledge/d1-047.json",
+      "status": "ok",
+      "claims": 62,
+      "cross_chunk_claims": [
+        "d1-047-c027"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d1-050",
+      "file": "evals/corpus-full/knowledge/d1-050.json",
+      "status": "ok",
+      "claims": 62,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d2-001",
+      "file": "evals/corpus-full/knowledge/d2-001.json",
+      "status": "ok",
+      "claims": 74,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d2-002",
+      "file": "evals/corpus-full/knowledge/d2-002.json",
+      "status": "ok",
+      "claims": 70,
+      "cross_chunk_claims": [
+        "d2-002-c034"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d2-003",
+      "file": "evals/corpus-full/knowledge/d2-003.json",
+      "status": "ok",
+      "claims": 50,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d2-005",
+      "file": "evals/corpus-full/knowledge/d2-005.json",
+      "status": "ok",
+      "claims": 101,
+      "cross_chunk_claims": [
+        "d2-005-c047"
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d2-005-c045",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.24 / 字符 0.57）: '两月可用性均低于旧版免赔线 ≥99.9%，故在旧版口径下亦须赔付'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d2-006",
+      "file": "evals/corpus-full/knowledge/d2-006.json",
+      "status": "ok",
+      "claims": 70,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d2-006-c006",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.00 / 字符 0.67）: 'xlsx'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d2-007",
+      "file": "evals/corpus-full/knowledge/d2-007.json",
+      "status": "ok",
+      "claims": 62,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d2-008",
+      "file": "evals/corpus-full/knowledge/d2-008.json",
+      "status": "ok",
+      "claims": 74,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d2-010",
+      "file": "evals/corpus-full/knowledge/d2-010.json",
+      "status": "ok",
+      "claims": 93,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d2-011",
+      "file": "evals/corpus-full/knowledge/d2-011.json",
+      "status": "ok",
+      "claims": 65,
+      "cross_chunk_claims": [
+        "d2-011-c016",
+        "d2-011-c017"
+      ],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d2-011-c006",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.11 / 字符 0.60）: '峻储重工科技有限公司'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d2-013",
+      "file": "evals/corpus-full/knowledge/d2-013.json",
+      "status": "ok",
+      "claims": 75,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-006",
+      "file": "evals/corpus-full/knowledge/d3-006.json",
+      "status": "ok",
+      "claims": 73,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 2,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d3-006-c033",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.38 / 字符 0.77）: '如单次给药超过年龄分段剂量、或24小时内超过4次，请立即停药并就医，携带药品包装以便医师评估摄入总量'"
+        },
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d3-006-c066",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.27 / 字符 0.73）: '按 v1.1 的更保守剂量执行'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d3-008",
+      "file": "evals/corpus-full/knowledge/d3-008.json",
+      "status": "ok",
+      "claims": 83,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-009",
+      "file": "evals/corpus-full/knowledge/d3-009.json",
+      "status": "ok",
+      "claims": 81,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-010",
+      "file": "evals/corpus-full/knowledge/d3-010.json",
+      "status": "ok",
+      "claims": 104,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-011",
+      "file": "evals/corpus-full/knowledge/d3-011.json",
+      "status": "ok",
+      "claims": 63,
+      "cross_chunk_claims": [
+        "d3-011-c030"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-013",
+      "file": "evals/corpus-full/knowledge/d3-013.json",
+      "status": "ok",
+      "claims": 72,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-014",
+      "file": "evals/corpus-full/knowledge/d3-014.json",
+      "status": "ok",
+      "claims": 73,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-015",
+      "file": "evals/corpus-full/knowledge/d3-015.json",
+      "status": "ok",
+      "claims": 71,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-023",
+      "file": "evals/corpus-full/knowledge/d3-023.json",
+      "status": "ok",
+      "claims": 72,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d3-025",
+      "file": "evals/corpus-full/knowledge/d3-025.json",
+      "status": "ok",
+      "claims": 64,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-001",
+      "file": "evals/corpus-full/knowledge/d4-001.json",
+      "status": "ok",
+      "claims": 67,
+      "cross_chunk_claims": [
+        "d4-001-c066"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-002",
+      "file": "evals/corpus-full/knowledge/d4-002.json",
+      "status": "ok",
+      "claims": 114,
+      "cross_chunk_claims": [
+        "d4-002-c078"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-003",
+      "file": "evals/corpus-full/knowledge/d4-003.json",
+      "status": "ok",
+      "claims": 91,
+      "cross_chunk_claims": [
+        "d4-003-c090"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-005",
+      "file": "evals/corpus-full/knowledge/d4-005.json",
+      "status": "ok",
+      "claims": 51,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-008",
+      "file": "evals/corpus-full/knowledge/d4-008.json",
+      "status": "ok",
+      "claims": 88,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-010",
+      "file": "evals/corpus-full/knowledge/d4-010.json",
+      "status": "ok",
+      "claims": 57,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-011",
+      "file": "evals/corpus-full/knowledge/d4-011.json",
+      "status": "ok",
+      "claims": 64,
+      "cross_chunk_claims": [
+        "d4-011-c005",
+        "d4-011-c025",
+        "d4-011-c063"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-013",
+      "file": "evals/corpus-full/knowledge/d4-013.json",
+      "status": "ok",
+      "claims": 90,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "predicate_too_long",
+          "claim_id": "d4-013-c043",
+          "message": "predicate 过长（42 字）"
+        }
+      ]
+    },
+    {
+      "doc_id": "d4-018",
+      "file": "evals/corpus-full/knowledge/d4-018.json",
+      "status": "ok",
+      "claims": 88,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d4-019",
+      "file": "evals/corpus-full/knowledge/d4-019.json",
+      "status": "ok",
+      "claims": 69,
+      "cross_chunk_claims": [
+        "d4-019-c033"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d5-001",
+      "file": "evals/corpus-full/knowledge/d5-001.json",
+      "status": "ok",
+      "claims": 66,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d5-001-c043",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.40 / 字符 0.60）: '分两层：先用墨涂，再用纸贴'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d5-002",
+      "file": "evals/corpus-full/knowledge/d5-002.json",
+      "status": "ok",
+      "claims": 70,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d5-003",
+      "file": "evals/corpus-full/knowledge/d5-003.json",
+      "status": "ok",
+      "claims": 79,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d5-005",
+      "file": "evals/corpus-full/knowledge/d5-005.json",
+      "status": "ok",
+      "claims": 65,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d5-006",
+      "file": "evals/corpus-full/knowledge/d5-006.json",
+      "status": "ok",
+      "claims": 65,
+      "cross_chunk_claims": [
+        "d5-006-c026"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d5-008",
+      "file": "evals/corpus-full/knowledge/d5-008.json",
+      "status": "ok",
+      "claims": 58,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d5-011",
+      "file": "evals/corpus-full/knowledge/d5-011.json",
+      "status": "ok",
+      "claims": 65,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d5-011-c059",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.00 / 字符 1.00）: '卷三'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d5-012",
+      "file": "evals/corpus-full/knowledge/d5-012.json",
+      "status": "ok",
+      "claims": 55,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d5-014",
+      "file": "evals/corpus-full/knowledge/d5-014.json",
+      "status": "ok",
+      "claims": 70,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d5-015",
+      "file": "evals/corpus-full/knowledge/d5-015.json",
+      "status": "ok",
+      "claims": 64,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-002",
+      "file": "evals/corpus-full/knowledge/d6-002.json",
+      "status": "ok",
+      "claims": 96,
+      "cross_chunk_claims": [
+        "d6-002-c023",
+        "d6-002-c047"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-003",
+      "file": "evals/corpus-full/knowledge/d6-003.json",
+      "status": "ok",
+      "claims": 123,
+      "cross_chunk_claims": [
+        "d6-003-c056",
+        "d6-003-c085"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-004",
+      "file": "evals/corpus-full/knowledge/d6-004.json",
+      "status": "ok",
+      "claims": 108,
+      "cross_chunk_claims": [
+        "d6-004-c042",
+        "d6-004-c053"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-005",
+      "file": "evals/corpus-full/knowledge/d6-005.json",
+      "status": "ok",
+      "claims": 78,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "predicate_too_long",
+          "claim_id": "d6-005-c042",
+          "message": "predicate 过长（53 字）"
+        }
+      ]
+    },
+    {
+      "doc_id": "d6-006",
+      "file": "evals/corpus-full/knowledge/d6-006.json",
+      "status": "ok",
+      "claims": 105,
+      "cross_chunk_claims": [
+        "d6-006-c001",
+        "d6-006-c018",
+        "d6-006-c077"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-008",
+      "file": "evals/corpus-full/knowledge/d6-008.json",
+      "status": "ok",
+      "claims": 121,
+      "cross_chunk_claims": [
+        "d6-008-c016",
+        "d6-008-c025",
+        "d6-008-c040",
+        "d6-008-c064"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-009",
+      "file": "evals/corpus-full/knowledge/d6-009.json",
+      "status": "ok",
+      "claims": 80,
+      "cross_chunk_claims": [
+        "d6-009-c062"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-010",
+      "file": "evals/corpus-full/knowledge/d6-010.json",
+      "status": "ok",
+      "claims": 85,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-016",
+      "file": "evals/corpus-full/knowledge/d6-016.json",
+      "status": "ok",
+      "claims": 71,
+      "cross_chunk_claims": [
+        "d6-016-c019",
+        "d6-016-c038",
+        "d6-016-c061"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d6-018",
+      "file": "evals/corpus-full/knowledge/d6-018.json",
+      "status": "ok",
+      "claims": 79,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-001",
+      "file": "evals/corpus-full/knowledge/d7-001.json",
+      "status": "ok",
+      "claims": 78,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-002",
+      "file": "evals/corpus-full/knowledge/d7-002.json",
+      "status": "ok",
+      "claims": 78,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-003",
+      "file": "evals/corpus-full/knowledge/d7-003.json",
+      "status": "ok",
+      "claims": 44,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-004",
+      "file": "evals/corpus-full/knowledge/d7-004.json",
+      "status": "ok",
+      "claims": 71,
+      "cross_chunk_claims": [
+        "d7-004-c029",
+        "d7-004-c030"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-006",
+      "file": "evals/corpus-full/knowledge/d7-006.json",
+      "status": "ok",
+      "claims": 56,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-008",
+      "file": "evals/corpus-full/knowledge/d7-008.json",
+      "status": "ok",
+      "claims": 69,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d7-008-c004",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.33 / 字符 0.50）: '虚构实体'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d7-009",
+      "file": "evals/corpus-full/knowledge/d7-009.json",
+      "status": "ok",
+      "claims": 89,
+      "cross_chunk_claims": [
+        "d7-009-c014"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-010",
+      "file": "evals/corpus-full/knowledge/d7-010.json",
+      "status": "ok",
+      "claims": 60,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-023",
+      "file": "evals/corpus-full/knowledge/d7-023.json",
+      "status": "ok",
+      "claims": 62,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d7-025",
+      "file": "evals/corpus-full/knowledge/d7-025.json",
+      "status": "ok",
+      "claims": 60,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-001",
+      "file": "evals/corpus-full/knowledge/d8-001.json",
+      "status": "ok",
+      "claims": 55,
+      "cross_chunk_claims": [
+        "d8-001-c022"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-002",
+      "file": "evals/corpus-full/knowledge/d8-002.json",
+      "status": "ok",
+      "claims": 64,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-003",
+      "file": "evals/corpus-full/knowledge/d8-003.json",
+      "status": "ok",
+      "claims": 73,
+      "cross_chunk_claims": [
+        "d8-003-c049"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-004",
+      "file": "evals/corpus-full/knowledge/d8-004.json",
+      "status": "ok",
+      "claims": 68,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-006",
+      "file": "evals/corpus-full/knowledge/d8-006.json",
+      "status": "ok",
+      "claims": 53,
+      "cross_chunk_claims": [
+        "d8-006-c015"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-009",
+      "file": "evals/corpus-full/knowledge/d8-009.json",
+      "status": "ok",
+      "claims": 54,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-011",
+      "file": "evals/corpus-full/knowledge/d8-011.json",
+      "status": "ok",
+      "claims": 49,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-012",
+      "file": "evals/corpus-full/knowledge/d8-012.json",
+      "status": "ok",
+      "claims": 68,
+      "cross_chunk_claims": [
+        "d8-012-c014",
+        "d8-012-c046",
+        "d8-012-c047",
+        "d8-012-c048"
+      ],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    },
+    {
+      "doc_id": "d8-030",
+      "file": "evals/corpus-full/knowledge/d8-030.json",
+      "status": "ok",
+      "claims": 52,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 1,
+      "issues": [
+        {
+          "severity": "WARN",
+          "code": "value_text_low_overlap",
+          "claim_id": "d8-030-c034",
+          "message": "object 与 chunk 原文重合较低（2-gram 0.00 / 字符 1.00）: '9 个'"
+        }
+      ]
+    },
+    {
+      "doc_id": "d8-035",
+      "file": "evals/corpus-full/knowledge/d8-035.json",
+      "status": "ok",
+      "claims": 54,
+      "cross_chunk_claims": [],
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    }
+  ],
+  "extra_files": []
+}

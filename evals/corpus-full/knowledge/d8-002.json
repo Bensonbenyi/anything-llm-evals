@@ -1,0 +1,1082 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-002",
+    "title": "云栖智造园入驻企业扶持办法（2025 修订版）政策全文与修订说明",
+    "domain": "D8",
+    "sub_domain": "D8.2 政策与园区报道",
+    "format": "docx",
+    "doc_version": "2025",
+    "summary": "本文为临江区人民政府发布的《云栖智造园入驻企业扶持办法（2025 修订版）》政策全文与修订说明。文档介绍修订版在原版基础上于 2025-04-01 施行，规定适用对象须同时满足注册纳税在园区、实际办公生产场地在园区、符合智能制造等产业方向三项条件，并说明职责分工、修订背景与征求意见过程。修订聚焦提高租金补贴比例、优化奖励拨付方式、填补研发补贴空白、放宽申报窗口安排，与园区三年产值目标 60 亿元相衔接。",
+    "topics": [
+      "云栖智造园",
+      "企业扶持办法",
+      "2025 修订版",
+      "入驻企业",
+      "租金补贴",
+      "修订背景",
+      "园区扶持政策",
+      "政策修订对照",
+      "研发投入补贴",
+      "申报流程",
+      "园区企业扶持政策",
+      "季度集中评审",
+      "首次入驻奖励分期拨付",
+      "过渡期安排",
+      "常见问题解答",
+      "附则",
+      "政策解释权",
+      "政策实施效果评估",
+      "企业满意率调查",
+      "施行日期"
+    ],
+    "entities": [
+      {
+        "name": "云栖智造园",
+        "type": "location",
+        "aliases": [
+          "园区"
+        ]
+      },
+      {
+        "name": "临江区人民政府",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "临江区经济发展与政策研究室",
+        "type": "organization",
+        "aliases": [
+          "区经研室"
+        ]
+      },
+      {
+        "name": "云栖智造园区运营有限公司",
+        "type": "organization",
+        "aliases": [
+          "园区运营方"
+        ]
+      },
+      {
+        "name": "沈亦然",
+        "type": "person",
+        "aliases": [
+          "临江区区长"
+        ]
+      },
+      {
+        "name": "《云栖智造园入驻企业扶持办法》",
+        "type": "publication",
+        "aliases": [
+          "扶持办法",
+          "修订版扶持办法",
+          "原版扶持办法"
+        ]
+      },
+      {
+        "name": "溪云机器人科技有限公司",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "区经研室",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "研发投入补贴",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "人才安家补贴",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "入驻企业扶持办法（2025 修订版）",
+        "type": "publication",
+        "aliases": [
+          "修订版扶持办法"
+        ]
+      },
+      {
+        "name": "云栖智造园入驻企业扶持办法（2025 修订版）",
+        "type": "publication",
+        "aliases": [
+          "本办法",
+          "扶持办法"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025",
+      "effective_date": "2025-04-01",
+      "supersedes": "2024-09-26 发布的原版《云栖智造园入驻企业扶持办法》",
+      "time_scope": "2025 修订版"
+    },
+    "sections": [
+      {
+        "heading": "文头信息",
+        "chunk_ids": [
+          "9ca35d7a-1889-4e26-b890-deb1e4f083c0"
+        ]
+      },
+      {
+        "heading": "第一章 总则",
+        "chunk_ids": [
+          "9ca35d7a-1889-4e26-b890-deb1e4f083c0",
+          "029b81cc-1ba5-42f1-a209-61c778dafc77"
+        ]
+      },
+      {
+        "heading": "第二章 修订背景与征求意见过程",
+        "chunk_ids": [
+          "029b81cc-1ba5-42f1-a209-61c778dafc77",
+          "88f24af1-956f-44ef-b8c5-d99d9af1e2d2"
+        ]
+      },
+      {
+        "heading": "第三章 逐条修订对照",
+        "chunk_ids": [
+          "8cdf5a3e-d743-4f8d-8d91-6b0e40cc2775",
+          "ab3e25bb-5a4a-4384-bb55-8acfe42260d4"
+        ]
+      },
+      {
+        "heading": "第四章 新旧版本主要差异一览表",
+        "chunk_ids": [
+          "ab3e25bb-5a4a-4384-bb55-8acfe42260d4",
+          "347feb92-915d-484b-a0c6-289d405fd025"
+        ]
+      },
+      {
+        "heading": "第五章 申报流程与评审安排",
+        "chunk_ids": [
+          "347feb92-915d-484b-a0c6-289d405fd025"
+        ]
+      },
+      {
+        "heading": "第十四条（评审安排）至第十六条（监督与退出机制）",
+        "chunk_ids": [
+          "67f6d889-1633-4b10-8463-e67b5d6d8966"
+        ]
+      },
+      {
+        "heading": "第六章 政策生效日期与过渡期安排",
+        "chunk_ids": [
+          "67f6d889-1633-4b10-8463-e67b5d6d8966"
+        ]
+      },
+      {
+        "heading": "过渡期内的常见情形处理",
+        "chunk_ids": [
+          "6819de01-82f8-47cb-9fcc-597690462cbb"
+        ]
+      },
+      {
+        "heading": "第七章 常见问题解答",
+        "chunk_ids": [
+          "6819de01-82f8-47cb-9fcc-597690462cbb",
+          "b91520e3-0fdb-4926-a762-a46889716e83"
+        ]
+      },
+      {
+        "heading": "第八章 附则",
+        "chunk_ids": [
+          "b91520e3-0fdb-4926-a762-a46889716e83",
+          "4cb715eb-b862-4c9e-8edd-31d713484453"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-002-c001",
+      "doc_id": "d8-002",
+      "chunk_id": "9ca35d7a-1889-4e26-b890-deb1e4f083c0",
+      "claim_type": "fact",
+      "section": "文头信息",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）",
+      "predicate": "发布主体",
+      "object": "临江区人民政府",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c002",
+      "doc_id": "d8-002",
+      "chunk_id": "9ca35d7a-1889-4e26-b890-deb1e4f083c0",
+      "claim_type": "fact",
+      "section": "文头信息",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）",
+      "predicate": "起草与修订单位",
+      "object": "临江区经济发展与政策研究室（区经研室）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c003",
+      "doc_id": "d8-002",
+      "chunk_id": "9ca35d7a-1889-4e26-b890-deb1e4f083c0",
+      "claim_type": "fact",
+      "section": "文头信息",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）",
+      "predicate": "报告编号",
+      "object": "LJ-JYS-2025-007",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c004",
+      "doc_id": "d8-002",
+      "chunk_id": "9ca35d7a-1889-4e26-b890-deb1e4f083c0",
+      "claim_type": "temporal",
+      "section": "文头信息",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）",
+      "predicate": "施行日期",
+      "object": "2025-04-01",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c005",
+      "doc_id": "d8-002",
+      "chunk_id": "9ca35d7a-1889-4e26-b890-deb1e4f083c0",
+      "claim_type": "temporal",
+      "section": "第一章 总则",
+      "subject": "原版《云栖智造园入驻企业扶持办法》",
+      "predicate": "发布并施行时间",
+      "object": "2024-09-26 发布并与园区开园同步施行",
+      "normalized": {
+        "value": "2024-09-26"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c006",
+      "doc_id": "d8-002",
+      "chunk_id": "9ca35d7a-1889-4e26-b890-deb1e4f083c0",
+      "claim_type": "definition",
+      "section": "第一章 总则",
+      "subject": "2025 修订版扶持办法（第二条 适用对象）",
+      "predicate": "适用企业须满足的条件",
+      "object": "注册与纳税在云栖智造园内、实际办公与生产场地在园区内、符合智能制造/工业互联网/机器人集成产业方向",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c007",
+      "doc_id": "d8-002",
+      "chunk_id": "029b81cc-1ba5-42f1-a209-61c778dafc77",
+      "claim_type": "fact",
+      "section": "第一章 总则",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）",
+      "predicate": "负责解释、修订评估与季度集中评审组织工作的单位",
+      "object": "临江区经济发展与政策研究室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c008",
+      "doc_id": "d8-002",
+      "chunk_id": "029b81cc-1ba5-42f1-a209-61c778dafc77",
+      "claim_type": "fact",
+      "section": "第一章 总则",
+      "subject": "云栖智造园区运营有限公司（园区运营方）",
+      "predicate": "职责",
+      "object": "负责政策申报代办、材料初审、出具推荐意见以及入驻验收等日常服务工作",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c009",
+      "doc_id": "d8-002",
+      "chunk_id": "029b81cc-1ba5-42f1-a209-61c778dafc77",
+      "claim_type": "numeric",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "云栖智造园 2024 年底入驻企业总数",
+      "predicate": "入驻企业数量",
+      "object": "58 家",
+      "normalized": {
+        "value": "58",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c010",
+      "doc_id": "d8-002",
+      "chunk_id": "029b81cc-1ba5-42f1-a209-61c778dafc77",
+      "claim_type": "numeric",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "云栖智造园 2025 年底入驻企业总数",
+      "predicate": "入驻企业数量",
+      "object": "87 家",
+      "normalized": {
+        "value": "87",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c011",
+      "doc_id": "d8-002",
+      "chunk_id": "029b81cc-1ba5-42f1-a209-61c778dafc77",
+      "claim_type": "numeric",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "云栖智造园 2025 年新增入驻企业",
+      "predicate": "新增数量",
+      "object": "29 家",
+      "normalized": {
+        "value": "29",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c012",
+      "doc_id": "d8-002",
+      "chunk_id": "029b81cc-1ba5-42f1-a209-61c778dafc77",
+      "claim_type": "temporal",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "原版扶持办法",
+      "predicate": "宣读发布场合",
+      "object": "2024-09-26 云栖智造园开园仪式上由临江区区长沈亦然宣读发布",
+      "normalized": {
+        "value": "2024-09-26"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c013",
+      "doc_id": "d8-002",
+      "chunk_id": "88f24af1-956f-44ef-b8c5-d99d9af1e2d2",
+      "claim_type": "numeric",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "区经研室于 2024-11 赴园区开展的两轮企业座谈",
+      "predicate": "收集诉求数量",
+      "object": "46 条",
+      "normalized": {
+        "value": "46",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c014",
+      "doc_id": "d8-002",
+      "chunk_id": "88f24af1-956f-44ef-b8c5-d99d9af1e2d2",
+      "claim_type": "temporal",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "区经研室修订草案",
+      "predicate": "形成并公开征求意见的时间",
+      "object": "2025-01",
+      "normalized": {
+        "value": "2025-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c015",
+      "doc_id": "d8-002",
+      "chunk_id": "88f24af1-956f-44ef-b8c5-d99d9af1e2d2",
+      "claim_type": "fact",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "修订版扶持办法合规审查",
+      "predicate": "审查时间与方式",
+      "object": "2025-02 联合法制部门完成条款合规审查，重点核验补贴比例、拨付方式、监督与退出机制等条款",
+      "normalized": {
+        "value": "2025-02"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c016",
+      "doc_id": "d8-002",
+      "chunk_id": "88f24af1-956f-44ef-b8c5-d99d9af1e2d2",
+      "claim_type": "numeric",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "云栖智造园三年产值目标",
+      "predicate": "产值目标",
+      "object": "60 亿元",
+      "normalized": {
+        "value": "60",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c017",
+      "doc_id": "d8-002",
+      "chunk_id": "88f24af1-956f-44ef-b8c5-d99d9af1e2d2",
+      "claim_type": "fact",
+      "section": "第二章 修订背景与征求意见过程",
+      "subject": "2025 修订版扶持办法",
+      "predicate": "修订要点",
+      "object": "提高租金补贴比例、优化奖励拨付方式、填补研发补贴空白、放宽申报窗口安排",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c018",
+      "doc_id": "d8-002",
+      "chunk_id": "8cdf5a3e-d743-4f8d-8d91-6b0e40cc2775",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "2025 修订版租金补贴比例",
+      "predicate": "按实付租金的补贴比例",
+      "object": "35%",
+      "normalized": {
+        "value": "35",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "由原版 30% 提高至 35%"
+    },
+    {
+      "claim_id": "d8-002-c019",
+      "doc_id": "d8-002",
+      "chunk_id": "8cdf5a3e-d743-4f8d-8d91-6b0e40cc2775",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "2025 修订版租金补贴期限",
+      "predicate": "补贴期限",
+      "object": "3 年",
+      "normalized": {
+        "value": "3",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "由原版 2 年延长至 3 年"
+    },
+    {
+      "claim_id": "d8-002-c020",
+      "doc_id": "d8-002",
+      "chunk_id": "8cdf5a3e-d743-4f8d-8d91-6b0e40cc2775",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "2024 原版租金补贴",
+      "predicate": "补贴比例与期限",
+      "object": "按实付租金的 30% 补贴两年",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c021",
+      "doc_id": "d8-002",
+      "chunk_id": "8cdf5a3e-d743-4f8d-8d91-6b0e40cc2775",
+      "claim_type": "procedure",
+      "section": "第三章 逐条修订对照",
+      "subject": "租金补贴申报",
+      "predicate": "申报方式",
+      "object": "补贴按企业实付租金计算，企业凭租赁合同与租金支付凭证逐年申报，园区运营方在材料初审通过后出具推荐意见",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c022",
+      "doc_id": "d8-002",
+      "chunk_id": "8cdf5a3e-d743-4f8d-8d91-6b0e40cc2775",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "2024 原版首次入驻奖励",
+      "predicate": "拨付方式",
+      "object": "一次性拨付 50 万元",
+      "normalized": {
+        "value": "50",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c023",
+      "doc_id": "d8-002",
+      "chunk_id": "8cdf5a3e-d743-4f8d-8d91-6b0e40cc2775",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "2025 修订版首次入驻奖励首期款",
+      "predicate": "首期拨付金额",
+      "object": "30 万元",
+      "normalized": {
+        "value": "30",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "在企业完成入驻登记后拨付"
+    },
+    {
+      "claim_id": "d8-002-c024",
+      "doc_id": "d8-002",
+      "chunk_id": "8cdf5a3e-d743-4f8d-8d91-6b0e40cc2775",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "2025 修订版首次入驻奖励余款",
+      "predicate": "余款拨付金额",
+      "object": "20 万元",
+      "normalized": {
+        "value": "20",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "在园区验收达标后拨付，两期合计 50 万元"
+    },
+    {
+      "claim_id": "d8-002-c025",
+      "doc_id": "d8-002",
+      "chunk_id": "ab3e25bb-5a4a-4384-bb55-8acfe42260d4",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "2025 修订版研发投入补贴",
+      "predicate": "补贴比例",
+      "object": "按企业年度研发投入的 5% 给予补贴",
+      "normalized": {
+        "value": "5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "第十一条新增，原版无该条款"
+    },
+    {
+      "claim_id": "d8-002-c026",
+      "doc_id": "d8-002",
+      "chunk_id": "ab3e25bb-5a4a-4384-bb55-8acfe42260d4",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "2025 修订版研发投入补贴",
+      "predicate": "单个企业补贴上限",
+      "object": "100 万元",
+      "normalized": {
+        "value": "100",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c027",
+      "doc_id": "d8-002",
+      "chunk_id": "ab3e25bb-5a4a-4384-bb55-8acfe42260d4",
+      "claim_type": "fact",
+      "section": "第三章 逐条修订对照",
+      "subject": "研发投入认定口径",
+      "predicate": "认定方式",
+      "object": "以经审计的研发费用归集口径认定，企业须提供年度审计报告或专项研发费用审计材料",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c028",
+      "doc_id": "d8-002",
+      "chunk_id": "ab3e25bb-5a4a-4384-bb55-8acfe42260d4",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "溪云机器人科技有限公司 2025 年研发补贴（算例）",
+      "predicate": "可获研发补贴金额",
+      "object": "75 万元",
+      "normalized": {
+        "value": "75",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "1500 万元 × 5% = 75 万元，低于 100 万元上限"
+    },
+    {
+      "claim_id": "d8-002-c029",
+      "doc_id": "d8-002",
+      "chunk_id": "ab3e25bb-5a4a-4384-bb55-8acfe42260d4",
+      "claim_type": "fact",
+      "section": "第三章 逐条修订对照",
+      "subject": "2025 修订版申报窗口（第十一条）",
+      "predicate": "受理安排",
+      "object": "全年受理、按季度集中评审",
+      "confidence": "high",
+      "notes": "原版为每年 3 月与 9 月集中受理"
+    },
+    {
+      "claim_id": "d8-002-c030",
+      "doc_id": "d8-002",
+      "chunk_id": "ab3e25bb-5a4a-4384-bb55-8acfe42260d4",
+      "claim_type": "fact",
+      "section": "第三章 逐条修订对照",
+      "subject": "2024 原版申报窗口",
+      "predicate": "受理安排",
+      "object": "每年 3 月与 9 月集中受理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c031",
+      "doc_id": "d8-002",
+      "chunk_id": "ab3e25bb-5a4a-4384-bb55-8acfe42260d4",
+      "claim_type": "numeric",
+      "section": "第三章 逐条修订对照",
+      "subject": "人才安家补贴上限",
+      "predicate": "每人补贴上限",
+      "object": "8 万元",
+      "normalized": {
+        "value": "8",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": "本次修订未调整，原版与修订版标准一致"
+    },
+    {
+      "claim_id": "d8-002-c032",
+      "doc_id": "d8-002",
+      "chunk_id": "347feb92-915d-484b-a0c6-289d405fd025",
+      "claim_type": "temporal",
+      "section": "第四章 新旧版本主要差异一览表",
+      "subject": "2025 修订版",
+      "predicate": "生效日期",
+      "object": "2025-04-01",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c033",
+      "doc_id": "d8-002",
+      "chunk_id": "347feb92-915d-484b-a0c6-289d405fd025",
+      "claim_type": "temporal",
+      "section": "第四章 新旧版本主要差异一览表",
+      "subject": "2024 原版",
+      "predicate": "生效日期",
+      "object": "2024-09-26",
+      "normalized": {
+        "value": "2024-09-26"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c034",
+      "doc_id": "d8-002",
+      "chunk_id": "347feb92-915d-484b-a0c6-289d405fd025",
+      "claim_type": "fact",
+      "section": "第四章 新旧版本主要差异一览表",
+      "subject": "未列入差异表的其余条款（总则、适用对象、监督与退出机制等）",
+      "predicate": "修订处理方式",
+      "object": "保持原版表述不变",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c035",
+      "doc_id": "d8-002",
+      "chunk_id": "347feb92-915d-484b-a0c6-289d405fd025",
+      "claim_type": "fact",
+      "section": "第四章 新旧版本主要差异一览表",
+      "subject": "企业适用政策标准判断",
+      "predicate": "判断依据",
+      "object": "以申报受理时间对应的版本为准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c036",
+      "doc_id": "d8-002",
+      "chunk_id": "347feb92-915d-484b-a0c6-289d405fd025",
+      "claim_type": "procedure",
+      "section": "第五章 申报流程与评审安排",
+      "subject": "园区运营方材料初审",
+      "predicate": "初审时限",
+      "object": "3 个工作日",
+      "normalized": {
+        "value": "3",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": "初审通过后出具推荐意见，随申报材料一并提交季度集中评审"
+    },
+    {
+      "claim_id": "d8-002-c037",
+      "doc_id": "d8-002",
+      "chunk_id": "347feb92-915d-484b-a0c6-289d405fd025",
+      "claim_type": "relation",
+      "section": "第五章 申报流程与评审安排",
+      "subject": "政策申报代办窗口",
+      "predicate": "提供方",
+      "object": "云栖智造园区运营有限公司",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c038",
+      "doc_id": "d8-002",
+      "chunk_id": "67f6d889-1633-4b10-8463-e67b5d6d8966",
+      "claim_type": "procedure",
+      "section": "第十四条（评审安排）",
+      "subject": "扶持办法评审安排",
+      "predicate": "评审组织方式",
+      "object": "区经研室会同园区运营方按季度组织集中评审",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c039",
+      "doc_id": "d8-002",
+      "chunk_id": "67f6d889-1633-4b10-8463-e67b5d6d8966",
+      "claim_type": "fact",
+      "section": "第十四条（评审安排）",
+      "subject": "评审重点核验内容",
+      "predicate": "核验事项",
+      "object": "企业注册与纳税地是否在园区内；实际办公与生产场地是否在园区内；产业方向是否符合智能制造、工业互联网、机器人集成定位",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c040",
+      "doc_id": "d8-002",
+      "chunk_id": "67f6d889-1633-4b10-8463-e67b5d6d8966",
+      "claim_type": "numeric",
+      "section": "第十五条（验收与拨付）",
+      "subject": "首次入驻奖励第二期余款",
+      "predicate": "拨付金额与前提",
+      "object": "20 万元，须在企业通过园区验收达标后拨付",
+      "normalized": {
+        "value": "20",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c041",
+      "doc_id": "d8-002",
+      "chunk_id": "67f6d889-1633-4b10-8463-e67b5d6d8966",
+      "claim_type": "fact",
+      "section": "第十六条（监督与退出机制）",
+      "subject": "企业不再满足适用对象条件或迁出园区的情形",
+      "predicate": "补贴处理方式",
+      "object": "自情形发生之日起停止享受各项补贴；已拨付补贴存在虚报冒领情形的，依法追回",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c042",
+      "doc_id": "d8-002",
+      "chunk_id": "67f6d889-1633-4b10-8463-e67b5d6d8966",
+      "claim_type": "temporal",
+      "section": "第十七条（生效日期）",
+      "subject": "修订版扶持办法",
+      "predicate": "施行日期",
+      "object": "2025-04-01",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c043",
+      "doc_id": "d8-002",
+      "chunk_id": "67f6d889-1633-4b10-8463-e67b5d6d8966",
+      "claim_type": "fact",
+      "section": "第十八条（过渡期安排）",
+      "subject": "2025-04-01 前已按原版扶持办法受理并通过评审的事项",
+      "predicate": "过渡期执行标准",
+      "object": "按原版标准执行至原定补贴期限届满；尚未受理的新申报事项一律适用修订版标准",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c044",
+      "doc_id": "d8-002",
+      "chunk_id": "67f6d889-1633-4b10-8463-e67b5d6d8966",
+      "claim_type": "fact",
+      "section": "第十八条（过渡期安排）",
+      "subject": "过渡期内企业重新申报租金补贴",
+      "predicate": "限制条件",
+      "object": "可自愿选择按修订版标准重新申报租金补贴，但同一租赁期内不得重复享受原版与修订版的租金补贴",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c045",
+      "doc_id": "d8-002",
+      "chunk_id": "6819de01-82f8-47cb-9fcc-597690462cbb",
+      "claim_type": "fact",
+      "section": "过渡期内的常见情形处理",
+      "subject": "已按原版标准享受第一年 30% 租金补贴的企业",
+      "predicate": "过渡期处理方式",
+      "object": "可自修订版施行后的下一个申报周期起，就剩余租赁期按修订版标准申报，已享受部分不作追溯调整",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c046",
+      "doc_id": "d8-002",
+      "chunk_id": "6819de01-82f8-47cb-9fcc-597690462cbb",
+      "claim_type": "numeric",
+      "section": "过渡期内的常见情形处理",
+      "subject": "已领取原版一次性 50 万元入驻奖励的企业",
+      "predicate": "修订版分期拨付适用情况",
+      "object": "不再适用修订版分两期拨付安排",
+      "normalized": {
+        "value": "50",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c047",
+      "doc_id": "d8-002",
+      "chunk_id": "6819de01-82f8-47cb-9fcc-597690462cbb",
+      "claim_type": "fact",
+      "section": "过渡期内的常见情形处理",
+      "subject": "研发投入补贴",
+      "predicate": "适用起始时间",
+      "object": "原版政策下未设研发投入补贴，所有企业自 2025-04-01 起均可就年度研发投入按新增条款申报",
+      "normalized": {
+        "value": "2025-04-01"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c048",
+      "doc_id": "d8-002",
+      "chunk_id": "6819de01-82f8-47cb-9fcc-597690462cbb",
+      "claim_type": "numeric",
+      "section": "第七章 常见问题解答",
+      "subject": "修订版租金补贴标准",
+      "predicate": "补贴比例与年限",
+      "object": "新申报事项统一按 35% 补贴三年执行；原版按 30% 补贴两年的标准仅适用于 2025-04-01 前已受理通过评审的事项",
+      "normalized": {
+        "value": "35%",
+        "unit": "三年"
+      },
+      "confidence": "high",
+      "notes": "原文同时提及原版 30% 补贴两年"
+    },
+    {
+      "claim_id": "d8-002-c049",
+      "doc_id": "d8-002",
+      "chunk_id": "6819de01-82f8-47cb-9fcc-597690462cbb",
+      "claim_type": "numeric",
+      "section": "第七章 常见问题解答",
+      "subject": "研发投入补贴",
+      "predicate": "认定口径与计算方式",
+      "object": "以经审计的研发费用归集口径认定，按年度研发投入的 5% 计算，单个企业上限 100 万元",
+      "normalized": {
+        "value": "5%",
+        "unit": "上限 100 万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c050",
+      "doc_id": "d8-002",
+      "chunk_id": "6819de01-82f8-47cb-9fcc-597690462cbb",
+      "claim_type": "numeric",
+      "section": "第七章 常见问题解答",
+      "subject": "年度研发投入 1500 万元的企业",
+      "predicate": "研发投入补贴金额示例",
+      "object": "补贴为 75 万元；计算超过 100 万元的按上限拨付",
+      "normalized": {
+        "value": "75",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c051",
+      "doc_id": "d8-002",
+      "chunk_id": "b91520e3-0fdb-4926-a762-a46889716e83",
+      "claim_type": "fact",
+      "section": "第七章 常见问题解答",
+      "subject": "修订版首次入驻奖励拨付安排",
+      "predicate": "拨付方式变化",
+      "object": "将一次性拨付 50 万元调整为分两期，首期 30 万元在企业完成入驻登记后拨付，余款 20 万元在验收达标后拨付",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c052",
+      "doc_id": "d8-002",
+      "chunk_id": "b91520e3-0fdb-4926-a762-a46889716e83",
+      "claim_type": "fact",
+      "section": "第七章 常见问题解答",
+      "subject": "修订版申报窗口",
+      "predicate": "受理方式变化",
+      "object": "改为全年受理、按季度集中评审，企业可在任一工作日提交材料，无需等待集中受理期",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c053",
+      "doc_id": "d8-002",
+      "chunk_id": "b91520e3-0fdb-4926-a762-a46889716e83",
+      "claim_type": "numeric",
+      "section": "第七章 常见问题解答",
+      "subject": "人才安家补贴",
+      "predicate": "本次修订调整情况及上限",
+      "object": "本次修订未调整人才安家补贴条款，上限仍为每人 8 万元",
+      "normalized": {
+        "value": "8",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c054",
+      "doc_id": "d8-002",
+      "chunk_id": "b91520e3-0fdb-4926-a762-a46889716e83",
+      "claim_type": "numeric",
+      "section": "第七章 常见问题解答",
+      "subject": "云栖智造园区运营有限公司申报代办窗口",
+      "predicate": "材料初审时限",
+      "object": "3 个工作日",
+      "normalized": {
+        "value": "3",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c055",
+      "doc_id": "d8-002",
+      "chunk_id": "b91520e3-0fdb-4926-a762-a46889716e83",
+      "claim_type": "fact",
+      "section": "第七章 常见问题解答",
+      "subject": "首次入驻奖励认定单位",
+      "predicate": "认定方式",
+      "object": "以独立法人企业为单位认定，各企业须独立满足适用对象三项条件并单独提交材料",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c056",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "fact",
+      "section": "第八章 附则",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）",
+      "predicate": "解释主体",
+      "object": "临江区经济发展与政策研究室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c057",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "temporal",
+      "section": "第八章 附则",
+      "subject": "区经研室政策实施效果评估",
+      "predicate": "开展频次",
+      "object": "每年",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c058",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "relation",
+      "section": "第八章 附则",
+      "subject": "政策实施效果评估结论",
+      "predicate": "用途",
+      "object": "纳入年度园区经济综述与企业满意率调查，并作为下一轮政策修订的依据",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c059",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "definition",
+      "section": "第八章 附则",
+      "subject": "企业满意率",
+      "predicate": "计算口径",
+      "object": "按\"满意+基本满意\"占有效问卷比例计算",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c060",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "fact",
+      "section": "第八章 附则",
+      "subject": "企业满意率调查问卷覆盖范围",
+      "predicate": "覆盖对象",
+      "object": "全部入驻企业",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c061",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "temporal",
+      "section": "第八章 附则",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）",
+      "predicate": "施行日期",
+      "object": "2025-04-01",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c062",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "fact",
+      "section": "第八章 附则",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）施行",
+      "predicate": "对原版扶持办法的处置",
+      "object": "原版扶持办法同时废止",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c063",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "fact",
+      "section": "第八章 附则",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）施行期间",
+      "predicate": "与国家、省、市规定的衔接",
+      "object": "国家、省、市另有规定的，从其规定",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-002-c064",
+      "doc_id": "d8-002",
+      "chunk_id": "4cb715eb-b862-4c9e-8edd-31d713484453",
+      "claim_type": "fact",
+      "section": "第八章 附则",
+      "subject": "云栖智造园入驻企业扶持办法（2025 修订版）",
+      "predicate": "负责解释主体的简称",
+      "object": "区经研室",
+      "confidence": "high",
+      "notes": "原文中临江区经济发展与政策研究室简称区经研室"
+    }
+  ]
+}

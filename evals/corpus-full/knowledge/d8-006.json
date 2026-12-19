@@ -1,0 +1,843 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-006",
+    "title": "星澜智造产业园开园新闻稿（2024年版，含首批36家入驻企业与扶持办法发布通报）",
+    "domain": "D8",
+    "sub_domain": "D8.2 政策与园区报道",
+    "format": "pdf",
+    "doc_version": "2024",
+    "summary": "该文档为星澜智造产业园开园新闻稿（2024年版），通报了《星澜新城智能制造产业扶持办法》（2024版）的发布、申报与兑现安排。内容涵盖陆知远发言要点，包括对中小企业的政策倾斜、兑现效率承诺、产业生态培育思路，以及带动就业与产业预期。园区2024年度预计带动就业4100人，扶持资金总盘子为6000万元。",
+    "topics": [
+      "星澜智造产业园开园",
+      "首批入驻企业",
+      "智能制造产业扶持办法",
+      "园区功能分区",
+      "政策申报受理",
+      "四类招商主体",
+      "设备购置补贴",
+      "中小企业扶持政策",
+      "补贴兑现周期",
+      "产业生态培育",
+      "带动就业预期",
+      "星澜智造产业园",
+      "开园新闻稿",
+      "免责声明",
+      "RAG 评测语料"
+    ],
+    "entities": [
+      {
+        "name": "星澜智造产业园",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "星澜新城管理委员会",
+        "type": "organization",
+        "aliases": [
+          "管委会"
+        ]
+      },
+      {
+        "name": "《星澜新城智能制造产业扶持办法》",
+        "type": "publication",
+        "aliases": [
+          "扶持办法"
+        ]
+      },
+      {
+        "name": "陆知远",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "星澜新城",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "澜徽精工装备有限公司",
+        "type": "organization",
+        "aliases": [
+          "澜徽精工"
+        ]
+      },
+      {
+        "name": "星澜新城智能制造产业扶持办法",
+        "type": "publication",
+        "aliases": [
+          "扶持办法（2024版）"
+        ]
+      },
+      {
+        "name": "澜徽精工",
+        "type": "organization",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2024-04-18",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "2024"
+    },
+    "sections": [
+      {
+        "heading": "一、开园仪式现场报道",
+        "chunk_ids": [
+          "c342b089-ded2-4572-8430-6bf1b2b8be63",
+          "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd"
+        ]
+      },
+      {
+        "heading": "二、园区规划与功能分区介绍",
+        "chunk_ids": [
+          "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd",
+          "7d342406-2c89-4261-862a-5f97d2418ec6"
+        ]
+      },
+      {
+        "heading": "三、首批入驻企业概况",
+        "chunk_ids": [
+          "7c6989ed-7bb2-4b42-8370-e531220794f9",
+          "19143dc1-0376-4d8b-9f72-1f7622282bf0"
+        ]
+      },
+      {
+        "heading": "四、《星澜新城智能制造产业扶持办法》发布通报",
+        "chunk_ids": [
+          "19143dc1-0376-4d8b-9f72-1f7622282bf0",
+          "3e74a66c-622c-4a1f-b81f-40a799921e63"
+        ]
+      },
+      {
+        "heading": "五、陆知远发言要点",
+        "chunk_ids": [
+          "8535e8a4-cd25-42ca-9ce0-cf96c41405a0",
+          "e537c011-1e8b-4dae-972f-e98a9ff4276a"
+        ]
+      },
+      {
+        "heading": "六、带动就业与产业预期",
+        "chunk_ids": [
+          "e537c011-1e8b-4dae-972f-e98a9ff4276a",
+          "7e2e9764-0196-4342-be2b-fe242a858d39"
+        ]
+      },
+      {
+        "heading": "免责声明",
+        "chunk_ids": [
+          "d513624b-9e1f-49c7-9dfd-0c27b56e4328"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-006-c001",
+      "doc_id": "d8-006",
+      "chunk_id": "c342b089-ded2-4572-8430-6bf1b2b8be63",
+      "claim_type": "temporal",
+      "section": "一、开园仪式现场报道",
+      "subject": "星澜智造产业园",
+      "predicate": "开园仪式举行日期",
+      "object": "2024-04-18",
+      "normalized": {
+        "value": "2024-04-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c002",
+      "doc_id": "d8-006",
+      "chunk_id": "c342b089-ded2-4572-8430-6bf1b2b8be63",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "星澜智造产业园",
+      "predicate": "开园仪式举行地点",
+      "object": "园区综合服务楼前广场",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c003",
+      "doc_id": "d8-006",
+      "chunk_id": "c342b089-ded2-4572-8430-6bf1b2b8be63",
+      "claim_type": "numeric",
+      "section": "一、开园仪式现场报道",
+      "subject": "星澜智造产业园",
+      "predicate": "首批入驻企业数量",
+      "object": "36家",
+      "normalized": {
+        "value": "36",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c004",
+      "doc_id": "d8-006",
+      "chunk_id": "c342b089-ded2-4572-8430-6bf1b2b8be63",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "星澜智造产业园开园仪式",
+      "predicate": "主办机构",
+      "object": "星澜新城管理委员会",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c005",
+      "doc_id": "d8-006",
+      "chunk_id": "c342b089-ded2-4572-8430-6bf1b2b8be63",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "《星澜新城智能制造产业扶持办法》",
+      "predicate": "发布场合",
+      "object": "2024-04-18 开园仪式上发布2024年版",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c006",
+      "doc_id": "d8-006",
+      "chunk_id": "c342b089-ded2-4572-8430-6bf1b2b8be63",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "陆知远",
+      "predicate": "职务",
+      "object": "管委会产业发展局局长兼新闻发言人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c007",
+      "doc_id": "d8-006",
+      "chunk_id": "c342b089-ded2-4572-8430-6bf1b2b8be63",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "陆知远",
+      "predicate": "在开园仪式中承担的角色",
+      "object": "主持开园仪式并致辞，就扶持办法的制定背景与核心要点向媒体通报",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c008",
+      "doc_id": "d8-006",
+      "chunk_id": "c342b089-ded2-4572-8430-6bf1b2b8be63",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "星澜智造产业园",
+      "predicate": "地理位置与主题定位",
+      "object": "位于星澜新城东部产业带，是星澜新城重点打造的智能制造主题园区",
+      "confidence": "high",
+      "notes": "原文说明星澜新城为虚构"
+    },
+    {
+      "claim_id": "d8-006-c009",
+      "doc_id": "d8-006",
+      "chunk_id": "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "首批入驻企业代表",
+      "predicate": "开园仪式现场完成的事项",
+      "object": "领取入驻证书并与管委会签署入驻服务备忘录",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c010",
+      "doc_id": "d8-006",
+      "chunk_id": "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "入驻服务备忘录",
+      "predicate": "明确的内容",
+      "object": "双方在企业服务、政策申报辅导等方面的衔接安排",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c011",
+      "doc_id": "d8-006",
+      "chunk_id": "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd",
+      "claim_type": "temporal",
+      "section": "一、开园仪式现场报道",
+      "subject": "《星澜新城智能制造产业扶持办法》首轮申报受理",
+      "predicate": "启动时间",
+      "object": "2024-04-18 开园当日",
+      "normalized": {
+        "value": "2024-04-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c012",
+      "doc_id": "d8-006",
+      "chunk_id": "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场报道",
+      "subject": "政策服务窗口",
+      "predicate": "设立位置与启用时间",
+      "object": "园区综合服务楼一层，自开园当日起为入驻企业提供申报辅导",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c013",
+      "doc_id": "d8-006",
+      "chunk_id": "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd",
+      "claim_type": "numeric",
+      "section": "二、园区规划与功能分区介绍",
+      "subject": "星澜智造产业园",
+      "predicate": "规划面积",
+      "object": "约3.2平方公里",
+      "normalized": {
+        "value": "3.2",
+        "unit": "平方公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c014",
+      "doc_id": "d8-006",
+      "chunk_id": "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd",
+      "claim_type": "fact",
+      "section": "二、园区规划与功能分区介绍",
+      "subject": "星澜智造产业园",
+      "predicate": "功能分区数量与划分",
+      "object": "按智能制造产业链布局划分为四个功能分区",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c015",
+      "doc_id": "d8-006",
+      "chunk_id": "fc07721c-26ab-454d-9eb5-5f7b5d28b1fd",
+      "claim_type": "fact",
+      "section": "二、园区规划与功能分区介绍",
+      "subject": "精密装备制造区",
+      "predicate": "功能定位",
+      "object": "面向高端装备整机厂，提供标准厂房与定制化产线空间",
+      "confidence": "high",
+      "notes": "support: 7d342406-2c89-4261-862a-5f97d2418ec6 续表",
+      "support_chunk_ids": [
+        "7d342406-2c89-4261-862a-5f97d2418ec6"
+      ]
+    },
+    {
+      "claim_id": "d8-006-c016",
+      "doc_id": "d8-006",
+      "chunk_id": "7d342406-2c89-4261-862a-5f97d2418ec6",
+      "claim_type": "fact",
+      "section": "二、园区规划与功能分区介绍",
+      "subject": "工业软件与控制系统中试区",
+      "predicate": "功能定位",
+      "object": "面向工业软件开发企业，提供中试验证与演示环境",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c017",
+      "doc_id": "d8-006",
+      "chunk_id": "7d342406-2c89-4261-862a-5f97d2418ec6",
+      "claim_type": "fact",
+      "section": "二、园区规划与功能分区介绍",
+      "subject": "共享检测认证中心",
+      "predicate": "功能定位",
+      "object": "面向第三方检测机构，提供共享检测与认证服务",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c018",
+      "doc_id": "d8-006",
+      "chunk_id": "7d342406-2c89-4261-862a-5f97d2418ec6",
+      "claim_type": "fact",
+      "section": "二、园区规划与功能分区介绍",
+      "subject": "企业孵化楼",
+      "predicate": "功能定位",
+      "object": "面向初创团队，提供孵化空间与配套服务",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c019",
+      "doc_id": "d8-006",
+      "chunk_id": "7d342406-2c89-4261-862a-5f97d2418ec6",
+      "claim_type": "relation",
+      "section": "二、园区规划与功能分区介绍",
+      "subject": "精密装备制造区与工业软件与控制系统中试区",
+      "predicate": "布局关系与目的",
+      "object": "相邻布局，便于围绕控制系统开展联合调试，缩短新产品从图纸到产线的验证周期",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c020",
+      "doc_id": "d8-006",
+      "chunk_id": "7d342406-2c89-4261-862a-5f97d2418ec6",
+      "claim_type": "fact",
+      "section": "二、园区规划与功能分区介绍",
+      "subject": "共享检测认证中心",
+      "predicate": "区位布局",
+      "object": "位于园区中部，方便各分区企业就近使用检测认证资源",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c021",
+      "doc_id": "d8-006",
+      "chunk_id": "7c6989ed-7bb2-4b42-8370-e531220794f9",
+      "claim_type": "fact",
+      "section": "招商方向",
+      "subject": "星澜智造产业园",
+      "predicate": "重点吸引入驻的主体类型",
+      "object": "高端装备整机厂、核心零部件供应商、工业软件开发企业、第三方检测机构四类主体",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c022",
+      "doc_id": "d8-006",
+      "chunk_id": "7c6989ed-7bb2-4b42-8370-e531220794f9",
+      "claim_type": "numeric",
+      "section": "招商方向",
+      "subject": "星澜智造产业园",
+      "predicate": "规划面积",
+      "object": "3.2平方公里",
+      "normalized": {
+        "value": "3.2",
+        "unit": "平方公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c023",
+      "doc_id": "d8-006",
+      "chunk_id": "7c6989ed-7bb2-4b42-8370-e531220794f9",
+      "claim_type": "numeric",
+      "section": "三、首批入驻企业概况",
+      "subject": "星澜智造产业园",
+      "predicate": "开园时首批入驻企业数量",
+      "object": "36家",
+      "normalized": {
+        "value": "36",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c024",
+      "doc_id": "d8-006",
+      "chunk_id": "7c6989ed-7bb2-4b42-8370-e531220794f9",
+      "claim_type": "fact",
+      "section": "三、首批入驻企业概况",
+      "subject": "澜徽精工装备有限公司",
+      "predicate": "主要业务板块",
+      "object": "五轴精密加工设备与自动化产线集成",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c025",
+      "doc_id": "d8-006",
+      "chunk_id": "7c6989ed-7bb2-4b42-8370-e531220794f9",
+      "claim_type": "fact",
+      "section": "三、首批入驻企业概况",
+      "subject": "澜徽精工装备有限公司",
+      "predicate": "身份",
+      "object": "首批入驻企业代表、园区装备制造方向的代表性企业",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c026",
+      "doc_id": "d8-006",
+      "chunk_id": "19143dc1-0376-4d8b-9f72-1f7622282bf0",
+      "claim_type": "fact",
+      "section": "三、首批入驻企业概况",
+      "subject": "澜徽精工",
+      "predicate": "入驻后将在园区内布局的业务",
+      "object": "整机装配与产线集成业务",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c027",
+      "doc_id": "d8-006",
+      "chunk_id": "19143dc1-0376-4d8b-9f72-1f7622282bf0",
+      "claim_type": "fact",
+      "section": "三、首批入驻企业概况",
+      "subject": "管委会",
+      "predicate": "对新入驻企业的服务安排",
+      "object": "参照首批企业的服务标准，提供同等的政策辅导与运营支持",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c028",
+      "doc_id": "d8-006",
+      "chunk_id": "19143dc1-0376-4d8b-9f72-1f7622282bf0",
+      "claim_type": "fact",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "星澜新城管理委员会",
+      "predicate": "发布文件",
+      "object": "《星澜新城智能制造产业扶持办法》2024年版",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c029",
+      "doc_id": "d8-006",
+      "chunk_id": "19143dc1-0376-4d8b-9f72-1f7622282bf0",
+      "claim_type": "fact",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "《星澜新城智能制造产业扶持办法》2024年版",
+      "predicate": "发布主体",
+      "object": "星澜新城管理委员会（开园仪式上正式发布）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c030",
+      "doc_id": "d8-006",
+      "chunk_id": "3e74a66c-622c-4a1f-b81f-40a799921e63",
+      "claim_type": "temporal",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "《星澜新城智能制造产业扶持办法》（原版）",
+      "predicate": "发布日期与实施安排",
+      "object": "发布日期为2024-04-18，与园区开园同日实施",
+      "normalized": {
+        "value": "2024-04-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c031",
+      "doc_id": "d8-006",
+      "chunk_id": "3e74a66c-622c-4a1f-b81f-40a799921e63",
+      "claim_type": "fact",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "《星澜新城智能制造产业扶持办法》",
+      "predicate": "制定主体与结构",
+      "object": "由星澜管委会制定，共分总则、支持范围与门槛、补贴标准与计算方式、申报与审核流程、资金兑现与监督、附则六个部分",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c032",
+      "doc_id": "d8-006",
+      "chunk_id": "3e74a66c-622c-4a1f-b81f-40a799921e63",
+      "claim_type": "numeric",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "《星澜新城智能制造产业扶持办法》（2024版）",
+      "predicate": "设备购置补贴比例",
+      "object": "8%",
+      "normalized": {
+        "value": "8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c033",
+      "doc_id": "d8-006",
+      "chunk_id": "3e74a66c-622c-4a1f-b81f-40a799921e63",
+      "claim_type": "numeric",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "《星澜新城智能制造产业扶持办法》",
+      "predicate": "申报企业上年度产值门槛",
+      "object": "不低于3000万元",
+      "normalized": {
+        "value": "3000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c034",
+      "doc_id": "d8-006",
+      "chunk_id": "3e74a66c-622c-4a1f-b81f-40a799921e63",
+      "claim_type": "fact",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "《星澜新城智能制造产业扶持办法》",
+      "predicate": "重点支持方向",
+      "object": "精密装备与工业软件两大方向",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c035",
+      "doc_id": "d8-006",
+      "chunk_id": "3e74a66c-622c-4a1f-b81f-40a799921e63",
+      "claim_type": "numeric",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "《星澜新城智能制造产业扶持办法》",
+      "predicate": "补贴资金兑现周期",
+      "object": "90个工作日",
+      "normalized": {
+        "value": "90",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c036",
+      "doc_id": "d8-006",
+      "chunk_id": "3e74a66c-622c-4a1f-b81f-40a799921e63",
+      "claim_type": "numeric",
+      "section": "四、《星澜新城智能制造产业扶持办法》发布通报",
+      "subject": "2024年度扶持资金",
+      "predicate": "资金总盘子",
+      "object": "6000万元",
+      "normalized": {
+        "value": "6000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c037",
+      "doc_id": "d8-006",
+      "chunk_id": "8535e8a4-cd25-42ca-9ce0-cf96c41405a0",
+      "claim_type": "fact",
+      "section": "五、陆知远发言要点",
+      "subject": "扶持办法的申报与审核流程",
+      "predicate": "公开渠道",
+      "object": "园区综合服务楼的政策服务窗口",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c038",
+      "doc_id": "d8-006",
+      "chunk_id": "8535e8a4-cd25-42ca-9ce0-cf96c41405a0",
+      "claim_type": "fact",
+      "section": "五、陆知远发言要点",
+      "subject": "扶持办法",
+      "predicate": "重点面向对象",
+      "object": "中小企业",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c039",
+      "doc_id": "d8-006",
+      "chunk_id": "8535e8a4-cd25-42ca-9ce0-cf96c41405a0",
+      "claim_type": "numeric",
+      "section": "五、陆知远发言要点",
+      "subject": "扶持办法申报门槛（上年度产值）",
+      "predicate": "申报门槛定为上年度产值不低于",
+      "object": "3000万元",
+      "normalized": {
+        "value": "3000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c040",
+      "doc_id": "d8-006",
+      "chunk_id": "8535e8a4-cd25-42ca-9ce0-cf96c41405a0",
+      "claim_type": "numeric",
+      "section": "五、陆知远发言要点",
+      "subject": "扶持办法设备购置补贴",
+      "predicate": "补贴比例",
+      "object": "8%",
+      "normalized": {
+        "value": "8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c041",
+      "doc_id": "d8-006",
+      "chunk_id": "8535e8a4-cd25-42ca-9ce0-cf96c41405a0",
+      "claim_type": "fact",
+      "section": "五、陆知远发言要点",
+      "subject": "扶持办法",
+      "predicate": "后续完善机制",
+      "object": "将随园区发展持续评估、动态完善，企业反馈的意见会成为后续政策优化的依据",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c042",
+      "doc_id": "d8-006",
+      "chunk_id": "e537c011-1e8b-4dae-972f-e98a9ff4276a",
+      "claim_type": "numeric",
+      "section": "五、陆知远发言要点",
+      "subject": "扶持办法（2024版）补贴资金兑现周期",
+      "predicate": "兑现周期",
+      "object": "90个工作日",
+      "normalized": {
+        "value": "90",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c043",
+      "doc_id": "d8-006",
+      "chunk_id": "e537c011-1e8b-4dae-972f-e98a9ff4276a",
+      "claim_type": "fact",
+      "section": "五、陆知远发言要点",
+      "subject": "星澜智造产业园",
+      "predicate": "产业生态主体分类",
+      "object": "按整机、零部件、软件、检测认证四类主体协同培育",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c044",
+      "doc_id": "d8-006",
+      "chunk_id": "e537c011-1e8b-4dae-972f-e98a9ff4276a",
+      "claim_type": "numeric",
+      "section": "五、陆知远发言要点",
+      "subject": "星澜智造产业园首批入驻企业",
+      "predicate": "入驻企业数量",
+      "object": "36家",
+      "normalized": {
+        "value": "36",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c045",
+      "doc_id": "d8-006",
+      "chunk_id": "e537c011-1e8b-4dae-972f-e98a9ff4276a",
+      "claim_type": "fact",
+      "section": "五、陆知远发言要点",
+      "subject": "陆知远",
+      "predicate": "关于工业软件与控制系统的表态",
+      "object": "工业软件与控制系统是智能制造的关键支撑，扶持办法对工业软件方向的明确支持是为了引导园区在软件与装备的融合上走出特色",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c046",
+      "doc_id": "d8-006",
+      "chunk_id": "e537c011-1e8b-4dae-972f-e98a9ff4276a",
+      "claim_type": "numeric",
+      "section": "六、带动就业与产业预期",
+      "subject": "星澜智造产业园2024年度预计带动就业人数",
+      "predicate": "预计带动就业人数",
+      "object": "4100人",
+      "normalized": {
+        "value": "4100",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c047",
+      "doc_id": "d8-006",
+      "chunk_id": "e537c011-1e8b-4dae-972f-e98a9ff4276a",
+      "claim_type": "fact",
+      "section": "六、带动就业与产业预期",
+      "subject": "星澜智造产业园2024年度就业岗位主要来源",
+      "predicate": "岗位来源",
+      "object": "首批入驻企业的生产、研发与检测岗位，以及园区运营配套服务岗位",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c048",
+      "doc_id": "d8-006",
+      "chunk_id": "e537c011-1e8b-4dae-972f-e98a9ff4276a",
+      "claim_type": "fact",
+      "section": "五、陆知远发言要点",
+      "subject": "扶持办法（2024版）补贴资金兑现",
+      "predicate": "管理方式",
+      "object": "管委会将对照90个工作日的时限建立台账管理，逐笔跟踪兑现进度，并定期梳理兑现情况、公开兑现进度",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c049",
+      "doc_id": "d8-006",
+      "chunk_id": "7e2e9764-0196-4342-be2b-fe242a858d39",
+      "claim_type": "numeric",
+      "section": "六、带动就业与产业预期",
+      "subject": "扶持办法（2024版）扶持资金总盘子",
+      "predicate": "2024年度扶持资金总盘子",
+      "object": "6000万元",
+      "normalized": {
+        "value": "6000",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c050",
+      "doc_id": "d8-006",
+      "chunk_id": "7e2e9764-0196-4342-be2b-fe242a858d39",
+      "claim_type": "fact",
+      "section": "六、带动就业与产业预期",
+      "subject": "澜徽精工",
+      "predicate": "对设备购置补贴政策的表态",
+      "object": "设备购置补贴政策对其后续在园区内扩大五轴精密加工设备产能具有实际帮助，企业将结合申报条件积极参与首轮申报，争取形成整机装配与产线集成的示范项目",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c051",
+      "doc_id": "d8-006",
+      "chunk_id": "7e2e9764-0196-4342-be2b-fe242a858d39",
+      "claim_type": "fact",
+      "section": "六、带动就业与产业预期",
+      "subject": "星澜新城管理委员会",
+      "predicate": "后续信息发布安排",
+      "object": "园区开园后的运行情况、扶持办法申报与兑现进展将通过官方新闻稿定期发布，并可在年度政策解读会上向园区企业反馈",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c052",
+      "doc_id": "d8-006",
+      "chunk_id": "d513624b-9e1f-49c7-9dfd-0c27b56e4328",
+      "claim_type": "fact",
+      "section": "免责声明",
+      "subject": "本文档",
+      "predicate": "内容真实性说明",
+      "object": "本文为虚构新闻语料，文中人物、机构、园区、企业及全部数据均属虚构，仅用于 RAG 评测",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-006-c053",
+      "doc_id": "d8-006",
+      "chunk_id": "d513624b-9e1f-49c7-9dfd-0c27b56e4328",
+      "claim_type": "fact",
+      "section": "免责声明",
+      "subject": "本文档",
+      "predicate": "用途限制",
+      "object": "不构成任何投资或政策建议",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

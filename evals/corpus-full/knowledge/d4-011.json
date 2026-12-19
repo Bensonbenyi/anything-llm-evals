@@ -1,0 +1,1076 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d4-011",
+    "title": "《衍证：多跳问答证据图构建方法（预印本 v1.0）》",
+    "domain": "D4",
+    "sub_domain": "D4.1 信息检索与问答",
+    "format": "pdf",
+    "doc_version": "v1.0",
+    "summary": "本文提出衍证（Yanzheng）方法，一种面向多跳问答的证据图构建方法：先抽取候选证据句并链接为带实体—关系边的有向证据图，再由图推理模块产出答案与支撑路径。在环桥多跳问答评测集上，衍证方法 v1.0 在 EM、F1、证据召回等指标上均高于桥接链基线，并报告了端到端延迟与参数量，主张证据图比证据句列表更适合可核查的问答。",
+    "topics": [
+      "多跳问答",
+      "证据图",
+      "证据归因",
+      "图推理",
+      "证据图构建",
+      "检索—链式基线对比",
+      "环桥评测集",
+      "证据召回",
+      "延迟测量",
+      "衍证方法 v1.0",
+      "剪枝",
+      "局限与后续工作"
+    ],
+    "entities": [
+      {
+        "name": "衍证（Yanzheng）",
+        "type": "product",
+        "aliases": [
+          "衍证方法",
+          "衍证方法 v1.0"
+        ]
+      },
+      {
+        "name": "贺澄川",
+        "type": "person",
+        "aliases": [
+          "H. He"
+        ]
+      },
+      {
+        "name": "毕叙衡",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "毛亦洲",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "潮信大学智能问答实验室",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "环桥多跳问答评测集",
+        "type": "publication",
+        "aliases": [
+          "Huanqiao Multi-Hop QA Benchmark",
+          "环桥评测集"
+        ]
+      },
+      {
+        "name": "桥接链基线",
+        "type": "product",
+        "aliases": [
+          "BridgeChain Baseline"
+        ]
+      },
+      {
+        "name": "衍证方法",
+        "type": "product",
+        "aliases": [
+          "衍证",
+          "衍证方法 v1.0"
+        ]
+      },
+      {
+        "name": "桥接链检索—链式推理基线",
+        "type": "product",
+        "aliases": [
+          "桥接链基线",
+          "v1.3"
+        ]
+      },
+      {
+        "name": "环桥评测集",
+        "type": "publication",
+        "aliases": [
+          "环桥评测集 v1.0"
+        ]
+      },
+      {
+        "name": "衍证",
+        "type": "term",
+        "aliases": [
+          "衍证方法 v1.0"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-03-12",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.0"
+    },
+    "sections": [
+      {
+        "heading": "摘要",
+        "chunk_ids": [
+          "8a387aef-4cb1-4fb2-89c6-58faee093aa3"
+        ]
+      },
+      {
+        "heading": "1 引言与研究动机",
+        "chunk_ids": [
+          "e5ec0d5a-ac65-42e3-8957-8aea08d37e1b",
+          "118749c9-142a-4597-9d2c-82b95a2c0328"
+        ]
+      },
+      {
+        "heading": "2 相关工作：多跳问答与证据归因",
+        "chunk_ids": [
+          "118749c9-142a-4597-9d2c-82b95a2c0328"
+        ]
+      },
+      {
+        "heading": "相关工作（多跳问答两条路线与证据归因）",
+        "chunk_ids": [
+          "b8011352-dac3-4112-934a-c4c4a59625b0"
+        ]
+      },
+      {
+        "heading": "3 方法：证据抽取、链对齐与图推理",
+        "chunk_ids": [
+          "b14b91bf-0a98-449f-81ab-f78e6452309c",
+          "b2397423-1c4a-4b47-9b27-26c043ff958f"
+        ]
+      },
+      {
+        "heading": "4 实验设置与主实验结果（v1.0）",
+        "chunk_ids": [
+          "b2397423-1c4a-4b47-9b27-26c043ff958f"
+        ]
+      },
+      {
+        "heading": "表 1 主实验结果",
+        "chunk_ids": [
+          "ff87b96f-9950-495b-a873-28ec00247493"
+        ]
+      },
+      {
+        "heading": "5 初步延迟测量",
+        "chunk_ids": [
+          "22a2003b-8bd0-42af-82da-59ad3485cbf7",
+          "faa6d9ed-5b40-41ea-9665-cfeaf0540255"
+        ]
+      },
+      {
+        "heading": "6 结论与局限",
+        "chunk_ids": [
+          "2c35484d-e449-4958-8ec3-0bcaccd03554",
+          "331d085d-acd2-4c77-a81d-2c807dc44bba"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d4-011-c001",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "fact",
+      "section": "摘要",
+      "subject": "衍证方法",
+      "predicate": "方法类型",
+      "object": "面向多跳问答的证据图构建方法",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c002",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "numeric",
+      "section": "摘要",
+      "subject": "环桥多跳问答评测集",
+      "predicate": "评测集题目数量",
+      "object": "1,920 题",
+      "normalized": {
+        "value": "1920",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c003",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "numeric",
+      "section": "摘要",
+      "subject": "衍证方法 v1.0",
+      "predicate": "精确匹配 EM",
+      "object": "41.2%",
+      "normalized": {
+        "value": "41.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c004",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "numeric",
+      "section": "摘要",
+      "subject": "衍证方法 v1.0",
+      "predicate": "F1",
+      "object": "56.8%",
+      "normalized": {
+        "value": "56.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c005",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "numeric",
+      "section": "摘要",
+      "subject": "衍证方法 v1.0",
+      "predicate": "证据召回 Recall@2",
+      "object": "78.5%",
+      "normalized": {
+        "value": "78.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "e5ec0d5a-ac65-42e3-8957-8aea08d37e1b"
+      ]
+    },
+    {
+      "claim_id": "d4-011-c006",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "fact",
+      "section": "文档头部",
+      "subject": "贺澄川",
+      "predicate": "作者角色",
+      "object": "第一作者、方法设计负责人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c007",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "fact",
+      "section": "文档头部",
+      "subject": "毕叙衡",
+      "predicate": "作者角色",
+      "object": "数据构建与标注协议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c008",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "fact",
+      "section": "文档头部",
+      "subject": "毛亦洲",
+      "predicate": "作者角色",
+      "object": "消融与延迟测量",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c009",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "fact",
+      "section": "文档头部",
+      "subject": "本文",
+      "predicate": "所属机构",
+      "object": "潮信大学智能问答实验室",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c010",
+      "doc_id": "d4-011",
+      "chunk_id": "8a387aef-4cb1-4fb2-89c6-58faee093aa3",
+      "claim_type": "temporal",
+      "section": "文档头部",
+      "subject": "预印本 v1.0",
+      "predicate": "提交日期",
+      "object": "2025-03-12",
+      "normalized": {
+        "value": "2025-03-12",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c011",
+      "doc_id": "d4-011",
+      "chunk_id": "e5ec0d5a-ac65-42e3-8957-8aea08d37e1b",
+      "claim_type": "relation",
+      "section": "摘要",
+      "subject": "衍证方法 v1.0 的 EM、F1、证据召回 Recall@2 指标",
+      "predicate": "与桥接链基线的对比结果",
+      "object": "均高于同一评测划分下的桥接链基线（BridgeChain Baseline）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c012",
+      "doc_id": "d4-011",
+      "chunk_id": "e5ec0d5a-ac65-42e3-8957-8aea08d37e1b",
+      "claim_type": "numeric",
+      "section": "摘要",
+      "subject": "衍证方法",
+      "predicate": "端到端平均延迟",
+      "object": "512 ms",
+      "normalized": {
+        "value": "512",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c013",
+      "doc_id": "d4-011",
+      "chunk_id": "e5ec0d5a-ac65-42e3-8957-8aea08d37e1b",
+      "claim_type": "numeric",
+      "section": "摘要",
+      "subject": "衍证方法",
+      "predicate": "参数量",
+      "object": "340M",
+      "normalized": {
+        "value": "340",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c014",
+      "doc_id": "d4-011",
+      "chunk_id": "118749c9-142a-4597-9d2c-82b95a2c0328",
+      "claim_type": "fact",
+      "section": "1 引言与研究动机",
+      "subject": "衍证证据图框架（Yanzheng evidence-graph framework）",
+      "predicate": "框架组成",
+      "object": "句级证据抽取器、实体链对齐模块、证据图排序器与图推理与答案聚合模块的端到端证据图框架",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c015",
+      "doc_id": "d4-011",
+      "chunk_id": "118749c9-142a-4597-9d2c-82b95a2c0328",
+      "claim_type": "fact",
+      "section": "1 引言与研究动机",
+      "subject": "候选控制",
+      "predicate": "在本文 v1.0 中的处理",
+      "object": "暂不展开，仅在延迟测量中给出初步观察，是正式版中计划进一步利用的性质",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c016",
+      "doc_id": "d4-011",
+      "chunk_id": "b8011352-dac3-4112-934a-c4c4a59625b0",
+      "claim_type": "summary",
+      "section": "相关工作（多跳问答两条路线与证据归因）",
+      "subject": "多跳问答研究",
+      "predicate": "主要沿两条路线展开",
+      "object": "检索—链式路线与图结构路线",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c017",
+      "doc_id": "d4-011",
+      "chunk_id": "b8011352-dac3-4112-934a-c4c4a59625b0",
+      "claim_type": "summary",
+      "section": "相关工作（多跳问答两条路线与证据归因）",
+      "subject": "检索—链式路线（桥接链检索—链式推理基线 v1.3）",
+      "predicate": "优点",
+      "object": "流水线简单、组件独立、延迟低",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c018",
+      "doc_id": "d4-011",
+      "chunk_id": "b8011352-dac3-4112-934a-c4c4a59625b0",
+      "claim_type": "summary",
+      "section": "相关工作（多跳问答两条路线与证据归因）",
+      "subject": "检索—链式路线",
+      "predicate": "缺点",
+      "object": "中间跳步不可核查，检索错误会沿链条累积，链条一旦断裂便无法恢复",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c019",
+      "doc_id": "d4-011",
+      "chunk_id": "b8011352-dac3-4112-934a-c4c4a59625b0",
+      "claim_type": "summary",
+      "section": "相关工作（多跳问答两条路线与证据归因）",
+      "subject": "衍证方法",
+      "predicate": "归因单元与归因粒度",
+      "object": "以图为归因单元，支撑路径上的每条边对应一次实体对齐，归因粒度由句级细化到边级",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c020",
+      "doc_id": "d4-011",
+      "chunk_id": "b8011352-dac3-4112-934a-c4c4a59625b0",
+      "claim_type": "fact",
+      "section": "相关工作（多跳问答两条路线与证据归因）",
+      "subject": "环桥评测集的标注协议（潮信大学智能问答实验室数据侧配套工作）",
+      "predicate": "包含的标注内容",
+      "object": "跨文档跳数标注、支撑句边界标注与答案类型标签",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c021",
+      "doc_id": "d4-011",
+      "chunk_id": "b8011352-dac3-4112-934a-c4c4a59625b0",
+      "claim_type": "numeric",
+      "section": "相关工作（多跳问答两条路线与证据归因）",
+      "subject": "环桥评测集",
+      "predicate": "文档库规模",
+      "object": "480,000 篇",
+      "normalized": {
+        "value": "480000",
+        "unit": "篇"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c022",
+      "doc_id": "d4-011",
+      "chunk_id": "b14b91bf-0a98-449f-81ab-f78e6452309c",
+      "claim_type": "fact",
+      "section": "3 方法：证据抽取、链对齐与图推理",
+      "subject": "衍证方法 v1.0",
+      "predicate": "流水线形态与输出",
+      "object": "端到端流水线，输入为问题与文档库，输出为答案、证据图与引用编号，含四个模块",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c023",
+      "doc_id": "d4-011",
+      "chunk_id": "b14b91bf-0a98-449f-81ab-f78e6452309c",
+      "claim_type": "fact",
+      "section": "3 方法：证据抽取、链对齐与图推理",
+      "subject": "句级证据抽取器",
+      "predicate": "候选范围扩展策略与设计考量",
+      "object": "以问题实体为锚点扩展候选范围，刻意保留较高的候选上限，避免入口处过早丢弃低分句子",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c024",
+      "doc_id": "d4-011",
+      "chunk_id": "b14b91bf-0a98-449f-81ab-f78e6452309c",
+      "claim_type": "fact",
+      "section": "3 方法：证据抽取、链对齐与图推理",
+      "subject": "实体链对齐模块",
+      "predicate": "建边规则",
+      "object": "将候选句中的实体提及规范化并链接，凡两个候选句共享同一规范化实体即建立一条有向边，方向由句间跳转次序确定",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c025",
+      "doc_id": "d4-011",
+      "chunk_id": "b2397423-1c4a-4b47-9b27-26c043ff958f",
+      "support_chunk_ids": [
+        "b14b91bf-0a98-449f-81ab-f78e6452309c"
+      ],
+      "claim_type": "fact",
+      "section": "3 方法：证据抽取、链对齐与图推理",
+      "subject": "证据图排序器",
+      "predicate": "打分设计",
+      "object": "采用双层打分：第一层对单句做相关性打分，第二层对边做路径一致性打分，两层分数线性组合后决定图上的候选优先级",
+      "confidence": "high",
+      "notes": "双层打分描述跨 chunk 3.3 起始与 chunk_index 5 续文。"
+    },
+    {
+      "claim_id": "d4-011-c026",
+      "doc_id": "d4-011",
+      "chunk_id": "b2397423-1c4a-4b47-9b27-26c043ff958f",
+      "claim_type": "fact",
+      "section": "3 方法：证据抽取、链对齐与图推理",
+      "subject": "排序器输出的分数",
+      "predicate": "服务的下游环节",
+      "object": "图推理时的节点遍历次序，以及答案输出时引用编号的排序",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c027",
+      "doc_id": "d4-011",
+      "chunk_id": "b2397423-1c4a-4b47-9b27-26c043ff958f",
+      "claim_type": "fact",
+      "section": "3 方法：证据抽取、链对齐与图推理",
+      "subject": "图推理与答案聚合模块",
+      "predicate": "工作方式",
+      "object": "在证据图上执行受限遍历，按排序分数优先扩展高置信边，聚合得到答案分布；对得分最高的路径回溯即得支撑路径与引用编号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c028",
+      "doc_id": "d4-011",
+      "chunk_id": "b2397423-1c4a-4b47-9b27-26c043ff958f",
+      "claim_type": "numeric",
+      "section": "4 实验设置与主实验结果（v1.0）",
+      "subject": "环桥评测集 v1.0",
+      "predicate": "训练集题目数",
+      "object": "12,800 题",
+      "normalized": {
+        "value": "12800",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c029",
+      "doc_id": "d4-011",
+      "chunk_id": "b2397423-1c4a-4b47-9b27-26c043ff958f",
+      "claim_type": "numeric",
+      "section": "4 实验设置与主实验结果（v1.0）",
+      "subject": "环桥评测集 v1.0",
+      "predicate": "评测集题目数",
+      "object": "1,920 题",
+      "normalized": {
+        "value": "1920",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c030",
+      "doc_id": "d4-011",
+      "chunk_id": "b2397423-1c4a-4b47-9b27-26c043ff958f",
+      "claim_type": "numeric",
+      "section": "4 实验设置与主实验结果（v1.0）",
+      "subject": "桥接链基线 v1.3",
+      "predicate": "参数量",
+      "object": "290M",
+      "normalized": {
+        "value": "290",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c031",
+      "doc_id": "d4-011",
+      "chunk_id": "b2397423-1c4a-4b47-9b27-26c043ff958f",
+      "claim_type": "numeric",
+      "section": "4 实验设置与主实验结果（v1.0）",
+      "subject": "衍证方法 v1.0",
+      "predicate": "参数量",
+      "object": "340M",
+      "normalized": {
+        "value": "340",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c032",
+      "doc_id": "d4-011",
+      "chunk_id": "faa6d9ed-5b40-41ea-9665-cfeaf0540255",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "实验",
+      "predicate": "全部实验完成地点",
+      "object": "潮信大学智能问答实验室自有集群",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c033",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "fact",
+      "section": "表 1 主实验结果",
+      "subject": "主实验评测集",
+      "predicate": "题目数量",
+      "object": "1,920 题",
+      "normalized": {
+        "value": "1920",
+        "unit": "题"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c034",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "numeric",
+      "section": "表 1 主实验结果",
+      "subject": "衍证方法 v1.0",
+      "predicate": "环桥评测集 EM",
+      "object": "41.2%",
+      "normalized": {
+        "value": "41.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c035",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "numeric",
+      "section": "表 1 主实验结果",
+      "subject": "衍证方法 v1.0",
+      "predicate": "环桥评测集 F1",
+      "object": "56.8%",
+      "normalized": {
+        "value": "56.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c036",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "numeric",
+      "section": "表 1 主实验结果",
+      "subject": "衍证方法 v1.0",
+      "predicate": "环桥评测集 Recall@2",
+      "object": "78.5%",
+      "normalized": {
+        "value": "78.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c037",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "numeric",
+      "section": "表 1 主实验结果",
+      "subject": "桥接链基线 v1.3",
+      "predicate": "环桥评测集 EM",
+      "object": "38.9%",
+      "normalized": {
+        "value": "38.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c038",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "numeric",
+      "section": "表 1 主实验结果",
+      "subject": "桥接链基线 v1.3",
+      "predicate": "环桥评测集 F1",
+      "object": "53.1%",
+      "normalized": {
+        "value": "53.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c039",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "numeric",
+      "section": "表 1 主实验结果",
+      "subject": "桥接链基线 v1.3",
+      "predicate": "环桥评测集 Recall@2",
+      "object": "74.0%",
+      "normalized": {
+        "value": "74.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c040",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "numeric",
+      "section": "表 1 主实验结果",
+      "subject": "衍证方法 v1.0 相对桥接链基线",
+      "predicate": "EM 优势",
+      "object": "2.3 个百分点",
+      "normalized": {
+        "value": "2.3",
+        "unit": "个百分点"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c041",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "fact",
+      "section": "表 1 主实验结果",
+      "subject": "衍证方法 v1.0",
+      "predicate": "优势更大的题型",
+      "object": "需要两跳以上对齐的题目",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c042",
+      "doc_id": "d4-011",
+      "chunk_id": "ff87b96f-9950-495b-a873-28ec00247493",
+      "claim_type": "fact",
+      "section": "表 1 主实验结果",
+      "subject": "衍证的残余错误",
+      "predicate": "主要错误类型",
+      "object": "实体歧义未消解的情形，对齐模块把同名的不同实体合并为同一节点",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c043",
+      "doc_id": "d4-011",
+      "chunk_id": "22a2003b-8bd0-42af-82da-59ad3485cbf7",
+      "claim_type": "fact",
+      "section": "5 初步延迟测量",
+      "subject": "延迟测量",
+      "predicate": "负责人",
+      "object": "毛亦洲",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c044",
+      "doc_id": "d4-011",
+      "chunk_id": "22a2003b-8bd0-42af-82da-59ad3485cbf7",
+      "claim_type": "numeric",
+      "section": "5 初步延迟测量",
+      "subject": "衍证方法 v1.0",
+      "predicate": "端到端平均延迟",
+      "object": "512 ms",
+      "normalized": {
+        "value": "512",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c045",
+      "doc_id": "d4-011",
+      "chunk_id": "22a2003b-8bd0-42af-82da-59ad3485cbf7",
+      "claim_type": "numeric",
+      "section": "5 初步延迟测量",
+      "subject": "桥接链基线",
+      "predicate": "端到端平均延迟",
+      "object": "388 ms",
+      "normalized": {
+        "value": "388",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c046",
+      "doc_id": "d4-011",
+      "chunk_id": "22a2003b-8bd0-42af-82da-59ad3485cbf7",
+      "claim_type": "numeric",
+      "section": "5 初步延迟测量",
+      "subject": "衍证方法 v1.0",
+      "predicate": "参数量",
+      "object": "340M",
+      "normalized": {
+        "value": "340",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c047",
+      "doc_id": "d4-011",
+      "chunk_id": "22a2003b-8bd0-42af-82da-59ad3485cbf7",
+      "claim_type": "numeric",
+      "section": "5 初步延迟测量",
+      "subject": "桥接链基线 v1.3",
+      "predicate": "参数量",
+      "object": "290M",
+      "normalized": {
+        "value": "290",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c048",
+      "doc_id": "d4-011",
+      "chunk_id": "22a2003b-8bd0-42af-82da-59ad3485cbf7",
+      "claim_type": "fact",
+      "section": "5 初步延迟测量",
+      "subject": "证据图规模与推理延迟",
+      "predicate": "关系",
+      "object": "呈近线性关系",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c049",
+      "doc_id": "d4-011",
+      "chunk_id": "22a2003b-8bd0-42af-82da-59ad3485cbf7",
+      "claim_type": "fact",
+      "section": "5 初步延迟测量",
+      "subject": "本文 v1.0 的候选边集",
+      "predicate": "送入图推理的处理方式",
+      "object": "全量送入图推理，不做任何修改",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c050",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "summary",
+      "section": "6 结论与局限",
+      "subject": "衍证方法 v1.0",
+      "predicate": "核心贡献",
+      "object": "将多跳问答从句列表检索推进到证据图构建与图推理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c051",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "numeric",
+      "section": "6 结论与局限",
+      "subject": "衍证在环桥评测集 1,920 题上的 EM",
+      "predicate": "取值",
+      "object": "41.2%",
+      "normalized": {
+        "value": "41.2",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c052",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "numeric",
+      "section": "6 结论与局限",
+      "subject": "衍证在环桥评测集 1,920 题上的 F1",
+      "predicate": "取值",
+      "object": "56.8%",
+      "normalized": {
+        "value": "56.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c053",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "numeric",
+      "section": "6 结论与局限",
+      "subject": "衍证在环桥评测集 1,920 题上的 Recall@2",
+      "predicate": "取值",
+      "object": "78.5%",
+      "normalized": {
+        "value": "78.5",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c054",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "numeric",
+      "section": "6 结论与局限",
+      "subject": "桥接链基线在环桥评测集上的 EM",
+      "predicate": "取值",
+      "object": "38.9%",
+      "normalized": {
+        "value": "38.9",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c055",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "numeric",
+      "section": "6 结论与局限",
+      "subject": "桥接链基线在环桥评测集上的 F1",
+      "predicate": "取值",
+      "object": "53.1%",
+      "normalized": {
+        "value": "53.1",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c056",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "numeric",
+      "section": "6 结论与局限",
+      "subject": "桥接链基线在环桥评测集上的 Recall@2",
+      "predicate": "取值",
+      "object": "74.0%",
+      "normalized": {
+        "value": "74.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c057",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "numeric",
+      "section": "6 结论与局限",
+      "subject": "衍证的端到端平均延迟",
+      "predicate": "变化（由基线值增至）",
+      "object": "由 388 ms 增至 512 ms",
+      "normalized": {
+        "value": "512",
+        "unit": "ms"
+      },
+      "confidence": "high",
+      "notes": "代价之一"
+    },
+    {
+      "claim_id": "d4-011-c058",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "numeric",
+      "section": "6 结论与局限",
+      "subject": "衍证的参数量",
+      "predicate": "变化（由基线值增至）",
+      "object": "由 290M 增至 340M",
+      "normalized": {
+        "value": "340",
+        "unit": "M"
+      },
+      "confidence": "high",
+      "notes": "代价之一"
+    },
+    {
+      "claim_id": "d4-011-c059",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "fact",
+      "section": "6 结论与局限",
+      "subject": "证据图与证据句列表",
+      "predicate": "适合可核查问答的程度比较",
+      "object": "证据图比证据句列表更适合可核查的问答（本文核心结论）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c060",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "fact",
+      "section": "6 结论与局限",
+      "subject": "剪枝",
+      "predicate": "定位",
+      "object": "作为召回与延迟之间最有效的调节旋钮，是在延迟观察中形成、留待正式版验证的判断",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c061",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "fact",
+      "section": "6 结论与局限",
+      "subject": "衍证 v1.0 的局限之一",
+      "predicate": "延迟问题",
+      "object": "延迟仍高于链式基线，候选边集目前全量送入图推理，尚无系统化的控制手段",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c062",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "fact",
+      "section": "6 结论与局限",
+      "subject": "衍证 v1.0 的局限之二",
+      "predicate": "消融覆盖",
+      "object": "消融覆盖尚不完整，仅给出初步结果；五个模块的完整组合消融与更细致的延迟测量将在后续工作与消融补充材料中给出",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d4-011-c063",
+      "doc_id": "d4-011",
+      "chunk_id": "2c35484d-e449-4958-8ec3-0bcaccd03554",
+      "claim_type": "fact",
+      "section": "6 结论与局限",
+      "subject": "衍证 v1.0 的局限之三",
+      "predicate": "训练数据规模",
+      "object": "受限于环桥评测集 v1.0 训练集 12,800 题，跨文档跳数标注的覆盖仍可扩充",
+      "confidence": "high",
+      "notes": "事实跨 chunk 9 与 10",
+      "support_chunk_ids": [
+        "331d085d-acd2-4c77-a81d-2c807dc44bba"
+      ]
+    },
+    {
+      "claim_id": "d4-011-c064",
+      "doc_id": "d4-011",
+      "chunk_id": "331d085d-acd2-4c77-a81d-2c807dc44bba",
+      "claim_type": "fact",
+      "section": "6 结论与局限",
+      "subject": "潮信大学智能问答实验室",
+      "predicate": "后续计划与可复现性",
+      "object": "将在正式版中报告上述方向的进展，全部实验在自有集群完成，代码与配置随论文附录公开，以保证结果可复现",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

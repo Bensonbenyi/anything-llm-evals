@@ -1,0 +1,423 @@
+{
+  "cluster_id": "D6-c10",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "Threadwell Systems",
+      "short_name": "Threadwell",
+      "english_name": "Threadwell Systems Ltd.",
+      "legal_name": "Threadwell Systems Ltd.",
+      "aliases": [
+        "Threadwell"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "business": [
+          "Developer tooling and workflow automation platforms",
+          "Founded 2019, headquarters in Larkspur Ridge",
+          "Primary products: FluxGraph workflow API, Threadwell CLI",
+          "Public developer documentation portal at docs.threadwell.example"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "api",
+      "canonical_name": "FluxGraph Workflow API",
+      "short_name": "FluxGraph API",
+      "english_name": "FluxGraph Workflow API",
+      "legal_name": "",
+      "aliases": [
+        "fluxgraph-api",
+        "FluxGraph REST API v1.0"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "base_url": "https://api.fluxgraph.example/v1",
+        "node_types": [
+          "task node: executes a named handler, timeout 120 seconds",
+          "approval node: pauses execution until a human decision payload is posted",
+          "branch node: routes to at most 4 downstream edges based on condition evaluation",
+          "join node: waits for all inbound edges before continuing",
+          "webhook node: delivers an outbound HTTP POST and stores the response status"
+        ],
+        "endpoints": [
+          "POST /workflows — create workflow definition",
+          "GET /workflows/{id} — retrieve definition",
+          "POST /workflows/{id}/runs — start a run",
+          "GET /runs/{run_id} — poll run status",
+          "POST /runs/{run_id}/approvals — submit approval decision",
+          "GET /runs/{run_id}/nodes — list node-level execution state"
+        ],
+        "error_semantics": [
+          "401 Unauthorized: missing or invalid bearer token",
+          "403 Forbidden: token valid but lacks workflow scope",
+          "404 Not Found: workflow or run id unknown to this tenant",
+          "429 Too Many Requests: rate limit exceeded, respect Retry-After header",
+          "500/503: transient platform errors, safe to retry with backoff"
+        ],
+        "pagination": [
+          "List endpoints return page_size default 25, maximum 100",
+          "Cursor-based via next_cursor field"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "Tamsin Oreld",
+      "short_name": "Tamsin",
+      "english_name": "Tamsin Oreld",
+      "legal_name": "",
+      "aliases": [
+        "t.oreld"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Principal API Architect at Threadwell Systems",
+        "contributions": [
+          "Designed the node execution model and concurrency limits",
+          "Authored the rate-limiting policy and 429 Retry-After semantics",
+          "Speaks at the Larkspur Ridge Developer Meetup on workflow reliability"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "Larkspur Ridge",
+      "short_name": "",
+      "english_name": "Larkspur Ridge",
+      "legal_name": "",
+      "aliases": [
+        "larkspur-ridge region"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Company headquarters city and primary data center region",
+        "facts": [
+          "Region code LR-1 serves all production API traffic",
+          "Ops console hosted in LR-1",
+          "Secondary disaster-recovery region code AS-3"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "product",
+      "canonical_name": "Threadwell CLI",
+      "short_name": "tw CLI",
+      "english_name": "Threadwell CLI",
+      "legal_name": "",
+      "aliases": [
+        "tw"
+      ],
+      "version": "1.4.0",
+      "attributes": {
+        "purpose": [
+          "Command-line companion used in quickstart examples",
+          "Commands: tw login, tw workflow create, tw run start, tw run watch",
+          "Authenticates with the same bearer token as the REST API"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "API version",
+      "value": "v1.0",
+      "unit": "",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Task node timeout",
+      "value": 120,
+      "unit": "seconds",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Maximum downstream edges per branch node",
+      "value": 4,
+      "unit": "edges",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Default page size for list endpoints",
+      "value": 25,
+      "unit": "items",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Maximum page size for list endpoints",
+      "value": 100,
+      "unit": "items",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Rate limit for workflow creation",
+      "value": 60,
+      "unit": "requests/minute",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Rate limit for run starts",
+      "value": 120,
+      "unit": "requests/minute",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Maximum concurrent running runs per tenant",
+      "value": 50,
+      "unit": "runs",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Bearer token validity period",
+      "value": 3600,
+      "unit": "seconds",
+      "source_doc": "d6-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Run status polling minimum interval",
+      "value": 2,
+      "unit": "seconds",
+      "source_doc": "d6-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Maximum workflow definition size",
+      "value": 512,
+      "unit": "KB",
+      "source_doc": "d6-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Maximum nodes per workflow definition",
+      "value": 200,
+      "unit": "nodes",
+      "source_doc": "d6-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Run history retention period",
+      "value": 90,
+      "unit": "days",
+      "source_doc": "d6-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Monthly platform availability target",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d6-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Monthly downtime budget at 99.9% availability (30-day month)",
+      "value": 43.2,
+      "unit": "minutes",
+      "source_doc": "d6-048",
+      "derived_from": "30 * 24 * 60 * 0.001 = 43.2 minutes"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Incident maintenance window in April 2025",
+      "value": "2025-04-12",
+      "unit": "",
+      "source_doc": "d6-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "v1.0 general availability release date",
+      "value": "2024-11-05",
+      "unit": "",
+      "source_doc": "d6-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Approval decision expiry",
+      "value": 72,
+      "unit": "hours",
+      "source_doc": "d6-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Webhook node delivery timeout",
+      "value": 15,
+      "unit": "seconds",
+      "source_doc": "d6-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Webhook node retry attempts before marking node failed",
+      "value": 3,
+      "unit": "attempts",
+      "source_doc": "d6-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Retry backoff base delay",
+      "value": 5,
+      "unit": "seconds",
+      "source_doc": "d6-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Branch condition evaluation depth limit",
+      "value": 8,
+      "unit": "levels",
+      "source_doc": "d6-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "Threadwell CLI",
+      "predicate": "CLI current version",
+      "value": "1.4.0",
+      "unit": "",
+      "source_doc": "d6-050",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "Threadwell CLI",
+      "predicate": "Minimum API version supported",
+      "value": "v1.0",
+      "unit": "",
+      "source_doc": "d6-050",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "Threadwell Systems",
+      "predicate": "Founding year",
+      "value": 2019,
+      "unit": "",
+      "source_doc": "d6-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "Larkspur Ridge",
+      "predicate": "Primary region code",
+      "value": "LR-1",
+      "unit": "",
+      "source_doc": "d6-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Hourly burst allowance above sustained run-start limit",
+      "value": 150,
+      "unit": "requests/hour",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Sustained run-start limit per hour",
+      "value": 120,
+      "unit": "requests/hour",
+      "source_doc": "d6-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "FluxGraph Workflow API",
+      "predicate": "Burst headroom over sustained limit",
+      "value": 25,
+      "unit": "%",
+      "source_doc": "d6-046",
+      "derived_from": "(150 - 120) / 120 * 100 = 25%"
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d6-046",
+      "format": "md",
+      "version": "v1.0",
+      "role": "api_reference"
+    },
+    {
+      "doc_id": "d6-047",
+      "format": "md",
+      "version": "v1.0",
+      "role": "developer_guide"
+    },
+    {
+      "doc_id": "d6-048",
+      "format": "md",
+      "version": "v1.0",
+      "role": "release_notes"
+    },
+    {
+      "doc_id": "d6-049",
+      "format": "md",
+      "version": "v1.0",
+      "role": "node_type_specification"
+    },
+    {
+      "doc_id": "d6-050",
+      "format": "md",
+      "version": "v1.0",
+      "role": "quickstart_tutorial"
+    }
+  ]
+}

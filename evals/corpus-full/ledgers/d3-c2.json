@@ -1,0 +1,591 @@
+{
+  "cluster_id": "D3-c2",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "云和制药有限公司",
+      "short_name": "云和制药",
+      "english_name": "Yunhe Pharmaceutical Co., Ltd.",
+      "legal_name": "云和制药有限公司",
+      "aliases": [
+        "云和制药股份有限公司"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "公司简介": [
+          "位于虚构的清江市临港生物医药产业园",
+          "专注儿童用药剂型研发与生产",
+          "持有药品生产许可证（编号虚构：ZP-2019-04472）"
+        ],
+        "质量体系": [
+          "通过GMP符合性检查",
+          "设立儿童用药专项稳定性研究组",
+          "建立药物警戒与不良反应收集流程"
+        ],
+        "联系方式": [
+          "客服邮箱：service@yunhe-pharma.example",
+          "药物警戒邮箱：pv@yunhe-pharma.example"
+        ],
+        "产品线概述": [
+          "童安舒儿童退热口服混悬液为核心产品",
+          "另有虚构儿童电解质补充液处于研发阶段"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "drug",
+      "canonical_name": "布洛芬氨酚口服混悬液",
+      "short_name": "童安舒",
+      "english_name": "Ibuprofen and Paracetamol Oral Suspension",
+      "legal_name": "",
+      "aliases": [
+        "童安舒儿童退热口服混悬液",
+        "批准文号：国药准字H20235588（虚构）"
+      ],
+      "version": "v1.1",
+      "attributes": {
+        "汉语拼音": "Buluofen Anfen Koufu Hunxuye",
+        "剂型规格": [
+          "口服混悬液",
+          "每瓶100毫升",
+          "每毫升含布洛芬20毫克、对乙酰氨基酚32毫克"
+        ],
+        "适应症": [
+          "用于1岁至12岁儿童因普通感冒或流行性感冒引起的发热",
+          "缓解轻至中度疼痛（头痛、咽痛、牙痛）"
+        ],
+        "年龄分段剂量": [
+          {
+            "1-3岁": "每次2.5毫升，必要时每8小时一次"
+          },
+          {
+            "4-6岁": "每次5毫升，必要时每8小时一次"
+          },
+          {
+            "7-9岁": "每次7.5毫升，必要时每8小时一次"
+          },
+          {
+            "10-12岁": "每次10毫升，必要时每8小时一次"
+          }
+        ],
+        "剂量上限": [
+          "24小时内不超过4次",
+          "1-3岁每日不超过10毫升",
+          "10-12岁每日不超过40毫升"
+        ],
+        "禁忌": [
+          "对布洛芬、对乙酰氨基酚或任一辅料过敏者禁用",
+          "严重肝肾功能不全者禁用",
+          "活动性消化道溃疡患儿禁用"
+        ],
+        "相互作用": [
+          "不得与其他含对乙酰氨基酚的复方制剂同用",
+          "避免与其他非甾体抗炎药合用",
+          "与抗凝药合用需咨询医师"
+        ],
+        "辅料": [
+          "山梨醇",
+          "甘油",
+          "樱桃香精",
+          "纯化水",
+          "（v1.0曾含人工着色剂日落黄，v1.1删除）"
+        ],
+        "不良反应": [
+          "偶见恶心、食欲下降",
+          "罕见皮疹，出现应停药就医"
+        ],
+        "储存条件": [
+          "密封，不超过25摄氏度保存",
+          "开封后3个月内使用"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "苏婉宁",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "苏主任",
+        "临床研究牵头人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": [
+          "虚构的儿科临床药理学家",
+          "清江医科大学附属儿童医院（虚构）临床药理科主任"
+        ],
+        "履历要点": [
+          "主持童安舒儿童剂量桥接研究",
+          "在虚构期刊《儿科临床药理通讯》发表退热药合理使用综述",
+          "参与v1.1修订说明书中1-3岁剂量下调的风险评估"
+        ],
+        "观点主题": [
+          "强调按年龄与体重双重核对剂量",
+          "强调家长用药教育中避免重复给药",
+          "主张低月龄患儿退热用药需更加保守"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "临港生物医药产业园",
+      "short_name": "临港园区",
+      "english_name": "Lingang Bio-pharmaceutical Industrial Park",
+      "legal_name": "",
+      "aliases": [
+        "清江市临港生物医药产业园"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地理位置": [
+          "位于虚构的清江市临港新区，毗邻清江港货运码头",
+          "园区占地约200公顷，分生产区、研发区、检验区三大功能区"
+        ],
+        "园区职能": [
+          "云和制药生产基地所在地，童安舒全部批次在此灌装",
+          "园区设有第三方检验中心，承担药品放行检验",
+          "设儿童用药安全性监测协作点，与清江医科大学附属儿童医院建立数据共享机制"
+        ],
+        "发展沿革": [
+          "2016年建园，2019年云和制药入驻",
+          "2022年建成儿童制剂专用车间并通过GMP符合性检查"
+        ],
+        "相关事件线索": [
+          "2024年6月童安舒获得批准文号",
+          "2025年3月1日v1.1修订生效后园区检验中心配合开展辅料变更放行检验"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "api",
+      "canonical_name": "童安舒用药查询接口",
+      "short_name": "",
+      "english_name": "TonganShu Dosage Query API",
+      "legal_name": "",
+      "aliases": [
+        "/api/v1/dosage"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "端点": [
+          "GET /api/v1/dosage?age={月龄}&weight={kg}：返回推荐单次剂量与频次",
+          "GET /api/v1/notices：返回儿童用药注意事项文本列表"
+        ],
+        "错误语义": [
+          "400：参数缺失或月龄不在1-12岁范围内",
+          "404：无匹配年龄分段",
+          "429：查询频率超限",
+          "503：剂量数据库维护中"
+        ],
+        "响应要点": [
+          "返回字段含单次剂量毫升数、24小时最大次数、禁忌提示文本",
+          "响应附声明：接口结果不构成用药建议"
+        ],
+        "运维约定": [
+          "服务状态页以xlsx对照表数据为准",
+          "每月查询配额与可用性目标由服务协议约定"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "布洛芬每毫升含量",
+      "value": 20,
+      "unit": "毫克/毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "对乙酰氨基酚每毫升含量",
+      "value": 32,
+      "unit": "毫克/毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "每瓶容量",
+      "value": 100,
+      "unit": "毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "1-3岁单次剂量",
+      "value": 2.5,
+      "unit": "毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "4-6岁单次剂量",
+      "value": 5,
+      "unit": "毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "7-9岁单次剂量",
+      "value": 7.5,
+      "unit": "毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "10-12岁单次剂量",
+      "value": 10,
+      "unit": "毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "24小时最大给药次数",
+      "value": 4,
+      "unit": "次",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "两次给药最小间隔",
+      "value": 8,
+      "unit": "小时",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "1-3岁每日剂量上限",
+      "value": 10,
+      "unit": "毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "10-12岁每日剂量上限",
+      "value": 40,
+      "unit": "毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "适用年龄下限",
+      "value": 1,
+      "unit": "岁",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "适用年龄上限",
+      "value": 12,
+      "unit": "岁",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "开封后使用期限",
+      "value": 3,
+      "unit": "个月",
+      "source_doc": "d3-007",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "有效期",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "v1.1修订生效日期",
+      "value": "2025-03-01",
+      "unit": "",
+      "source_doc": "d3-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "v1.0批准日期",
+      "value": "2024-06-15",
+      "unit": "",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "退热起效时间中位数",
+      "value": 45,
+      "unit": "分钟",
+      "source_doc": "d3-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "退热持续时长中位数",
+      "value": 6,
+      "unit": "小时",
+      "source_doc": "d3-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "临床试验入组人数",
+      "value": 480,
+      "unit": "例",
+      "source_doc": "d3-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "不良反应发生率",
+      "value": 2.9,
+      "unit": "%",
+      "source_doc": "d3-009",
+      "derived_from": "(14 / 480) * 100 = 2.9%"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "体温平均下降幅度",
+      "value": 1.4,
+      "unit": "摄氏度",
+      "source_doc": "d3-009",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "山梨醇每毫升含量",
+      "value": 150,
+      "unit": "毫克/毫升",
+      "source_doc": "d3-006",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "童安舒用药查询接口",
+      "predicate": "接口可用性目标",
+      "value": 99.5,
+      "unit": "%",
+      "source_doc": "d3-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "童安舒用药查询接口",
+      "predicate": "平均响应时间",
+      "value": 120,
+      "unit": "毫秒",
+      "source_doc": "d3-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "童安舒用药查询接口",
+      "predicate": "每月查询上限",
+      "value": 50000,
+      "unit": "次",
+      "source_doc": "d3-010",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "1-3岁单次布洛芬摄入量",
+      "value": 50,
+      "unit": "毫克",
+      "source_doc": "d3-010",
+      "derived_from": "2.5 * 20 = 50"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "1-3岁单次对乙酰氨基酚摄入量",
+      "value": 80,
+      "unit": "毫克",
+      "source_doc": "d3-010",
+      "derived_from": "2.5 * 32 = 80"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "10-12岁单次布洛芬摄入量",
+      "value": 200,
+      "unit": "毫克",
+      "source_doc": "d3-010",
+      "derived_from": "10 * 20 = 200"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "10-12岁单次对乙酰氨基酚摄入量",
+      "value": 320,
+      "unit": "毫克",
+      "source_doc": "d3-010",
+      "derived_from": "10 * 32 = 320"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "每瓶含布洛芬总量",
+      "value": 2000,
+      "unit": "毫克",
+      "source_doc": "d3-010",
+      "derived_from": "100 * 20 = 2000"
+    },
+    {
+      "fact_id": "F32",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "每瓶含对乙酰氨基酚总量",
+      "value": 3200,
+      "unit": "毫克",
+      "source_doc": "d3-010",
+      "derived_from": "100 * 32 = 3200"
+    },
+    {
+      "fact_id": "F33",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "v1.1临床试验新增低月龄随访人数",
+      "value": 96,
+      "unit": "例",
+      "source_doc": "d3-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "临港生物医药产业园",
+      "predicate": "园区占地面积",
+      "value": 200,
+      "unit": "公顷",
+      "source_doc": "d3-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "v1.0中1-3岁单次剂量（已废止）",
+      "value": 3,
+      "unit": "毫升",
+      "source_doc": "d3-008",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "布洛芬氨酚口服混悬液",
+      "predicate": "v1.0中1-3岁每日剂量上限（已废止）",
+      "value": 12,
+      "unit": "毫升",
+      "source_doc": "d3-008",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "1-3岁单次剂量",
+      "old_value": "每次3.0毫升",
+      "new_value": "每次2.5毫升"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "1-3岁每日剂量上限",
+      "old_value": "每日不超过12毫升",
+      "new_value": "每日不超过10毫升"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "辅料配方",
+      "old_value": "含人工着色剂日落黄",
+      "new_value": "删除日落黄，改为无着色剂配方"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v1.1",
+      "field": "儿童用药注意事项",
+      "old_value": "未单列脱水患儿注意事项",
+      "new_value": "新增：脱水或持续呕吐患儿应在医师指导下使用"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d3-006",
+      "format": "pdf",
+      "version": "v1.1",
+      "role": "drug_insertion_main"
+    },
+    {
+      "doc_id": "d3-007",
+      "format": "pdf",
+      "version": "v1.1",
+      "role": "patient_supplement"
+    },
+    {
+      "doc_id": "d3-008",
+      "format": "docx",
+      "version": "v1.1",
+      "role": "revision_summary"
+    },
+    {
+      "doc_id": "d3-009",
+      "format": "md",
+      "version": "v1.0",
+      "role": "clinical_study_old"
+    },
+    {
+      "doc_id": "d3-010",
+      "format": "xlsx",
+      "version": "v1.1",
+      "role": "dosage_reference_table"
+    }
+  ]
+}

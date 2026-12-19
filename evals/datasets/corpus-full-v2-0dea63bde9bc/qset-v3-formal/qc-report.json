@@ -1,0 +1,424 @@
+{
+  "report_type": "v3-p5-qc-report",
+  "generated_at": "2026-12-18T03:08:01.299860+00:00",
+  "schema_version": "v3-formal",
+  "files": [
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t1.jsonl",
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t2.jsonl",
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl",
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t4.jsonl",
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t5.jsonl",
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t6.jsonl",
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t7.jsonl",
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t8.jsonl",
+    "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t9.jsonl"
+  ],
+  "total_records": 200,
+  "quota": {
+    "T1": 32,
+    "T2": 28,
+    "T3": 40,
+    "T4": 22,
+    "T5": 20,
+    "T6": 18,
+    "T7": 16,
+    "T8": 14,
+    "T9": 10
+  },
+  "summary": {
+    "errors": 0,
+    "warnings": 15,
+    "warnings_reviewed": 15,
+    "warnings_unreviewed": 0,
+    "issues_by_rule": {
+      "answer_overlap_high": 15
+    },
+    "strict_ok": true
+  },
+  "semantic_gates": {
+    "T1": {
+      "total": 32,
+      "passed": 32,
+      "failed_ids": [],
+      "rules": [
+        "t1_scope_ambiguous"
+      ]
+    },
+    "T2": {
+      "total": 28,
+      "passed": 28,
+      "failed_ids": [],
+      "rules": [
+        "t2_keyword_overlap"
+      ]
+    },
+    "T3": {
+      "total": 40,
+      "passed": 40,
+      "failed_ids": [],
+      "rules": [
+        "t3_cross_evidence"
+      ]
+    },
+    "T5": {
+      "total": 20,
+      "passed": 20,
+      "failed_ids": [],
+      "rules": [
+        "t5_attribute_soup",
+        "t5_multi_fact"
+      ]
+    },
+    "T6": {
+      "total": 18,
+      "passed": 18,
+      "failed_ids": [],
+      "rules": [
+        "t6_history_dependency",
+        "t6_history_leak"
+      ]
+    },
+    "T7": {
+      "total": 16,
+      "passed": 16,
+      "failed_ids": [],
+      "rules": [
+        "t7_expected_refusal",
+        "t7_reason_too_short",
+        "t7_negative_recheck",
+        "t7_missing_near_miss_review",
+        "t7_invalid_near_miss_review"
+      ]
+    },
+    "T8": {
+      "total": 14,
+      "passed": 14,
+      "failed_ids": [],
+      "rules": [
+        "t8_target_lock",
+        "t8_distractor_unrelated"
+      ]
+    },
+    "T9": {
+      "total": 10,
+      "passed": 10,
+      "failed_ids": [],
+      "rules": [
+        "t9_version_pair"
+      ]
+    },
+    "answer_leak": {
+      "checked_tasks": [
+        "T2",
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "checked_records": 106,
+      "errors": 0,
+      "warnings": 15,
+      "max_3gram_coverage": 0.556,
+      "max_cjk_lcs": 11,
+      "thresholds": {
+        "3gram_error": 0.6,
+        "3gram_warn": 0.5,
+        "lcs_error": 12,
+        "lcs_warn": 10
+      }
+    }
+  },
+  "evidence_closure": {
+    "key_facts_total": 484,
+    "key_facts_required": 481,
+    "key_facts_with_derivation": 64,
+    "key_facts_supported": 484,
+    "key_fact_support_rate": 1.0,
+    "required_key_facts_answer_covered": 481,
+    "required_key_fact_answer_coverage_rate": 1.0,
+    "bidirectional_coverage_consistent": true,
+    "deprecated_field_residue": 0,
+    "cross_chunk_claims_in_knowledge": 46,
+    "cross_chunk_claims_used": [
+      "d1-042-c021",
+      "d4-011-c005"
+    ]
+  },
+  "warnings_review": [
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d1-0003",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.21（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d2-0007",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.37（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d2-0010",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.26（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d3-0015",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.16（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d4-0016",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.22（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d5-0024",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.51（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d6-0026",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.23（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d6-0029",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.44（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d6-0030",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.28（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d7-0032",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.52（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d7-0033",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.36（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d7-0035",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.30（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t3-d8-0037",
+      "where": "question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.42（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t6-d8-0015",
+      "where": "question",
+      "message": "T6 题干与 expected_answer 重合偏高：3-gram 覆盖 0.54（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：T6 题干仅复述提问对象的属性/时间限定或主题描述，与 expected_answer 共享的是问题本身必须携带的实体/属性词（LCS≤11），未泄露答案数值/结论，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "record_id": "v3-t6-d8-0016",
+      "where": "question",
+      "message": "T6 题干与 expected_answer 重合偏高：3-gram 覆盖 0.56（WARN 0.5），中文 LCS 8（WARN 10），建议人工复核",
+      "reviewed": true,
+      "conclusion": "已复核：T6 题干仅复述提问对象的属性/时间限定或主题描述，与 expected_answer 共享的是问题本身必须携带的实体/属性词（LCS≤11），未泄露答案数值/结论，保留。"
+    }
+  ],
+  "duplication_summary": {
+    "questions": 200,
+    "near_duplicate_questions_error": 0,
+    "near_duplicate_questions_warn": 0,
+    "duplicate_answers_error": 0,
+    "duplicate_answers_warn": 0,
+    "gold_reuse_error_docs": 0,
+    "gold_reuse_warn_docs": 9,
+    "template_trigram_repetition_rate": 0.2863,
+    "template_trigram_ok": true,
+    "template_prefix_distinct": 173,
+    "template_prefix_max_share": 0.025,
+    "template_prefix_ok": true,
+    "errors_total": 0,
+    "warnings_total": 9,
+    "warnings_reviewed": 9,
+    "warnings_unreviewed": 0,
+    "template_diversity_ok": true
+  },
+  "issues": [
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:3 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.21（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d1-0003",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:7 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.37（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d2-0007",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:10 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.26（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d2-0010",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:15 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.16（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d3-0015",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:16 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.22（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d4-0016",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:24 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.51（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d5-0024",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:26 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.23（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d6-0026",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:29 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.44（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d6-0029",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:30 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.28（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d6-0030",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:32 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.52（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d7-0032",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:33 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.36（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d7-0033",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:35 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.30（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d7-0035",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t3.jsonl:37 question",
+      "message": "T3 题干与 expected_answer 重合偏高：3-gram 覆盖 0.42（WARN 0.5），中文 LCS 10（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t3-d8-0037",
+      "reviewed": true,
+      "conclusion": "已复核：重合来自题干中必须出现的跨文档实体/条款名/指标名，以及 expected_answer 中用于说明来源的同一实体/指标称谓（LCS≤11，3-gram<0.6）；题干未给出最终数值/结论/推导结果，不构成答案泄漏，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t6.jsonl:15 question",
+      "message": "T6 题干与 expected_answer 重合偏高：3-gram 覆盖 0.54（WARN 0.5），中文 LCS 11（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t6-d8-0015",
+      "reviewed": true,
+      "conclusion": "已复核：T6 题干仅复述提问对象的属性/时间限定或主题描述，与 expected_answer 共享的是问题本身必须携带的实体/属性词（LCS≤11），未泄露答案数值/结论，保留。"
+    },
+    {
+      "rule": "answer_overlap_high",
+      "where": "evals/datasets/corpus-full-v2-0dea63bde9bc/qset-v3-formal/t6.jsonl:16 question",
+      "message": "T6 题干与 expected_answer 重合偏高：3-gram 覆盖 0.56（WARN 0.5），中文 LCS 8（WARN 10），建议人工复核",
+      "severity": "WARN",
+      "record_id": "v3-t6-d8-0016",
+      "reviewed": true,
+      "conclusion": "已复核：T6 题干仅复述提问对象的属性/时间限定或主题描述，与 expected_answer 共享的是问题本身必须携带的实体/属性词（LCS≤11），未泄露答案数值/结论，保留。"
+    }
+  ]
+}

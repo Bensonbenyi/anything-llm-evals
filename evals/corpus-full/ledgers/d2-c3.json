@@ -1,0 +1,555 @@
+{
+  "cluster_id": "D2-c3",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "澜仓智运装备有限公司",
+      "short_name": "澜仓装备",
+      "english_name": "Lancang Intelligent Logistics Equipment Co., Ltd.",
+      "legal_name": "澜仓智运装备有限公司",
+      "aliases": [
+        "采购方",
+        "需方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91330106MACQ-LC01X9",
+        "住所": "浙江省杭州市滨江区澜仓路18号",
+        "法定代表人": "周慕杭",
+        "业务定位": "智能仓储整体解决方案采购方，经营华东区域第三方仓储园区",
+        "签约立场": "设备采购方（需方）",
+        "联系人": "采购部总监 顾一帆"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "峻储重工科技有限公司",
+      "short_name": "峻储重工",
+      "english_name": "Junchu Heavy Technology Co., Ltd.",
+      "legal_name": "峻储重工科技有限公司",
+      "aliases": [
+        "供货方",
+        "供方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91320594MACJ-JC02X7",
+        "住所": "江苏省苏州市相城区峻储产业园9号",
+        "法定代表人": "林叙苏",
+        "业务定位": "智能仓储设备研发制造企业，主营堆垛机、输送线与仓储调度系统",
+        "签约立场": "设备供货方（供方）",
+        "联系人": "销售副总 韩知遥"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "TC-800型智能堆垛机",
+      "short_name": "TC-800",
+      "english_name": "TC-800 Smart Stacker Crane",
+      "legal_name": "",
+      "aliases": [
+        "TC-800",
+        "堆垛机主机",
+        "型号TC-800"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "核心组成": "立柱总成、行走机构、货叉机构、电控柜、安全光幕",
+        "技术要点": "巷道式高层货架存取、双深位货叉、变频行走、断电自锁制动",
+        "质保要点": "整机质保与核心部件（电控柜、伺服电机）分级质保",
+        "验收要点": "空载试运行、额定载荷试验、连续作业节拍测试、安全联锁测试",
+        "违约情形": "逾期交付、验收不合格整改逾期、质保期内重复故障"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "work",
+      "canonical_name": "《智能仓储设备采购与供货合同》",
+      "short_name": "采购供货合同",
+      "english_name": "Intelligent Warehouse Equipment Purchase and Supply Contract",
+      "legal_name": "",
+      "aliases": [
+        "合同编号LC-JC-2023-041",
+        "2024版合同"
+      ],
+      "version": "2024",
+      "attributes": {
+        "旧版版本": "2023版（合同编号LC-JC-2023-041，签署于2023-09-15）",
+        "新版版本": "2024版（修订重签，签署于2024-03-20）",
+        "章节结构": "鉴于条款、设备清单与技术标准、价款与支付、交付与验收、质保与售后、违约责任、争议解决、附则",
+        "验收流程要点": "到货开箱核验→安装调试→空载试运行→载荷验收→连续72小时节拍考核→签署验收单",
+        "违约金结构": "逾期交付按日违约金、验收整改逾期按日违约金、根本违约解约赔偿",
+        "争议解决": "先协商后提交苏州仲裁委员会仲裁"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "澜仓华东一号智能仓",
+      "short_name": "华东一号仓",
+      "english_name": "Lancang East China No.1 Smart Warehouse",
+      "legal_name": "",
+      "aliases": [
+        "安装地点",
+        "项目现场"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "位置": "浙江省嘉兴市南湖区智慧物流园内",
+        "仓内配置": "12条巷道、高位货架约2.4万个货位、TC-800堆垛机8台",
+        "投产目标": "2024年6月底前完成全部设备验收并投产"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "person",
+      "canonical_name": "陆亦舟",
+      "short_name": "陆工",
+      "english_name": "Lu Yizhou",
+      "legal_name": "",
+      "aliases": [
+        "峻储重工项目总工程师",
+        "技术负责人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "峻储重工科技科技有限公司项目交付部总工程师",
+        "职责": "负责TC-800型堆垛机的交付、调试与验收技术文件签署",
+        "谈判角色": "两版合同技术附件（验收标准、质保清单）的主要起草人",
+        "引语主题": "验收节拍标准调整的技术依据、质保分级的原因说明"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "采购数量",
+      "value": 8,
+      "unit": "台",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "单价",
+      "value": 460000,
+      "unit": "元/台",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "合同设备总价",
+      "value": 3680000,
+      "unit": "元",
+      "source_doc": "d2-011",
+      "derived_from": "8 * 460000 = 3680000"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "额定起升高度",
+      "value": 13.5,
+      "unit": "米",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "额定载荷",
+      "value": 800,
+      "unit": "千克",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "2023版验收节拍要求",
+      "value": 55,
+      "unit": "托盘/小时",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "2024版验收节拍要求",
+      "value": 60,
+      "unit": "托盘/小时",
+      "source_doc": "d2-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "2024版节拍要求增幅",
+      "value": 9.1,
+      "unit": "%",
+      "source_doc": "d2-012",
+      "derived_from": "(60 - 55) / 55 * 100 = 9.1%"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "2023版整机质保期",
+      "value": 12,
+      "unit": "个月",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "2024版整机质保期",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d2-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "2024版核心部件质保期",
+      "value": 36,
+      "unit": "个月",
+      "source_doc": "d2-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "2024版整机质保期较2023版延长",
+      "value": 12,
+      "unit": "个月",
+      "source_doc": "d2-012",
+      "derived_from": "24 - 12 = 12"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "2024版核心部件质保期较2023版延长",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d2-012",
+      "derived_from": "36 - 12 = 24"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "预付款比例",
+      "value": 30,
+      "unit": "%",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "预付款金额",
+      "value": 1104000,
+      "unit": "元",
+      "source_doc": "d2-011",
+      "derived_from": "3680000 * 30% = 1104000"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "到货款比例",
+      "value": 40,
+      "unit": "%",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "到货款金额",
+      "value": 1472000,
+      "unit": "元",
+      "source_doc": "d2-011",
+      "derived_from": "3680000 * 40% = 1472000"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "验收款比例",
+      "value": 25,
+      "unit": "%",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "验收款金额",
+      "value": 920000,
+      "unit": "元",
+      "source_doc": "d2-011",
+      "derived_from": "3680000 * 25% = 920000"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "质保金比例",
+      "value": 5,
+      "unit": "%",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "质保金金额",
+      "value": 184000,
+      "unit": "元",
+      "source_doc": "d2-011",
+      "derived_from": "3680000 * 5% = 184000"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "付款比例合计校验",
+      "value": 100,
+      "unit": "%",
+      "source_doc": "d2-011",
+      "derived_from": "30% + 40% + 25% + 5% = 100%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "2023版逾期交付日违约金率",
+      "value": 0.05,
+      "unit": "%/日",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "2024版逾期交付日违约金率",
+      "value": 0.08,
+      "unit": "%/日",
+      "source_doc": "d2-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "逾期交付30天违约金金额（2024版）",
+      "value": 88320,
+      "unit": "元",
+      "source_doc": "d2-012",
+      "derived_from": "3680000 * 0.08% * 30 = 88320"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "违约金上限比例",
+      "value": 10,
+      "unit": "%",
+      "source_doc": "d2-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "违约金上限金额",
+      "value": 368000,
+      "unit": "元",
+      "source_doc": "d2-012",
+      "derived_from": "3680000 * 10% = 368000"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "2023版合同签署日",
+      "value": "2023-09-15",
+      "unit": "",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "2023版约定首批交付截止日",
+      "value": "2024-01-31",
+      "unit": "",
+      "source_doc": "d2-011",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "2024版合同签署日",
+      "value": "2024-03-20",
+      "unit": "",
+      "source_doc": "d2-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "2024版约定首批交付截止日",
+      "value": "2024-04-30",
+      "unit": "",
+      "source_doc": "d2-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "2024版全部设备安装调试完成截止日",
+      "value": "2024-06-15",
+      "unit": "",
+      "source_doc": "d2-012",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "澜仓华东一号智能仓",
+      "predicate": "巷道数量",
+      "value": 12,
+      "unit": "条",
+      "source_doc": "d2-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "澜仓华东一号智能仓",
+      "predicate": "高位货架货位数量",
+      "value": 24000,
+      "unit": "个",
+      "source_doc": "d2-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "澜仓华东一号智能仓",
+      "predicate": "配置堆垛机数量",
+      "value": 8,
+      "unit": "台",
+      "source_doc": "d2-014",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "首批交付实际完成日",
+      "value": "2024-05-12",
+      "unit": "",
+      "source_doc": "d2-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "首批交付逾期天数",
+      "value": 12,
+      "unit": "天",
+      "source_doc": "d2-015",
+      "derived_from": "(2024-05-12 - 2024-04-30) = 12天"
+    },
+    {
+      "fact_id": "F38",
+      "subject": "《智能仓储设备采购与供货合同》",
+      "predicate": "首批交付违约金金额",
+      "value": 35328,
+      "unit": "元",
+      "source_doc": "d2-015",
+      "derived_from": "3680000 * 0.08% * 12 = 35328"
+    },
+    {
+      "fact_id": "F39",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "首批交付验收节拍实测值",
+      "value": 62,
+      "unit": "托盘/小时",
+      "source_doc": "d2-015",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F40",
+      "subject": "TC-800型智能堆垛机",
+      "predicate": "首批验收节拍超出2024版要求幅度",
+      "value": 3.3,
+      "unit": "%",
+      "source_doc": "d2-015",
+      "derived_from": "(62 - 60) / 60 * 100 = 3.3%"
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "2023",
+      "new_version": "2024",
+      "field": "验收节拍标准",
+      "old_value": "55托盘/小时",
+      "new_value": "60托盘/小时"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "2023",
+      "new_version": "2024",
+      "field": "整机质保期",
+      "old_value": "自验收合格起12个月",
+      "new_value": "自验收合格起24个月，核心部件（电控柜、伺服电机）36个月"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "2023",
+      "new_version": "2024",
+      "field": "逾期交付日违约金率",
+      "old_value": "合同设备总价的0.05%/日",
+      "new_value": "合同设备总价的0.08%/日，上限为总价10%"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "2023",
+      "new_version": "2024",
+      "field": "交付进度条款",
+      "old_value": "首批4台于2024-01-31前交付，其余2024-03-31前交付",
+      "new_value": "首批4台于2024-04-30前交付，其余4台于2024-06-15前完成安装调试"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d2-011",
+      "format": "pdf",
+      "version": "2023",
+      "role": "contract_original"
+    },
+    {
+      "doc_id": "d2-012",
+      "format": "pdf",
+      "version": "2024",
+      "role": "contract_revised"
+    },
+    {
+      "doc_id": "d2-013",
+      "format": "docx",
+      "version": "2024",
+      "role": "amendment_memo"
+    },
+    {
+      "doc_id": "d2-014",
+      "format": "docx",
+      "version": "2024",
+      "role": "acceptance_report"
+    },
+    {
+      "doc_id": "d2-015",
+      "format": "docx",
+      "version": "2024",
+      "role": "breach_settlement_note"
+    }
+  ]
+}

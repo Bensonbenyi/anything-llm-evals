@@ -1,0 +1,554 @@
+{
+  "cluster_id": "D4-c6",
+  "domain": "D4",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "熹微大学向量计算实验室",
+      "short_name": "熹微实验室",
+      "english_name": "Xiwei Vector Computing Laboratory",
+      "legal_name": "",
+      "aliases": [
+        "xwvc-lab"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "简介": "隶属熹微大学计算机学院的虚构研究机构，专注高维向量检索的压缩与量化",
+        "研究脉络": [
+          "2019年起研究乘积量化失真控制",
+          "2022年转向残差量化与码本自适应",
+          "本论文为该方向第三篇系统性成果"
+        ],
+        "实验平台": "自建8卡GPU集群，索引构建与检索评测均在本地集群完成",
+        "论文署名": "第一作者陆嘉望，通讯作者谢蕴秋，第二作者霍砚辞",
+        "经费来源": "虚构校级重点项目'高维向量低比特表征'（编号XW-VEC-2024-07）"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "陆嘉望",
+      "short_name": "",
+      "english_name": "Jiawang Lu",
+      "legal_name": "",
+      "aliases": [
+        "J. Lu"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "第一作者，熹微大学向量计算实验室博士四年级",
+        "分工": "量化方法设计、主实验与消融实验实现",
+        "背景小传": "本科信息与计算科学，硕士期间研究近似最近邻搜索的误差边界",
+        "联系方式": "jiawang.lu@xiwei-univ.example"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "谢蕴秋",
+      "short_name": "",
+      "english_name": "Yunqiu Xie",
+      "legal_name": "",
+      "aliases": [
+        "Y. Xie"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "通讯作者，熹微大学向量计算实验室副教授",
+        "分工": "研究设计、码本自适应理论推导与论文统稿",
+        "背景小传": "长期从事向量压缩编码与检索系统，主持两项虚构省部级课题",
+        "联系方式": "yunqiu.xie@xiwei-univ.example"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "霍砚辞",
+      "short_name": "",
+      "english_name": "Yanci Huo",
+      "legal_name": "",
+      "aliases": [
+        "Y. Huo"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "第二作者，实验室研究工程师",
+        "分工": "评测管线搭建、延迟基准测量与数据集卡片撰写",
+        "背景小传": "曾任检索系统工程负责人，擅长大规模索引构建与在线服务压测",
+        "联系方式": "yanci.huo@xiwei-univ.example"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "峦枢网页向量检索基准",
+      "short_name": "峦枢基准",
+      "english_name": "Luanshu Web Vector Retrieval Benchmark",
+      "legal_name": "",
+      "aliases": [
+        "luanshu-bench",
+        "峦枢评测集"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "构成": "网页段落向量库（768维）、检索查询集、相关性判定标签三部分",
+        "标注协议": "每条查询由3名标注员判定相关段落，多数决形成金标",
+        "划分": [
+          "训练码本用向量池",
+          "验证查询",
+          "测试查询"
+        ],
+        "许可": "仅限学术评测使用，禁止用于训练商业检索服务",
+        "数据卡文档": "d4-029 详述构成、采集与统计"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "熵栎：向量索引残差量化与自适应码本压缩方法",
+      "short_name": "熵栎方法",
+      "english_name": "Shangli: Residual Quantization with Adaptive Codebooks for Vector Index Compression",
+      "legal_name": "",
+      "aliases": [
+        "熵栎",
+        "shangli",
+        "熵栎方法v1.0"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "核心思想": "对编码器输出向量做残差两级量化，码本比特数按簇规模自适应分配",
+        "模块组成": [
+          "残差两级量化器",
+          "自适应比特分配模块",
+          "轻量重排序精化阶段"
+        ],
+        "消融结构": [
+          "去残差两级量化（退化为单级）",
+          "去自适应比特分配（固定8比特）",
+          "去重排序精化"
+        ],
+        "对比基线": [
+          "FP32全精度索引",
+          "SQ8标量量化",
+          "PQ乘积量化",
+          "OPQ优化乘积量化"
+        ],
+        "论文结构": "摘要、引言、方法、实验设置、主结果、消融、延迟分析、结论、附录复算表"
+      }
+    },
+    {
+      "entity_id": "E7",
+      "kind": "product",
+      "canonical_name": "峦枢-V128稠密编码器",
+      "short_name": "峦枢编码器",
+      "english_name": "Luanshu-V128 Dense Encoder",
+      "legal_name": "",
+      "aliases": [
+        "luanshu-v128"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "用途": "为峦枢基准生成768维稠密向量，作为全部压缩方法的统一输入",
+        "训练方式": "对比学习，双塔结构，训练数据与评测查询严格隔离",
+        "输出规格": "768维浮点向量，L2归一化",
+        "在本研究中的角色": "所有基线与熵栎方法共用同一编码器以保证公平对比"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "向量库规模",
+      "value": 8000000,
+      "unit": "条",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "向量维度",
+      "value": 768,
+      "unit": "维",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "码本训练用向量池规模",
+      "value": 2000000,
+      "unit": "条",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "测试查询数量",
+      "value": 10000,
+      "unit": "条",
+      "source_doc": "d4-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "验证查询数量",
+      "value": 5000,
+      "unit": "条",
+      "source_doc": "d4-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "每查询标注员人数",
+      "value": 3,
+      "unit": "人",
+      "source_doc": "d4-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "FP32全精度索引内存占用",
+      "value": 24576,
+      "unit": "MB",
+      "source_doc": "d4-026",
+      "derived_from": "8000000 * 768 * 4 bytes = 24576000000 bytes = 24576 MB"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "FP32索引Recall@10",
+      "value": 0.912,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "FP32索引nDCG@10",
+      "value": 0.873,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "FP32索引MRR",
+      "value": 0.841,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "FP32索引单查询延迟",
+      "value": 8.6,
+      "unit": "ms",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "SQ8索引内存占用",
+      "value": 6144,
+      "unit": "MB",
+      "source_doc": "d4-026",
+      "derived_from": "24576 / 4 = 6144 MB"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "SQ8索引Recall@10",
+      "value": 0.905,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "SQ8压缩比",
+      "value": 4.0,
+      "unit": "倍",
+      "source_doc": "d4-026",
+      "derived_from": "24576 / 6144 = 4.0"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "PQ索引（m=32，每子空间8比特）内存占用",
+      "value": 256,
+      "unit": "MB",
+      "source_doc": "d4-026",
+      "derived_from": "8000000 * 32 bytes = 256000000 bytes = 256 MB"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "PQ索引Recall@10",
+      "value": 0.881,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "PQ索引nDCG@10",
+      "value": 0.841,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "PQ索引MRR",
+      "value": 0.81,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "PQ压缩比",
+      "value": 96.0,
+      "unit": "倍",
+      "source_doc": "d4-026",
+      "derived_from": "24576 / 256 = 96.0"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "OPQ索引Recall@10",
+      "value": 0.893,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "OPQ索引nDCG@10",
+      "value": 0.852,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎索引每向量编码长度",
+      "value": 12,
+      "unit": "字节",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎索引内存占用",
+      "value": 96,
+      "unit": "MB",
+      "source_doc": "d4-026",
+      "derived_from": "8000000 * 12 bytes = 96000000 bytes = 96 MB"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎索引压缩比",
+      "value": 256.0,
+      "unit": "倍",
+      "source_doc": "d4-026",
+      "derived_from": "24576 / 96 = 256.0"
+    },
+    {
+      "fact_id": "F25",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎索引Recall@10",
+      "value": 0.898,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎索引nDCG@10",
+      "value": 0.86,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎索引MRR",
+      "value": 0.829,
+      "unit": "",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎索引单查询延迟",
+      "value": 4.8,
+      "unit": "ms",
+      "source_doc": "d4-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎索引单查询延迟（含重排序精化）",
+      "value": 7.4,
+      "unit": "ms",
+      "source_doc": "d4-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎含重排序Recall@10",
+      "value": 0.906,
+      "unit": "",
+      "source_doc": "d4-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎含重排序nDCG@10",
+      "value": 0.871,
+      "unit": "",
+      "source_doc": "d4-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "熵栎含重排序MRR",
+      "value": 0.838,
+      "unit": "",
+      "source_doc": "d4-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "熵栎方法",
+      "predicate": "相对PQ的Recall@10提升",
+      "value": 1.7,
+      "unit": "个百分点",
+      "source_doc": "d4-026",
+      "derived_from": "(0.898 - 0.881) * 100 = 1.7 个百分点"
+    },
+    {
+      "fact_id": "F34",
+      "subject": "熵栎方法",
+      "predicate": "相对SQ8的内存节省比例",
+      "value": 98.44,
+      "unit": "%",
+      "source_doc": "d4-026",
+      "derived_from": "(6144 - 96) / 6144 * 100 = 98.44%"
+    },
+    {
+      "fact_id": "F35",
+      "subject": "熵栎方法",
+      "predicate": "含重排序相对PQ的Recall@10提升",
+      "value": 2.5,
+      "unit": "个百分点",
+      "source_doc": "d4-027",
+      "derived_from": "(0.906 - 0.881) * 100 = 2.5 个百分点"
+    },
+    {
+      "fact_id": "F36",
+      "subject": "熵栎方法",
+      "predicate": "消融：去残差两级量化后Recall@10",
+      "value": 0.885,
+      "unit": "",
+      "source_doc": "d4-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "熵栎方法",
+      "predicate": "消融：去自适应比特分配后Recall@10",
+      "value": 0.89,
+      "unit": "",
+      "source_doc": "d4-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "熵栎方法",
+      "predicate": "消融：去重排序精化后nDCG@10下降",
+      "value": 1.1,
+      "unit": "个百分点",
+      "source_doc": "d4-027",
+      "derived_from": "(0.871 - 0.860) * 100 = 1.1 个百分点"
+    },
+    {
+      "fact_id": "F39",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "SQ8索引单查询延迟",
+      "value": 6.9,
+      "unit": "ms",
+      "source_doc": "d4-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F40",
+      "subject": "峦枢网页向量检索基准",
+      "predicate": "PQ索引单查询延迟",
+      "value": 5.2,
+      "unit": "ms",
+      "source_doc": "d4-027",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d4-026",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "main_research_paper"
+    },
+    {
+      "doc_id": "d4-027",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "experimental_appendix"
+    },
+    {
+      "doc_id": "d4-028",
+      "format": "md",
+      "version": "v1.0",
+      "role": "reproducibility_guide"
+    },
+    {
+      "doc_id": "d4-029",
+      "format": "md",
+      "version": "v1.0",
+      "role": "dataset_card"
+    },
+    {
+      "doc_id": "d4-030",
+      "format": "md",
+      "version": "v1.0",
+      "role": "technical_report"
+    }
+  ]
+}

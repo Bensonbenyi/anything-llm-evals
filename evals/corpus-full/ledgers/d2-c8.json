@@ -1,0 +1,483 @@
+{
+  "cluster_id": "D2-c8",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "栖梧文创（上海）有限公司",
+      "short_name": "栖梧文创",
+      "english_name": "Qiwu Cultural Creative (Shanghai) Co., Ltd.",
+      "legal_name": "栖梧文创（上海）有限公司",
+      "aliases": [
+        "联名发起方",
+        "IP授权方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91310000MA1KQW77XN",
+        "住所": "上海市静安区昌平路680号创艺大厦12层",
+        "法定代表人": "顾晚舟",
+        "业务板块": [
+          "原创IP设计授权",
+          "文创产品开发",
+          "品牌联名运营"
+        ],
+        "核心IP": [
+          "栖梧飞鸟系列",
+          "梧桐四季系列",
+          "纸鸢航行系列"
+        ],
+        "合同中角色": "联名合作发起方、IP授权方、宣传物料终审方"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "鲸屿咖啡（杭州）有限公司",
+      "short_name": "鲸屿咖啡",
+      "english_name": "Jingyu Coffee (Hangzhou) Co., Ltd.",
+      "legal_name": "鲸屿咖啡（杭州）有限公司",
+      "aliases": [
+        "联名落地方",
+        "生产销售方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "统一社会信用代码": "91330106MA2GYT93KB",
+        "住所": "杭州市西湖区龙井路88号鲸屿滨江园区A座5层",
+        "法定代表人": "沈聿白",
+        "业务板块": [
+          "连锁咖啡门店运营",
+          "季节限定饮品开发",
+          "周边商品零售"
+        ],
+        "门店规模": "华东地区直营门店86家",
+        "合同中角色": "联名产品生产销售方、门店陈列执行方、销售数据报送方"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "鲸屿×栖梧联名礼盒",
+      "short_name": "联名礼盒",
+      "english_name": "Jingyu x Qiwu Co-branded Gift Box",
+      "legal_name": "",
+      "aliases": [
+        "联名限定礼盒",
+        "礼盒型号JY-QW-2025"
+      ],
+      "version": "2025",
+      "attributes": {
+        "产品构成": [
+          "挂耳咖啡10包装（梧桐四季插画款）",
+          "陶瓷马克杯1只（飞鸟纹样）",
+          "纸质书签3枚",
+          "联名贴纸1套"
+        ],
+        "销售渠道": [
+          "鲸屿咖啡86家直营门店",
+          "鲸屿线上商城",
+          "栖梧官方文创店铺"
+        ],
+        "首发安排": "2025年3月1日线上线下同步首发",
+        "定价策略": "单盒建议零售价168元，门店套餐组合价199元",
+        "产能与交付": "首批生产5万盒，乙方负责仓储与物流"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "顾晚舟",
+      "short_name": "顾法务负责人",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "栖梧文创法定代表人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "栖梧文创（上海）有限公司法定代表人、品牌法务与商务总监",
+        "合同中角色": "甲方签约代表、宣传物料终审签字人、终止事项联络人",
+        "小传": "执业律师出身，主导栖梧文创历次IP授权与联名谈判，主张对宣传口径实行分级审批",
+        "引语主题": [
+          "联名品牌资产保护",
+          "审批时限与创作自由的平衡",
+          "违约情形的分级处置"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "沈聿白",
+      "short_name": "沈联营负责人",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "鲸屿咖啡法定代表人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "鲸屿咖啡（杭州）有限公司法定代表人、联名业务负责人",
+        "合同中角色": "乙方签约代表、销售数据报送责任人、月度对席会议召集人",
+        "小传": "连锁零售运营背景，主张联名产品快速铺货与门店体验优先，负责86家门店的陈列与库存调度",
+        "引语主题": [
+          "门店执行标准统一",
+          "销售数据的真实性承诺",
+          "提前终止时的库存处置"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "联名视觉标识规范手册（2025版）",
+      "short_name": "视觉规范手册",
+      "english_name": "Co-branding Visual Identity Guidelines (2025)",
+      "legal_name": "",
+      "aliases": [
+        "VI手册",
+        "联名VI规范"
+      ],
+      "version": "2025",
+      "attributes": {
+        "内容要点": [
+          "双标并列规则与最小安全距离",
+          "联名主色：雾青绿与奶白",
+          "禁止变形、描边、单方独占使用",
+          "包装、杯具、门头三类应用场景图例"
+        ],
+        "审批等级": [
+          "A类（包装与门头）须甲方书面终审",
+          "B类（店内海报与线上素材）48小时备案制",
+          "C类（内部培训材料）乙方自审"
+        ],
+        "归属约定": "联合作品著作权由双方共有，任何一方对外许可须另一方书面同意"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "合作起始日",
+      "value": "2025-03-01",
+      "unit": "",
+      "source_doc": "d2-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "合作到期日",
+      "value": "2026-02-28",
+      "unit": "",
+      "source_doc": "d2-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "合作期限总月数",
+      "value": 12,
+      "unit": "个月",
+      "source_doc": "d2-036",
+      "derived_from": "(2025-03-01 至 2026-02-28) = 12个月"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "栖梧文创销售额分成比例",
+      "value": 55,
+      "unit": "%",
+      "source_doc": "d2-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "鲸屿咖啡销售额分成比例",
+      "value": 45,
+      "unit": "%",
+      "source_doc": "d2-036",
+      "derived_from": "(100 - 55) = 45%"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "乙方应付甲方IP授权保证金金额",
+      "value": 200000,
+      "unit": "元",
+      "source_doc": "d2-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "单盒建议零售价",
+      "value": 168,
+      "unit": "元",
+      "source_doc": "d2-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "门店套餐组合价",
+      "value": 199,
+      "unit": "元",
+      "source_doc": "d2-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "首批生产数量",
+      "value": 50000,
+      "unit": "盒",
+      "source_doc": "d2-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "首批生产货值（按建议零售价）",
+      "value": 8400000,
+      "unit": "元",
+      "source_doc": "d2-038",
+      "derived_from": "50000 * 168 = 8400000"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "联合市场推广预算总额",
+      "value": 800000,
+      "unit": "元",
+      "source_doc": "d2-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "推广预算甲方承担比例",
+      "value": 50,
+      "unit": "%",
+      "source_doc": "d2-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "推广预算各方承担金额",
+      "value": 400000,
+      "unit": "元",
+      "source_doc": "d2-037",
+      "derived_from": "800000 * 50% = 400000"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "A类物料终审时限",
+      "value": 5,
+      "unit": "个工作日",
+      "source_doc": "d2-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "B类物料备案时限",
+      "value": 48,
+      "unit": "小时",
+      "source_doc": "d2-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "示例季度销售额（2025年第二季度）",
+      "value": 1200000,
+      "unit": "元",
+      "source_doc": "d2-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "栖梧文创",
+      "predicate": "示例季度分成金额",
+      "value": 660000,
+      "unit": "元",
+      "source_doc": "d2-039",
+      "derived_from": "1200000 * 55% = 660000"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "鲸屿咖啡",
+      "predicate": "示例季度分成金额",
+      "value": 540000,
+      "unit": "元",
+      "source_doc": "d2-039",
+      "derived_from": "1200000 * 45% = 540000"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "逾期付款违约金日利率",
+      "value": 0.05,
+      "unit": "%",
+      "source_doc": "d2-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "逾期付款违约金上限比例",
+      "value": 15,
+      "unit": "%",
+      "source_doc": "d2-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "逾期付款违约金上限天数",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d2-039",
+      "derived_from": "15% / 0.05% = 30天"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "鲸屿咖啡",
+      "predicate": "示例逾期应付金额单日违约金（以400000元为基数）",
+      "value": 200,
+      "unit": "元/日",
+      "source_doc": "d2-039",
+      "derived_from": "400000 * 0.05% = 200"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "鲸屿咖啡",
+      "predicate": "示例逾期违约金上限金额（以400000元为基数）",
+      "value": 60000,
+      "unit": "元",
+      "source_doc": "d2-039",
+      "derived_from": "400000 * 15% = 60000"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "提前终止通知提前期",
+      "value": 60,
+      "unit": "天",
+      "source_doc": "d2-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "季度销售数据报送截止日（每季度结束后）",
+      "value": 15,
+      "unit": "日",
+      "source_doc": "d2-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "鲸屿咖啡",
+      "predicate": "华东直营门店数量",
+      "value": 86,
+      "unit": "家",
+      "source_doc": "d2-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "示例月度门店动销目标",
+      "value": 8000,
+      "unit": "盒",
+      "source_doc": "d2-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "示例合作期内总动销目标",
+      "value": 96000,
+      "unit": "盒",
+      "source_doc": "d2-038",
+      "derived_from": "8000 * 12 = 96000"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "联名视觉标识规范手册（2025版）",
+      "predicate": "最小安全距离（以联名主标高度为基准）",
+      "value": 0.25,
+      "unit": "倍标高",
+      "source_doc": "d2-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "联名视觉标识规范手册（2025版）",
+      "predicate": "A类物料年度终审批次上限",
+      "value": 24,
+      "unit": "批",
+      "source_doc": "d2-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "合作协议签署日",
+      "value": "2025-01-20",
+      "unit": "",
+      "source_doc": "d2-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "鲸屿×栖梧联名礼盒",
+      "predicate": "保证金退还时限（合作期满且无违约后）",
+      "value": 30,
+      "unit": "个工作日",
+      "source_doc": "d2-036",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d2-036",
+      "format": "pdf",
+      "version": "2025",
+      "role": "co_branding_agreement"
+    },
+    {
+      "doc_id": "d2-037",
+      "format": "pdf",
+      "version": "2025",
+      "role": "marketing_approval_annex"
+    },
+    {
+      "doc_id": "d2-038",
+      "format": "docx",
+      "version": "2025",
+      "role": "term_and_settlement_memo"
+    },
+    {
+      "doc_id": "d2-039",
+      "format": "docx",
+      "version": "2025",
+      "role": "termination_and_penalty_guide"
+    },
+    {
+      "doc_id": "d2-040",
+      "format": "md",
+      "version": "2025",
+      "role": "compliance_faq"
+    }
+  ]
+}

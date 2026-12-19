@@ -1,0 +1,415 @@
+{
+  "cluster_id": "D5-c7",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "work",
+      "canonical_name": "《第七码头》",
+      "short_name": "第七码头",
+      "english_name": "The Seventh Pier",
+      "legal_name": "",
+      "aliases": [
+        "第七码头（v1.0）"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "体裁": "悬疑中篇小说，单卷本",
+        "叙事视角": "第一人称限知视角，叙述者为纪晏舟",
+        "章节结构": "共九章加尾声，按'七天调查+尾声'排布",
+        "核心谜题": "商肆街七号仓库的深夜灯火与二十年前码头旧案的关联",
+        "关键意象": "退潮后的第七根系船柱、未寄出的信、锈蚀的铜钥匙",
+        "时间跨度": "主线七天（2024-10-12至2024-10-18），倒叙回溯二十年"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "纪晏舟",
+      "short_name": "阿舟",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "纪先生",
+        "旧档整理员"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "年龄": "34岁",
+        "职业": "澜屿市档案馆旧档整理员",
+        "小传": "幼年随外祖在码头长大，因一次落水事故对水域心存执念；因整理旧档案卷宗而卷入旧案",
+        "性格要点": "谨慎、记性极好、习惯把线索写在便签上随身携带",
+        "章节行动梗概": "第一至二章接手卷宗；第三至五章走访七号仓库与老船工；第六至八章比对信件与潮汐记录；第九章揭穿真相；尾声离港"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "阮棠",
+      "short_name": "棠姐",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "阮老板"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "年龄": "41岁",
+        "职业": "商肆街旧货铺'拾贝行'店主",
+        "小传": "码头旧案失踪船工的遗孤，二十年来独自收存与旧案相关的物件，是纪晏舟最重要的线索提供者",
+        "性格要点": "外冷内热、说话留半句、对仓库灯光异常敏感",
+        "章节行动梗概": "第二章首次出场；第四章交出铜钥匙；第七章坦白信件来历；第九章与纪晏舟对质真相"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "封鹤年",
+      "short_name": "封老",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "封船工",
+        "老封"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "年龄": "68岁",
+        "职业": "退休轮机工",
+        "小传": "旧案当晚唯一的在场目击者之一，因恐惧沉默二十年，是案件的关键证人",
+        "性格要点": "寡言、抽旱烟、只肯在退潮时开口说话",
+        "章节行动梗概": "第三章被寻访拒绝开口；第五章在第七根系船柱旁回忆当晚；第八章补全关键细节"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "康白露",
+      "short_name": "白露",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "康记者"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "年龄": "29岁",
+        "职业": "澜屿市《晚潮报》社会版记者",
+        "小传": "主动接近纪晏舟要求合作调查，动机存疑，承担叙事中的'不可靠同盟'功能",
+        "性格要点": "敏锐、好胜、随身带录音笔",
+        "章节行动梗概": "第二章介入；第四章与阮棠冲突；第六章披露报道背景；第九章动机揭晓"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "place",
+      "canonical_name": "澜屿市第七码头",
+      "short_name": "第七码头",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "七号码头",
+        "老码头"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "地理位置": "澜屿市西岸商肆街尽头，废弃货运码头",
+        "关键地标": [
+          "七号仓库",
+          "第七根系船柱",
+          "退潮滩涂",
+          "旧调度室"
+        ],
+        "场景功能": "旧案发生地与全书主线调查现场",
+        "氛围设定": "常年海雾、铁锈味、退潮后露出的暗滩"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《第七码头》",
+      "predicate": "章节数（含尾声）",
+      "value": 10,
+      "unit": "章",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《第七码头》",
+      "predicate": "全书字数",
+      "value": 62000,
+      "unit": "字",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《第七码头》",
+      "predicate": "主线调查天数",
+      "value": 7,
+      "unit": "天",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《第七码头》",
+      "predicate": "故事开始日期",
+      "value": "2024-10-12",
+      "unit": "",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《第七码头》",
+      "predicate": "主线结束日期",
+      "value": "2024-10-18",
+      "unit": "",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "纪晏舟",
+      "predicate": "年龄",
+      "value": 34,
+      "unit": "岁",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "阮棠",
+      "predicate": "年龄",
+      "value": 41,
+      "unit": "岁",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "封鹤年",
+      "predicate": "年龄",
+      "value": 68,
+      "unit": "岁",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "康白露",
+      "predicate": "年龄",
+      "value": 29,
+      "unit": "岁",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《第七码头》",
+      "predicate": "旧案发生日期",
+      "value": "2004-09-07",
+      "unit": "",
+      "source_doc": "d5-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《第七码头》",
+      "predicate": "旧案距今间隔",
+      "value": 20,
+      "unit": "年",
+      "source_doc": "d5-033",
+      "derived_from": "2024 - 2004 = 20"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "澜屿市第七码头",
+      "predicate": "系船柱总数",
+      "value": 14,
+      "unit": "根",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "澜屿市第七码头",
+      "predicate": "关键系船柱编号",
+      "value": 7,
+      "unit": "号",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《第七码头》",
+      "predicate": "旧案失踪船工人数",
+      "value": 2,
+      "unit": "人",
+      "source_doc": "d5-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《第七码头》",
+      "predicate": "封鹤年开口证言次数",
+      "value": 2,
+      "unit": "次",
+      "source_doc": "d5-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《第七码头》",
+      "predicate": "未寄出信件数量",
+      "value": 3,
+      "unit": "封",
+      "source_doc": "d5-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《第七码头》",
+      "predicate": "纪晏舟记录便签总数",
+      "value": 57,
+      "unit": "张",
+      "source_doc": "d5-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《第七码头》",
+      "predicate": "便签中指向仓库的条数",
+      "value": 19,
+      "unit": "张",
+      "source_doc": "d5-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《第七码头》",
+      "predicate": "指向仓库的便签占比",
+      "value": 33.3,
+      "unit": "%",
+      "source_doc": "d5-032",
+      "derived_from": "19 / 57 * 100 = 33.3%"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《第七码头》",
+      "predicate": "退潮时刻首次出现章节序号",
+      "value": 3,
+      "unit": "章",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "澜屿市第七码头",
+      "predicate": "七号仓库建成年份",
+      "value": 1962,
+      "unit": "年",
+      "source_doc": "d5-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "澜屿市第七码头",
+      "predicate": "仓库废弃年数",
+      "value": 18,
+      "unit": "年",
+      "source_doc": "d5-033",
+      "derived_from": "2024 - 2006 = 18"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《第七码头》",
+      "predicate": "阮棠收存旧物年数",
+      "value": 20,
+      "unit": "年",
+      "source_doc": "d5-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "康白露",
+      "predicate": "从业年数",
+      "value": 6,
+      "unit": "年",
+      "source_doc": "d5-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "康白露",
+      "predicate": "旧案相关报道发出日期",
+      "value": "2024-10-16",
+      "unit": "",
+      "source_doc": "d5-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "《第七码头》",
+      "predicate": "尾声距主线结束间隔",
+      "value": 1,
+      "unit": "天",
+      "source_doc": "d5-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《第七码头》",
+      "predicate": "封鹤年两次证言间隔天数",
+      "value": 4,
+      "unit": "天",
+      "source_doc": "d5-034",
+      "derived_from": "16 - 12 = 4"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《第七码头》",
+      "predicate": "铜钥匙齿数",
+      "value": 5,
+      "unit": "齿",
+      "source_doc": "d5-032",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d5-031",
+      "format": "md",
+      "version": "v1.0",
+      "role": "novel_full_text"
+    },
+    {
+      "doc_id": "d5-032",
+      "format": "md",
+      "version": "v1.0",
+      "role": "clue_index_appendix"
+    },
+    {
+      "doc_id": "d5-033",
+      "format": "md",
+      "version": "v1.0",
+      "role": "timeline_chronicle"
+    },
+    {
+      "doc_id": "d5-034",
+      "format": "md",
+      "version": "v1.0",
+      "role": "character_dossier"
+    },
+    {
+      "doc_id": "d5-035",
+      "format": "md",
+      "version": "v1.0",
+      "role": "critical_review_essay"
+    }
+  ]
+}

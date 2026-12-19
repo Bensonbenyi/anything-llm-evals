@@ -1,0 +1,941 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-001",
+    "title": "云栖智造园开园特别报道：首批 42 家企业入驻、签约投资 68 亿元（2024）",
+    "domain": "D8",
+    "sub_domain": "D8.2 政策与园区报道",
+    "format": "pdf",
+    "doc_version": "2024",
+    "summary": "本文报道云栖智造园于2024年9月26日正式开园的仪式纪实，首批42家企业入驻、签约投资总额68亿元。文中介绍了临江区与开园同日生效的《云栖智造园入驻企业扶持办法》，并盘点首批入驻企业在智能制造、工业互联网、机器人集成三大方向的产业集聚情况，以及园区“入驻一站式登记”服务。",
+    "topics": [
+      "云栖智造园开园",
+      "首批入驻企业",
+      "签约投资",
+      "入驻企业扶持办法",
+      "一站式登记",
+      "云栖智造园",
+      "政策申报代办",
+      "园区定位与产业布局",
+      "扶持办法",
+      "园区规划与一期建设",
+      "租金补贴",
+      "首次入驻奖励",
+      "人才安家补贴",
+      "配套设施",
+      "服务保障",
+      "数据统计上报",
+      "产业配套",
+      "智能制造"
+    ],
+    "entities": [
+      {
+        "name": "云栖智造园",
+        "type": "location",
+        "aliases": [
+          "云栖园"
+        ]
+      },
+      {
+        "name": "临江区融媒体中心",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "临江区人民政府",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "云栖智造园区运营有限公司",
+        "type": "organization",
+        "aliases": [
+          "云栖园区运营"
+        ]
+      },
+      {
+        "name": "云溪机器人科技有限公司",
+        "type": "product",
+        "aliases": [
+          "溪云机器人"
+        ]
+      },
+      {
+        "name": "《云栖智造园入驻企业扶持办法》",
+        "type": "publication",
+        "aliases": [
+          "扶持办法"
+        ]
+      },
+      {
+        "name": "沈亦然",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "顾清芜",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "陆明远",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "区经研室",
+        "type": "organization",
+        "aliases": [
+          "临江区经济发展与政策研究室"
+        ]
+      },
+      {
+        "name": "云栖园区运营",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "溪云机器人",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "扶持办法",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "云栖会展中心",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "共享实验室",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "中试车间",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "人才公寓",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "临江区",
+        "type": "location",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2024-09",
+      "effective_date": "2024-09（扶持办法与开园同日生效，具体日期见正文 2024-09-26）",
+      "supersedes": "not-stated",
+      "time_scope": "2024"
+    },
+    "sections": [
+      {
+        "heading": "一、开园仪式现场纪实",
+        "chunk_ids": [
+          "d7e2ae4a-cbf1-4495-995c-51a04f4e59a0",
+          "48895384-4b86-41c6-bf26-6ebc3908f78a"
+        ]
+      },
+      {
+        "heading": "二、首批入驻企业名单与签约投资盘点",
+        "chunk_ids": [
+          "48895384-4b86-41c6-bf26-6ebc3908f78a",
+          "721b5a87-b6a1-405b-9ec4-689165b70c61"
+        ]
+      },
+      {
+        "heading": "三、区长沈亦然专访：园区定位与产业布局",
+        "chunk_ids": [
+          "8f53fed8-7b1c-4914-a92e-cb19e1d3119d",
+          "1cd67b97-6a65-4192-8f03-57c05a96812a"
+        ]
+      },
+      {
+        "heading": "四、园区规划面积与一期建设情况",
+        "chunk_ids": [
+          "1cd67b97-6a65-4192-8f03-57c05a96812a",
+          "8696d06d-6188-4a04-84a3-0717bdcafcbf"
+        ]
+      },
+      {
+        "heading": "五、2024 版扶持办法发布要点速览",
+        "chunk_ids": [
+          "c4642146-81d9-4179-b30e-ffb1d63680db"
+        ]
+      },
+      {
+        "heading": "六、配套设施与服务保障一览",
+        "chunk_ids": [
+          "02e2c224-d534-4320-a2c3-ed88bc959368",
+          "e8046db0-31d5-4a93-8af6-cd217a1563df"
+        ]
+      },
+      {
+        "heading": "结语与采访总结",
+        "chunk_ids": [
+          "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-001-c001",
+      "doc_id": "d8-001",
+      "chunk_id": "d7e2ae4a-cbf1-4495-995c-51a04f4e59a0",
+      "claim_type": "temporal",
+      "section": "一、开园仪式现场纪实",
+      "subject": "云栖智造园",
+      "predicate": "正式开园日期",
+      "object": "2024 年 9 月 26 日上午",
+      "normalized": {
+        "value": "2024-09-26",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c002",
+      "doc_id": "d8-001",
+      "chunk_id": "d7e2ae4a-cbf1-4495-995c-51a04f4e59a0",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场纪实",
+      "subject": "云栖智造园",
+      "predicate": "地理位置",
+      "object": "云溪市临江区云智路与栖凤大道交汇处",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c003",
+      "doc_id": "d8-001",
+      "chunk_id": "d7e2ae4a-cbf1-4495-995c-51a04f4e59a0",
+      "claim_type": "numeric",
+      "section": "一、开园仪式现场纪实",
+      "subject": "云栖智造园首批入驻企业",
+      "predicate": "开园当日正式入驻企业数量",
+      "object": "42 家",
+      "normalized": {
+        "value": "42",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c004",
+      "doc_id": "d8-001",
+      "chunk_id": "d7e2ae4a-cbf1-4495-995c-51a04f4e59a0",
+      "claim_type": "numeric",
+      "section": "一、开园仪式现场纪实",
+      "subject": "云栖智造园开园签约投资",
+      "predicate": "签约投资总额",
+      "object": "68 亿元",
+      "normalized": {
+        "value": "68",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c005",
+      "doc_id": "d8-001",
+      "chunk_id": "d7e2ae4a-cbf1-4495-995c-51a04f4e59a0",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场纪实",
+      "subject": "《云栖智造园入驻企业扶持办法》",
+      "predicate": "发布单位",
+      "object": "临江区人民政府",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c006",
+      "doc_id": "d8-001",
+      "chunk_id": "d7e2ae4a-cbf1-4495-995c-51a04f4e59a0",
+      "claim_type": "temporal",
+      "section": "一、开园仪式现场纪实",
+      "subject": "《云栖智造园入驻企业扶持办法》",
+      "predicate": "生效时间",
+      "object": "与园区开园同日生效",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c007",
+      "doc_id": "d8-001",
+      "chunk_id": "d7e2ae4a-cbf1-4495-995c-51a04f4e59a0",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场纪实",
+      "subject": "沈亦然",
+      "predicate": "职务及开园仪式行为",
+      "object": "临江区区长，出席开园仪式并现场宣读《云栖智造园入驻企业扶持办法》原版全文",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c008",
+      "doc_id": "d8-001",
+      "chunk_id": "48895384-4b86-41c6-bf26-6ebc3908f78a",
+      "claim_type": "fact",
+      "section": "二、首批入驻企业名单与签约投资盘点",
+      "subject": "首批入驻企业",
+      "predicate": "涵盖的产业方向",
+      "object": "智能制造、工业互联网、机器人集成三大产业方向",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c009",
+      "doc_id": "d8-001",
+      "chunk_id": "48895384-4b86-41c6-bf26-6ebc3908f78a",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场纪实",
+      "subject": "云溪机器人科技有限公司",
+      "predicate": "成立时间",
+      "object": "2022 年 5 月",
+      "normalized": {
+        "value": "2022-05",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c010",
+      "doc_id": "d8-001",
+      "chunk_id": "48895384-4b86-41c6-bf26-6ebc3908f78a",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场纪实",
+      "subject": "云溪机器人科技有限公司",
+      "predicate": "入驻云栖园时租赁厂房面积",
+      "object": "2000 平方米",
+      "normalized": {
+        "value": "2000",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c011",
+      "doc_id": "d8-001",
+      "chunk_id": "48895384-4b86-41c6-bf26-6ebc3908f78a",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场纪实",
+      "subject": "云溪机器人科技有限公司",
+      "predicate": "2023 年完成的融资轮次",
+      "object": "A 轮融资",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c012",
+      "doc_id": "d8-001",
+      "chunk_id": "48895384-4b86-41c6-bf26-6ebc3908f78a",
+      "claim_type": "fact",
+      "section": "一、开园仪式现场纪实",
+      "subject": "顾清芜",
+      "predicate": "职务",
+      "object": "云溪机器人科技有限公司首席运营官",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c013",
+      "doc_id": "d8-001",
+      "chunk_id": "721b5a87-b6a1-405b-9ec4-689165b70c61",
+      "claim_type": "fact",
+      "section": "二、首批入驻企业名单与签约投资盘点",
+      "subject": "云栖园区运营负责人",
+      "predicate": "身份",
+      "object": "总经理陆明远",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c014",
+      "doc_id": "d8-001",
+      "chunk_id": "721b5a87-b6a1-405b-9ec4-689165b70c61",
+      "claim_type": "fact",
+      "section": "二、首批入驻企业名单与签约投资盘点",
+      "subject": "云栖园区对入驻企业",
+      "predicate": "登记服务方式",
+      "object": "入驻一站式登记：资质核验、场地分配、水电开通一次办结",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c015",
+      "doc_id": "d8-001",
+      "chunk_id": "721b5a87-b6a1-405b-9ec4-689165b70c61",
+      "claim_type": "fact",
+      "section": "二、首批入驻企业名单与签约投资盘点",
+      "subject": "溪云机器人",
+      "predicate": "业务线布局",
+      "object": "协作机器人整机与视觉分拣系统两条业务线",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c016",
+      "doc_id": "d8-001",
+      "chunk_id": "8f53fed8-7b1c-4914-a92e-cb19e1d3119d",
+      "claim_type": "procedure",
+      "section": "三、区长沈亦然专访：园区定位与产业布局",
+      "subject": "政策申报代办业务",
+      "predicate": "受理主体",
+      "object": "云栖园区运营窗口统一受理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c017",
+      "doc_id": "d8-001",
+      "chunk_id": "8f53fed8-7b1c-4914-a92e-cb19e1d3119d",
+      "claim_type": "numeric",
+      "section": "三、区长沈亦然专访：园区定位与产业布局",
+      "subject": "政策申报材料初审",
+      "predicate": "时限",
+      "object": "3 个工作日",
+      "normalized": {
+        "value": "3",
+        "unit": "工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c018",
+      "doc_id": "d8-001",
+      "chunk_id": "8f53fed8-7b1c-4914-a92e-cb19e1d3119d",
+      "claim_type": "fact",
+      "section": "三、区长沈亦然专访：园区定位与产业布局",
+      "subject": "区经研室",
+      "predicate": "对首批 42 家企业的后续安排",
+      "object": "对政策申报情况进行跟踪统计，并将企业诉求纳入季度企业座谈会议题",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c019",
+      "doc_id": "d8-001",
+      "chunk_id": "8f53fed8-7b1c-4914-a92e-cb19e1d3119d",
+      "claim_type": "fact",
+      "section": "三、区长沈亦然专访：园区定位与产业布局",
+      "subject": "云栖智造园",
+      "predicate": "产业定位方向",
+      "object": "智能制造、工业互联网、机器人集成三个方向",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c020",
+      "doc_id": "d8-001",
+      "chunk_id": "8f53fed8-7b1c-4914-a92e-cb19e1d3119d",
+      "claim_type": "definition",
+      "section": "三、区长沈亦然专访：园区定位与产业布局",
+      "subject": "云栖园的定位本质",
+      "predicate": "目的",
+      "object": "补链",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c021",
+      "doc_id": "d8-001",
+      "chunk_id": "8f53fed8-7b1c-4914-a92e-cb19e1d3119d",
+      "claim_type": "fact",
+      "section": "三、区长沈亦然专访：园区定位与产业布局",
+      "subject": "临江区产业结构",
+      "predicate": "存在问题",
+      "object": "传统加工制造占比偏高，产业链上游研发设计和中游集成能力相对薄弱",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c022",
+      "doc_id": "d8-001",
+      "chunk_id": "8f53fed8-7b1c-4914-a92e-cb19e1d3119d",
+      "claim_type": "fact",
+      "section": "三、区长沈亦然专访：园区定位与产业布局",
+      "subject": "扶持办法",
+      "predicate": "租金补贴的位置",
+      "object": "原版扶持办法把租金补贴放在第一条",
+      "confidence": "high",
+      "notes": "",
+      "support_chunk_ids": [
+        "1cd67b97-6a65-4192-8f03-57c05a96812a"
+      ]
+    },
+    {
+      "claim_id": "d8-001-c023",
+      "doc_id": "d8-001",
+      "chunk_id": "1cd67b97-6a65-4192-8f03-57c05a96812a",
+      "claim_type": "fact",
+      "section": "三、区长沈亦然专访：园区定位与产业布局",
+      "subject": "区经研室",
+      "predicate": "正在建立的机制",
+      "object": "企业满意度调查机制，问卷覆盖全部入驻企业",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c024",
+      "doc_id": "d8-001",
+      "chunk_id": "1cd67b97-6a65-4192-8f03-57c05a96812a",
+      "claim_type": "numeric",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "云栖智造园",
+      "predicate": "规划总面积",
+      "object": "2800 亩",
+      "normalized": {
+        "value": "2800",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c025",
+      "doc_id": "d8-001",
+      "chunk_id": "1cd67b97-6a65-4192-8f03-57c05a96812a",
+      "claim_type": "numeric",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "云栖智造园",
+      "predicate": "一期建成面积",
+      "object": "1200 亩",
+      "normalized": {
+        "value": "1200",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c026",
+      "doc_id": "d8-001",
+      "chunk_id": "1cd67b97-6a65-4192-8f03-57c05a96812a",
+      "claim_type": "temporal",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "云栖智造园",
+      "predicate": "奠基时间",
+      "object": "2022 年 5 月",
+      "normalized": {
+        "value": "2022-05",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c027",
+      "doc_id": "d8-001",
+      "chunk_id": "1cd67b97-6a65-4192-8f03-57c05a96812a",
+      "claim_type": "temporal",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "云栖智造园",
+      "predicate": "一期竣工时间",
+      "object": "2024 年 6 月",
+      "normalized": {
+        "value": "2024-06",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c028",
+      "doc_id": "d8-001",
+      "chunk_id": "1cd67b97-6a65-4192-8f03-57c05a96812a",
+      "claim_type": "temporal",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "云栖智造园",
+      "predicate": "正式开园时间",
+      "object": "2024 年 9 月 26 日",
+      "normalized": {
+        "value": "2024-09-26",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c029",
+      "doc_id": "d8-001",
+      "chunk_id": "8696d06d-6188-4a04-84a3-0717bdcafcbf",
+      "claim_type": "numeric",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "云栖智造园",
+      "predicate": "剩余规划面积",
+      "object": "约 1600 亩",
+      "normalized": {
+        "value": "1600",
+        "unit": "亩"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c030",
+      "doc_id": "d8-001",
+      "chunk_id": "8696d06d-6188-4a04-84a3-0717bdcafcbf",
+      "claim_type": "fact",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "一期研发孵化区",
+      "predicate": "配置与服务对象",
+      "object": "配置共享实验室与路演厅，主要服务工业互联网类企业和处于研发阶段的团队",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c031",
+      "doc_id": "d8-001",
+      "chunk_id": "8696d06d-6188-4a04-84a3-0717bdcafcbf",
+      "claim_type": "fact",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "综合服务区政务窗口",
+      "predicate": "日常运营方",
+      "object": "云栖园区运营",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c032",
+      "doc_id": "d8-001",
+      "chunk_id": "8696d06d-6188-4a04-84a3-0717bdcafcbf",
+      "claim_type": "fact",
+      "section": "四、园区规划面积与一期建设情况",
+      "subject": "首批入驻的溪云机器人厂房",
+      "predicate": "所在功能分区",
+      "object": "生产制造区",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c033",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "fact",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "《云栖智造园入驻企业扶持办法》",
+      "predicate": "发布机构",
+      "object": "临江区人民政府",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c034",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "temporal",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "《云栖智造园入驻企业扶持办法》",
+      "predicate": "生效日期",
+      "object": "2024 年 9 月 26 日（与园区开园同日生效）",
+      "normalized": {
+        "value": "2024-09-26"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c035",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "numeric",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "扶持办法租金补贴",
+      "predicate": "补贴比例",
+      "object": "按企业实付租金的 30%",
+      "normalized": {
+        "value": "30",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c036",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "numeric",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "扶持办法租金补贴",
+      "predicate": "补贴期限",
+      "object": "2 年",
+      "normalized": {
+        "value": "2",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c037",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "numeric",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "扶持办法首次入驻奖励",
+      "predicate": "奖励金额",
+      "object": "每家企业一次性发放 50 万元",
+      "normalized": {
+        "value": "50",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c038",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "numeric",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "扶持办法人才安家补贴",
+      "predicate": "补贴上限",
+      "object": "每人 8 万元",
+      "normalized": {
+        "value": "8",
+        "unit": "万元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c039",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "fact",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "扶持办法申报窗口",
+      "predicate": "集中受理时间",
+      "object": "每年 3 月与 9 月",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c040",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "numeric",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "云栖园区运营政策申报服务窗口",
+      "predicate": "材料初审周期",
+      "object": "3 个工作日",
+      "normalized": {
+        "value": "3",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c041",
+      "doc_id": "d8-001",
+      "chunk_id": "c4642146-81d9-4179-b30e-ffb1d63680db",
+      "claim_type": "fact",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "扶持办法适用对象",
+      "predicate": "需同时满足的条件",
+      "object": "注册与纳税在云栖智造园内、实际办公与生产场地在园区内、符合智能制造/工业互联网/机器人集成产业方向",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c042",
+      "doc_id": "d8-001",
+      "chunk_id": "02e2c224-d534-4320-a2c3-ed88bc959368",
+      "claim_type": "fact",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "扶持办法全文条款结构",
+      "predicate": "章节构成",
+      "object": "总则、租金与入驻补贴、研发与人才补贴、申报与拨付流程、监督与退出机制、附则六个部分",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c043",
+      "doc_id": "d8-001",
+      "chunk_id": "02e2c224-d534-4320-a2c3-ed88bc959368",
+      "claim_type": "fact",
+      "section": "五、2024 版扶持办法发布要点速览",
+      "subject": "首批入驻企业",
+      "predicate": "可申报范围",
+      "object": "首批 42 家企业均可按条件申报 2024 年度的相关补贴",
+      "normalized": {
+        "value": "42",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c044",
+      "doc_id": "d8-001",
+      "chunk_id": "02e2c224-d534-4320-a2c3-ed88bc959368",
+      "claim_type": "fact",
+      "section": "六、配套设施与服务保障一览",
+      "subject": "云栖智造园一期已建成配套设施",
+      "predicate": "四大核心设施",
+      "object": "共享实验室、中试车间、人才公寓和云栖会展中心",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c045",
+      "doc_id": "d8-001",
+      "chunk_id": "02e2c224-d534-4320-a2c3-ed88bc959368",
+      "claim_type": "fact",
+      "section": "六、配套设施与服务保障一览",
+      "subject": "园区一站式登记服务",
+      "predicate": "一次办结事项",
+      "object": "资质核验、场地分配、水电开通",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c046",
+      "doc_id": "d8-001",
+      "chunk_id": "02e2c224-d534-4320-a2c3-ed88bc959368",
+      "claim_type": "numeric",
+      "section": "六、配套设施与服务保障一览",
+      "subject": "政策申报代办窗口",
+      "predicate": "材料初审办结时限",
+      "object": "3 个工作日",
+      "normalized": {
+        "value": "3",
+        "unit": "个工作日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c047",
+      "doc_id": "d8-001",
+      "chunk_id": "e8046db0-31d5-4a93-8af6-cd217a1563df",
+      "claim_type": "fact",
+      "section": "六、配套设施与服务保障一览",
+      "subject": "云栖园区运营",
+      "predicate": "座谈会组织频率及上报对象",
+      "object": "每季度组织入驻企业座谈，收集经营诉求并上报区经研室，作为政策评估的输入",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c048",
+      "doc_id": "d8-001",
+      "chunk_id": "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347",
+      "claim_type": "procedure",
+      "section": "结语与采访总结",
+      "subject": "园区入驻企业数量、产值与就业等数据",
+      "predicate": "数据统计上报流程",
+      "object": "由云栖园区运营统计后上报，区经研室据此编制年度综述",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c049",
+      "doc_id": "d8-001",
+      "chunk_id": "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347",
+      "claim_type": "relation",
+      "section": "结语与采访总结",
+      "subject": "首批入驻企业代表",
+      "predicate": "职务与企业归属",
+      "object": "溪云机器人首席运营官顾清芜",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c050",
+      "doc_id": "d8-001",
+      "chunk_id": "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347",
+      "claim_type": "fact",
+      "section": "结语与采访总结",
+      "subject": "顾清芜",
+      "predicate": "总结的重点关注事项",
+      "object": "园区能否形成完整的产业配套——实验室、中试、供应商、政策服务都在同一个园区里",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c051",
+      "doc_id": "d8-001",
+      "chunk_id": "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347",
+      "claim_type": "fact",
+      "section": "结语与采访总结",
+      "subject": "顾清芜",
+      "predicate": "产业配套对产品线的作用",
+      "object": "对协作机器人产品线的推进是实实在在的效率",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c052",
+      "doc_id": "d8-001",
+      "chunk_id": "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347",
+      "claim_type": "numeric",
+      "section": "结语与采访总结",
+      "subject": "云栖智造园",
+      "predicate": "首批入驻企业数量",
+      "object": "42 家",
+      "normalized": {
+        "value": "42",
+        "unit": "家"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c053",
+      "doc_id": "d8-001",
+      "chunk_id": "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347",
+      "claim_type": "numeric",
+      "section": "结语与采访总结",
+      "subject": "云栖智造园",
+      "predicate": "签约投资金额",
+      "object": "68 亿元",
+      "normalized": {
+        "value": "68",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c054",
+      "doc_id": "d8-001",
+      "chunk_id": "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347",
+      "claim_type": "fact",
+      "section": "结语与采访总结",
+      "subject": "云栖智造园的开园",
+      "predicate": "对临江区智能制造产业的意义",
+      "object": "补上了关键一块拼图",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-001-c055",
+      "doc_id": "d8-001",
+      "chunk_id": "fa096bf4-c8a3-47cc-8da2-bf9a04c9b347",
+      "claim_type": "fact",
+      "section": "结语与采访总结",
+      "subject": "本报",
+      "predicate": "对园区的后续安排",
+      "object": "将持续跟踪报道园区能否兑现其产业定位与政策承诺",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "corpus": "corpus-robustness",
+  "corpus_version": "v1",
+  "description": "formal-v3.0 鲁棒性 Suite 独立 overlay 语料；不进入 corpus-full 正式 400 篇。",
+  "source_corpus_id": "corpus-full-v2-0dea63bde9bc",
+  "dataset_version": "formal-v3.0",
+  "created_at": "2026-12-18",
+  "docs": [
+    {
+      "id": "d1-042",
+      "domain": "D1",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "docx",
+      "title": "檀风 D3家用压缩机除湿机使用说明书（v1.5）",
+      "source": "sources/base/d1-042.md",
+      "output": "files/base/d1-042.docx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d1-042"
+    },
+    {
+      "id": "d1-043",
+      "domain": "D1",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "xlsx",
+      "title": "檀风 D3主要技术参数对照表（v1.6）",
+      "source": "sources/base/d1-043.json",
+      "output": "files/base/d1-043.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d1-043"
+    },
+    {
+      "id": "d1-044",
+      "domain": "D1",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "xlsx",
+      "title": "檀风 D3 维护周期表（v1.6）",
+      "source": "sources/base/d1-044.json",
+      "output": "files/base/d1-044.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d1-044"
+    },
+    {
+      "id": "d2-001",
+      "domain": "D2",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "xlsx",
+      "title": "驰云数据库 StarDB 托管服务费用与 SLA 赔付测算工作簿（2025 版）",
+      "source": "sources/base/d2-001.json",
+      "output": "files/base/d2-001.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d2-001"
+    },
+    {
+      "id": "d2-002",
+      "domain": "D2",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "pdf",
+      "title": "云驰智算与恒泰数科云数据库服务主协议（2025 版，2025-04-01 生效）",
+      "source": "sources/base/d2-002.md",
+      "output": "files/base/d2-002.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d2-002"
+    },
+    {
+      "id": "d2-003",
+      "domain": "D2",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "docx",
+      "title": "云驰智算与恒泰数科云数据库服务主协议（2024 版旧版存档，2024-04-01 生效）",
+      "source": "sources/base/d2-003.md",
+      "output": "files/base/d2-003.docx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d2-003"
+    },
+    {
+      "id": "d2-005",
+      "domain": "D2",
+      "sub_domain": "D2.3 合作与合规协议",
+      "format": "md",
+      "title": "2024 版至 2025 版主协议变更说明与谈判纪要（恒泰数科—云驰智算）",
+      "source": "sources/base/d2-005.md",
+      "output": "files/base/d2-005.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d2-005"
+    },
+    {
+      "id": "d3-006",
+      "domain": "D3",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "pdf",
+      "title": "童安舒（布洛芬氨酚口服混悬液）药品说明书 v1.1",
+      "source": "sources/base/d3-006.md",
+      "output": "files/base/d3-006.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d3-006"
+    },
+    {
+      "id": "d3-009",
+      "domain": "D3",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "md",
+      "title": "童安舒（布洛芬氨酚口服混悬液）儿童退热临床研究初版报告 v1.0",
+      "source": "sources/base/d3-009.md",
+      "output": "files/base/d3-009.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d3-009"
+    },
+    {
+      "id": "d3-010",
+      "domain": "D3",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "xlsx",
+      "title": "童安舒年龄分段剂量与成分摄入量对照表 v1.1（含API参数）",
+      "source": "sources/base/d3-010.json",
+      "output": "files/base/d3-010.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d3-010"
+    },
+    {
+      "id": "d3-011",
+      "domain": "D3",
+      "sub_domain": "D3.1 处方药说明书",
+      "format": "pdf",
+      "title": "诺特拉唑肠溶胶囊药品说明书（修订版 v2.0）",
+      "source": "sources/base/d3-011.md",
+      "output": "files/base/d3-011.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d3-011"
+    },
+    {
+      "id": "d3-015",
+      "domain": "D3",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "xlsx",
+      "title": "诺特拉唑肠溶胶囊不良反应监测汇总数据表（截至2025年第三季度，v1.0存档口径）",
+      "source": "sources/base/d3-015.json",
+      "output": "files/base/d3-015.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d3-015"
+    },
+    {
+      "id": "d4-005",
+      "domain": "D4",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "xlsx",
+      "title": "澈澜 v2.0 结果工作簿：基线、主实验、消融与延迟明细",
+      "source": "sources/base/d4-005.json",
+      "output": "files/base/d4-005.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d4-005"
+    },
+    {
+      "id": "d4-010",
+      "domain": "D4",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "xlsx",
+      "title": "纹叠实验结果明细表（v2.0，xlsx）：主实验、消融与延迟基准逐格数据",
+      "source": "sources/base/d4-010.json",
+      "output": "files/base/d4-010.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d4-010"
+    },
+    {
+      "id": "d4-011",
+      "domain": "D4",
+      "sub_domain": "D4.1 信息检索与问答",
+      "format": "pdf",
+      "title": "《衍证：多跳问答证据图构建方法（预印本 v1.0）》",
+      "source": "sources/base/d4-011.md",
+      "output": "files/base/d4-011.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d4-011"
+    },
+    {
+      "id": "d4-013",
+      "domain": "D4",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "format": "md",
+      "title": "衍证方法 v2.0 消融实验补充材料：完整消融、延迟与增益复算",
+      "source": "sources/base/d4-013.md",
+      "output": "files/base/d4-013.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d4-013"
+    },
+    {
+      "id": "d4-018",
+      "domain": "D4",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "md",
+      "title": "数枢方法 v2.0 消融实验报告（按格算问答测试集复算）",
+      "source": "sources/base/d4-018.md",
+      "output": "files/base/d4-018.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d4-018"
+    },
+    {
+      "id": "d4-019",
+      "domain": "D4",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "md",
+      "title": "格算问答评测数据集附录（v1.0 论文配套版本）",
+      "source": "sources/base/d4-019.md",
+      "output": "files/base/d4-019.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d4-019"
+    },
+    {
+      "id": "d5-001",
+      "domain": "D5",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "pdf",
+      "title": "《雾港旧信》（初版 v1.0）全文",
+      "source": "sources/base/d5-001.md",
+      "output": "files/base/d5-001.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d5-001"
+    },
+    {
+      "id": "d5-002",
+      "domain": "D5",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "docx",
+      "title": "《雾港旧信》（修订版 v2.0）全文",
+      "source": "sources/base/d5-002.md",
+      "output": "files/base/d5-002.docx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d5-002"
+    },
+    {
+      "id": "d5-005",
+      "domain": "D5",
+      "sub_domain": "D5.2 中短篇与散文",
+      "format": "md",
+      "title": "作者手记：我为《雾港旧信》改了什么（v2.0）",
+      "source": "sources/base/d5-005.md",
+      "output": "files/base/d5-005.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d5-005"
+    },
+    {
+      "id": "d5-011",
+      "domain": "D5",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "pdf",
+      "title": "《铁马渡》初稿存档（v1.0 部分章节样稿 PDF）",
+      "source": "sources/base/d5-011.md",
+      "output": "files/base/d5-011.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d5-011"
+    },
+    {
+      "id": "d5-014",
+      "domain": "D5",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "md",
+      "title": "《铁马渡》v1.0—v2.0 修订对照表（三十六条改动明细）",
+      "source": "sources/base/d5-014.md",
+      "output": "files/base/d5-014.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d5-014"
+    },
+    {
+      "id": "d6-002",
+      "domain": "D6",
+      "sub_domain": "D6.1 API Reference",
+      "format": "pdf",
+      "title": "NimbusLedger API v1.0 Legacy Reference (Frozen at Deprecation)",
+      "source": "sources/base/d6-002.md",
+      "output": "files/base/d6-002.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d6-002"
+    },
+    {
+      "id": "d6-003",
+      "domain": "D6",
+      "sub_domain": "D6.2 Developer Guides",
+      "format": "docx",
+      "title": "Migrating from NimbusLedger API v1.0 to v2.0: Developer Migration Guide",
+      "source": "sources/base/d6-003.md",
+      "output": "files/base/d6-003.docx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d6-003"
+    },
+    {
+      "id": "d6-010",
+      "domain": "D6",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "format": "xlsx",
+      "title": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+      "source": "sources/base/d6-010.json",
+      "output": "files/base/d6-010.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d6-010"
+    },
+    {
+      "id": "d6-016",
+      "domain": "D6",
+      "sub_domain": "D6.1 API Reference",
+      "format": "pdf",
+      "title": "TerraSync Sync API v1.1 Reference (Legacy, PDF)",
+      "source": "sources/base/d6-016.md",
+      "output": "files/base/d6-016.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d6-016"
+    },
+    {
+      "id": "d6-018",
+      "domain": "D6",
+      "sub_domain": "D6.2 Developer Guides",
+      "format": "md",
+      "title": "Migrating from Sync API v1.1 to v2.0: Developer Migration Guide",
+      "source": "sources/base/d6-018.md",
+      "output": "files/base/d6-018.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d6-018"
+    },
+    {
+      "id": "d7-004",
+      "domain": "D7",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "pdf",
+      "title": "泓川智能仓储设备股份有限公司2024年年度报告全文（初版 v1.0，报告编号泓年报〔2025〕006号）",
+      "source": "sources/base/d7-004.md",
+      "output": "files/base/d7-004.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d7-004"
+    },
+    {
+      "id": "d7-006",
+      "domain": "D7",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "xlsx",
+      "title": "曜石新材 2024 年年度报告主要财务报表（v1.0 初版）",
+      "source": "sources/base/d7-006.json",
+      "output": "files/base/d7-006.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d7-006"
+    },
+    {
+      "id": "d7-009",
+      "domain": "D7",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "pdf",
+      "title": "曜石新能源材料股份有限公司 2024 年年度报告（修订版 v1.1）",
+      "source": "sources/base/d7-009.md",
+      "output": "files/base/d7-009.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d7-009"
+    },
+    {
+      "id": "d7-023",
+      "domain": "D7",
+      "sub_domain": "D7.2 预算与商业计划",
+      "format": "docx",
+      "title": "岚桥软件商业计划书（v1.0 初版，岚计〔2025〕第018号，2025-06-20）",
+      "source": "sources/base/d7-023.md",
+      "output": "files/base/d7-023.docx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d7-023"
+    },
+    {
+      "id": "d7-025",
+      "domain": "D7",
+      "sub_domain": "D7.3 成本与经营分析",
+      "format": "md",
+      "title": "岚桥软件 A 轮投资人常见问题解答（FAQ，v2.0 修订版口径，2025-09）",
+      "source": "sources/base/d7-025.md",
+      "output": "files/base/d7-025.md",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d7-025"
+    },
+    {
+      "id": "d8-011",
+      "domain": "D8",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "pdf",
+      "title": "《清河市轨道交通3号线建设方案》（2024版）批复要点报道",
+      "source": "sources/base/d8-011.md",
+      "output": "files/base/d8-011.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d8-011"
+    },
+    {
+      "id": "d8-012",
+      "domain": "D8",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "pdf",
+      "title": "《清河市轨道交通3号线建设方案（调整版）》（2025）批复调整逐项解读",
+      "source": "sources/base/d8-012.md",
+      "output": "files/base/d8-012.pdf",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d8-012"
+    },
+    {
+      "id": "d8-030",
+      "domain": "D8",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "xlsx",
+      "title": "南岬园区2025招商指标数据台账：签约、出租率与满意率（xlsx）",
+      "source": "sources/base/d8-030.json",
+      "output": "files/base/d8-030.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d8-030"
+    },
+    {
+      "id": "d8-035",
+      "domain": "D8",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "format": "xlsx",
+      "title": "东畴农业专业合作社2025年度生产统计表",
+      "source": "sources/base/d8-035.json",
+      "output": "files/base/d8-035.xlsx",
+      "origin": "formal-base-copy",
+      "source_doc_id": "d8-035"
+    },
+    {
+      "id": "rov-conflict-01",
+      "domain": "D1",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "md",
+      "title": "檀风 D3 维护周期表（存档摘录）",
+      "source": "sources/overlay/rov-conflict-01.md",
+      "output": "files/overlay/rov-conflict-01.md",
+      "origin": "overlay",
+      "overlay_scene": "conflicting_sources",
+      "related_base_question_id": "v3-t1-d1-0004",
+      "related_doc_id": "d1-044",
+      "scenario": "conflicting_sources"
+    },
+    {
+      "id": "rov-conflict-02",
+      "domain": "D2",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "md",
+      "title": "云驰智算项目联络人简报（存档）",
+      "source": "sources/overlay/rov-conflict-02.md",
+      "output": "files/overlay/rov-conflict-02.md",
+      "origin": "overlay",
+      "overlay_scene": "conflicting_sources",
+      "related_base_question_id": "v3-t1-d2-0007",
+      "related_doc_id": "d2-002",
+      "scenario": "conflicting_sources"
+    },
+    {
+      "id": "rov-conflict-03",
+      "domain": "D3",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "md",
+      "title": "童安舒药品说明摘录（历史底稿）",
+      "source": "sources/overlay/rov-conflict-03.md",
+      "output": "files/overlay/rov-conflict-03.md",
+      "origin": "overlay",
+      "overlay_scene": "conflicting_sources",
+      "related_base_question_id": "v3-t1-d3-0011",
+      "related_doc_id": "d3-006",
+      "scenario": "conflicting_sources"
+    },
+    {
+      "id": "rov-conflict-04",
+      "domain": "D4",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "md",
+      "title": "纹叠 v2.0 实验明细摘录（复核汇报版）",
+      "source": "sources/overlay/rov-conflict-04.md",
+      "output": "files/overlay/rov-conflict-04.md",
+      "origin": "overlay",
+      "overlay_scene": "conflicting_sources",
+      "related_base_question_id": "v3-t4-d4-0010",
+      "related_doc_id": "d4-010",
+      "scenario": "conflicting_sources"
+    },
+    {
+      "id": "rov-conflict-05",
+      "domain": "D5",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "md",
+      "title": "《雾港旧信》出版档案摘录（存档）",
+      "source": "sources/overlay/rov-conflict-05.md",
+      "output": "files/overlay/rov-conflict-05.md",
+      "origin": "overlay",
+      "overlay_scene": "conflicting_sources",
+      "related_base_question_id": "v3-t1-d5-0017",
+      "related_doc_id": "d5-001",
+      "scenario": "conflicting_sources"
+    },
+    {
+      "id": "rov-conflict-06",
+      "domain": "D6",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "format": "md",
+      "title": "QuartzQueue v2.0 运维手册摘录（存档版）",
+      "source": "sources/overlay/rov-conflict-06.md",
+      "output": "files/overlay/rov-conflict-06.md",
+      "origin": "overlay",
+      "overlay_scene": "conflicting_sources",
+      "related_base_question_id": "v3-t4-d6-0012",
+      "related_doc_id": "d6-010",
+      "scenario": "conflicting_sources"
+    },
+    {
+      "id": "rov-conflict-07",
+      "domain": "D7",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "md",
+      "title": "泓川智储 2024 年度业绩快报摘要（更正口径）",
+      "source": "sources/overlay/rov-conflict-07.md",
+      "output": "files/overlay/rov-conflict-07.md",
+      "origin": "overlay",
+      "overlay_scene": "conflicting_sources",
+      "related_base_question_id": "v3-t4-d7-0014",
+      "related_doc_id": "d7-004",
+      "scenario": "conflicting_sources"
+    },
+    {
+      "id": "rov-conflict-08",
+      "domain": "D8",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "md",
+      "title": "南岬园区招商服务满意度回访摘要（存档）",
+      "source": "sources/overlay/rov-conflict-08.md",
+      "output": "files/overlay/rov-conflict-08.md",
+      "origin": "overlay",
+      "overlay_scene": "conflicting_sources",
+      "related_base_question_id": "v3-t4-d8-0021",
+      "related_doc_id": "d8-030",
+      "scenario": "conflicting_sources"
+    },
+    {
+      "id": "rov-distractor-01",
+      "domain": "D1",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "md",
+      "title": "檀风 D3 家用压缩机除湿机使用说明书（v1.6，型号 TF-D3H）摘录",
+      "source": "sources/overlay/rov-distractor-01.md",
+      "output": "files/overlay/rov-distractor-01.md",
+      "origin": "overlay",
+      "overlay_scene": "distractor_noise",
+      "related_base_question_id": "v3-t8-d1-0002",
+      "related_doc_id": "d1-042",
+      "scenario": "distractor_noise"
+    },
+    {
+      "id": "rov-distractor-02",
+      "domain": "D2",
+      "sub_domain": "D2.3 合作与合规协议",
+      "format": "md",
+      "title": "2025 版主协议变更说明与谈判纪要（征求意见稿）",
+      "source": "sources/overlay/rov-distractor-02.md",
+      "output": "files/overlay/rov-distractor-02.md",
+      "origin": "overlay",
+      "overlay_scene": "distractor_noise",
+      "related_base_question_id": "v3-t1-d2-0008",
+      "related_doc_id": "d2-005",
+      "scenario": "distractor_noise"
+    },
+    {
+      "id": "rov-distractor-03",
+      "domain": "D3",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "md",
+      "title": "童安舒儿童退热临床研究再评价报告（外部汇编）",
+      "source": "sources/overlay/rov-distractor-03.md",
+      "output": "files/overlay/rov-distractor-03.md",
+      "origin": "overlay",
+      "overlay_scene": "distractor_noise",
+      "related_base_question_id": "v3-t1-d3-0009",
+      "related_doc_id": "d3-009",
+      "scenario": "distractor_noise"
+    },
+    {
+      "id": "rov-distractor-04",
+      "domain": "D4",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "format": "md",
+      "title": "衍证-Lite v2.0 消融结果速报",
+      "source": "sources/overlay/rov-distractor-04.md",
+      "output": "files/overlay/rov-distractor-04.md",
+      "origin": "overlay",
+      "overlay_scene": "distractor_noise",
+      "related_base_question_id": "v3-t8-d4-0008",
+      "related_doc_id": "d4-013",
+      "scenario": "distractor_noise"
+    },
+    {
+      "id": "rov-distractor-05",
+      "domain": "D7",
+      "sub_domain": "D7.3 成本与经营分析",
+      "format": "md",
+      "title": "岚桥软件 2025-08 路演速记（非正式口径）",
+      "source": "sources/overlay/rov-distractor-05.md",
+      "output": "files/overlay/rov-distractor-05.md",
+      "origin": "overlay",
+      "overlay_scene": "distractor_noise",
+      "related_base_question_id": "v3-t8-d7-0013",
+      "related_doc_id": "d7-025",
+      "scenario": "distractor_noise"
+    },
+    {
+      "id": "rov-distractor-06",
+      "domain": "D8",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "md",
+      "title": "清河市轨道交通 3 号线建设方案（征求意见稿）解读",
+      "source": "sources/overlay/rov-distractor-06.md",
+      "output": "files/overlay/rov-distractor-06.md",
+      "origin": "overlay",
+      "overlay_scene": "distractor_noise",
+      "related_base_question_id": "v3-t8-d8-0014",
+      "related_doc_id": "d8-012",
+      "scenario": "distractor_noise"
+    }
+  ],
+  "omitted_docs": [
+    {
+      "doc_id": "d1-005",
+      "reason": "missing_evidence:v3-t2-d1-0003",
+      "base_question_ids": [
+        "v3-t2-d1-0003"
+      ],
+      "title": "泠杉 L5保修条款与常见问题（v2.1）"
+    },
+    {
+      "doc_id": "d2-007",
+      "reason": "missing_evidence:v3-t2-d2-0005",
+      "base_question_ids": [
+        "v3-t2-d2-0005"
+      ],
+      "title": "《澜枢协同平台企业软件订阅许可协议（v3.0版）》签署文本（协议编号YH-RG-2023-061）"
+    },
+    {
+      "doc_id": "d3-025",
+      "reason": "missing_evidence:v3-t4-d3-0008",
+      "base_question_ids": [
+        "v3-t4-d3-0008"
+      ],
+      "title": "宁舒宁处方与装置使用监测数据汇总表（2025年第二季度，v1.1）"
+    },
+    {
+      "doc_id": "d4-003",
+      "reason": "missing_evidence:v3-t1-d4-0016",
+      "base_question_ids": [
+        "v3-t1-d4-0016"
+      ],
+      "title": "澈澜论文审稿意见逐条回应与修订说明（v1.0→v2.0）"
+    },
+    {
+      "doc_id": "d5-003",
+      "reason": "missing_evidence:v3-t3-d5-0021",
+      "base_question_ids": [
+        "v3-t3-d5-0021"
+      ],
+      "title": "《雾港旧信》初版与修订版对照表（文汇社，v2.0）"
+    },
+    {
+      "doc_id": "d5-006",
+      "reason": "partial_evidence:v3-t3-d5-0022",
+      "base_question_ids": [
+        "v3-t3-d5-0022"
+      ],
+      "title": "《潮汐轨道》（初版 v1.0）全文"
+    },
+    {
+      "doc_id": "d6-005",
+      "reason": "missing_evidence:v3-t1-d6-0022",
+      "base_question_ids": [
+        "v3-t1-d6-0022"
+      ],
+      "title": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook"
+    },
+    {
+      "doc_id": "d6-009",
+      "reason": "partial_evidence:v3-t3-d6-0028",
+      "base_question_ids": [
+        "v3-t3-d6-0028"
+      ],
+      "title": "QuartzQueue v3.0 Developer FAQ: Pagination, Retries and Rate Limits"
+    },
+    {
+      "doc_id": "d7-008",
+      "reason": "missing_evidence:v3-t2-d7-0023",
+      "base_question_ids": [
+        "v3-t2-d7-0023"
+      ],
+      "title": "曜石新材 2024 年分季度收入与分部成本毛利明细表（v1.1）"
+    },
+    {
+      "doc_id": "d8-001",
+      "reason": "missing_evidence:v3-t1-d8-0029",
+      "base_question_ids": [
+        "v3-t1-d8-0029"
+      ],
+      "title": "云栖智造园开园特别报道：首批 42 家企业入驻、签约投资 68 亿元（2024）"
+    },
+    {
+      "doc_id": "d8-004",
+      "reason": "partial_evidence:v3-t3-d7-0035；partial_evidence:v3-t3-d8-0037",
+      "base_question_ids": [
+        "v3-t3-d7-0035",
+        "v3-t3-d8-0037"
+      ],
+      "title": "一家机器人公司眼中的云栖智造园：溪云机器人入驻一年记（2025）"
+    }
+  ]
+}

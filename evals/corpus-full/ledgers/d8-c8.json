@@ -1,0 +1,472 @@
+{
+  "cluster_id": "D8-c8",
+  "domain": "D8",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "沧屿数字经济峰会组委会",
+      "short_name": "峰会组委会",
+      "english_name": "Cangyu Digital Economy Summit Organizing Committee",
+      "legal_name": "沧屿数字经济峰会组委会（虚构活动组织机构）",
+      "aliases": [
+        "组委会",
+        "峰会主办方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职能要点": "统筹峰会筹备与执行；统一发布参会数据与签约数据；协调各分论坛承办单位；管理媒体注册与采访权限",
+        "数据发布纪律": "所有对外数据经数据工作组复核后方可发布；签约额以框架协议备案金额为准；参会人数以闸机核销数为准",
+        "联系方式": "media@cangyu-summit.example"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "place",
+      "canonical_name": "汐澜国际会展中心",
+      "short_name": "汐澜会展中心",
+      "english_name": "Xilan International Convention and Exhibition Center",
+      "legal_name": "汐澜国际会展运营管理有限公司（虚构场馆运营方）",
+      "aliases": [
+        "汐澜会展",
+        "峰会举办地"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "场馆布局": "A馆为主论坛与开幕式场地；B馆为数字经济成果展；C区8间会议室用于分论坛；室外广场设无人驾驶接驳体验区",
+        "地址": "汐澜湾新城云枢大道1号（虚构地址）",
+        "交通安排": "峰会期间开通3条临时接驳线路，运营时间为每日07:30至20:00"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "work",
+      "canonical_name": "第三届沧屿数字经济峰会",
+      "short_name": "沧屿数峰会",
+      "english_name": "The 3rd Cangyu Digital Economy Summit",
+      "legal_name": "",
+      "aliases": [
+        "CYDES-2025",
+        "本届峰会"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "主题": "数实融合·智汇沧屿",
+        "举办时间": "2025-10-16至2025-10-18，会期3天",
+        "议程结构": "开幕式与主论坛1场；分论坛6场（数据要素、智能制造、数字文旅、低空经济、跨境数贸、数字人才）；成果展1场；闭幕发布会1场",
+        "成果要点": "集中签约项目、发布数字经济发展白皮书、公布人才政策清单"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "温叙白",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "组委会新闻发言人",
+        "峰会发言人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "沧屿数字经济峰会组委会新闻发言人，曾任汐澜湾新城管委会宣传部门负责人，连续三届承担峰会数据发布工作",
+        "引语主题": "签约项目质量重于数量；数据口径统一说明；下一届峰会的筹备方向",
+        "关键引语": "“本届峰会的每一笔签约额都可追溯到已备案的框架协议编号。”"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "company",
+      "canonical_name": "穹极数智科技有限公司",
+      "short_name": "穹极数智",
+      "english_name": "Qiongji Digital Intelligence Technology Co., Ltd.",
+      "legal_name": "穹极数智科技有限公司（虚构企业）",
+      "aliases": [
+        "签约企业代表"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "业务板块": "工业互联网平台、数据流通服务、智能算力调度",
+        "峰会动作": "作为最大签约方签署智能制造平台落地项目；参展B馆明星展位；在低空经济分论坛发表演讲",
+        "发言人观点": "数据要素分论坛提出企业数据资产入表试点建议"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "《沧屿数字经济发展白皮书（2025）》",
+      "short_name": "白皮书",
+      "english_name": "Cangyu Digital Economy Development White Paper 2025",
+      "legal_name": "",
+      "aliases": [
+        "峰会白皮书"
+      ],
+      "version": "2025",
+      "attributes": {
+        "发布场合": "2025-10-18闭幕发布会发布",
+        "章节结构": "一、总体规模与增速；二、数据要素市场建设进展；三、重点产业链数字化水平评估；四、人才供需分析；五、下一年度展望",
+        "编写说明": "由峰会组委会联合汐澜湾新城管委会政策研究团队编写，数据基期为2024年度"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "举办日期",
+      "value": "2025-10-16",
+      "unit": "",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "闭幕日期",
+      "value": "2025-10-18",
+      "unit": "",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "会期天数",
+      "value": 3,
+      "unit": "天",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "参会总人数",
+      "value": 8600,
+      "unit": "人",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "线上参会观看人次",
+      "value": 1520000,
+      "unit": "人次",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "集中签约项目数",
+      "value": 42,
+      "unit": "个",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "集中签约总额",
+      "value": 218.6,
+      "unit": "亿元",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "分论坛场数",
+      "value": 6,
+      "unit": "场",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "参展企业数",
+      "value": 168,
+      "unit": "家",
+      "source_doc": "d8-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "媒体注册人数",
+      "value": 210,
+      "unit": "人",
+      "source_doc": "d8-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "志愿者人数",
+      "value": 320,
+      "unit": "人",
+      "source_doc": "d8-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "穹极数智科技有限公司",
+      "predicate": "签约项目金额",
+      "value": 36.5,
+      "unit": "亿元",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "穹极数智科技有限公司",
+      "predicate": "签约额占峰会集中签约总额比例",
+      "value": 16.7,
+      "unit": "%",
+      "source_doc": "d8-036",
+      "derived_from": "36.5 / 218.6 * 100 = 16.7%"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "第二届峰会签约总额（对比基期）",
+      "value": 176.2,
+      "unit": "亿元",
+      "source_doc": "d8-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "签约总额同比增长率",
+      "value": 24.1,
+      "unit": "%",
+      "source_doc": "d8-038",
+      "derived_from": "(218.6 - 176.2) / 176.2 * 100 = 24.1%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "第二届峰会参会人数（对比基期）",
+      "value": 7100,
+      "unit": "人",
+      "source_doc": "d8-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "参会人数同比增长率",
+      "value": 21.1,
+      "unit": "%",
+      "source_doc": "d8-038",
+      "derived_from": "(8600 - 7100) / 7100 * 100 = 21.1%"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "制造业相关签约项目数",
+      "value": 18,
+      "unit": "个",
+      "source_doc": "d8-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "制造业签约项目占签约项目总数比例",
+      "value": 42.9,
+      "unit": "%",
+      "source_doc": "d8-038",
+      "derived_from": "18 / 42 * 100 = 42.9%"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "参会者满意度调查回收问卷数",
+      "value": 2450,
+      "unit": "份",
+      "source_doc": "d8-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "参会者总体满意率",
+      "value": 94.6,
+      "unit": "%",
+      "source_doc": "d8-039",
+      "derived_from": "2318 / 2450 * 100 = 94.6%"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "满意问卷份数",
+      "value": 2318,
+      "unit": "份",
+      "source_doc": "d8-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "会务交通不满意率",
+      "value": 4.2,
+      "unit": "%",
+      "source_doc": "d8-039",
+      "derived_from": "103 / 2450 * 100 = 4.2%"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "汐澜国际会展中心",
+      "predicate": "峰会期间临时接驳线路数",
+      "value": 3,
+      "unit": "条",
+      "source_doc": "d8-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "汐澜国际会展中心",
+      "predicate": "B馆参展面积",
+      "value": 22000,
+      "unit": "平方米",
+      "source_doc": "d8-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "汐澜国际会展中心",
+      "predicate": "分论坛会议室数",
+      "value": 8,
+      "unit": "间",
+      "source_doc": "d8-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "《沧屿数字经济发展白皮书（2025）》",
+      "predicate": "发布日期",
+      "value": "2025-10-18",
+      "unit": "",
+      "source_doc": "d8-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《沧屿数字经济发展白皮书（2025）》",
+      "predicate": "沧屿2024年数字经济核心产业产值",
+      "value": 486,
+      "unit": "亿元",
+      "source_doc": "d8-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《沧屿数字经济发展白皮书（2025）》",
+      "predicate": "2024年数字经济核心产业产值同比增长率",
+      "value": 12.8,
+      "unit": "%",
+      "source_doc": "d8-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《沧屿数字经济发展白皮书（2025）》",
+      "predicate": "白皮书章节章节数",
+      "value": 5,
+      "unit": "章",
+      "source_doc": "d8-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "《沧屿数字经济发展白皮书（2025）》",
+      "predicate": "数字经济核心产业就业人数",
+      "value": 74000,
+      "unit": "人",
+      "source_doc": "d8-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "数字人才分论坛发布人才岗位需求数",
+      "value": 3200,
+      "unit": "个",
+      "source_doc": "d8-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "峰会服务保障工作人员总数",
+      "value": 980,
+      "unit": "人",
+      "source_doc": "d8-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "志愿者占服务保障人员比例",
+      "value": 32.7,
+      "unit": "%",
+      "source_doc": "d8-039",
+      "derived_from": "320 / 980 * 100 = 32.7%"
+    },
+    {
+      "fact_id": "F35",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "签约项目预计新增就业岗位",
+      "value": 8600,
+      "unit": "个",
+      "source_doc": "d8-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "第三届沧屿数字经济峰会",
+      "predicate": "闭幕发布会时间",
+      "value": "2025-10-18",
+      "unit": "",
+      "source_doc": "d8-040",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d8-036",
+      "format": "pdf",
+      "version": "2025",
+      "role": "opening_day_news_report"
+    },
+    {
+      "doc_id": "d8-037",
+      "format": "docx",
+      "version": "2025",
+      "role": "subforum_feature_article"
+    },
+    {
+      "doc_id": "d8-038",
+      "format": "md",
+      "version": "2025",
+      "role": "closing_review_news"
+    },
+    {
+      "doc_id": "d8-039",
+      "format": "md",
+      "version": "2025",
+      "role": "logistics_service_blog"
+    },
+    {
+      "doc_id": "d8-040",
+      "format": "md",
+      "version": "2025",
+      "role": "white_paper_digest_blog"
+    }
+  ]
+}

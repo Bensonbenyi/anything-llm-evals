@@ -1,0 +1,396 @@
+{
+  "cluster_id": "D1-c8",
+  "domain": "D1",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "product",
+      "canonical_name": "栖桐 W5",
+      "short_name": "W5",
+      "english_name": "Qitong W5",
+      "legal_name": "",
+      "aliases": [
+        "QT-W5B"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "category": "嵌入式家用洗碗机",
+        "key_features": [
+          "十三套容量",
+          "八种洗涤程序",
+          "热风烘干",
+          "软水盐提醒",
+          "高温除菌洗",
+          "可调碗篮"
+        ],
+        "included_items": [
+          "洗碗机主机一台",
+          "进水管一条",
+          "排水管一条",
+          "碗篮两个",
+          "筷笼一个",
+          "说明书",
+          "保修卡"
+        ],
+        "usage_steps": [
+          "将餐具残渣倒净后按区域摆放",
+          "加入洗涤剂并关好舱门",
+          "按电源键开机后选择程序",
+          "按开始键启动洗涤",
+          "程序结束后待热风烘干完成再取餐具"
+        ],
+        "maintenance": [
+          "每月清洗一次滤网与喷臂",
+          "每两周擦洗门封条",
+          "根据水质添加软水盐",
+          "每三个月运行一次自清洁程序"
+        ],
+        "safety_notes": [
+          "运行中禁止强行开门",
+          "洗涤剂应远离儿童",
+          "禁止放入不耐高温的塑料餐具",
+          "安装与检修须由专业人员完成",
+          "进水前确认水压正常"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "栖桐 W5 初代",
+      "short_name": "W5 初代",
+      "english_name": "Qitong W5 Gen1",
+      "legal_name": "",
+      "aliases": [
+        "QT-W5A"
+      ],
+      "version": "v1.9",
+      "attributes": {
+        "category": "嵌入式家用洗碗机（旧版）",
+        "key_features": [
+          "十二套容量",
+          "六种洗涤程序",
+          "余温烘干",
+          "软水盐提醒",
+          "高温除菌洗"
+        ],
+        "included_items": [
+          "洗碗机主机一台",
+          "进水管一条",
+          "排水管一条",
+          "碗篮两个"
+        ],
+        "usage_steps": [
+          "摆放餐具后加入洗涤剂",
+          "选择程序并启动"
+        ],
+        "maintenance": [
+          "清洗滤网与喷臂",
+          "添加软水盐"
+        ],
+        "safety_notes": [
+          "运行中禁止开门",
+          "洗涤剂远离儿童"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "专用洗涤块 TB-W5",
+      "short_name": "TB-W5",
+      "english_name": "Tablet TB-W5",
+      "legal_name": "",
+      "aliases": [
+        "TB-W5"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "category": "洗涤耗材",
+        "key_features": [
+          "三合一配方",
+          "独立包装",
+          "低泡易漂"
+        ],
+        "included_items": [
+          "洗涤块三十片"
+        ],
+        "usage_steps": [
+          "每次投放一片到洗涤剂仓"
+        ],
+        "maintenance": [
+          "存放于干燥阴凉处"
+        ],
+        "safety_notes": [
+          "请勿吞食"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "栖桐厨卫电器",
+      "short_name": "栖桐厨卫",
+      "english_name": "Qitong Kitchen",
+      "legal_name": "栖桐厨卫电器（虚构）有限公司",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "address": "虚构市海棠路 21 号",
+        "service_hotline": "400-800-0808",
+        "service_hours": "每日 08:30 至 20:30",
+        "website": "qitong.example",
+        "after_sales_policy": "提供上门检修与寄修服务；保修期内非人为故障免费维修。"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "栖桐 W5",
+      "predicate": "额定容量（v2.0）",
+      "value": 13,
+      "unit": "套",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "栖桐 W5",
+      "predicate": "额定容量（v1.9）",
+      "value": 12,
+      "unit": "套",
+      "source_doc": "d1-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "栖桐 W5",
+      "predicate": "单次标准洗涤耗水量（v2.0）",
+      "value": 9.8,
+      "unit": "L",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "栖桐 W5",
+      "predicate": "单次标准洗涤耗水量（v1.9）",
+      "value": 11.2,
+      "unit": "L",
+      "source_doc": "d1-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "栖桐 W5",
+      "predicate": "额定功率",
+      "value": 1800,
+      "unit": "W",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "栖桐 W5",
+      "predicate": "运行噪声",
+      "value": 44,
+      "unit": "dB(A)",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "栖桐 W5",
+      "predicate": "洗涤程序数量（v2.0）",
+      "value": 8,
+      "unit": "种",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "栖桐 W5",
+      "predicate": "洗涤程序数量（v1.9）",
+      "value": 6,
+      "unit": "种",
+      "source_doc": "d1-037",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "栖桐 W5",
+      "predicate": "最高洗涤水温",
+      "value": 75,
+      "unit": "°C",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "栖桐 W5",
+      "predicate": "整机质量",
+      "value": 42,
+      "unit": "kg",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "栖桐 W5",
+      "predicate": "外形尺寸",
+      "value": "600×570×600",
+      "unit": "mm",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "栖桐 W5",
+      "predicate": "标准程序时长",
+      "value": 135,
+      "unit": "分钟",
+      "source_doc": "d1-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "栖桐 W5",
+      "predicate": "快速程序时长",
+      "value": 30,
+      "unit": "分钟",
+      "source_doc": "d1-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "栖桐 W5",
+      "predicate": "热风烘干时长",
+      "value": 40,
+      "unit": "分钟",
+      "source_doc": "d1-038",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "栖桐 W5",
+      "predicate": "滤网清洗周期",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d1-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "栖桐 W5",
+      "predicate": "门封条擦洗周期",
+      "value": 14,
+      "unit": "天",
+      "source_doc": "d1-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "栖桐 W5",
+      "predicate": "自清洁程序周期",
+      "value": 90,
+      "unit": "天",
+      "source_doc": "d1-040",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "栖桐 W5",
+      "predicate": "整机保修期限",
+      "value": 3,
+      "unit": "年",
+      "source_doc": "d1-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "栖桐 W5",
+      "predicate": "电机保修期限",
+      "value": 5,
+      "unit": "年",
+      "source_doc": "d1-039",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "栖桐 W5",
+      "predicate": "发布日期（v2.0）",
+      "value": "2025-10",
+      "unit": "",
+      "source_doc": "d1-036",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "栖桐 W5",
+      "predicate": "发布日期（v1.9）",
+      "value": "2024-07",
+      "unit": "",
+      "source_doc": "d1-037",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.9",
+      "new_version": "v2.0",
+      "field": "额定容量",
+      "old_value": "12 套",
+      "new_value": "13 套"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.9",
+      "new_version": "v2.0",
+      "field": "单次标准洗涤耗水量",
+      "old_value": "11.2 L",
+      "new_value": "9.8 L"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.9",
+      "new_version": "v2.0",
+      "field": "洗涤程序数量",
+      "old_value": "6 种",
+      "new_value": "8 种"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d1-036",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "manual_new"
+    },
+    {
+      "doc_id": "d1-037",
+      "format": "docx",
+      "version": "v1.9",
+      "role": "manual_old"
+    },
+    {
+      "doc_id": "d1-038",
+      "format": "xlsx",
+      "version": "v2.0",
+      "role": "program_and_spec_table"
+    },
+    {
+      "doc_id": "d1-039",
+      "format": "xlsx",
+      "version": "v2.0",
+      "role": "version_compare_table"
+    },
+    {
+      "doc_id": "d1-040",
+      "format": "md",
+      "version": "v2.0",
+      "role": "install_and_maintenance"
+    }
+  ]
+}

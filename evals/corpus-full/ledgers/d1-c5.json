@@ -1,0 +1,400 @@
+{
+  "cluster_id": "D1-c5",
+  "domain": "D1",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "product",
+      "canonical_name": "汐岸 E1",
+      "short_name": "E1",
+      "english_name": "Xi'an E1",
+      "legal_name": "",
+      "aliases": [
+        "XA-E1S"
+      ],
+      "version": "v2.2",
+      "attributes": {
+        "category": "声波电动牙刷",
+        "key_features": [
+          "声波马达",
+          "五档清洁模式",
+          "压力提醒",
+          "两分钟定时",
+          "IPX7 防水",
+          "Type-C 充电"
+        ],
+        "included_items": [
+          "牙刷手柄一只",
+          "标准清洁刷头两只",
+          "Type-C 充电线一条",
+          "旅行盒一个",
+          "说明书"
+        ],
+        "usage_steps": [
+          "将刷头对准手柄轴插入",
+          "按开关键选择模式",
+          "将刷毛轻贴牙面缓慢移动",
+          "每三十秒换区提醒",
+          "两分钟自动停止"
+        ],
+        "maintenance": [
+          "每三个月更换刷头",
+          "用清水冲洗刷头与手柄连接处",
+          "擦干后放在通风处",
+          "长期不用时每月充电一次"
+        ],
+        "safety_notes": [
+          "充电前确保接口干燥",
+          "禁止边充电边刷牙",
+          "刷头不得与他人共用",
+          "请勿放入微波炉或高温环境",
+          "刷毛严重变形时立即更换"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "汐岸 E1 上一代",
+      "short_name": "E1 上一代",
+      "english_name": "Xi'an E1 Gen1",
+      "legal_name": "",
+      "aliases": [
+        "XA-E1P"
+      ],
+      "version": "v2.1",
+      "attributes": {
+        "category": "声波电动牙刷（旧版）",
+        "key_features": [
+          "声波马达",
+          "三档清洁模式",
+          "两分钟定时",
+          "IPX7 防水"
+        ],
+        "included_items": [
+          "牙刷手柄一只",
+          "标准清洁刷头两只",
+          "充电线一条"
+        ],
+        "usage_steps": [
+          "插入刷头后按开关键选择模式"
+        ],
+        "maintenance": [
+          "每三个月更换刷头",
+          "清水冲洗后擦干"
+        ],
+        "safety_notes": [
+          "充电前确保接口干燥",
+          "禁止边充电边刷牙"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "标准清洁刷头 BH-E1",
+      "short_name": "BH-E1",
+      "english_name": "Brush Head BH-E1",
+      "legal_name": "",
+      "aliases": [
+        "BH-E1"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "category": "替换刷头",
+        "key_features": [
+          "杜邦刷毛",
+          "圆头小刷面",
+          "色环标识"
+        ],
+        "included_items": [
+          "刷头两只装"
+        ],
+        "usage_steps": [
+          "撕开封口后将刷头插入手柄"
+        ],
+        "maintenance": [
+          "每次使用后清水冲洗"
+        ],
+        "safety_notes": [
+          "每三个月更换"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "汐岸个护电器",
+      "short_name": "汐岸个护",
+      "english_name": "Xi'an Personal Care",
+      "legal_name": "汐岸个护电器（虚构）有限公司",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "address": "虚构市晴澜路 35 号",
+        "service_hotline": "400-800-0505",
+        "service_hours": "每日 08:30 至 20:30",
+        "website": "xi'an.example",
+        "after_sales_policy": "提供上门检修与寄修服务；保修期内非人为故障免费维修。"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "汐岸 E1",
+      "predicate": "马达振动频率（v2.2）",
+      "value": 31000,
+      "unit": "次/分钟",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "汐岸 E1",
+      "predicate": "马达振动频率（v2.1）",
+      "value": 28000,
+      "unit": "次/分钟",
+      "source_doc": "d1-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "汐岸 E1",
+      "predicate": "清洁模式数量（v2.2）",
+      "value": 5,
+      "unit": "种",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "汐岸 E1",
+      "predicate": "清洁模式数量（v2.1）",
+      "value": 3,
+      "unit": "种",
+      "source_doc": "d1-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "汐岸 E1",
+      "predicate": "电池容量",
+      "value": 2000,
+      "unit": "mAh",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "汐岸 E1",
+      "predicate": "充满电时长",
+      "value": 3,
+      "unit": "小时",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "汐岸 E1",
+      "predicate": "满电续航（v2.2）",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "汐岸 E1",
+      "predicate": "满电续航（v2.1）",
+      "value": 21,
+      "unit": "天",
+      "source_doc": "d1-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "汐岸 E1",
+      "predicate": "运行噪声",
+      "value": 52,
+      "unit": "dB(A)",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "汐岸 E1",
+      "predicate": "手柄质量",
+      "value": 118,
+      "unit": "g",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "汐岸 E1",
+      "predicate": "手柄尺寸",
+      "value": "Ø28×255",
+      "unit": "mm",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "汐岸 E1",
+      "predicate": "防水等级",
+      "value": "IPX7",
+      "unit": "",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "汐岸 E1",
+      "predicate": "定时提醒间隔",
+      "value": 30,
+      "unit": "秒",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "汐岸 E1",
+      "predicate": "单次刷牙时长",
+      "value": 2,
+      "unit": "分钟",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "汐岸 E1",
+      "predicate": "充电接口",
+      "value": "Type-C",
+      "unit": "",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "标准清洁刷头 BH-E1",
+      "predicate": "建议更换周期",
+      "value": 3,
+      "unit": "个月",
+      "source_doc": "d1-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "汐岸 E1",
+      "predicate": "整机保修期限",
+      "value": 1,
+      "unit": "年",
+      "source_doc": "d1-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "汐岸 E1",
+      "predicate": "马达保修期限",
+      "value": 2,
+      "unit": "年",
+      "source_doc": "d1-025",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "汐岸 E1",
+      "predicate": "满电续航提升值",
+      "value": 9,
+      "unit": "天",
+      "source_doc": "d1-023",
+      "derived_from": "(30 - 21) = 9 天"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "汐岸 E1",
+      "predicate": "振动频率提升值",
+      "value": 3000,
+      "unit": "次/分钟",
+      "source_doc": "d1-023",
+      "derived_from": "(31000 - 28000) = 3000 次/分钟"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "汐岸 E1",
+      "predicate": "发布日期（v2.2）",
+      "value": "2025-07",
+      "unit": "",
+      "source_doc": "d1-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "汐岸 E1",
+      "predicate": "发布日期（v2.1）",
+      "value": "2024-06",
+      "unit": "",
+      "source_doc": "d1-022",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v2.1",
+      "new_version": "v2.2",
+      "field": "马达振动频率",
+      "old_value": "28000 次/分钟",
+      "new_value": "31000 次/分钟"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v2.1",
+      "new_version": "v2.2",
+      "field": "清洁模式数量",
+      "old_value": "3 种",
+      "new_value": "5 种"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v2.1",
+      "new_version": "v2.2",
+      "field": "满电续航",
+      "old_value": "21 天",
+      "new_value": "30 天"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d1-021",
+      "format": "pdf",
+      "version": "v2.2",
+      "role": "manual_new"
+    },
+    {
+      "doc_id": "d1-022",
+      "format": "docx",
+      "version": "v2.1",
+      "role": "manual_old"
+    },
+    {
+      "doc_id": "d1-023",
+      "format": "xlsx",
+      "version": "v2.2",
+      "role": "spec_table_both_versions"
+    },
+    {
+      "doc_id": "d1-024",
+      "format": "md",
+      "version": "v2.2",
+      "role": "usage_and_care"
+    },
+    {
+      "doc_id": "d1-025",
+      "format": "md",
+      "version": "v2.2",
+      "role": "faq_and_warranty"
+    }
+  ]
+}

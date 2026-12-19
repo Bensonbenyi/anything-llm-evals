@@ -1,0 +1,461 @@
+{
+  "cluster_id": "D6-c7",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "Vantorix Cloud Ltd.",
+      "short_name": "Vantorix",
+      "english_name": "Vantorix Cloud Ltd.",
+      "legal_name": "Vantorix Cloud Ltd.",
+      "aliases": [
+        "Vantorix",
+        "Vantorix Cloud"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "business": [
+          "Cloud search infrastructure provider",
+          "Founded 2016, HQ in fictional city Draymoor",
+          "Products: AtlasSearch API, Veltrix SDK, Quaystone Ops Console"
+        ],
+        "support_policy": [
+          "Tier-1 response within 4 business hours",
+          "Security bulletins via status.vantorix.example",
+          "All contact addresses use @vantorix.example"
+        ],
+        "api_governance": [
+          "Single active API version v1.4.2",
+          "Deprecations announced at least 180 days ahead",
+          "Change log published with each minor release"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "api",
+      "canonical_name": "AtlasSearch API",
+      "short_name": "AtlasSearch",
+      "english_name": "AtlasSearch API",
+      "legal_name": "",
+      "aliases": [
+        "AtlasSearch v1",
+        "atlas-search-api",
+        "AtlasSearch REST API v1.4.2"
+      ],
+      "version": "v1.4.2",
+      "attributes": {
+        "base_url": "https://api.atlas.vantorix.example/v1",
+        "endpoints": [
+          "POST /indexes/{index_id}/documents — bulk upsert, max 500 docs per batch",
+          "GET /indexes/{index_id}/documents/{doc_id} — single document fetch",
+          "POST /indexes/{index_id}/query — search with query DSL",
+          "GET /indexes/{index_id} — index metadata and field schema",
+          "DELETE /indexes/{index_id}/documents/{doc_id} — soft delete with 7-day restore window"
+        ],
+        "indexing_rules": [
+          "Max 100 fields per index",
+          "max_depth for nested objects: 20",
+          "field_name regex: ^[a-z][a-z0-9_]{0,63}$",
+          "reindex of 1M docs completes in under 15 minutes"
+        ],
+        "pagination": [
+          "cursor-based via page_token",
+          "default page_size 20",
+          "max page_size 100",
+          "cursor TTL 30 minutes"
+        ],
+        "sorting": [
+          "sort syntax: field:asc|field:desc",
+          "max 3 sort keys",
+          "tie-breaker _score:desc appended automatically",
+          "sorting on text fields requires sortable=true at index time"
+        ],
+        "rate_limits": [
+          "Query: 120 requests/minute per API key",
+          "Ingest: 60 requests/minute per API key",
+          "Burst allowance: 2x for 10 seconds",
+          "429 responses include Retry-After header in seconds"
+        ],
+        "auth": [
+          "Bearer token via Authorization header",
+          "API keys scoped per project",
+          "keys rotatable with 24-hour overlap window",
+          "401 for missing/invalid credentials, 403 for insufficient scope"
+        ],
+        "error_semantics": [
+          "401 unauthorized_missing_or_invalid_token",
+          "403 forbidden_scope_insufficient",
+          "404 not_found_index_or_document",
+          "429 rate_limited_with_retry_after",
+          "500 internal_error_correlation_id_required",
+          "503 service_degraded_read_only_mode"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "Veltrix SDK",
+      "short_name": "Veltrix",
+      "english_name": "Veltrix SDK",
+      "legal_name": "",
+      "aliases": [
+        "veltrix-client",
+        "Veltrix Python SDK"
+      ],
+      "version": "v1.4.2",
+      "attributes": {
+        "language": [
+          "Python 3.9+",
+          "Typed client generated from the same OpenAPI spec as AtlasSearch API"
+        ],
+        "features": [
+          "Automatic retry with exponential backoff on 429/503",
+          "Cursor pagination helper page_iter()",
+          "Query DSL builder classes: Query, Filter, Sort"
+        ],
+        "module_layout": [
+          "veltrix.client — AtlasSearchClient",
+          "veltrix.errors — AtlasError hierarchy",
+          "veltrix.models — request/response models"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "Ingrid Solvane",
+      "short_name": "",
+      "english_name": "Ingrid Solvane",
+      "legal_name": "",
+      "aliases": [
+        "i.solvane",
+        "Ingrid Solvane (Principal API Architect)"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Principal API Architect at Vantorix Cloud Ltd.",
+        "bio": [
+          "Joined Vantorix in 2018",
+          "Led the cursor-pagination redesign shipped in v1.4.0",
+          "Author of the AtlasSearch error-semantics standard"
+        ],
+        "quotes_theme": [
+          "Predictable pagination beats flexible pagination",
+          "Every 5xx must carry a correlation_id"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "Quaystone Datacenter",
+      "short_name": "Quaystone",
+      "english_name": "Quaystone Datacenter",
+      "legal_name": "",
+      "aliases": [
+        "quaystone-1 region",
+        "Quaystone Ops Console home region"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Primary region hosting AtlasSearch control plane and query nodes",
+        "ops": [
+          "Read-only degraded mode during failover drills",
+          "Status page: status.vantorix.example",
+          "Quarterly failover drill schedule"
+        ],
+        "console": "Quaystone Ops Console exposes index health, rate-limit dashboards and key rotation UI"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "AtlasSearch API",
+      "predicate": "Maximum documents per ingest batch",
+      "value": 500,
+      "unit": "",
+      "source_doc": "d6-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "AtlasSearch API",
+      "predicate": "Default page_size",
+      "value": 20,
+      "unit": "",
+      "source_doc": "d6-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "AtlasSearch API",
+      "predicate": "Maximum page_size",
+      "value": 100,
+      "unit": "",
+      "source_doc": "d6-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "AtlasSearch API",
+      "predicate": "Cursor time-to-live",
+      "value": 30,
+      "unit": "minutes",
+      "source_doc": "d6-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "AtlasSearch API",
+      "predicate": "Query rate limit per API key",
+      "value": 120,
+      "unit": "requests/minute",
+      "source_doc": "d6-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "AtlasSearch API",
+      "predicate": "Ingest rate limit per API key",
+      "value": 60,
+      "unit": "requests/minute",
+      "source_doc": "d6-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "AtlasSearch API",
+      "predicate": "Rate limit burst multiplier",
+      "value": 2,
+      "unit": "x",
+      "source_doc": "d6-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "AtlasSearch API",
+      "predicate": "Burst window duration",
+      "value": 10,
+      "unit": "seconds",
+      "source_doc": "d6-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "AtlasSearch API",
+      "predicate": "Maximum fields per index",
+      "value": 100,
+      "unit": "",
+      "source_doc": "d6-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "AtlasSearch API",
+      "predicate": "Maximum nested object depth",
+      "value": 20,
+      "unit": "",
+      "source_doc": "d6-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "AtlasSearch API",
+      "predicate": "Maximum field name length",
+      "value": 64,
+      "unit": "characters",
+      "source_doc": "d6-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "AtlasSearch API",
+      "predicate": "Soft delete restore window",
+      "value": 7,
+      "unit": "days",
+      "source_doc": "d6-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "AtlasSearch API",
+      "predicate": "API key rotation overlap window",
+      "value": 24,
+      "unit": "hours",
+      "source_doc": "d6-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "AtlasSearch API",
+      "predicate": "Maximum sort keys per query",
+      "value": 3,
+      "unit": "",
+      "source_doc": "d6-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "AtlasSearch API",
+      "predicate": "Reindex duration for 1,000,000 documents (upper bound)",
+      "value": 15,
+      "unit": "minutes",
+      "source_doc": "d6-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "AtlasSearch API",
+      "predicate": "Deprecated field notice horizon",
+      "value": 180,
+      "unit": "days",
+      "source_doc": "d6-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "AtlasSearch API",
+      "predicate": "Current version release date",
+      "value": "2025-03-18",
+      "unit": "",
+      "source_doc": "d6-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "AtlasSearch API",
+      "predicate": "Field rename legacy_title to title effective date",
+      "value": "2025-06-30",
+      "unit": "",
+      "source_doc": "d6-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "AtlasSearch API",
+      "predicate": "Next scheduled failover drill date",
+      "value": "2025-09-10",
+      "unit": "",
+      "source_doc": "d6-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "AtlasSearch API",
+      "predicate": "Query timeout default",
+      "value": 5,
+      "unit": "seconds",
+      "source_doc": "d6-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "AtlasSearch API",
+      "predicate": "Query timeout maximum",
+      "value": 30,
+      "unit": "seconds",
+      "source_doc": "d6-031",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "Veltrix SDK",
+      "predicate": "Automatic retry backoff base",
+      "value": 2,
+      "unit": "x",
+      "source_doc": "d6-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "Veltrix SDK",
+      "predicate": "Maximum automatic retries per request",
+      "value": 4,
+      "unit": "",
+      "source_doc": "d6-033",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "AtlasSearch API",
+      "predicate": "Retry-After value at sustained query rate limit",
+      "value": 60,
+      "unit": "seconds",
+      "source_doc": "d6-034",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "AtlasSearch API",
+      "predicate": "P50 query latency target",
+      "value": 80,
+      "unit": "ms",
+      "source_doc": "d6-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "AtlasSearch API",
+      "predicate": "P99 query latency target",
+      "value": 350,
+      "unit": "ms",
+      "source_doc": "d6-035",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "AtlasSearch API",
+      "predicate": "Minimum supported Python version major.minor",
+      "value": 3.9,
+      "unit": "",
+      "source_doc": "d6-032",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "Ingrid Solvane",
+      "predicate": "Year joined Vantorix Cloud Ltd.",
+      "value": 2018,
+      "unit": "",
+      "source_doc": "d6-035",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d6-031",
+      "format": "pdf",
+      "version": "v1.4.2",
+      "role": "api_reference"
+    },
+    {
+      "doc_id": "d6-032",
+      "format": "md",
+      "version": "v1.4.2",
+      "role": "indexing_guide"
+    },
+    {
+      "doc_id": "d6-033",
+      "format": "md",
+      "version": "v1.4.2",
+      "role": "pagination_and_sorting_guide"
+    },
+    {
+      "doc_id": "d6-034",
+      "format": "md",
+      "version": "v1.4.2",
+      "role": "error_code_catalog"
+    },
+    {
+      "doc_id": "d6-035",
+      "format": "md",
+      "version": "v1.4.2",
+      "role": "operations_release_notes"
+    }
+  ]
+}

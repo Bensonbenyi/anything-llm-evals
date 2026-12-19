@@ -1,0 +1,1224 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d3-013",
+    "title": "诺特拉唑肠溶胶囊儿童及青少年补充用药指导（v2.0 配套）",
+    "domain": "D3",
+    "sub_domain": "D3.1 处方药说明书",
+    "format": "docx",
+    "doc_version": "v2.0",
+    "summary": "本文档是诺特拉唑肠溶胶囊儿童及青少年补充用药指导（v2.0 配套），涵盖剂型使用方法与药代动力学提示、家长与监护人用药注意事项、药物相互作用提醒及常见不良反应观察要点。文档强调肠溶胶囊须整粒吞服、每日剂量不超过 10mg，并提示 v2.0 说明书相对 v1.0 的相互作用表更新与禁忌表述变化。",
+    "topics": [
+      "诺特拉唑肠溶胶囊",
+      "青少年用药",
+      "说明书配套指导",
+      "适应症",
+      "年龄界定",
+      "青少年用药指导",
+      "剂量上限",
+      "版本变化",
+      "禁忌与过敏提示",
+      "妊娠期禁用",
+      "儿童及青少年用药",
+      "肠溶剂型服用方式",
+      "药物相互作用",
+      "不良反应监测",
+      "漏服与疗程管理",
+      "不良反应",
+      "常见问题",
+      "不构成用药建议声明",
+      "云溪制药"
+    ],
+    "entities": [
+      {
+        "name": "诺特拉唑肠溶胶囊",
+        "type": "product",
+        "aliases": [
+          "胃宁泰",
+          "Notelrazole Enteric Capsules",
+          "Nuotelazuo Changrong Jiaonang"
+        ]
+      },
+      {
+        "name": "云溪制药有限公司",
+        "type": "organization",
+        "aliases": [
+          "云溪制药",
+          "Yunxi Pharmaceutical Co., Ltd."
+        ]
+      },
+      {
+        "name": "沈知渝",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "《诺特拉唑药物相互作用与剂量安全性评估报告》",
+        "type": "publication",
+        "aliases": [
+          "评估报告",
+          "YX-NZ-2025-014"
+        ]
+      },
+      {
+        "name": "质子泵抑制剂",
+        "type": "term",
+        "aliases": [
+          "胃酸抑制剂"
+        ]
+      },
+      {
+        "name": "云溪制药",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "氯吡格雷",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "艾力沙坦",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "酮康唑",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "伊曲康唑",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "药品生产质量管理规范（GMP）",
+        "type": "term",
+        "aliases": [
+          "GMP"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "2025-10-20",
+      "supersedes": "v1.0",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "文档头部与免责声明",
+        "chunk_ids": [
+          "917db989-e3a4-4537-9dd4-391851869c84"
+        ]
+      },
+      {
+        "heading": "一、编写目的与适用范围",
+        "chunk_ids": [
+          "dab13e69-b6f0-4f13-9d03-f5800e07a42b",
+          "78aad813-165f-4f9a-a62f-36aca6785ef1"
+        ]
+      },
+      {
+        "heading": "二、适应症与适用年龄界定",
+        "chunk_ids": [
+          "78aad813-165f-4f9a-a62f-36aca6785ef1"
+        ]
+      },
+      {
+        "heading": "2.2 年龄与人群界定",
+        "chunk_ids": [
+          "641ef58c-3f93-4440-b26b-c88728fdc297"
+        ]
+      },
+      {
+        "heading": "三、剂量上限说明与版本变化",
+        "chunk_ids": [
+          "641ef58c-3f93-4440-b26b-c88728fdc297",
+          "fadfcfb8-561e-44b1-bf6b-45bbed97bc5a"
+        ]
+      },
+      {
+        "heading": "四、禁忌与过敏提示",
+        "chunk_ids": [
+          "fadfcfb8-561e-44b1-bf6b-45bbed97bc5a",
+          "943ef4b9-26dc-4f85-a21b-cac2954bd4d1"
+        ]
+      },
+      {
+        "heading": "五、剂型使用方法与药代动力学提示",
+        "chunk_ids": [
+          "31543366-5486-480f-b4d6-bf498bcc89ac"
+        ]
+      },
+      {
+        "heading": "六、家长与监护人用药注意事项",
+        "chunk_ids": [
+          "31543366-5486-480f-b4d6-bf498bcc89ac",
+          "eb5740a5-62a6-4115-8367-83f497235cf8"
+        ]
+      },
+      {
+        "heading": "七、药物相互作用提醒（与主说明书一致）",
+        "chunk_ids": [
+          "eb5740a5-62a6-4115-8367-83f497235cf8",
+          "7c19d1f2-6a9f-4609-9de5-126dd9e65d99"
+        ]
+      },
+      {
+        "heading": "八、常见不良反应观察要点",
+        "chunk_ids": [
+          "7c19d1f2-6a9f-4609-9de5-126dd9e65d99"
+        ]
+      },
+      {
+        "heading": "八、不良反应（含恶心与腹痛、严重情况）",
+        "chunk_ids": [
+          "48f198d6-8bc7-4a77-8a50-f8feaecbd36b"
+        ]
+      },
+      {
+        "heading": "九、常见问题（问答）",
+        "chunk_ids": [
+          "48f198d6-8bc7-4a77-8a50-f8feaecbd36b"
+        ]
+      },
+      {
+        "heading": "十、不构成用药建议声明",
+        "chunk_ids": [
+          "e0a1fe6c-d69c-4ff1-93cc-820a25419139"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d3-013-c001",
+      "doc_id": "d3-013",
+      "chunk_id": "917db989-e3a4-4537-9dd4-391851869c84",
+      "claim_type": "fact",
+      "section": "文档头部与免责声明",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "生产企业",
+      "object": "云溪制药有限公司",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c002",
+      "doc_id": "d3-013",
+      "chunk_id": "917db989-e3a4-4537-9dd4-391851869c84",
+      "claim_type": "fact",
+      "section": "文档头部与免责声明",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "商品名",
+      "object": "胃宁泰",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c003",
+      "doc_id": "d3-013",
+      "chunk_id": "917db989-e3a4-4537-9dd4-391851869c84",
+      "claim_type": "fact",
+      "section": "文档头部与免责声明",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "批准文号",
+      "object": "国药准字H20250876",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c004",
+      "doc_id": "d3-013",
+      "chunk_id": "917db989-e3a4-4537-9dd4-391851869c84",
+      "claim_type": "temporal",
+      "section": "文档头部与免责声明",
+      "subject": "诺特拉唑肠溶胶囊说明书 v2.0",
+      "predicate": "修订生效日期",
+      "object": "2025-10-20",
+      "normalized": {
+        "value": "2025-10-20",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c005",
+      "doc_id": "d3-013",
+      "chunk_id": "dab13e69-b6f0-4f13-9d03-f5800e07a42b",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "适用人群年龄范围",
+      "object": "12–17 岁青少年",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c006",
+      "doc_id": "d3-013",
+      "chunk_id": "dab13e69-b6f0-4f13-9d03-f5800e07a42b",
+      "claim_type": "numeric",
+      "section": "一、编写目的与适用范围",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "每粒含诺特拉唑钠（以诺特拉唑计）含量",
+      "object": "10mg",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c007",
+      "doc_id": "d3-013",
+      "chunk_id": "dab13e69-b6f0-4f13-9d03-f5800e07a42b",
+      "claim_type": "temporal",
+      "section": "一、编写目的与适用范围",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "药品上市许可取得日期",
+      "object": "2025-03-15",
+      "normalized": {
+        "value": "2025-03-15",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c008",
+      "doc_id": "d3-013",
+      "chunk_id": "dab13e69-b6f0-4f13-9d03-f5800e07a42b",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "药物类别",
+      "object": "胃酸抑制剂（质子泵抑制剂类，肠溶胶囊剂型）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c009",
+      "doc_id": "d3-013",
+      "chunk_id": "dab13e69-b6f0-4f13-9d03-f5800e07a42b",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "说明书 v2.0 特殊人群用药部分修订依据的评估报告",
+      "predicate": "定稿日期",
+      "object": "2025-08-30",
+      "normalized": {
+        "value": "2025-08-30",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c010",
+      "doc_id": "d3-013",
+      "chunk_id": "dab13e69-b6f0-4f13-9d03-f5800e07a42b",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "沈知渝",
+      "predicate": "职务/角色",
+      "object": "云溪制药临床药理学负责人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c011",
+      "doc_id": "d3-013",
+      "chunk_id": "dab13e69-b6f0-4f13-9d03-f5800e07a42b",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "沈知渝",
+      "predicate": "在说明书 v2.0 修订中提出的建议",
+      "object": "氯吡格雷合用警示与妊娠期禁忌建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c012",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "本补充用药指导",
+      "predicate": "不适用人群",
+      "object": "12 岁以下儿童",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c013",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "云溪制药",
+      "predicate": "成立年份",
+      "object": "2004 年",
+      "normalized": {
+        "value": "2004",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c014",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "云溪制药",
+      "predicate": "注册地",
+      "object": "虚构清源市高新技术产业园",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c015",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "云溪制药",
+      "predicate": "药物警戒联系邮箱",
+      "object": "medinfo@yunxipharma.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c016",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "云溪制药",
+      "predicate": "生产范围",
+      "object": "口服固体制剂（肠溶胶囊、片剂）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c017",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "numeric",
+      "section": "二、适应症与适用年龄界定",
+      "subject": "诺特拉唑肠溶胶囊用于反流性食管炎的短期治疗",
+      "predicate": "最长疗程",
+      "object": "8 周",
+      "normalized": {
+        "value": "8",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c018",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "numeric",
+      "section": "二、适应症与适用年龄界定",
+      "subject": "诺特拉唑肠溶胶囊用于十二指肠溃疡的短期治疗",
+      "predicate": "疗程",
+      "object": "4 周",
+      "normalized": {
+        "value": "4",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c019",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "fact",
+      "section": "二、适应症与适用年龄界定",
+      "subject": "诺特拉唑肠溶胶囊联合抗菌方案",
+      "predicate": "适用场景",
+      "object": "幽门螺杆菌相关溃疡的根除治疗（仅作为联合方案中的一个组分）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c020",
+      "doc_id": "d3-013",
+      "chunk_id": "78aad813-165f-4f9a-a62f-36aca6785ef1",
+      "claim_type": "fact",
+      "section": "一、编写目的与适用范围",
+      "subject": "v1.0 说明书中的儿童用药安全性",
+      "predicate": "状态",
+      "object": "尚未确立",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c021",
+      "doc_id": "d3-013",
+      "chunk_id": "641ef58c-3f93-4440-b26b-c88728fdc297",
+      "claim_type": "numeric",
+      "section": "2.2 年龄与人群界定",
+      "subject": "诺特拉唑肠溶胶囊补充用药指导适用下限",
+      "predicate": "适用年龄下限",
+      "object": "12 岁",
+      "normalized": {
+        "value": "12",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c022",
+      "doc_id": "d3-013",
+      "chunk_id": "641ef58c-3f93-4440-b26b-c88728fdc297",
+      "claim_type": "numeric",
+      "section": "2.2 年龄与人群界定",
+      "subject": "12–17 岁青少年使用诺特拉唑肠溶胶囊",
+      "predicate": "剂量上限",
+      "object": "10mg，每日一次",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c023",
+      "doc_id": "d3-013",
+      "chunk_id": "641ef58c-3f93-4440-b26b-c88728fdc297",
+      "claim_type": "fact",
+      "section": "2.2 年龄与人群界定",
+      "subject": "诺特拉唑肠溶胶囊青少年剂量调整",
+      "predicate": "作出主体",
+      "object": "只能由处方医师作出",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c024",
+      "doc_id": "d3-013",
+      "chunk_id": "641ef58c-3f93-4440-b26b-c88728fdc297",
+      "claim_type": "numeric",
+      "section": "2.2 年龄与人群界定",
+      "subject": "v2.0 说明书中 65 岁及以上老年人",
+      "predicate": "推荐每日剂量",
+      "object": "10mg",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c025",
+      "doc_id": "d3-013",
+      "chunk_id": "641ef58c-3f93-4440-b26b-c88728fdc297",
+      "claim_type": "numeric",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "诺特拉唑肠溶胶囊治疗十二指肠溃疡（青少年）",
+      "predicate": "短期治疗疗程",
+      "object": "4 周",
+      "normalized": {
+        "value": "4",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c026",
+      "doc_id": "d3-013",
+      "chunk_id": "641ef58c-3f93-4440-b26b-c88728fdc297",
+      "claim_type": "numeric",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "诺特拉唑肠溶胶囊治疗反流性食管炎（青少年）",
+      "predicate": "最长疗程",
+      "object": "8 周",
+      "normalized": {
+        "value": "8",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c027",
+      "doc_id": "d3-013",
+      "chunk_id": "641ef58c-3f93-4440-b26b-c88728fdc297",
+      "claim_type": "fact",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "诺特拉唑肠溶胶囊（12–17 岁青少年）",
+      "predicate": "服用方法",
+      "object": "晨起空腹整粒吞服",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c028",
+      "doc_id": "d3-013",
+      "chunk_id": "fadfcfb8-561e-44b1-bf6b-45bbed97bc5a",
+      "claim_type": "numeric",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "v1.0 说明书每日最大剂量",
+      "predicate": "取值",
+      "object": "20mg（每日一次，可用于重度反流性食管炎起始治疗）",
+      "normalized": {
+        "value": "20",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c029",
+      "doc_id": "d3-013",
+      "chunk_id": "fadfcfb8-561e-44b1-bf6b-45bbed97bc5a",
+      "claim_type": "numeric",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "v2.0 说明书每日最大剂量",
+      "predicate": "取值",
+      "object": "10mg（每日一次，所有适应症统一剂量，不再推荐 20mg）",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c030",
+      "doc_id": "d3-013",
+      "chunk_id": "fadfcfb8-561e-44b1-bf6b-45bbed97bc5a",
+      "claim_type": "numeric",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "每日最大剂量由 20mg 下调为 10mg",
+      "predicate": "降幅",
+      "object": "50%",
+      "normalized": {
+        "value": "50",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c031",
+      "doc_id": "d3-013",
+      "chunk_id": "fadfcfb8-561e-44b1-bf6b-45bbed97bc5a",
+      "claim_type": "temporal",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "v2.0 说明书修订",
+      "predicate": "生效日期",
+      "object": "2025-10-20",
+      "normalized": {
+        "value": "2025-10-20"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c032",
+      "doc_id": "d3-013",
+      "chunk_id": "fadfcfb8-561e-44b1-bf6b-45bbed97bc5a",
+      "claim_type": "fact",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "v2.0 说明书药物相互作用",
+      "predicate": "氯吡格雷相互作用警示内容",
+      "object": "活性代谢物暴露量下降约 42%，不建议常规合用",
+      "normalized": {
+        "value": "42",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c033",
+      "doc_id": "d3-013",
+      "chunk_id": "fadfcfb8-561e-44b1-bf6b-45bbed97bc5a",
+      "claim_type": "fact",
+      "section": "三、剂量上限说明与版本变化",
+      "subject": "v2.0 说明书药物相互作用表",
+      "predicate": "新增避免合用条目",
+      "object": "含艾力沙坦产品",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c034",
+      "doc_id": "d3-013",
+      "chunk_id": "943ef4b9-26dc-4f85-a21b-cac2954bd4d1",
+      "claim_type": "fact",
+      "section": "四、禁忌与过敏提示",
+      "subject": "v2.0 说明书禁忌条款",
+      "predicate": "新增内容",
+      "object": "妊娠期禁用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c035",
+      "doc_id": "d3-013",
+      "chunk_id": "943ef4b9-26dc-4f85-a21b-cac2954bd4d1",
+      "claim_type": "relation",
+      "section": "四、禁忌与过敏提示",
+      "subject": "妊娠期禁用条款提出者",
+      "predicate": "人员",
+      "object": "沈知渝（基于评估报告第四章妊娠期暴露数据分析提出）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c036",
+      "doc_id": "d3-013",
+      "chunk_id": "943ef4b9-26dc-4f85-a21b-cac2954bd4d1",
+      "claim_type": "fact",
+      "section": "四、禁忌与过敏提示",
+      "subject": "12 岁以下儿童",
+      "predicate": "用药安全性状态",
+      "object": "尚未在说明书中确立",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c037",
+      "doc_id": "d3-013",
+      "chunk_id": "31543366-5486-480f-b4d6-bf498bcc89ac",
+      "claim_type": "procedure",
+      "section": "五、剂型使用方法与药代动力学提示",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "正确服用方式",
+      "object": "晨起空腹整粒吞服，不得掰开、咀嚼或碾碎",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c038",
+      "doc_id": "d3-013",
+      "chunk_id": "31543366-5486-480f-b4d6-bf498bcc89ac",
+      "claim_type": "numeric",
+      "section": "五、剂型使用方法与药代动力学提示",
+      "subject": "诺特拉唑肠溶胶囊（正常服用时）",
+      "predicate": "绝对生物利用度",
+      "object": "64%",
+      "normalized": {
+        "value": "64",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c039",
+      "doc_id": "d3-013",
+      "chunk_id": "31543366-5486-480f-b4d6-bf498bcc89ac",
+      "claim_type": "numeric",
+      "section": "五、剂型使用方法与药代动力学提示",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "血药浓度达峰时间",
+      "object": "约 3.5 小时",
+      "normalized": {
+        "value": "3.5",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c040",
+      "doc_id": "d3-013",
+      "chunk_id": "31543366-5486-480f-b4d6-bf498bcc89ac",
+      "claim_type": "numeric",
+      "section": "五、剂型使用方法与药代动力学提示",
+      "subject": "诺特拉唑肠溶胶囊",
+      "predicate": "消除半衰期",
+      "object": "约 1.8 小时",
+      "normalized": {
+        "value": "1.8",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c041",
+      "doc_id": "d3-013",
+      "chunk_id": "31543366-5486-480f-b4d6-bf498bcc89ac",
+      "claim_type": "numeric",
+      "section": "五、剂型使用方法与药代动力学提示",
+      "subject": "诺特拉唑肠溶胶囊整粒吞服失败（例如掰开服用）",
+      "predicate": "生物利用度下降幅度",
+      "object": "约 55%",
+      "normalized": {
+        "value": "55",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c042",
+      "doc_id": "d3-013",
+      "chunk_id": "31543366-5486-480f-b4d6-bf498bcc89ac",
+      "claim_type": "numeric",
+      "section": "六、家长与监护人用药注意事项",
+      "subject": "诺特拉唑儿童及青少年每日剂量",
+      "predicate": "最大剂量上限",
+      "object": "不超过 10mg",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c043",
+      "doc_id": "d3-013",
+      "chunk_id": "31543366-5486-480f-b4d6-bf498bcc89ac",
+      "claim_type": "temporal",
+      "section": "六、家长与监护人用药注意事项",
+      "subject": "诺特拉唑肠溶胶囊说明书 v2.0 版",
+      "predicate": "生效日期",
+      "object": "2025-10-20",
+      "normalized": {
+        "value": "2025-10-20",
+        "unit": "日期"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c044",
+      "doc_id": "d3-013",
+      "chunk_id": "31543366-5486-480f-b4d6-bf498bcc89ac",
+      "claim_type": "fact",
+      "section": "六、家长与监护人用药注意事项",
+      "subject": "诺特拉唑肠溶胶囊说明书 v1.0",
+      "predicate": "旧剂量方案",
+      "object": "20mg",
+      "normalized": {
+        "value": "20",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": "文档提示避免沿用 v1.0 的 20mg 旧方案"
+    },
+    {
+      "claim_id": "d3-013-c045",
+      "doc_id": "d3-013",
+      "chunk_id": "eb5740a5-62a6-4115-8367-83f497235cf8",
+      "claim_type": "numeric",
+      "section": "六、家长与监护人用药注意事项",
+      "subject": "十二指肠溃疡短期治疗",
+      "predicate": "关键疗程节点",
+      "object": "4 周",
+      "normalized": {
+        "value": "4",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c046",
+      "doc_id": "d3-013",
+      "chunk_id": "eb5740a5-62a6-4115-8367-83f497235cf8",
+      "claim_type": "numeric",
+      "section": "六、家长与监护人用药注意事项",
+      "subject": "反流性食管炎",
+      "predicate": "最长疗程",
+      "object": "8 周",
+      "normalized": {
+        "value": "8",
+        "unit": "周"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c047",
+      "doc_id": "d3-013",
+      "chunk_id": "eb5740a5-62a6-4115-8367-83f497235cf8",
+      "claim_type": "numeric",
+      "section": "七、药物相互作用提醒（与主说明书一致）",
+      "subject": "诺特拉唑与氯吡格雷合用",
+      "predicate": "氯吡格雷活性代谢物暴露量下降幅度",
+      "object": "约 42%",
+      "normalized": {
+        "value": "42",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "v2.0 新增警示，不建议常规合用"
+    },
+    {
+      "claim_id": "d3-013-c048",
+      "doc_id": "d3-013",
+      "chunk_id": "eb5740a5-62a6-4115-8367-83f497235cf8",
+      "claim_type": "fact",
+      "section": "七、药物相互作用提醒（与主说明书一致）",
+      "subject": "支持氯吡格雷警示的开放交叉设计试验",
+      "predicate": "主导设计者",
+      "object": "沈知渝",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c049",
+      "doc_id": "d3-013",
+      "chunk_id": "eb5740a5-62a6-4115-8367-83f497235cf8",
+      "claim_type": "numeric",
+      "section": "七、药物相互作用提醒（与主说明书一致）",
+      "subject": "支持氯吡格雷警示的开放交叉设计试验",
+      "predicate": "纳入受试者人数",
+      "object": "36 名",
+      "normalized": {
+        "value": "36",
+        "unit": "名"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c050",
+      "doc_id": "d3-013",
+      "chunk_id": "eb5740a5-62a6-4115-8367-83f497235cf8",
+      "claim_type": "fact",
+      "section": "七、药物相互作用提醒（与主说明书一致）",
+      "subject": "含艾力沙坦的产品与诺特拉唑合用",
+      "predicate": "合用建议",
+      "object": "应避免合用（v2.0 新增条目）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c051",
+      "doc_id": "d3-013",
+      "chunk_id": "7c19d1f2-6a9f-4609-9de5-126dd9e65d99",
+      "claim_type": "fact",
+      "section": "七、药物相互作用提醒（与主说明书一致）",
+      "subject": "诺特拉唑与酮康唑、伊曲康唑等需胃酸吸收药物合用",
+      "predicate": "影响",
+      "object": "可能降低其吸收",
+      "confidence": "high",
+      "notes": "v1.0 已列出该类提示，v2.0 予以保留"
+    },
+    {
+      "claim_id": "d3-013-c052",
+      "doc_id": "d3-013",
+      "chunk_id": "7c19d1f2-6a9f-4609-9de5-126dd9e65d99",
+      "claim_type": "numeric",
+      "section": "八、常见不良反应观察要点",
+      "subject": "云溪制药不良反应监测数据（截至 2025-09-30）",
+      "predicate": "覆盖人次",
+      "object": "15600 人次",
+      "normalized": {
+        "value": "15600",
+        "unit": "人次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c053",
+      "doc_id": "d3-013",
+      "chunk_id": "7c19d1f2-6a9f-4609-9de5-126dd9e65d99",
+      "claim_type": "numeric",
+      "section": "八、常见不良反应观察要点",
+      "subject": "云溪制药不良反应监测数据（截至 2025-09-30）",
+      "predicate": "累计报告不良反应例数",
+      "object": "214 例",
+      "normalized": {
+        "value": "214",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c054",
+      "doc_id": "d3-013",
+      "chunk_id": "7c19d1f2-6a9f-4609-9de5-126dd9e65d99",
+      "claim_type": "numeric",
+      "section": "八、常见不良反应观察要点",
+      "subject": "头痛不良反应",
+      "predicate": "报告例数及占比",
+      "object": "68 例，占比 31.8%",
+      "normalized": {
+        "value": "68",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": "占比最高，多为轻度、可自行缓解"
+    },
+    {
+      "claim_id": "d3-013-c055",
+      "doc_id": "d3-013",
+      "chunk_id": "7c19d1f2-6a9f-4609-9de5-126dd9e65d99",
+      "claim_type": "numeric",
+      "section": "八、常见不良反应观察要点",
+      "subject": "腹泻不良反应",
+      "predicate": "报告例数及占比",
+      "object": "53 例，占比 24.8%",
+      "normalized": {
+        "value": "53",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c056",
+      "doc_id": "d3-013",
+      "chunk_id": "7c19d1f2-6a9f-4609-9de5-126dd9e65d99",
+      "claim_type": "numeric",
+      "section": "八、常见不良反应观察要点",
+      "subject": "恶心不良反应",
+      "predicate": "报告例数",
+      "object": "41 例",
+      "normalized": {
+        "value": "41",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c057",
+      "doc_id": "d3-013",
+      "chunk_id": "7c19d1f2-6a9f-4609-9de5-126dd9e65d99",
+      "claim_type": "numeric",
+      "section": "八、常见不良反应观察要点",
+      "subject": "腹痛不良反应",
+      "predicate": "报告例数",
+      "object": "29 例",
+      "normalized": {
+        "value": "29",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c058",
+      "doc_id": "d3-013",
+      "chunk_id": "7c19d1f2-6a9f-4609-9de5-126dd9e65d99",
+      "claim_type": "numeric",
+      "section": "八、常见不良反应观察要点",
+      "subject": "严重不良反应",
+      "predicate": "报告例数及占比",
+      "object": "6 例，占比 2.8%",
+      "normalized": {
+        "value": "6",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c059",
+      "doc_id": "d3-013",
+      "chunk_id": "48f198d6-8bc7-4a77-8a50-f8feaecbd36b",
+      "claim_type": "numeric",
+      "section": "八、不良反应",
+      "subject": "诺特拉唑肠溶胶囊用药严重不良反应报告例数",
+      "predicate": "报告例数",
+      "object": "6 例",
+      "normalized": {
+        "value": "6",
+        "unit": "例"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c060",
+      "doc_id": "d3-013",
+      "chunk_id": "48f198d6-8bc7-4a77-8a50-f8feaecbd36b",
+      "claim_type": "numeric",
+      "section": "八、不良反应",
+      "subject": "诺特拉唑肠溶胶囊用药严重不良反应报告占比",
+      "predicate": "占比",
+      "object": "2.8%",
+      "normalized": {
+        "value": "2.8",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c061",
+      "doc_id": "d3-013",
+      "chunk_id": "48f198d6-8bc7-4a77-8a50-f8feaecbd36b",
+      "claim_type": "fact",
+      "section": "八、不良反应",
+      "subject": "任何疑似不良反应的反馈渠道",
+      "predicate": "反馈邮箱",
+      "object": "medinfo@yunxipharma.example",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c062",
+      "doc_id": "d3-013",
+      "chunk_id": "48f198d6-8bc7-4a77-8a50-f8feaecbd36b",
+      "claim_type": "fact",
+      "section": "九、常见问题（问答）",
+      "subject": "诺特拉唑肠溶胶囊补充用药指导的适用人群",
+      "predicate": "适用年龄范围",
+      "object": "12–17 岁青少年；12 岁以下儿童用药安全性尚未确立，不得参照使用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c063",
+      "doc_id": "d3-013",
+      "chunk_id": "48f198d6-8bc7-4a77-8a50-f8feaecbd36b",
+      "claim_type": "fact",
+      "section": "九、常见问题（问答）",
+      "subject": "掰开、咀嚼或碾碎诺特拉唑肠溶胶囊",
+      "predicate": "对生物利用度的影响",
+      "object": "下降约 55%",
+      "normalized": {
+        "value": "55",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c064",
+      "doc_id": "d3-013",
+      "chunk_id": "48f198d6-8bc7-4a77-8a50-f8feaecbd36b",
+      "claim_type": "numeric",
+      "section": "九、常见问题（问答）",
+      "subject": "诺特拉唑肠溶胶囊 v2.0 说明书每日最大剂量",
+      "predicate": "下调后的每日最大剂量",
+      "object": "10mg",
+      "normalized": {
+        "value": "10",
+        "unit": "mg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c065",
+      "doc_id": "d3-013",
+      "chunk_id": "48f198d6-8bc7-4a77-8a50-f8feaecbd36b",
+      "claim_type": "numeric",
+      "section": "九、常见问题（问答）",
+      "subject": "诺特拉唑肠溶胶囊 v2.0 说明书每日最大剂量的下调幅度",
+      "predicate": "由 20mg 下调为 10mg 的降幅",
+      "object": "50%",
+      "normalized": {
+        "value": "50",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c066",
+      "doc_id": "d3-013",
+      "chunk_id": "48f198d6-8bc7-4a77-8a50-f8feaecbd36b",
+      "claim_type": "fact",
+      "section": "九、常见问题（问答）",
+      "subject": "诺特拉唑肠溶胶囊用药期间的药物相互作用",
+      "predicate": "需特别警惕的药物",
+      "object": "氯吡格雷、含艾力沙坦的产品以及酮康唑、伊曲康唑等需胃酸吸收药物",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c067",
+      "doc_id": "d3-013",
+      "chunk_id": "e0a1fe6c-d69c-4ff1-93cc-820a25419139",
+      "claim_type": "fact",
+      "section": "九、常见问题（问答）",
+      "subject": "诺特拉唑肠溶胶囊疗程结束后症状未完全消失的处理方式",
+      "predicate": "处理方式",
+      "object": "不要自行续药；4 周或 8 周疗程结束后由医师复评，决定后续处理",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c068",
+      "doc_id": "d3-013",
+      "chunk_id": "e0a1fe6c-d69c-4ff1-93cc-820a25419139",
+      "claim_type": "fact",
+      "section": "十、不构成用药建议声明",
+      "subject": "诺特拉唑肠溶胶囊（胃宁泰）的批准文号",
+      "predicate": "国药准字",
+      "object": "H20250876",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c069",
+      "doc_id": "d3-013",
+      "chunk_id": "e0a1fe6c-d69c-4ff1-93cc-820a25419139",
+      "claim_type": "fact",
+      "section": "十、不构成用药建议声明",
+      "subject": "诺特拉唑肠溶胶囊（胃宁泰）",
+      "predicate": "处方管理要求",
+      "object": "为处方药，必须在执业医师指导下使用",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c070",
+      "doc_id": "d3-013",
+      "chunk_id": "e0a1fe6c-d69c-4ff1-93cc-820a25419139",
+      "claim_type": "temporal",
+      "section": "十、不构成用药建议声明",
+      "subject": "云溪制药有限公司",
+      "predicate": "成立年份",
+      "object": "2004 年",
+      "normalized": {
+        "value": "2004",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c071",
+      "doc_id": "d3-013",
+      "chunk_id": "e0a1fe6c-d69c-4ff1-93cc-820a25419139",
+      "claim_type": "fact",
+      "section": "十、不构成用药建议声明",
+      "subject": "云溪制药有限公司",
+      "predicate": "生产范围",
+      "object": "口服固体制剂（肠溶胶囊、片剂）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d3-013-c072",
+      "doc_id": "d3-013",
+      "chunk_id": "e0a1fe6c-d69c-4ff1-93cc-820a25419139",
+      "claim_type": "fact",
+      "section": "十、不构成用药建议声明",
+      "subject": "云溪制药有限公司的质量体系",
+      "predicate": "符合的规范要求",
+      "object": "药品生产质量管理规范（GMP）",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

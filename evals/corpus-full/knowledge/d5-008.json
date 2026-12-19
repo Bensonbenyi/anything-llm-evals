@@ -1,0 +1,985 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d5-008",
+    "title": "《潮汐轨道》（修订版 v2.0）修订稿全文",
+    "domain": "D5",
+    "sub_domain": "D5.1 长篇小说",
+    "format": "docx",
+    "doc_version": "v2.0",
+    "summary": "长篇小说《潮汐轨道》修订版 v2.0 的修订稿全文片段。修订版将主角职业改为潮汐站结构与能源系统工程师，主角年龄由 28 岁改为 32 岁，空间站由玄潮站更名为环屿站，章节数由二十八章扩至三十章，新增序章与简岑视角中插章。终章围绕听证会展开，裴叙之作证公开数据，环屿站阵列调度权限移交站内技术委员会。",
+    "topics": [
+      "修订记录",
+      "潮汐能采集",
+      "环屿站",
+      "数据异常",
+      "主角陆望舒",
+      "潮汐预测残差异常",
+      "数据篡改与日志覆盖",
+      "潮汐阵列过载事故",
+      "复核申请与人物转向",
+      "修订版新增章节",
+      "修订说明",
+      "听证会",
+      "潮汐电站数据信用",
+      "章节扩充",
+      "主角设定变更"
+    ],
+    "entities": [
+      {
+        "name": "潮汐轨道",
+        "type": "publication",
+        "aliases": [
+          "Tidal Orbit"
+        ]
+      },
+      {
+        "name": "星潮文学社",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "陆望舒",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "环屿站",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "裴叙之",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "简岑",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "轨道管理局",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "数据中枢",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "潮汐阵列",
+        "type": "product",
+        "aliases": [
+          "采集舱段第三组阵列"
+        ]
+      },
+      {
+        "name": "修订版",
+        "type": "term",
+        "aliases": [
+          "v2.0"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025-03-12",
+      "effective_date": "not-stated",
+      "supersedes": "v1.0",
+      "time_scope": "v2.0"
+    },
+    "sections": [
+      {
+        "heading": "头部修订记录",
+        "chunk_ids": [
+          "647c78a9-55db-425f-925b-daa43b9298d3"
+        ]
+      },
+      {
+        "heading": "序章·残差",
+        "chunk_ids": [
+          "e09c2788-8ba0-408f-a323-6336e1d51291"
+        ]
+      },
+      {
+        "heading": "卷一·环屿站的工程师",
+        "chunk_ids": [
+          "28b0f697-06a6-4dbe-bf43-4380dfd7c8ef"
+        ]
+      },
+      {
+        "heading": "卷二·被覆盖的日志",
+        "chunk_ids": [
+          "1abaaedd-c2ee-41db-881a-4c2965170401",
+          "24911b93-e0b6-4d38-ba20-33829c5881c0"
+        ]
+      },
+      {
+        "heading": "第二十七章·简岑的重建",
+        "chunk_ids": [
+          "24911b93-e0b6-4d38-ba20-33829c5881c0",
+          "21cda4ef-b8eb-491d-80f1-287f72872a47"
+        ]
+      },
+      {
+        "heading": "终章·听证会与潮汐",
+        "chunk_ids": [
+          "df90ccbb-20ff-4b8d-b070-6aeb48ad972d"
+        ]
+      },
+      {
+        "heading": "尾声",
+        "chunk_ids": [
+          "46438b36-b0c0-46b0-8ffa-744c4b609d3e"
+        ]
+      },
+      {
+        "heading": "修订说明",
+        "chunk_ids": [
+          "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+          "28d55c68-b2fd-4c1e-89cc-baef84bc6e18"
+        ]
+      },
+      {
+        "heading": "作者手记",
+        "chunk_ids": [
+          "28d55c68-b2fd-4c1e-89cc-baef84bc6e18"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d5-008-c001",
+      "doc_id": "d5-008",
+      "chunk_id": "647c78a9-55db-425f-925b-daa43b9298d3",
+      "claim_type": "fact",
+      "section": "头部修订记录",
+      "subject": "《潮汐轨道》修订版 v2.0",
+      "predicate": "修订记录条数",
+      "object": "4 条",
+      "normalized": {
+        "value": "4"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c002",
+      "doc_id": "d5-008",
+      "chunk_id": "647c78a9-55db-425f-925b-daa43b9298d3",
+      "claim_type": "fact",
+      "section": "头部修订记录",
+      "subject": "主角陆望舒的职业（修订版 v2.0）",
+      "predicate": "修订后职业",
+      "object": "潮汐站结构与能源系统工程师",
+      "normalized": {
+        "value": "潮汐站结构与能源系统工程师"
+      },
+      "confidence": "high",
+      "notes": "初版为深空货运飞船领航员"
+    },
+    {
+      "claim_id": "d5-008-c003",
+      "doc_id": "d5-008",
+      "chunk_id": "647c78a9-55db-425f-925b-daa43b9298d3",
+      "claim_type": "numeric",
+      "section": "头部修订记录",
+      "subject": "主角陆望舒的年龄（修订版 v2.0）",
+      "predicate": "修订后年龄",
+      "object": "32岁",
+      "normalized": {
+        "value": "32",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": "初版为 28 岁"
+    },
+    {
+      "claim_id": "d5-008-c004",
+      "doc_id": "d5-008",
+      "chunk_id": "647c78a9-55db-425f-925b-daa43b9298d3",
+      "claim_type": "fact",
+      "section": "头部修订记录",
+      "subject": "空间站名称（修订版 v2.0）",
+      "predicate": "修订后名称",
+      "object": "环屿站",
+      "normalized": {
+        "value": "环屿站"
+      },
+      "confidence": "high",
+      "notes": "初版为玄潮站"
+    },
+    {
+      "claim_id": "d5-008-c005",
+      "doc_id": "d5-008",
+      "chunk_id": "647c78a9-55db-425f-925b-daa43b9298d3",
+      "claim_type": "fact",
+      "section": "头部修订记录",
+      "subject": "章节数量（修订版 v2.0）",
+      "predicate": "修订后章节数量",
+      "object": "三十章（新增序章与简岑视角中插章）",
+      "normalized": {
+        "value": "30",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": "初版为二十八章"
+    },
+    {
+      "claim_id": "d5-008-c006",
+      "doc_id": "d5-008",
+      "chunk_id": "647c78a9-55db-425f-925b-daa43b9298d3",
+      "claim_type": "temporal",
+      "section": "头部修订记录",
+      "subject": "《潮汐轨道》初版",
+      "predicate": "出版日期",
+      "object": "2023-05-18",
+      "normalized": {
+        "value": "2023-05-18"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c007",
+      "doc_id": "d5-008",
+      "chunk_id": "647c78a9-55db-425f-925b-daa43b9298d3",
+      "claim_type": "temporal",
+      "section": "头部修订记录",
+      "subject": "《潮汐轨道》修订版",
+      "predicate": "定稿并出版日期",
+      "object": "2025-03-12",
+      "normalized": {
+        "value": "2025-03-12"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c008",
+      "doc_id": "d5-008",
+      "chunk_id": "647c78a9-55db-425f-925b-daa43b9298d3",
+      "claim_type": "relation",
+      "section": "头部修订记录",
+      "subject": "《潮汐轨道》修订版 v2.0",
+      "predicate": "出版方",
+      "object": "星潮文学社（虚构）",
+      "normalized": {
+        "value": "星潮文学社"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c009",
+      "doc_id": "d5-008",
+      "chunk_id": "e09c2788-8ba0-408f-a323-6336e1d51291",
+      "claim_type": "numeric",
+      "section": "序章·残差",
+      "subject": "环屿站",
+      "predicate": "轨道高度",
+      "object": "540 千米",
+      "normalized": {
+        "value": "540",
+        "unit": "千米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c010",
+      "doc_id": "d5-008",
+      "chunk_id": "e09c2788-8ba0-408f-a323-6336e1d51291",
+      "claim_type": "numeric",
+      "section": "序章·残差",
+      "subject": "环屿站",
+      "predicate": "环轨倾角",
+      "object": "53 度",
+      "normalized": {
+        "value": "53",
+        "unit": "度"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c011",
+      "doc_id": "d5-008",
+      "chunk_id": "e09c2788-8ba0-408f-a323-6336e1d51291",
+      "claim_type": "fact",
+      "section": "序章·残差",
+      "subject": "序章最后一句（修订版）",
+      "predicate": "重写后的内容",
+      "object": "\"数据的海洋里，每一朵异常的浪花，都是有人在深处换气时留下的气泡。\"",
+      "normalized": {
+        "value": "数据的海洋里，每一朵异常的浪花，都是有人在深处换气时留下的气泡。"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c012",
+      "doc_id": "d5-008",
+      "chunk_id": "28b0f697-06a6-4dbe-bf43-4380dfd7c8ef",
+      "claim_type": "fact",
+      "section": "卷一·环屿站的工程师",
+      "subject": "环屿站",
+      "predicate": "舱段数量",
+      "object": "4 个舱段",
+      "normalized": {
+        "value": "4",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c013",
+      "doc_id": "d5-008",
+      "chunk_id": "28b0f697-06a6-4dbe-bf43-4380dfd7c8ef",
+      "claim_type": "numeric",
+      "section": "卷一·环屿站的工程师",
+      "subject": "环屿站",
+      "predicate": "全站常驻人员编制",
+      "object": "36 人",
+      "normalized": {
+        "value": "36",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c014",
+      "doc_id": "d5-008",
+      "chunk_id": "28b0f697-06a6-4dbe-bf43-4380dfd7c8ef",
+      "claim_type": "numeric",
+      "section": "卷一·环屿站的工程师",
+      "subject": "裴叙之",
+      "predicate": "在地面潮汐电站工作年限",
+      "object": "15 年",
+      "normalized": {
+        "value": "15",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c015",
+      "doc_id": "d5-008",
+      "chunk_id": "28b0f697-06a6-4dbe-bf43-4380dfd7c8ef",
+      "claim_type": "fact",
+      "section": "卷一·环屿站的工程师",
+      "subject": "陆望舒与裴叙之",
+      "predicate": "关系",
+      "object": "亦师亦友",
+      "normalized": {
+        "value": "亦师亦友"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c016",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志（前文段落）",
+      "subject": "陆望舒在潮汐预测模型里看到的序章\"浪花\"残差",
+      "predicate": "性质",
+      "object": "不再是随机噪声，而是呈现规律的、被人为抹平过的痕迹",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c017",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志（前文段落）",
+      "subject": "残差的抹平动作",
+      "predicate": "出现时机与特征",
+      "object": "总在能量调度关口前后出现，精确得像一台不知疲倦的机器",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c018",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志（前文段落）",
+      "subject": "修订版",
+      "predicate": "相比旧版补充的内容",
+      "object": "补了一句旧版没有的心理描写：\"工程师的本能是修东西，可如果被修坏的东西本身，就是用来掩盖别的坏东西的呢？\"",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c019",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "temporal",
+      "section": "卷二·被覆盖的日志",
+      "subject": "潮汐阵列过载事故",
+      "predicate": "发生日期",
+      "object": "2024-11-07",
+      "normalized": {
+        "value": "2024-11-07"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c020",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "numeric",
+      "section": "卷二·被覆盖的日志",
+      "subject": "2024-11-07 过载事故中潮汐阵列的实际输出功率",
+      "predicate": "数值",
+      "object": "552 兆瓦",
+      "normalized": {
+        "value": "552",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c021",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "numeric",
+      "section": "卷二·被覆盖的日志",
+      "subject": "潮汐阵列的设计峰值",
+      "predicate": "数值",
+      "object": "480 兆瓦",
+      "normalized": {
+        "value": "480",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c022",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "numeric",
+      "section": "卷二·被覆盖的日志",
+      "subject": "2024-11-07 过载事故实际输出功率超出设计峰值的幅度",
+      "predicate": "超出比例",
+      "object": "15.0%",
+      "normalized": {
+        "value": "15.0",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c023",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志",
+      "subject": "2024-11-07 过载事故中采集舱段第三组阵列",
+      "predicate": "受损情况",
+      "object": "局部失压，持续 47 分钟",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c024",
+      "doc_id": "d5-008",
+      "chunk_id": "1abaaedd-c2ee-41db-881a-4c2965170401",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志",
+      "subject": "警报响起时的陆望舒",
+      "predicate": "所在位置",
+      "object": "正在居住与医疗舱段补眠",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c025",
+      "doc_id": "d5-008",
+      "chunk_id": "24911b93-e0b6-4d38-ba20-33829c5881c0",
+      "claim_type": "numeric",
+      "section": "卷二·被覆盖的日志",
+      "subject": "47 分钟失压期间在各自岗位上忙碌的人数",
+      "predicate": "人数",
+      "object": "36 个人",
+      "normalized": {
+        "value": "36",
+        "unit": "人"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c026",
+      "doc_id": "d5-008",
+      "chunk_id": "24911b93-e0b6-4d38-ba20-33829c5881c0",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志",
+      "subject": "2024-11-07 过载事故的损失",
+      "predicate": "具体内容",
+      "object": "没有人死亡，只有三个储罐变形、一段管路报废，以及一份措辞含糊的事故报告",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c027",
+      "doc_id": "d5-008",
+      "chunk_id": "24911b93-e0b6-4d38-ba20-33829c5881c0",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志",
+      "subject": "事故报告",
+      "predicate": "对事故原因的归类",
+      "object": "归为\"太阳风扰动的偶发峰荷\"",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c028",
+      "doc_id": "d5-008",
+      "chunk_id": "24911b93-e0b6-4d38-ba20-33829c5881c0",
+      "claim_type": "temporal",
+      "section": "卷二·被覆盖的日志",
+      "subject": "陆望舒提交复核申请给轨道管理局的时间",
+      "predicate": "时间点",
+      "object": "事故后第 6 天",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c029",
+      "doc_id": "d5-008",
+      "chunk_id": "24911b93-e0b6-4d38-ba20-33829c5881c0",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志",
+      "subject": "陆望舒在事故后 6 天等待期间发现的问题",
+      "predicate": "内容",
+      "object": "自己的部分原始记录已经被上层覆盖，覆盖的时间戳恰好落在事故前后的调度关口",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c030",
+      "doc_id": "d5-008",
+      "chunk_id": "24911b93-e0b6-4d38-ba20-33829c5881c0",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志",
+      "subject": "修订版关于压下复核申请者的改动",
+      "predicate": "与初版的差异",
+      "object": "初版里压下申请的是一位面目模糊的\"上级\"；修订版里这个人有了名字、15 年地面潮汐电站的过去，也有了自己的挣扎与转向",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c031",
+      "doc_id": "d5-008",
+      "chunk_id": "24911b93-e0b6-4d38-ba20-33829c5881c0",
+      "claim_type": "fact",
+      "section": "卷二·被覆盖的日志",
+      "subject": "裴叙之",
+      "predicate": "在深夜对陆望舒做的举动",
+      "object": "把被他压下的初版复核申请副本悄悄放在她桌上，附便签\"我看错过一次潮，不想看错第二次。\"",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c032",
+      "doc_id": "d5-008",
+      "chunk_id": "24911b93-e0b6-4d38-ba20-33829c5881c0",
+      "claim_type": "fact",
+      "section": "第二十七章·简岑的重建",
+      "subject": "第二十七章·简岑的重建",
+      "predicate": "章节性质",
+      "object": "修订版新增的中插章",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c033",
+      "doc_id": "d5-008",
+      "chunk_id": "21cda4ef-b8eb-491d-80f1-287f72872a47",
+      "claim_type": "fact",
+      "section": "第二十七章·简岑的重建",
+      "subject": "简岑",
+      "predicate": "身份与年龄",
+      "object": "29 岁的数据中枢分析师",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c034",
+      "doc_id": "d5-008",
+      "chunk_id": "21cda4ef-b8eb-491d-80f1-287f72872a47",
+      "claim_type": "fact",
+      "section": "第二十七章·简岑的重建",
+      "subject": "简岑追踪数据篡改痕迹的方法",
+      "predicate": "手段",
+      "object": "冗余校验；他从不与人争论，只与序列较劲",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c035",
+      "doc_id": "d5-008",
+      "chunk_id": "21cda4ef-b8eb-491d-80f1-287f72872a47",
+      "claim_type": "fact",
+      "section": "第二十七章·简岑的重建",
+      "subject": "日志副本的数量与来源",
+      "predicate": "构成",
+      "object": "3 套：采集舱段的本地缓存、数据中枢的归档、应急脱离坞的冷备份",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c036",
+      "doc_id": "d5-008",
+      "chunk_id": "21cda4ef-b8eb-491d-80f1-287f72872a47",
+      "claim_type": "numeric",
+      "section": "第二十七章·简岑的重建",
+      "subject": "简岑重建被覆盖的预测残差序列",
+      "predicate": "花费时长",
+      "object": "十一个班次",
+      "normalized": {
+        "value": "11",
+        "unit": "班次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c037",
+      "doc_id": "d5-008",
+      "chunk_id": "21cda4ef-b8eb-491d-80f1-287f72872a47",
+      "claim_type": "fact",
+      "section": "第二十七章·简岑的重建",
+      "subject": "3 套日志副本在过载事故前后十七个小时里的差异",
+      "predicate": "具体表现",
+      "object": "归档副本出现系统性回填——有人用事后构造的\"正常曲线\"覆盖真实记录，回填插入点整齐得可疑，而冷备份因断网隔离保住了原始残差",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c038",
+      "doc_id": "d5-008",
+      "chunk_id": "df90ccbb-20ff-4b8d-b070-6aeb48ad972d",
+      "claim_type": "fact",
+      "section": "终章·听证会与潮汐",
+      "subject": "终章",
+      "predicate": "章节属性",
+      "object": "修订版新增的章节",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c039",
+      "doc_id": "d5-008",
+      "chunk_id": "df90ccbb-20ff-4b8d-b070-6aeb48ad972d",
+      "claim_type": "numeric",
+      "section": "终章·听证会与潮汐",
+      "subject": "环屿站设计峰值",
+      "predicate": "设计峰值功率",
+      "object": "480 兆瓦",
+      "normalized": {
+        "value": "480",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c040",
+      "doc_id": "d5-008",
+      "chunk_id": "df90ccbb-20ff-4b8d-b070-6aeb48ad972d",
+      "claim_type": "numeric",
+      "section": "终章·听证会与潮汐",
+      "subject": "环屿站实际输出",
+      "predicate": "实际输出功率",
+      "object": "552 兆瓦",
+      "normalized": {
+        "value": "552",
+        "unit": "兆瓦"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c041",
+      "doc_id": "d5-008",
+      "chunk_id": "df90ccbb-20ff-4b8d-b070-6aeb48ad972d",
+      "claim_type": "numeric",
+      "section": "终章·听证会与潮汐",
+      "subject": "失压持续时间",
+      "predicate": "持续时长",
+      "object": "47 分钟",
+      "normalized": {
+        "value": "47",
+        "unit": "分钟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c042",
+      "doc_id": "d5-008",
+      "chunk_id": "df90ccbb-20ff-4b8d-b070-6aeb48ad972d",
+      "claim_type": "numeric",
+      "section": "终章·听证会与潮汐",
+      "subject": "裴叙之",
+      "predicate": "在地面潮汐电站工作年限",
+      "object": "15 年",
+      "normalized": {
+        "value": "15",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c043",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "relation",
+      "section": "终章·听证会与潮汐",
+      "subject": "环屿站阵列调度权限",
+      "predicate": "移交对象",
+      "object": "站内技术委员会",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c044",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "numeric",
+      "section": "尾声",
+      "subject": "潮水",
+      "predicate": "涨落高度",
+      "object": "540 千米",
+      "normalized": {
+        "value": "540",
+        "unit": "千米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c045",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "fact",
+      "section": "修订说明",
+      "subject": "修订记录",
+      "predicate": "修订条数",
+      "object": "4 条",
+      "normalized": {
+        "value": "4",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c046",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "fact",
+      "section": "修订说明",
+      "subject": "主角职业（修订版 v2.0）",
+      "predicate": "职业设定",
+      "object": "潮汐站结构与能源系统工程师",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c047",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "fact",
+      "section": "修订说明",
+      "subject": "主角职业（初版 v1.0）",
+      "predicate": "职业设定",
+      "object": "深空货运飞船领航员",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c048",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "numeric",
+      "section": "修订说明",
+      "subject": "主角年龄（修订版 v2.0）",
+      "predicate": "年龄设定",
+      "object": "32 岁",
+      "normalized": {
+        "value": "32",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c049",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "numeric",
+      "section": "修订说明",
+      "subject": "主角年龄（初版 v1.0）",
+      "predicate": "年龄设定",
+      "object": "28 岁",
+      "normalized": {
+        "value": "28",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c050",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "fact",
+      "section": "修订说明",
+      "subject": "空间站名称（修订版 v2.0）",
+      "predicate": "名称",
+      "object": "环屿站",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c051",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "fact",
+      "section": "修订说明",
+      "subject": "空间站名称（初版 v1.0）",
+      "predicate": "名称",
+      "object": "玄潮站",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c052",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "fact",
+      "section": "修订说明",
+      "subject": "章节数量（修订版 v2.0）",
+      "predicate": "章节构成",
+      "object": "三十章，新增序章与简岑视角中插章（第二十七章），共新增 2 章",
+      "normalized": {
+        "value": "30",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c053",
+      "doc_id": "d5-008",
+      "chunk_id": "46438b36-b0c0-46b0-8ffa-744c4b609d3e",
+      "claim_type": "numeric",
+      "section": "修订说明",
+      "subject": "章节数量（初版 v1.0）",
+      "predicate": "章节总数",
+      "object": "二十八章",
+      "normalized": {
+        "value": "28",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c054",
+      "doc_id": "d5-008",
+      "chunk_id": "28d55c68-b2fd-4c1e-89cc-baef84bc6e18",
+      "claim_type": "numeric",
+      "section": "修订说明",
+      "subject": "修订版 v2.0 总字数",
+      "predicate": "总字数",
+      "object": "296000 字",
+      "normalized": {
+        "value": "296000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c055",
+      "doc_id": "d5-008",
+      "chunk_id": "28d55c68-b2fd-4c1e-89cc-baef84bc6e18",
+      "claim_type": "numeric",
+      "section": "修订说明",
+      "subject": "初版 v1.0 总字数",
+      "predicate": "总字数",
+      "object": "268000 字",
+      "normalized": {
+        "value": "268000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c056",
+      "doc_id": "d5-008",
+      "chunk_id": "28d55c68-b2fd-4c1e-89cc-baef84bc6e18",
+      "claim_type": "numeric",
+      "section": "修订说明",
+      "subject": "修订版较初版新增字数",
+      "predicate": "新增字数",
+      "object": "28000 字，增幅 10.4%",
+      "normalized": {
+        "value": "28000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c057",
+      "doc_id": "d5-008",
+      "chunk_id": "28d55c68-b2fd-4c1e-89cc-baef84bc6e18",
+      "claim_type": "temporal",
+      "section": "作者手记",
+      "subject": "初版《潮汐轨道》",
+      "predicate": "面世日期",
+      "object": "2023-05-18",
+      "normalized": {
+        "value": "2023-05-18",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-008-c058",
+      "doc_id": "d5-008",
+      "chunk_id": "28d55c68-b2fd-4c1e-89cc-baef84bc6e18",
+      "claim_type": "temporal",
+      "section": "作者手记",
+      "subject": "修订版《潮汐轨道》",
+      "predicate": "定稿日期",
+      "object": "2025-03-12",
+      "normalized": {
+        "value": "2025-03-12",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

@@ -14,7 +14,7 @@
 | `prompts/` 其他 | V3 知识卡/出题/judge prompt | ✅ |
 | `tools/` | 语料生成/校验/审计/渲染/灌库、知识卡、出题、校验、judge、实测、分析、Phoenix 导入、冻结工具 | ✅ |
 | `reports/` | 历史 pilot 经验报告（旧数据已删除，仅作经验记录） | ✅ |
-| `ledgers/` `sources/` `files/` `knowledge/` `manifest.json` `source-sha256.json` | 语料 v2 重建后生成的本地数据 | ❌ gitignore |
+| `ledgers/` `sources/` `files/` `knowledge/` `manifest.json` `source-sha256.json` | 语料 v2 冻结数据（2026-12-19 起入库，供 CI/本地回归直接复用） | ✅ 入库 |
 
 ## 重建流程（摘要）
 
@@ -25,4 +25,4 @@
 
 ## 数据策略
 
-语料源/成品/manifest/ledger/知识卡/数据集/artifacts 全部本地保留、gitignore；仓库只提交规则、prompt、脚本、计划与报告。
+语料源/成品/manifest/ledger/知识卡/数据集已提交进仓库（2026-12-19 口径调整）；仅 `evals/artifacts/` 等临时实验产物与灌库日志继续 gitignore。

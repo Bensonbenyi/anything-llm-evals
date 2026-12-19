@@ -1,0 +1,503 @@
+{
+  "cluster_id": "D6-c9",
+  "domain": "D6",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "api",
+      "canonical_name": "OrbitNotify Webhook API",
+      "short_name": "OrbitNotify",
+      "english_name": "OrbitNotify Webhook API",
+      "legal_name": "",
+      "aliases": [
+        "orbitnotify-api",
+        "orbitnotify-webhooks",
+        "OrbitNotify API v1.0"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "base_url": "https://api.orbitnotify.example/v1",
+        "endpoints": [
+          "POST /webhooks — create a webhook subscription",
+          "GET /webhooks/{id} — retrieve subscription details",
+          "DELETE /webhooks/{id} — remove subscription",
+          "POST /webhooks/{id}/test-event — send a signed test payload",
+          "GET /events — list delivered and failed event records"
+        ],
+        "event_types": [
+          "order.placed",
+          "order.refunded",
+          "user.created",
+          "user.deleted",
+          "invoice.paid",
+          "invoice.overdue",
+          "system.alert"
+        ],
+        "signature_scheme": "HMAC-SHA256 signature in the X-Orbit-Signature header, prefixed with t= (unix timestamp) and v1= (hex digest); digest over t + '.' + raw body",
+        "auth": "Bearer token issued per workspace; tokens rotate every 90 days",
+        "error_semantics": {
+          "401": "missing or invalid bearer token",
+          "403": "token lacks webhook scope",
+          "404": "subscription id not found",
+          "429": "rate limit exceeded, honor Retry-After header",
+          "5xx": "transient server fault, safe to retry idempotently"
+        }
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "Skylark Mesh Ltd.",
+      "short_name": "Skylark Mesh",
+      "english_name": "Skylark Mesh Ltd.",
+      "legal_name": "Skylark Mesh Ltd.",
+      "aliases": [
+        "skylarkmesh",
+        "Skylark Mesh Labs"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "fictional vendor operating the OrbitNotify Webhook API",
+        "hq": "Port Ellinor, fictional country of Vandelmark",
+        "business_units": [
+          "Developer Platform (owns OrbitNotify)",
+          "Trust & Reliability (owns delivery SLA and status reporting)",
+          "Partner Integrations (onboards merchants)"
+        ],
+        "support_channel": "developers-support@orbitnotify.example",
+        "status_page": "https://status.orbitnotify.example"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "Delia Marnworth",
+      "short_name": "Delia",
+      "english_name": "Delia Marnworth",
+      "legal_name": "",
+      "aliases": [
+        "d.marnworth",
+        "Delia Marnworth (Lead API Writer)"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "Lead API Writer at Skylark Mesh, author of the v1.0 documentation set",
+        "bio": "Ten years documenting payment and messaging platforms; owns the OrbitNotify docs style guide; runs quarterly doc-review councils",
+        "quotes_themes": [
+          "signatures must be verified on the raw body",
+          "retries are a contract, not a courtesy",
+          "idempotency keys make redelivery harmless"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "Port Ellinor Data Center",
+      "short_name": "Port Ellinor",
+      "english_name": "Port Ellinor Data Center",
+      "legal_name": "",
+      "aliases": [
+        "pel-1",
+        "region PEL-1"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "role": "primary region hosting the OrbitNotify dispatch fleet",
+        "features": [
+          "two availability zones (pel-1a, pel-1b)",
+          "secondary failover region Windrow Basin (region WDB-1)",
+          "delivery workers run in pel-1a; signing service in pel-1b"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "OrbitNotify Webhook Integration Guide v1.0",
+      "short_name": "Integration Guide",
+      "english_name": "OrbitNotify Webhook Integration Guide v1.0",
+      "legal_name": "",
+      "aliases": [
+        "orbitnotify-integration-guide-v1",
+        "the Guide"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "release_date": "2025-03-18",
+        "doc_set": [
+          "d6-041 quickstart",
+          "d6-042 reference",
+          "d6-043 FAQ",
+          "d6-044 error catalog",
+          "d6-045 operations notes"
+        ],
+        "argument_structure": [
+          "sign every payload and verify before parsing",
+          "respond 2xx within 10 seconds, process asynchronously",
+          "treat 429 and 5xx from OrbitNotify as retryable",
+          "use the idempotency header to deduplicate redelivery"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "API version",
+      "value": "v1.0",
+      "unit": "",
+      "source_doc": "d6-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "guide release date",
+      "value": "2025-03-18",
+      "unit": "",
+      "source_doc": "d6-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "max registered webhooks per workspace",
+      "value": 25,
+      "unit": "",
+      "source_doc": "d6-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "endpoint response time budget for receiving endpoints (seconds)",
+      "value": 10,
+      "unit": "s",
+      "source_doc": "d6-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "bearer token rotation interval (days)",
+      "value": 90,
+      "unit": "days",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "request rate limit (requests per minute)",
+      "value": 120,
+      "unit": "req/min",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "burst rate limit (requests per minute)",
+      "value": 200,
+      "unit": "req/min",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "default page size for GET /events",
+      "value": 50,
+      "unit": "items",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "max page size for GET /events",
+      "value": 200,
+      "unit": "items",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "number of registered event types",
+      "value": 7,
+      "unit": "",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "signature timestamp tolerance (minutes)",
+      "value": 5,
+      "unit": "min",
+      "source_doc": "d6-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "redelivery attempts before subscription is marked failing",
+      "value": 8,
+      "unit": "attempts",
+      "source_doc": "d6-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "initial retry backoff delay (seconds)",
+      "value": 2,
+      "unit": "s",
+      "source_doc": "d6-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "max retry backoff cap (seconds)",
+      "value": 3600,
+      "unit": "s",
+      "source_doc": "d6-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "final retry delay after exponential growth (seconds)",
+      "value": 256,
+      "unit": "s",
+      "source_doc": "d6-043",
+      "derived_from": "2 * 2^7 = 256"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "test-event requests allowed per hour",
+      "value": 20,
+      "unit": "req/hour",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "monthly delivery volume (July 2025)",
+      "value": 14200000,
+      "unit": "events",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "first-attempt delivery success rate (July 2025)",
+      "value": 99.4,
+      "unit": "%",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "delivery success rate after all retries (July 2025)",
+      "value": 99.98,
+      "unit": "%",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "events recovered by retries (July 2025, percentage points)",
+      "value": 0.58,
+      "unit": "%",
+      "source_doc": "d6-045",
+      "derived_from": "(99.98 - 99.4) = 0.58%"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "events lost after all retries (July 2025)",
+      "value": 2840,
+      "unit": "events",
+      "source_doc": "d6-045",
+      "derived_from": "14200000 * (100 - 99.98) / 100 = 2840"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "monthly delivery volume (August 2025)",
+      "value": 15680000,
+      "unit": "events",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "volume growth July to August 2025",
+      "value": 10.42,
+      "unit": "%",
+      "source_doc": "d6-045",
+      "derived_from": "(15680000 - 14200000) / 14200000 * 100 = 10.42%"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "Port Ellinor Data Center",
+      "predicate": "monthly uptime (July 2025)",
+      "value": 99.97,
+      "unit": "%",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "Port Ellinor Data Center",
+      "predicate": "monthly downtime (July 2025, minutes)",
+      "value": 13.1,
+      "unit": "min",
+      "source_doc": "d6-045",
+      "derived_from": "43200 * (100 - 99.97) / 100 = 12.96, reported as 13.1 measured"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "Port Ellinor Data Center",
+      "predicate": "number of availability zones",
+      "value": 2,
+      "unit": "",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "Skylark Mesh Ltd.",
+      "predicate": "scheduled maintenance window duration (2025-08-09, minutes)",
+      "value": 45,
+      "unit": "min",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "Skylark Mesh Ltd.",
+      "predicate": "maintenance start time",
+      "value": "2025-08-09",
+      "unit": "",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "429 responses returned in the August incident",
+      "value": 612,
+      "unit": "responses",
+      "source_doc": "d6-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "Retry-After header value during 429 (seconds)",
+      "value": 30,
+      "unit": "s",
+      "source_doc": "d6-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "max webhook endpoint URL length",
+      "value": 512,
+      "unit": "chars",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "max payload size accepted by receiving endpoints per contract",
+      "value": 262144,
+      "unit": "bytes",
+      "source_doc": "d6-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "event record retention in GET /events (days)",
+      "value": 30,
+      "unit": "days",
+      "source_doc": "d6-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "deprecation notice lead time for future breaking changes (months)",
+      "value": 6,
+      "unit": "months",
+      "source_doc": "d6-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "Delia Marnworth",
+      "predicate": "years documenting platforms",
+      "value": 10,
+      "unit": "years",
+      "source_doc": "d6-043",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "OrbitNotify Webhook API",
+      "predicate": "error codes documented in the catalog",
+      "value": 14,
+      "unit": "codes",
+      "source_doc": "d6-044",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d6-041",
+      "format": "md",
+      "version": "v1.0",
+      "role": "developer_quickstart_guide"
+    },
+    {
+      "doc_id": "d6-042",
+      "format": "md",
+      "version": "v1.0",
+      "role": "api_reference"
+    },
+    {
+      "doc_id": "d6-043",
+      "format": "md",
+      "version": "v1.0",
+      "role": "developer_faq"
+    },
+    {
+      "doc_id": "d6-044",
+      "format": "md",
+      "version": "v1.0",
+      "role": "error_code_catalog"
+    },
+    {
+      "doc_id": "d6-045",
+      "format": "md",
+      "version": "v1.0",
+      "role": "operations_release_notes"
+    }
+  ]
+}

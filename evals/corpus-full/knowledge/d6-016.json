@@ -1,0 +1,1144 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d6-016",
+    "title": "TerraSync Sync API v1.1 Reference (Legacy, PDF)",
+    "domain": "D6",
+    "sub_domain": "D6.1 API Reference",
+    "format": "pdf",
+    "doc_version": "v1.1",
+    "summary": "本段内容为 TerraSync Sync API v1.1（Legacy Sync API，别名 sync-api/v1）的弃用公告与迁移指引。公告自 2025-03-01 起生效，宣布 v1.1 不再新增功能、仅做关键安全修复，并将于 2025-09-01 永久关停。文档给出向 v2.0 迁移的建议路径，包括认证方式、端点、分页与字段名的调整，并提供联系方式。",
+    "topics": [
+      "TerraSync Sync API v1.1",
+      "遗留 API",
+      "数据同步",
+      "API 认证",
+      "API 弃用与迁移",
+      "TerraSync Sync API",
+      "静态 API key 认证",
+      "阻塞式同步调用",
+      "OAuth 2.0 迁移",
+      "API 版本差异",
+      "GET /v1/records",
+      "任务状态轮询",
+      "同步模式 full/delta",
+      "游标分页",
+      "v2.0 迁移",
+      "速率限制",
+      "错误码",
+      "分页记录数限制",
+      "字段命名变更",
+      "API 弃用公告",
+      "迁移指引",
+      "OAuth 2.0",
+      "分页调整",
+      "免责声明"
+    ],
+    "entities": [
+      {
+        "name": "TerraSync Sync API v1.1",
+        "type": "product",
+        "aliases": [
+          "v1.1"
+        ]
+      },
+      {
+        "name": "TerraSync Data Platform",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "TerraSync Labs Inc.",
+        "type": "organization",
+        "aliases": [
+          "TerraSync Labs"
+        ]
+      },
+      {
+        "name": "X-Api-Key",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "TerraSync Sync API v2.0",
+        "type": "product",
+        "aliases": [
+          "v2.0"
+        ]
+      },
+      {
+        "name": "TerraSync Sync API",
+        "type": "product",
+        "aliases": [
+          "TerraSync"
+        ]
+      },
+      {
+        "name": "api.terrasync-labs.example",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "POST /v1/sync",
+        "type": "term",
+        "aliases": [
+          "create-sync call"
+        ]
+      },
+      {
+        "name": "OAuth 2.0 client credentials bearer tokens",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "GET /v1/records",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "GET /v1/status/{job_id}",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "Retry-After",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "TerraSync Labs",
+        "type": "organization",
+        "aliases": [
+          "TerraSync Labs Inc."
+        ]
+      },
+      {
+        "name": "Priya Andelman",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "Corvale",
+        "type": "location",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2023-06-10",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.1"
+    },
+    "sections": [
+      {
+        "heading": "1. Overview and Base URL",
+        "chunk_ids": [
+          "273a215f-1655-4574-9008-eb69e1bf20f3",
+          "5350345f-99a0-4578-80f1-0a63cef370c5"
+        ]
+      },
+      {
+        "heading": "2. Authentication with X-Api-Key",
+        "chunk_ids": [
+          "b4918260-51a3-49ad-bbd3-5d4f3277dba0"
+        ]
+      },
+      {
+        "heading": "Notes on the authentication model",
+        "chunk_ids": [
+          "37ccfa50-3939-40b4-97c8-46ada4af4a3d"
+        ]
+      },
+      {
+        "heading": "2. Authentication (v1.1 static key model)",
+        "chunk_ids": [
+          "dbe050f3-a156-497b-af6a-e354eef0cea6"
+        ]
+      },
+      {
+        "heading": "3. Endpoints / 3.1 POST /v1/sync - Blocking create-sync call",
+        "chunk_ids": [
+          "119816a6-e168-4ae7-92c9-07bf823c21cc"
+        ]
+      },
+      {
+        "heading": "3.2 GET /v1/records - Fetch records",
+        "chunk_ids": [
+          "5c505590-ea21-4fec-a9b0-91defa8a5266"
+        ]
+      },
+      {
+        "heading": "3.3 GET /v1/status/{job_id} - Poll job status",
+        "chunk_ids": [
+          "5c505590-ea21-4fec-a9b0-91defa8a5266"
+        ]
+      },
+      {
+        "heading": "4. Sync Modes: full and delta",
+        "chunk_ids": [
+          "12311cbd-c8d4-4119-a4ae-3232f04e7fee",
+          "8ed5d474-9d3c-4e68-9e92-88eb9f52a9c0"
+        ]
+      },
+      {
+        "heading": "5. Pagination: Default 100, Limit 500",
+        "chunk_ids": [
+          "8ed5d474-9d3c-4e68-9e92-88eb9f52a9c0"
+        ]
+      },
+      {
+        "heading": "6. Rate Limits and Error Codes",
+        "chunk_ids": [
+          "b48b7450-9681-49d9-86ed-8221e8c4ff6a",
+          "9ffd6b4d-b4a4-45be-af0e-ad013aa0eb21",
+          "fc94d127-1d8a-4b3b-99a5-0059ee63ef36"
+        ]
+      },
+      {
+        "heading": "7. Deprecation Notice effective 2025-03-01",
+        "chunk_ids": [
+          "4a39a483-3a01-42be-a041-123886970c06",
+          "c1fbb8a6-162f-4acc-834c-d56e53efbb41"
+        ]
+      },
+      {
+        "heading": "联系方式",
+        "chunk_ids": [
+          "29f97b34-31fb-456d-b60a-0612d238a294"
+        ]
+      },
+      {
+        "heading": "not-stated",
+        "chunk_ids": [
+          "100e4fef-bfe5-4b3b-b308-23b5b1c3f62f"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d6-016-c001",
+      "doc_id": "d6-016",
+      "chunk_id": "273a215f-1655-4574-9008-eb69e1bf20f3",
+      "claim_type": "temporal",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "发布日期",
+      "object": "2023-06-10",
+      "normalized": {
+        "value": "2023-06-10"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c002",
+      "doc_id": "d6-016",
+      "chunk_id": "273a215f-1655-4574-9008-eb69e1bf20f3",
+      "claim_type": "relation",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "维护方",
+      "object": "TerraSync Labs Inc.",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c003",
+      "doc_id": "d6-016",
+      "chunk_id": "273a215f-1655-4574-9008-eb69e1bf20f3",
+      "claim_type": "definition",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "定位",
+      "object": "TerraSync Data Platform 的 legacy 数据同步接口",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c004",
+      "doc_id": "d6-016",
+      "chunk_id": "5350345f-99a0-4578-80f1-0a63cef370c5",
+      "claim_type": "fact",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "Base URL",
+      "object": "https://api.terrasync-labs.example/v1",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c005",
+      "doc_id": "d6-016",
+      "chunk_id": "5350345f-99a0-4578-80f1-0a63cef370c5",
+      "claim_type": "numeric",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "暴露的端点数量",
+      "object": "3 endpoints",
+      "normalized": {
+        "value": "3",
+        "unit": "endpoints"
+      },
+      "confidence": "high",
+      "notes": "包括 blocking create-sync call、record-fetch endpoint、job-status endpoint"
+    },
+    {
+      "claim_id": "d6-016-c006",
+      "doc_id": "d6-016",
+      "chunk_id": "5350345f-99a0-4578-80f1-0a63cef370c5",
+      "claim_type": "numeric",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "同步模式数量",
+      "object": "2 sync modes",
+      "normalized": {
+        "value": "2",
+        "unit": "sync modes"
+      },
+      "confidence": "high",
+      "notes": "模式为 full 和 delta"
+    },
+    {
+      "claim_id": "d6-016-c007",
+      "doc_id": "d6-016",
+      "chunk_id": "5350345f-99a0-4578-80f1-0a63cef370c5",
+      "claim_type": "temporal",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "正式可用日期",
+      "object": "2024-11-15",
+      "normalized": {
+        "value": "2024-11-15"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c008",
+      "doc_id": "d6-016",
+      "chunk_id": "5350345f-99a0-4578-80f1-0a63cef370c5",
+      "claim_type": "fact",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "认证模型",
+      "object": "static-key authentication model",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c009",
+      "doc_id": "d6-016",
+      "chunk_id": "5350345f-99a0-4578-80f1-0a63cef370c5",
+      "claim_type": "fact",
+      "section": "1. Overview and Base URL",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "作业创建调用模式",
+      "object": "synchronous call pattern",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c010",
+      "doc_id": "d6-016",
+      "chunk_id": "b4918260-51a3-49ad-bbd3-5d4f3277dba0",
+      "claim_type": "fact",
+      "section": "2. Authentication with X-Api-Key",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "当前状态",
+      "object": "deprecated",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c011",
+      "doc_id": "d6-016",
+      "chunk_id": "b4918260-51a3-49ad-bbd3-5d4f3277dba0",
+      "claim_type": "relation",
+      "section": "2. Authentication with X-Api-Key",
+      "subject": "TerraSync Labs",
+      "predicate": "建议的迁移目标",
+      "object": "TerraSync Sync API v2.0",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c012",
+      "doc_id": "d6-016",
+      "chunk_id": "b4918260-51a3-49ad-bbd3-5d4f3277dba0",
+      "claim_type": "fact",
+      "section": "2. Authentication with X-Api-Key",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "API 密钥传递方式",
+      "object": "X-Api-Key HTTP header",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c013",
+      "doc_id": "d6-016",
+      "chunk_id": "b4918260-51a3-49ad-bbd3-5d4f3277dba0",
+      "claim_type": "fact",
+      "section": "2. Authentication with X-Api-Key",
+      "subject": "API keys",
+      "predicate": "签发粒度",
+      "object": "per project（在 TerraSync Data Platform console 中签发）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c014",
+      "doc_id": "d6-016",
+      "chunk_id": "37ccfa50-3939-40b4-97c8-46ada4af4a3d",
+      "claim_type": "fact",
+      "section": "Notes on the authentication model",
+      "subject": "TerraSync Sync API v1.1 的 API key",
+      "predicate": "密钥有效期特性",
+      "object": "静态且长期有效，不会自行过期；疑似泄露时需手动轮换",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c015",
+      "doc_id": "d6-016",
+      "chunk_id": "37ccfa50-3939-40b4-97c8-46ada4af4a3d",
+      "claim_type": "fact",
+      "section": "Notes on the authentication model",
+      "subject": "无有效 key 的请求",
+      "predicate": "返回的错误类型",
+      "object": "authentication error（认证错误）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c016",
+      "doc_id": "d6-016",
+      "chunk_id": "37ccfa50-3939-40b4-97c8-46ada4af4a3d",
+      "claim_type": "fact",
+      "section": "Notes on the authentication model",
+      "subject": "key 有效但权限（entitlement）不足的请求",
+      "predicate": "返回的错误类型",
+      "object": "authorization error（授权错误）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c017",
+      "doc_id": "d6-016",
+      "chunk_id": "37ccfa50-3939-40b4-97c8-46ada4af4a3d",
+      "claim_type": "fact",
+      "section": "Notes on the authentication model",
+      "subject": "示例请求的认证头",
+      "predicate": "使用的请求头与示例 key",
+      "object": "X-Api-Key: ts1k-demo-example-key（虚构演示 key）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c018",
+      "doc_id": "d6-016",
+      "chunk_id": "dbe050f3-a156-497b-af6a-e354eef0cea6",
+      "claim_type": "fact",
+      "section": "2. Authentication (v1.1 static key model)",
+      "subject": "API key",
+      "predicate": "不应嵌入的位置",
+      "object": "客户端代码或公共仓库",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c019",
+      "doc_id": "d6-016",
+      "chunk_id": "dbe050f3-a156-497b-af6a-e354eef0cea6",
+      "claim_type": "fact",
+      "section": "2. Authentication (v1.1 static key model)",
+      "subject": "静态 key 模型",
+      "predicate": "作为 v2.0 改用 OAuth 2.0 的动机",
+      "object": "是 v2.0 改用 OAuth 2.0 client credentials bearer token 的主要安全动机",
+      "confidence": "high",
+      "notes": "support_chunk_ids 用于认证模型上下文",
+      "support_chunk_ids": [
+        "37ccfa50-3939-40b4-97c8-46ada4af4a3d"
+      ]
+    },
+    {
+      "claim_id": "d6-016-c020",
+      "doc_id": "d6-016",
+      "chunk_id": "dbe050f3-a156-497b-af6a-e354eef0cea6",
+      "claim_type": "fact",
+      "section": "2. Authentication (v1.1 static key model)",
+      "subject": "v2.0 的 access token",
+      "predicate": "令牌特性",
+      "object": "短生命周期（short-lived）且带 scope",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c021",
+      "doc_id": "d6-016",
+      "chunk_id": "dbe050f3-a156-497b-af6a-e354eef0cea6",
+      "claim_type": "fact",
+      "section": "2. Authentication (v1.1 static key model)",
+      "subject": "v1.1",
+      "predicate": "scope 粒度支持",
+      "object": "不提供 scope 粒度",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c022",
+      "doc_id": "d6-016",
+      "chunk_id": "119816a6-e168-4ae7-92c9-07bf823c21cc",
+      "claim_type": "fact",
+      "section": "3.1 POST /v1/sync - Blocking create-sync call",
+      "subject": "v1.1 的 POST /v1/sync 调用",
+      "predicate": "调用模式",
+      "object": "阻塞式（blocking）：响应仅在任务到达终态或请求在网关超时时返回",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c023",
+      "doc_id": "d6-016",
+      "chunk_id": "119816a6-e168-4ae7-92c9-07bf823c21cc",
+      "claim_type": "fact",
+      "section": "3.1 POST /v1/sync - Blocking create-sync call",
+      "subject": "POST /v1/sync",
+      "predicate": "功能",
+      "object": "发起同步任务（synchronization job）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c024",
+      "doc_id": "d6-016",
+      "chunk_id": "119816a6-e168-4ae7-92c9-07bf823c21cc",
+      "claim_type": "fact",
+      "section": "3.1 POST /v1/sync - Blocking create-sync call",
+      "subject": "POST /v1/sync 响应字段",
+      "predicate": "包含的字段",
+      "object": "job_id、applied mode 以及 processed records 的 summary",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c025",
+      "doc_id": "d6-016",
+      "chunk_id": "119816a6-e168-4ae7-92c9-07bf823c21cc",
+      "claim_type": "procedure",
+      "section": "3.1 POST /v1/sync - Blocking create-sync call",
+      "subject": "阻塞式调用的客户端",
+      "predicate": "建议做法",
+      "object": "设置较宽松的客户端读取超时（generous client-side read timeouts）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c026",
+      "doc_id": "d6-016",
+      "chunk_id": "119816a6-e168-4ae7-92c9-07bf823c21cc",
+      "claim_type": "fact",
+      "section": "3.1 POST /v1/sync - Blocking create-sync call",
+      "subject": "示例请求体（JSON）",
+      "predicate": "字段取值",
+      "object": "dataset_id: ds-corvale-demo, mode: delta",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c027",
+      "doc_id": "d6-016",
+      "chunk_id": "5c505590-ea21-4fec-a9b0-91defa8a5266",
+      "claim_type": "fact",
+      "section": "3.2 GET /v1/records - Fetch records",
+      "subject": "GET /v1/records",
+      "predicate": "功能",
+      "object": "从数据集返回记录（Returns records from a dataset）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c028",
+      "doc_id": "d6-016",
+      "chunk_id": "5c505590-ea21-4fec-a9b0-91defa8a5266",
+      "claim_type": "fact",
+      "section": "3.2 GET /v1/records - Fetch records",
+      "subject": "GET /v1/records",
+      "predicate": "查询参数",
+      "object": "dataset_id, cursor, page_size",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c029",
+      "doc_id": "d6-016",
+      "chunk_id": "5c505590-ea21-4fec-a9b0-91defa8a5266",
+      "claim_type": "numeric",
+      "section": "3.2 GET /v1/records - Fetch records",
+      "subject": "GET /v1/records",
+      "predicate": "默认每页记录数",
+      "object": "100 records",
+      "normalized": {
+        "value": "100",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c030",
+      "doc_id": "d6-016",
+      "chunk_id": "5c505590-ea21-4fec-a9b0-91defa8a5266",
+      "claim_type": "numeric",
+      "section": "3.2 GET /v1/records - Fetch records",
+      "subject": "GET /v1/records",
+      "predicate": "最大每页记录数",
+      "object": "500 records",
+      "normalized": {
+        "value": "500",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c031",
+      "doc_id": "d6-016",
+      "chunk_id": "5c505590-ea21-4fec-a9b0-91defa8a5266",
+      "claim_type": "fact",
+      "section": "3.3 GET /v1/status/{job_id} - Poll job status",
+      "subject": "GET /v1/status/{job_id}",
+      "predicate": "功能",
+      "object": "返回先前创建的任务的当前状态",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c032",
+      "doc_id": "d6-016",
+      "chunk_id": "5c505590-ea21-4fec-a9b0-91defa8a5266",
+      "claim_type": "fact",
+      "section": "3.3 GET /v1/status/{job_id} - Poll job status",
+      "subject": "job 状态取值",
+      "predicate": "可能的状态",
+      "object": "queued, running, completed, failed",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c033",
+      "doc_id": "d6-016",
+      "chunk_id": "12311cbd-c8d4-4119-a4ae-3232f04e7fee",
+      "claim_type": "temporal",
+      "section": "3.3 GET /v1/status/{job_id} - Poll job status",
+      "subject": "v1.1 的 job 元数据",
+      "predicate": "任务完成后保留时长",
+      "object": "7 days",
+      "normalized": {
+        "value": "7",
+        "unit": "days"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c034",
+      "doc_id": "d6-016",
+      "chunk_id": "12311cbd-c8d4-4119-a4ae-3232f04e7fee",
+      "claim_type": "fact",
+      "section": "3.3 GET /v1/status/{job_id} - Poll job status",
+      "subject": "job 元数据保留期之后的状态查询",
+      "predicate": "返回结果",
+      "object": "not-found error",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c035",
+      "doc_id": "d6-016",
+      "chunk_id": "12311cbd-c8d4-4119-a4ae-3232f04e7fee",
+      "claim_type": "numeric",
+      "section": "4. Sync Modes: full and delta",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "支持的同步模式数量",
+      "object": "2 种（exactly 2 sync modes）",
+      "normalized": {
+        "value": "2"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c036",
+      "doc_id": "d6-016",
+      "chunk_id": "12311cbd-c8d4-4119-a4ae-3232f04e7fee",
+      "claim_type": "definition",
+      "section": "4. Sync Modes: full and delta",
+      "subject": "full 同步模式",
+      "predicate": "行为",
+      "object": "将整个数据集作为完整快照重新同步",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c037",
+      "doc_id": "d6-016",
+      "chunk_id": "12311cbd-c8d4-4119-a4ae-3232f04e7fee",
+      "claim_type": "definition",
+      "section": "4. Sync Modes: full and delta",
+      "subject": "delta 同步模式",
+      "predicate": "行为",
+      "object": "只同步自上一个成功任务以来发生变更的记录",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c038",
+      "doc_id": "d6-016",
+      "chunk_id": "12311cbd-c8d4-4119-a4ae-3232f04e7fee",
+      "claim_type": "relation",
+      "section": "4. Sync Modes: full and delta",
+      "subject": "后继 API v2.0",
+      "predicate": "同步模式",
+      "object": "扩展为 3 种模式：full_snapshot, incremental_cursor, incremental_timestamp",
+      "normalized": {
+        "value": "3"
+      },
+      "confidence": "high",
+      "notes": "该事实跨 chunk 7 与 chunk 8，模式名称列表在 chunk 8 中补全",
+      "support_chunk_ids": [
+        "8ed5d474-9d3c-4e68-9e92-88eb9f52a9c0"
+      ]
+    },
+    {
+      "claim_id": "d6-016-c039",
+      "doc_id": "d6-016",
+      "chunk_id": "8ed5d474-9d3c-4e68-9e92-88eb9f52a9c0",
+      "claim_type": "fact",
+      "section": "4. Sync Modes: full and delta",
+      "subject": "v1.1 的 delta 模式",
+      "predicate": "是否暴露内部使用的 cursor",
+      "object": "不暴露（does not expose the cursor used internally）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c040",
+      "doc_id": "d6-016",
+      "chunk_id": "8ed5d474-9d3c-4e68-9e92-88eb9f52a9c0",
+      "claim_type": "fact",
+      "section": "5. Pagination: Default 100, Limit 500",
+      "subject": "GET /v1/records",
+      "predicate": "分页方式",
+      "object": "游标分页（cursor pagination）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c041",
+      "doc_id": "d6-016",
+      "chunk_id": "8ed5d474-9d3c-4e68-9e92-88eb9f52a9c0",
+      "claim_type": "fact",
+      "section": "5. Pagination: Default 100, Limit 500",
+      "subject": "GET /v1/records 的分页响应",
+      "predicate": "next_cursor 的用法",
+      "object": "响应包含 next_cursor 字段；将其作为 cursor 传回以获取下一页",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c042",
+      "doc_id": "d6-016",
+      "chunk_id": "8ed5d474-9d3c-4e68-9e92-88eb9f52a9c0",
+      "claim_type": "fact",
+      "section": "5. Pagination: Default 100, Limit 500",
+      "subject": "page_size 超过 500 的请求",
+      "predicate": "处理方式",
+      "object": "被拒绝（requests above the limit are rejected）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c043",
+      "doc_id": "d6-016",
+      "chunk_id": "b48b7450-9681-49d9-86ed-8221e8c4ff6a",
+      "claim_type": "numeric",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "单页最大记录数",
+      "object": "200 records",
+      "normalized": {
+        "value": "200",
+        "unit": "records"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c044",
+      "doc_id": "d6-016",
+      "chunk_id": "b48b7450-9681-49d9-86ed-8221e8c4ff6a",
+      "claim_type": "numeric",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "单页默认记录数",
+      "object": "50",
+      "normalized": {
+        "value": "50"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c045",
+      "doc_id": "d6-016",
+      "chunk_id": "b48b7450-9681-49d9-86ed-8221e8c4ff6a",
+      "claim_type": "fact",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "依赖 500-record pages 的集成",
+      "predicate": "迁移到 v2.0 前的处理要求",
+      "object": "必须重构（refactor）或将每页拆分为更小的读取",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c046",
+      "doc_id": "d6-016",
+      "chunk_id": "9ffd6b4d-b4a4-45be-af0e-ad013aa0eb21",
+      "claim_type": "numeric",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "TerraSync Sync API v1.1（legacy tier）",
+      "predicate": "每分钟每 API key 请求上限",
+      "object": "750 requests per minute per API key",
+      "normalized": {
+        "value": "750",
+        "unit": "requests/minute/API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c047",
+      "doc_id": "d6-016",
+      "chunk_id": "9ffd6b4d-b4a4-45be-af0e-ad013aa0eb21",
+      "claim_type": "fact",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "超过速率限制时的响应行为",
+      "object": "返回 HTTP 429 并附带 Retry-After header，调用方应按指示间隔退避并重试",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c048",
+      "doc_id": "d6-016",
+      "chunk_id": "9ffd6b4d-b4a4-45be-af0e-ad013aa0eb21",
+      "claim_type": "numeric",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "TerraSync Sync API v2.0",
+      "predicate": "每分钟每 API key 请求上限",
+      "object": "600 requests per minute per API key",
+      "normalized": {
+        "value": "600",
+        "unit": "requests/minute/API key"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c049",
+      "doc_id": "d6-016",
+      "chunk_id": "9ffd6b4d-b4a4-45be-af0e-ad013aa0eb21",
+      "claim_type": "relation",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "TerraSync Sync API v2.0 速率限制",
+      "predicate": "与 v1.1 速率限制的大小关系",
+      "object": "低于 v1.1（600 < 750 requests per minute per API key）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c050",
+      "doc_id": "d6-016",
+      "chunk_id": "9ffd6b4d-b4a4-45be-af0e-ad013aa0eb21",
+      "claim_type": "definition",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "HTTP 401",
+      "predicate": "含义",
+      "object": "Authentication failure - missing or invalid X-Api-Key",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c051",
+      "doc_id": "d6-016",
+      "chunk_id": "9ffd6b4d-b4a4-45be-af0e-ad013aa0eb21",
+      "claim_type": "definition",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "HTTP 403",
+      "predicate": "含义",
+      "object": "Authenticated but not permitted for the requested dataset",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c052",
+      "doc_id": "d6-016",
+      "chunk_id": "fc94d127-1d8a-4b3b-99a5-0059ee63ef36",
+      "claim_type": "definition",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "HTTP 404",
+      "predicate": "含义",
+      "object": "Requested resource (dataset, record page, or job) does not exist",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c053",
+      "doc_id": "d6-016",
+      "chunk_id": "fc94d127-1d8a-4b3b-99a5-0059ee63ef36",
+      "claim_type": "definition",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "HTTP 429",
+      "predicate": "含义",
+      "object": "Rate limit exceeded; honor Retry-After",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c054",
+      "doc_id": "d6-016",
+      "chunk_id": "fc94d127-1d8a-4b3b-99a5-0059ee63ef36",
+      "claim_type": "definition",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "HTTP 500",
+      "predicate": "含义",
+      "object": "Internal server error on the TerraSync side",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c055",
+      "doc_id": "d6-016",
+      "chunk_id": "fc94d127-1d8a-4b3b-99a5-0059ee63ef36",
+      "claim_type": "definition",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "HTTP 503",
+      "predicate": "含义",
+      "object": "Service temporarily unavailable; retry with exponential backoff",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c056",
+      "doc_id": "d6-016",
+      "chunk_id": "fc94d127-1d8a-4b3b-99a5-0059ee63ef36",
+      "claim_type": "fact",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "TerraSync Sync API v1.1 payloads",
+      "predicate": "记录字段命名",
+      "object": "使用 record_id 和 last_modified",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c057",
+      "doc_id": "d6-016",
+      "chunk_id": "fc94d127-1d8a-4b3b-99a5-0059ee63ef36",
+      "claim_type": "fact",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "TerraSync Sync API v2.0 payloads",
+      "predicate": "记录字段命名",
+      "object": "record_id 重命名为 record_key，last_modified 重命名为 updated_at",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c058",
+      "doc_id": "d6-016",
+      "chunk_id": "fc94d127-1d8a-4b3b-99a5-0059ee63ef36",
+      "claim_type": "fact",
+      "section": "6. Rate Limits and Error Codes",
+      "subject": "客户端字段映射",
+      "predicate": "迁移时的要求",
+      "object": "需在迁移过程中更新客户端字段映射",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c059",
+      "doc_id": "d6-016",
+      "chunk_id": "4a39a483-3a01-42be-a041-123886970c06",
+      "claim_type": "temporal",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "弃用生效日期",
+      "object": "2025-03-01",
+      "normalized": {
+        "value": "2025-03-01"
+      },
+      "confidence": "high",
+      "notes": "also known as the Legacy Sync API, alias sync-api/v1"
+    },
+    {
+      "claim_id": "d6-016-c060",
+      "doc_id": "d6-016",
+      "chunk_id": "4a39a483-3a01-42be-a041-123886970c06",
+      "claim_type": "fact",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "弃用后功能策略",
+      "object": "不再新增功能，仅应用关键安全修复直至关停",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c061",
+      "doc_id": "d6-016",
+      "chunk_id": "4a39a483-3a01-42be-a041-123886970c06",
+      "claim_type": "temporal",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "TerraSync Sync API v1.1",
+      "predicate": "永久关停日期",
+      "object": "2025-09-01",
+      "normalized": {
+        "value": "2025-09-01"
+      },
+      "confidence": "high",
+      "notes": "关停后所有 v1 端点将返回错误（依据 support chunk）",
+      "support_chunk_ids": [
+        "c1fbb8a6-162f-4acc-834c-d56e53efbb41"
+      ]
+    },
+    {
+      "claim_id": "d6-016-c062",
+      "doc_id": "d6-016",
+      "chunk_id": "4a39a483-3a01-42be-a041-123886970c06",
+      "claim_type": "fact",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "弃用公告作者",
+      "predicate": "作者及职务",
+      "object": "Priya Andelman，TerraSync Labs 首席开发者布道师（Principal Developer Advocate）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c063",
+      "doc_id": "d6-016",
+      "chunk_id": "c1fbb8a6-162f-4acc-834c-d56e53efbb41",
+      "claim_type": "procedure",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "迁移路径（认证）",
+      "predicate": "建议操作",
+      "object": "盘点所有使用 X-Api-Key header 的调用点，并将其映射到 v2.0 的 OAuth 2.0 client credentials",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c064",
+      "doc_id": "d6-016",
+      "chunk_id": "c1fbb8a6-162f-4acc-834c-d56e53efbb41",
+      "claim_type": "procedure",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "迁移路径（同步端点）",
+      "predicate": "建议替换方式",
+      "object": "将 POST /v1/sync 替换为异步的 POST /v2/sync/jobs 模式加状态轮询",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c065",
+      "doc_id": "d6-016",
+      "chunk_id": "c1fbb8a6-162f-4acc-834c-d56e53efbb41",
+      "claim_type": "procedure",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "迁移路径（full/delta 用法）",
+      "predicate": "建议操作",
+      "object": "转换为 v2.0 中对应的模式",
+      "confidence": "medium",
+      "notes": "对应 v2.0 模式名称文档未明示"
+    },
+    {
+      "claim_id": "d6-016-c066",
+      "doc_id": "d6-016",
+      "chunk_id": "c1fbb8a6-162f-4acc-834c-d56e53efbb41",
+      "claim_type": "numeric",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "v1.1 分页",
+      "predicate": "每页记录数",
+      "object": "500 条",
+      "normalized": {
+        "value": "500",
+        "unit": "record pages"
+      },
+      "confidence": "high",
+      "notes": "需将分页预期从 500 条/页调整为 v2.0 的限制"
+    },
+    {
+      "claim_id": "d6-016-c067",
+      "doc_id": "d6-016",
+      "chunk_id": "c1fbb8a6-162f-4acc-834c-d56e53efbb41",
+      "claim_type": "procedure",
+      "section": "7. Deprecation Notice effective 2025-03-01",
+      "subject": "迁移路径（payload 字段重命名）",
+      "predicate": "字段映射",
+      "object": "record_id 重命名为 record_key，last_modified 重命名为 updated_at",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c068",
+      "doc_id": "d6-016",
+      "chunk_id": "29f97b34-31fb-456d-b60a-0612d238a294",
+      "claim_type": "fact",
+      "section": "联系方式",
+      "subject": "TerraSync Labs support",
+      "predicate": "联系邮箱",
+      "object": "api-support@terrasync-labs.example",
+      "normalized": {
+        "value": "api-support@terrasync-labs.example"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c069",
+      "doc_id": "d6-016",
+      "chunk_id": "29f97b34-31fb-456d-b60a-0612d238a294",
+      "claim_type": "fact",
+      "section": "联系方式",
+      "subject": "Priya Andelman",
+      "predicate": "联系邮箱",
+      "object": "priya.andelman@terrasync-labs.example",
+      "normalized": {
+        "value": "priya.andelman@terrasync-labs.example"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c070",
+      "doc_id": "d6-016",
+      "chunk_id": "29f97b34-31fb-456d-b60a-0612d238a294",
+      "claim_type": "fact",
+      "section": "联系方式",
+      "subject": "TerraSync Labs",
+      "predicate": "总部所在地",
+      "object": "虚构城市 Corvale",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d6-016-c071",
+      "doc_id": "d6-016",
+      "chunk_id": "100e4fef-bfe5-4b3b-b308-23b5b1c3f62f",
+      "claim_type": "fact",
+      "section": "not-stated",
+      "subject": "文档描述内容",
+      "predicate": "是否描述真实产品",
+      "object": "不描述任何真实产品",
+      "confidence": "high",
+      "notes": "本批仅含此一句，为免责性声明。"
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "cluster_id": "D7-c6",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "晶岚半导体封测股份有限公司",
+      "short_name": "晶岚封测",
+      "english_name": "Jinglan Semiconductor Packaging & Testing Co., Ltd.",
+      "legal_name": "晶岚半导体封测股份有限公司",
+      "aliases": [
+        "晶岚股份",
+        "JLPT",
+        "证券代码 301946"
+      ],
+      "version": "2025",
+      "attributes": {
+        "公司概况": [
+          "2016年设立，主营集成电路封装与测试代工",
+          "产品线：QFN、BGA、SiP 系统级封装三大板块",
+          "2024年封测总出货量 4.2 亿颗"
+        ],
+        "业务板块": {
+          "QFN封测线": "成熟制程，占出货量约 55%",
+          "BGA封测线": "占出货量约 30%",
+          "SiP封测线": "高端封测，占出货量约 15%"
+        },
+        "成本分析要点": [
+          "单位成本=直接材料+直接人工+制造费用÷合格产量",
+          "良率、产能利用率为核心经营杠杆",
+          "材料成本以基板、金线、塑封料为主"
+        ],
+        "管理层小传": [
+          "董事长兼总经理 陆知行：2016 年创办晶岚，主导 SiP 转型",
+          "财务总监 邵雨棠：2021 年加入，推行标准成本法与月度滚动成本分析"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "QFN-48 封测产品",
+      "short_name": "QFN-48",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "QFN48",
+        "JL-QFN-48"
+      ],
+      "version": "2025",
+      "attributes": {
+        "产品要点": [
+          "方形扁平无引脚封装，48 引脚",
+          "2024 年合格产量 2.31 亿颗",
+          "标准基板：双面覆铜板",
+          "典型不良模式：引脚桥连、基板翘曲"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "SiP-220 系统级封装产品",
+      "short_name": "SiP-220",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "SIP220",
+        "JL-SIP-220"
+      ],
+      "version": "2025",
+      "attributes": {
+        "产品要点": [
+          "系统级封装，集成射频前端与电源管理芯片",
+          "2024 年合格产量 0.36 亿颗",
+          "工艺复杂度高，多芯片堆叠+重布线",
+          "材料含高密度基板与底部填充胶"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "临港智造封测基地",
+      "short_name": "临港基地",
+      "english_name": "Lingang Smart Packaging & Testing Base",
+      "legal_name": "",
+      "aliases": [
+        "临港厂区",
+        "JL-临港"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "基地概况": [
+          "位于临港临湾智造园区，2019 年投产",
+          "设 QFN、BGA、SiP 三条产线，合计装机产能 5.0 亿颗/年",
+          "二期 SiP 产线 2024-07 通过客户认证"
+        ],
+        "产能时间线": [
+          "2024-01：产能利用率 82%",
+          "2024-07：SiP 二线认证通过，月产能上调",
+          "2024-12：产能利用率回升至 91%"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "邵雨棠",
+      "short_name": "邵总监",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "财务总监邵雨棠"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "人物小传": [
+          "晶岚封测财务总监，2021 年加入",
+          "主导建立标准成本体系与良率—成本联动分析",
+          "负责 2025 年成本分析报告与预算衔接",
+          "引语主题：'良率每提升一个百分点，单位成本下降的弹性要拆到材料与制造费用分别测算'"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年营业收入",
+      "value": 386000,
+      "unit": "万元",
+      "source_doc": "d7-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年营业成本",
+      "value": 297420,
+      "unit": "万元",
+      "source_doc": "d7-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年毛利率",
+      "value": 22.9,
+      "unit": "%",
+      "source_doc": "d7-028",
+      "derived_from": "(386000 - 297420) / 386000 * 100 = 22.9%"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年归母净利润",
+      "value": 41800,
+      "unit": "万元",
+      "source_doc": "d7-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年研发投入",
+      "value": 19300,
+      "unit": "万元",
+      "source_doc": "d7-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "研发投入占营业收入比重",
+      "value": 5.0,
+      "unit": "%",
+      "source_doc": "d7-028",
+      "derived_from": "19300 / 386000 * 100 = 5.0%"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年封测总出货量",
+      "value": 4.2,
+      "unit": "亿颗",
+      "source_doc": "d7-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年封测总出货量同比增长率",
+      "value": 10.5,
+      "unit": "%",
+      "source_doc": "d7-028",
+      "derived_from": "(4.2 - 3.8) / 3.8 * 100 = 10.5%"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "QFN-48 封测产品",
+      "predicate": "2024年合格产量",
+      "value": 2.31,
+      "unit": "亿颗",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "QFN-48 封测产品",
+      "predicate": "2024年单位成本",
+      "value": 5.82,
+      "unit": "元/颗",
+      "source_doc": "d7-026",
+      "derived_from": "(2.01 + 0.94 + 2.87) = 5.82"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "QFN-48 封测产品",
+      "predicate": "单位直接材料成本",
+      "value": 2.01,
+      "unit": "元/颗",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "QFN-48 封测产品",
+      "predicate": "单位直接人工成本",
+      "value": 0.94,
+      "unit": "元/颗",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "QFN-48 封测产品",
+      "predicate": "单位制造费用",
+      "value": 2.87,
+      "unit": "元/颗",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "QFN-48 封测产品",
+      "predicate": "单位制造费用占单位成本比重",
+      "value": 49.3,
+      "unit": "%",
+      "source_doc": "d7-026",
+      "derived_from": "2.87 / 5.82 * 100 = 49.3%"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "QFN-48 封测产品",
+      "predicate": "2024年直通良率",
+      "value": 96.5,
+      "unit": "%",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "QFN-48 封测产品",
+      "predicate": "材料成本构成中基板占比",
+      "value": 46.8,
+      "unit": "%",
+      "source_doc": "d7-026",
+      "derived_from": "0.94 / 2.01 * 100 = 46.8%"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "SiP-220 系统级封装产品",
+      "predicate": "2024年合格产量",
+      "value": 0.36,
+      "unit": "亿颗",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "SiP-220 系统级封装产品",
+      "predicate": "2024年单位成本",
+      "value": 21.35,
+      "unit": "元/颗",
+      "source_doc": "d7-026",
+      "derived_from": "(8.62 + 2.35 + 10.38) = 21.35"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "SiP-220 系统级封装产品",
+      "predicate": "单位直接材料成本",
+      "value": 8.62,
+      "unit": "元/颗",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "SiP-220 系统级封装产品",
+      "predicate": "单位直接人工成本",
+      "value": 2.35,
+      "unit": "元/颗",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "SiP-220 系统级封装产品",
+      "predicate": "单位制造费用",
+      "value": 10.38,
+      "unit": "元/颗",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "SiP-220 系统级封装产品",
+      "predicate": "2024年直通良率",
+      "value": 91.2,
+      "unit": "%",
+      "source_doc": "d7-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "SiP-220 系统级封装产品",
+      "predicate": "单位成本较2023年降幅",
+      "value": 6.1,
+      "unit": "%",
+      "source_doc": "d7-027",
+      "derived_from": "(22.74 - 21.35) / 22.74 * 100 = 6.1%"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "临港智造封测基地",
+      "predicate": "2024年平均产能利用率",
+      "value": 87.4,
+      "unit": "%",
+      "source_doc": "d7-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "临港智造封测基地",
+      "predicate": "2024年12月产能利用率",
+      "value": 91.0,
+      "unit": "%",
+      "source_doc": "d7-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "临港智造封测基地",
+      "predicate": "2024年1月产能利用率",
+      "value": 82.0,
+      "unit": "%",
+      "source_doc": "d7-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "临港智造封测基地",
+      "predicate": "装机年产能",
+      "value": 5.0,
+      "unit": "亿颗/年",
+      "source_doc": "d7-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "临港智造封测基地",
+      "predicate": "2024年实际产出",
+      "value": 4.37,
+      "unit": "亿颗",
+      "source_doc": "d7-027",
+      "derived_from": "5.0 * 87.4% = 4.37"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "临港智造封测基地",
+      "predicate": "产能利用率全年提升幅度",
+      "value": 9.0,
+      "unit": "个百分点",
+      "source_doc": "d7-027",
+      "derived_from": "91.0 - 82.0 = 9.0"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2025年目标营业收入",
+      "value": 432000,
+      "unit": "万元",
+      "source_doc": "d7-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2025年目标营收增长率",
+      "value": 11.9,
+      "unit": "%",
+      "source_doc": "d7-029",
+      "derived_from": "(432000 - 386000) / 386000 * 100 = 11.9%"
+    },
+    {
+      "fact_id": "F32",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2025年目标单位成本降幅",
+      "value": 3.5,
+      "unit": "%",
+      "source_doc": "d7-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2025年目标平均良率",
+      "value": 94.8,
+      "unit": "%",
+      "source_doc": "d7-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2025年目标产能利用率",
+      "value": 90.0,
+      "unit": "%",
+      "source_doc": "d7-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F35",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2025年材料降本预算金额",
+      "value": 8600,
+      "unit": "万元",
+      "source_doc": "d7-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F36",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2025年设备技改投资预算",
+      "value": 23500,
+      "unit": "万元",
+      "source_doc": "d7-029",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F37",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年直接材料成本总额",
+      "value": 134200,
+      "unit": "万元",
+      "source_doc": "d7-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F38",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年直接人工成本总额",
+      "value": 48600,
+      "unit": "万元",
+      "source_doc": "d7-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F39",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "2024年制造费用总额",
+      "value": 114620,
+      "unit": "万元",
+      "source_doc": "d7-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F40",
+      "subject": "晶岚半导体封测股份有限公司",
+      "predicate": "成本分析报告报告期",
+      "value": "2024-01-01",
+      "unit": "",
+      "source_doc": "d7-030",
+      "derived_from": "报告期 2024-01-01 至 2024-12-31"
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d7-026",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "unit_cost_worksheet"
+    },
+    {
+      "doc_id": "d7-027",
+      "format": "xlsx",
+      "version": "2025",
+      "role": "yield_capacity_analysis_table"
+    },
+    {
+      "doc_id": "d7-028",
+      "format": "docx",
+      "version": "2025",
+      "role": "annual_report"
+    },
+    {
+      "doc_id": "d7-029",
+      "format": "docx",
+      "version": "2025",
+      "role": "cost_budget_plan"
+    },
+    {
+      "doc_id": "d7-030",
+      "format": "md",
+      "version": "2025",
+      "role": "cost_analysis_note"
+    }
+  ]
+}

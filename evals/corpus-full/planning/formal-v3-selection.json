@@ -1,0 +1,3079 @@
+{
+  "selection_version": "formal-v3-selection-v1",
+  "dataset_version": "formal-v3.0",
+  "created_at": "2026-12-18",
+  "source": {
+    "corpus": "corpus-full-v2",
+    "corpus_id": "corpus-full-v2-0dea63bde9bc",
+    "manifest": "evals/corpus-full/manifest.json",
+    "chunks": "evals/datasets/corpus-full-v2-0dea63bde9bc/chunks.jsonl",
+    "corpus_fingerprint": "evals/datasets/corpus-full-v2-0dea63bde9bc/corpus-fingerprint.json",
+    "documents_total": 400,
+    "chunks_total": 5378,
+    "read_only": true,
+    "corpus_modified": false
+  },
+  "selection_principles": [
+    "8 领域 × 10 篇 = 80 篇；每领域 Dev 2 / Regression 6 / Hidden 2 篇（全体 Dev 16 / Regression 48 / Hidden 16）",
+    "每领域覆盖全部可用格式（PDF/DOCX/XLSX/MD；D5 无 XLSX）；有 XLSX 的领域按表格需求下限选取（D7 至少 5 篇表格文档）",
+    "Dev / Hidden / Regression 各含一组真实版本对（同簇 old_version + new_version 文档）",
+    "Regression 额外 4 篇优先同簇兄弟文档与表格/补充材料，形成跨文档组、同域相似文档与干扰素材",
+    "文档级隔离：Dev / Regression / Hidden 三组 doc_id 互不重叠；其余 320 篇保留在检索 workspace 作为真实干扰"
+  ],
+  "splits": {
+    "dev": {
+      "documents": 16,
+      "per_domain": 2,
+      "doc_ids": [
+        "d1-002",
+        "d1-003",
+        "d2-001",
+        "d2-003",
+        "d3-009",
+        "d3-010",
+        "d4-001",
+        "d4-005",
+        "d5-001",
+        "d5-002",
+        "d6-002",
+        "d6-005",
+        "d7-001",
+        "d7-004",
+        "d8-001",
+        "d8-002"
+      ]
+    },
+    "regression": {
+      "documents": 48,
+      "per_domain": 6,
+      "doc_ids": [
+        "d1-001",
+        "d1-005",
+        "d1-044",
+        "d1-045",
+        "d1-047",
+        "d1-050",
+        "d2-002",
+        "d2-005",
+        "d2-006",
+        "d2-010",
+        "d2-011",
+        "d2-013",
+        "d3-006",
+        "d3-008",
+        "d3-013",
+        "d3-014",
+        "d3-023",
+        "d3-025",
+        "d4-002",
+        "d4-003",
+        "d4-008",
+        "d4-010",
+        "d4-018",
+        "d4-019",
+        "d5-003",
+        "d5-005",
+        "d5-006",
+        "d5-008",
+        "d5-011",
+        "d5-014",
+        "d6-003",
+        "d6-004",
+        "d6-009",
+        "d6-010",
+        "d6-016",
+        "d6-018",
+        "d7-002",
+        "d7-003",
+        "d7-006",
+        "d7-009",
+        "d7-023",
+        "d7-025",
+        "d8-003",
+        "d8-004",
+        "d8-011",
+        "d8-012",
+        "d8-030",
+        "d8-035"
+      ]
+    },
+    "hidden": {
+      "documents": 16,
+      "per_domain": 2,
+      "doc_ids": [
+        "d1-042",
+        "d1-043",
+        "d2-007",
+        "d2-008",
+        "d3-011",
+        "d3-015",
+        "d4-011",
+        "d4-013",
+        "d5-012",
+        "d5-015",
+        "d6-006",
+        "d6-008",
+        "d7-008",
+        "d7-010",
+        "d8-006",
+        "d8-009"
+      ]
+    }
+  },
+  "coverage": {
+    "domains": {
+      "D1": 10,
+      "D2": 10,
+      "D3": 10,
+      "D4": 10,
+      "D5": 10,
+      "D6": 10,
+      "D7": 10,
+      "D8": 10
+    },
+    "formats": {
+      "pdf": 22,
+      "xlsx": 19,
+      "docx": 20,
+      "md": 19
+    },
+    "version_pairs_total": 24,
+    "cross_doc_groups": [
+      "D1-c1",
+      "D1-c10",
+      "D1-c9",
+      "D2-c1",
+      "D2-c2",
+      "D2-c3",
+      "D3-c2",
+      "D3-c3",
+      "D3-c5",
+      "D4-c1",
+      "D4-c2",
+      "D4-c3",
+      "D4-c4",
+      "D5-c1",
+      "D5-c2",
+      "D5-c3",
+      "D6-c1",
+      "D6-c2",
+      "D6-c4",
+      "D7-c1",
+      "D7-c2",
+      "D7-c5",
+      "D8-c1",
+      "D8-c2",
+      "D8-c3",
+      "D8-c6",
+      "D8-c7"
+    ],
+    "per_domain": {
+      "D1": {
+        "docs": [
+          "d1-001",
+          "d1-002",
+          "d1-003",
+          "d1-005",
+          "d1-042",
+          "d1-043",
+          "d1-044",
+          "d1-045",
+          "d1-047",
+          "d1-050"
+        ],
+        "dev": [
+          "d1-002",
+          "d1-003"
+        ],
+        "regression": [
+          "d1-001",
+          "d1-005",
+          "d1-044",
+          "d1-045",
+          "d1-047",
+          "d1-050"
+        ],
+        "hidden": [
+          "d1-042",
+          "d1-043"
+        ],
+        "formats": {
+          "pdf": 2,
+          "xlsx": 3,
+          "docx": 3,
+          "md": 2
+        },
+        "clusters": [
+          "D1-c1",
+          "D1-c10",
+          "D1-c9"
+        ],
+        "version_pairs": [
+          "D1-c1",
+          "D1-c10",
+          "D1-c9"
+        ]
+      },
+      "D2": {
+        "docs": [
+          "d2-001",
+          "d2-002",
+          "d2-003",
+          "d2-005",
+          "d2-006",
+          "d2-007",
+          "d2-008",
+          "d2-010",
+          "d2-011",
+          "d2-013"
+        ],
+        "dev": [
+          "d2-001",
+          "d2-003"
+        ],
+        "regression": [
+          "d2-002",
+          "d2-005",
+          "d2-006",
+          "d2-010",
+          "d2-011",
+          "d2-013"
+        ],
+        "hidden": [
+          "d2-007",
+          "d2-008"
+        ],
+        "formats": {
+          "xlsx": 2,
+          "pdf": 3,
+          "docx": 3,
+          "md": 2
+        },
+        "clusters": [
+          "D2-c1",
+          "D2-c2",
+          "D2-c3"
+        ],
+        "version_pairs": [
+          "D2-c1",
+          "D2-c2",
+          "D2-c3"
+        ]
+      },
+      "D3": {
+        "docs": [
+          "d3-006",
+          "d3-008",
+          "d3-009",
+          "d3-010",
+          "d3-011",
+          "d3-013",
+          "d3-014",
+          "d3-015",
+          "d3-023",
+          "d3-025"
+        ],
+        "dev": [
+          "d3-009",
+          "d3-010"
+        ],
+        "regression": [
+          "d3-006",
+          "d3-008",
+          "d3-013",
+          "d3-014",
+          "d3-023",
+          "d3-025"
+        ],
+        "hidden": [
+          "d3-011",
+          "d3-015"
+        ],
+        "formats": {
+          "pdf": 2,
+          "docx": 2,
+          "md": 3,
+          "xlsx": 3
+        },
+        "clusters": [
+          "D3-c2",
+          "D3-c3",
+          "D3-c5"
+        ],
+        "version_pairs": [
+          "D3-c2",
+          "D3-c3",
+          "D3-c5"
+        ]
+      },
+      "D4": {
+        "docs": [
+          "d4-001",
+          "d4-002",
+          "d4-003",
+          "d4-005",
+          "d4-008",
+          "d4-010",
+          "d4-011",
+          "d4-013",
+          "d4-018",
+          "d4-019"
+        ],
+        "dev": [
+          "d4-001",
+          "d4-005"
+        ],
+        "regression": [
+          "d4-002",
+          "d4-003",
+          "d4-008",
+          "d4-010",
+          "d4-018",
+          "d4-019"
+        ],
+        "hidden": [
+          "d4-011",
+          "d4-013"
+        ],
+        "formats": {
+          "pdf": 3,
+          "docx": 2,
+          "xlsx": 2,
+          "md": 3
+        },
+        "clusters": [
+          "D4-c1",
+          "D4-c2",
+          "D4-c3",
+          "D4-c4"
+        ],
+        "version_pairs": [
+          "D4-c1",
+          "D4-c3",
+          "D4-c4"
+        ]
+      },
+      "D5": {
+        "docs": [
+          "d5-001",
+          "d5-002",
+          "d5-003",
+          "d5-005",
+          "d5-006",
+          "d5-008",
+          "d5-011",
+          "d5-012",
+          "d5-014",
+          "d5-015"
+        ],
+        "dev": [
+          "d5-001",
+          "d5-002"
+        ],
+        "regression": [
+          "d5-003",
+          "d5-005",
+          "d5-006",
+          "d5-008",
+          "d5-011",
+          "d5-014"
+        ],
+        "hidden": [
+          "d5-012",
+          "d5-015"
+        ],
+        "formats": {
+          "pdf": 3,
+          "docx": 4,
+          "md": 3
+        },
+        "clusters": [
+          "D5-c1",
+          "D5-c2",
+          "D5-c3"
+        ],
+        "version_pairs": [
+          "D5-c1",
+          "D5-c2",
+          "D5-c3"
+        ]
+      },
+      "D6": {
+        "docs": [
+          "d6-002",
+          "d6-003",
+          "d6-004",
+          "d6-005",
+          "d6-006",
+          "d6-008",
+          "d6-009",
+          "d6-010",
+          "d6-016",
+          "d6-018"
+        ],
+        "dev": [
+          "d6-002",
+          "d6-005"
+        ],
+        "regression": [
+          "d6-003",
+          "d6-004",
+          "d6-009",
+          "d6-010",
+          "d6-016",
+          "d6-018"
+        ],
+        "hidden": [
+          "d6-006",
+          "d6-008"
+        ],
+        "formats": {
+          "pdf": 3,
+          "docx": 2,
+          "md": 3,
+          "xlsx": 2
+        },
+        "clusters": [
+          "D6-c1",
+          "D6-c2",
+          "D6-c4"
+        ],
+        "version_pairs": [
+          "D6-c1",
+          "D6-c2",
+          "D6-c4"
+        ]
+      },
+      "D7": {
+        "docs": [
+          "d7-001",
+          "d7-002",
+          "d7-003",
+          "d7-004",
+          "d7-006",
+          "d7-008",
+          "d7-009",
+          "d7-010",
+          "d7-023",
+          "d7-025"
+        ],
+        "dev": [
+          "d7-001",
+          "d7-004"
+        ],
+        "regression": [
+          "d7-002",
+          "d7-003",
+          "d7-006",
+          "d7-009",
+          "d7-023",
+          "d7-025"
+        ],
+        "hidden": [
+          "d7-008",
+          "d7-010"
+        ],
+        "formats": {
+          "xlsx": 5,
+          "pdf": 2,
+          "docx": 2,
+          "md": 1
+        },
+        "clusters": [
+          "D7-c1",
+          "D7-c2",
+          "D7-c5"
+        ],
+        "version_pairs": [
+          "D7-c1",
+          "D7-c2",
+          "D7-c5"
+        ]
+      },
+      "D8": {
+        "docs": [
+          "d8-001",
+          "d8-002",
+          "d8-003",
+          "d8-004",
+          "d8-006",
+          "d8-009",
+          "d8-011",
+          "d8-012",
+          "d8-030",
+          "d8-035"
+        ],
+        "dev": [
+          "d8-001",
+          "d8-002"
+        ],
+        "regression": [
+          "d8-003",
+          "d8-004",
+          "d8-011",
+          "d8-012",
+          "d8-030",
+          "d8-035"
+        ],
+        "hidden": [
+          "d8-006",
+          "d8-009"
+        ],
+        "formats": {
+          "pdf": 4,
+          "docx": 2,
+          "md": 2,
+          "xlsx": 2
+        },
+        "clusters": [
+          "D8-c1",
+          "D8-c2",
+          "D8-c3",
+          "D8-c6",
+          "D8-c7"
+        ],
+        "version_pairs": [
+          "D8-c1",
+          "D8-c2",
+          "D8-c3"
+        ]
+      }
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "d1-001",
+      "title": "泠杉 L5壁挂式变频空调使用说明书（v2.1）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "pdf",
+      "source": "sources/d1-001.md",
+      "output": "files/d1-001.pdf",
+      "chunk_count": 13,
+      "cluster": "D1-c1",
+      "version_group": "D1-c1",
+      "version_label": "v2.1",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "产品说明 D1-c1 新版本 pdf 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d1-002",
+      "title": "泠杉 L5壁挂式变频空调使用说明书（v2.0）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "pdf",
+      "source": "sources/d1-002.md",
+      "output": "files/d1-002.pdf",
+      "chunk_count": 11,
+      "cluster": "D1-c1",
+      "version_group": "D1-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "产品说明 D1-c1 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d1-003",
+      "title": "泠杉 L5主要技术参数与能效表（v2.1）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "xlsx",
+      "source": "sources/d1-003.json",
+      "output": "files/d1-003.xlsx",
+      "chunk_count": 8,
+      "cluster": "D1-c1",
+      "version_group": "D1-c1",
+      "version_label": "v2.1",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "产品说明 D1-c1 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d1-005",
+      "title": "泠杉 L5保修条款与常见问题（v2.1）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "docx",
+      "source": "sources/d1-005.md",
+      "output": "files/d1-005.docx",
+      "chunk_count": 11,
+      "cluster": "D1-c1",
+      "version_group": "D1-c1",
+      "version_label": "v2.1",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "产品说明 D1-c1 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d1-042",
+      "title": "檀风 D3家用压缩机除湿机使用说明书（v1.5）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "docx",
+      "source": "sources/d1-042.md",
+      "output": "files/d1-042.docx",
+      "chunk_count": 10,
+      "cluster": "D1-c9",
+      "version_group": "D1-c9",
+      "version_label": "v1.5",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "产品说明 D1-c9 旧版本 docx 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d1-043",
+      "title": "檀风 D3主要技术参数对照表（v1.6）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "xlsx",
+      "source": "sources/d1-043.json",
+      "output": "files/d1-043.xlsx",
+      "chunk_count": 13,
+      "cluster": "D1-c9",
+      "version_group": "D1-c9",
+      "version_label": "v1.6",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "产品说明 D1-c9 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d1-044",
+      "title": "檀风 D3 维护周期表（v1.6）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "xlsx",
+      "source": "sources/d1-044.json",
+      "output": "files/d1-044.xlsx",
+      "chunk_count": 11,
+      "cluster": "D1-c9",
+      "version_group": "D1-c9",
+      "version_label": "v1.6",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "产品说明 D1-c9 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d1-045",
+      "title": "檀风 D3常见问题与保修条款（v1.6）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.1 大家电说明书",
+      "format": "md",
+      "source": "sources/d1-045.md",
+      "output": "files/d1-045.md",
+      "chunk_count": 13,
+      "cluster": "D1-c9",
+      "version_group": "D1-c9",
+      "version_label": "v1.6",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "产品说明 D1-c9 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d1-047",
+      "title": "朔野 G6便携式筋膜枪使用说明书（v2.2）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.2 小家电与个护",
+      "format": "docx",
+      "source": "sources/d1-047.md",
+      "output": "files/d1-047.docx",
+      "chunk_count": 10,
+      "cluster": "D1-c10",
+      "version_group": "D1-c10",
+      "version_label": "v2.2",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "产品说明 D1-c10 旧版本 docx 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d1-050",
+      "title": "朔野 G6常见问题与保修条款（v2.3）",
+      "domain": "D1",
+      "domain_name": "产品说明",
+      "sub_domain": "D1.2 小家电与个护",
+      "format": "md",
+      "source": "sources/d1-050.md",
+      "output": "files/d1-050.md",
+      "chunk_count": 11,
+      "cluster": "D1-c10",
+      "version_group": "D1-c10",
+      "version_label": "v2.3",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "产品说明 D1-c10 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d2-001",
+      "title": "驰云数据库 StarDB 托管服务费用与 SLA 赔付测算工作簿（2025 版）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "xlsx",
+      "source": "sources/d2-001.json",
+      "output": "files/d2-001.xlsx",
+      "chunk_count": 13,
+      "cluster": "D2-c1",
+      "version_group": "D2-c1",
+      "version_label": "2025",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "法律合同 D2-c1 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d2-002",
+      "title": "云驰智算与恒泰数科云数据库服务主协议（2025 版，2025-04-01 生效）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "pdf",
+      "source": "sources/d2-002.md",
+      "output": "files/d2-002.pdf",
+      "chunk_count": 13,
+      "cluster": "D2-c1",
+      "version_group": "D2-c1",
+      "version_label": "2025",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "法律合同 D2-c1 新版本 pdf 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d2-003",
+      "title": "云驰智算与恒泰数科云数据库服务主协议（2024 版旧版存档，2024-04-01 生效）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "docx",
+      "source": "sources/d2-003.md",
+      "output": "files/d2-003.docx",
+      "chunk_count": 12,
+      "cluster": "D2-c1",
+      "version_group": "D2-c1",
+      "version_label": "2024",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "法律合同 D2-c1 旧版本 docx 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d2-005",
+      "title": "2024 版至 2025 版主协议变更说明与谈判纪要（恒泰数科—云驰智算）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.3 合作与合规协议",
+      "format": "md",
+      "source": "sources/d2-005.md",
+      "output": "files/d2-005.md",
+      "chunk_count": 14,
+      "cluster": "D2-c1",
+      "version_group": "D2-c1",
+      "version_label": "2025",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "法律合同 D2-c1 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d2-006",
+      "title": "澜枢协同平台v4.0订阅许可SLA可用性与费用测算表（2025-07-01至2027-06-30）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "xlsx",
+      "source": "sources/d2-006.json",
+      "output": "files/d2-006.xlsx",
+      "chunk_count": 14,
+      "cluster": "D2-c2",
+      "version_group": "D2-c2",
+      "version_label": "v4.0",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "法律合同 D2-c2 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d2-007",
+      "title": "《澜枢协同平台企业软件订阅许可协议（v3.0版）》签署文本（协议编号YH-RG-2023-061）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "pdf",
+      "source": "sources/d2-007.md",
+      "output": "files/d2-007.pdf",
+      "chunk_count": 10,
+      "cluster": "D2-c2",
+      "version_group": "D2-c2",
+      "version_label": "v3.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "法律合同 D2-c2 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d2-008",
+      "title": "《澜枢协同平台企业软件订阅许可协议（v4.0修订版）》正式签署文本（协议编号YH-RG-2025-088）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.1 云服务与软件合同",
+      "format": "docx",
+      "source": "sources/d2-008.md",
+      "output": "files/d2-008.docx",
+      "chunk_count": 12,
+      "cluster": "D2-c2",
+      "version_group": "D2-c2",
+      "version_label": "v4.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "法律合同 D2-c2 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d2-010",
+      "title": "澜枢协同平台v4.0许可管理API使用与弹性席位合规操作指南",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.3 合作与合规协议",
+      "format": "md",
+      "source": "sources/d2-010.md",
+      "output": "files/d2-010.md",
+      "chunk_count": 15,
+      "cluster": "D2-c2",
+      "version_group": "D2-c2",
+      "version_label": "v4.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "法律合同 D2-c2 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d2-011",
+      "title": "《智能仓储设备采购与供货合同（2023版）》（合同编号LC-JC-2023-041）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.2 采购与租赁合同",
+      "format": "pdf",
+      "source": "sources/d2-011.md",
+      "output": "files/d2-011.pdf",
+      "chunk_count": 12,
+      "cluster": "D2-c3",
+      "version_group": "D2-c3",
+      "version_label": "2023",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "法律合同 D2-c3 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d2-013",
+      "title": "两版合同变更谈判纪要暨修订备忘录（2024）",
+      "domain": "D2",
+      "domain_name": "法律合同",
+      "sub_domain": "D2.3 合作与合规协议",
+      "format": "docx",
+      "source": "sources/d2-013.md",
+      "output": "files/d2-013.docx",
+      "chunk_count": 12,
+      "cluster": "D2-c3",
+      "version_group": "D2-c3",
+      "version_label": "2024",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "法律合同 D2-c3 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d3-006",
+      "title": "童安舒（布洛芬氨酚口服混悬液）药品说明书 v1.1",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "pdf",
+      "source": "sources/d3-006.md",
+      "output": "files/d3-006.pdf",
+      "chunk_count": 13,
+      "cluster": "D3-c2",
+      "version_group": "D3-c2",
+      "version_label": "v1.1",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "医疗健康 D3-c2 新版本 pdf 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d3-008",
+      "title": "童安舒说明书 v1.0→v1.1 修订说明与风险评估报告",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "docx",
+      "source": "sources/d3-008.md",
+      "output": "files/d3-008.docx",
+      "chunk_count": 12,
+      "cluster": "D3-c2",
+      "version_group": "D3-c2",
+      "version_label": "v1.1",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "医疗健康 D3-c2 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d3-009",
+      "title": "童安舒（布洛芬氨酚口服混悬液）儿童退热临床研究初版报告 v1.0",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "md",
+      "source": "sources/d3-009.md",
+      "output": "files/d3-009.md",
+      "chunk_count": 15,
+      "cluster": "D3-c2",
+      "version_group": "D3-c2",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "医疗健康 D3-c2 旧版本 md 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d3-010",
+      "title": "童安舒年龄分段剂量与成分摄入量对照表 v1.1（含API参数）",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "xlsx",
+      "source": "sources/d3-010.json",
+      "output": "files/d3-010.xlsx",
+      "chunk_count": 20,
+      "cluster": "D3-c2",
+      "version_group": "D3-c2",
+      "version_label": "v1.1",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "医疗健康 D3-c2 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d3-011",
+      "title": "诺特拉唑肠溶胶囊药品说明书（修订版 v2.0）",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.1 处方药说明书",
+      "format": "pdf",
+      "source": "sources/d3-011.md",
+      "output": "files/d3-011.pdf",
+      "chunk_count": 12,
+      "cluster": "D3-c3",
+      "version_group": "D3-c3",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "医疗健康 D3-c3 新版本 pdf 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d3-013",
+      "title": "诺特拉唑肠溶胶囊儿童及青少年补充用药指导（v2.0 配套）",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.1 处方药说明书",
+      "format": "docx",
+      "source": "sources/d3-013.md",
+      "output": "files/d3-013.docx",
+      "chunk_count": 11,
+      "cluster": "D3-c3",
+      "version_group": "D3-c3",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "医疗健康 D3-c3 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d3-014",
+      "title": "诺特拉唑肠溶胶囊药物相互作用速查表（v2.0）",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.1 处方药说明书",
+      "format": "md",
+      "source": "sources/d3-014.md",
+      "output": "files/d3-014.md",
+      "chunk_count": 13,
+      "cluster": "D3-c3",
+      "version_group": "D3-c3",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "医疗健康 D3-c3 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d3-015",
+      "title": "诺特拉唑肠溶胶囊不良反应监测汇总数据表（截至2025年第三季度，v1.0存档口径）",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.2 非处方药与健康产品",
+      "format": "xlsx",
+      "source": "sources/d3-015.json",
+      "output": "files/d3-015.xlsx",
+      "chunk_count": 13,
+      "cluster": "D3-c3",
+      "version_group": "D3-c3",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "医疗健康 D3-c3 旧版本 xlsx 文档；表格数值/计算素材；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d3-023",
+      "title": "枸橼酸艾沙康特罗吸入粉雾剂说明书（初版草案 v1.0，2024-03-15）",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.1 处方药说明书",
+      "format": "md",
+      "source": "sources/d3-023.md",
+      "output": "files/d3-023.md",
+      "chunk_count": 12,
+      "cluster": "D3-c5",
+      "version_group": "D3-c5",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "医疗健康 D3-c5 旧版本 md 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d3-025",
+      "title": "宁舒宁处方与装置使用监测数据汇总表（2025年第二季度，v1.1）",
+      "domain": "D3",
+      "domain_name": "医疗健康",
+      "sub_domain": "D3.3 医疗器械与检测服务",
+      "format": "xlsx",
+      "source": "sources/d3-025.json",
+      "output": "files/d3-025.xlsx",
+      "chunk_count": 13,
+      "cluster": "D3-c5",
+      "version_group": "D3-c5",
+      "version_label": "v1.1",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "医疗健康 D3-c5 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d4-001",
+      "title": "澈澜：稀疏与稠密检索融合重排方法（预印本 v1.0）",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.1 信息检索与问答",
+      "format": "pdf",
+      "source": "sources/d4-001.md",
+      "output": "files/d4-001.pdf",
+      "chunk_count": 12,
+      "cluster": "D4-c1",
+      "version_group": "D4-c1",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "学术论文 D4-c1 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d4-002",
+      "title": "澈澜：稀疏与稠密检索融合重排方法（正式发表版 v2.0，修订衡屿评测集规模与主指标）",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.1 信息检索与问答",
+      "format": "pdf",
+      "source": "sources/d4-002.md",
+      "output": "files/d4-002.pdf",
+      "chunk_count": 16,
+      "cluster": "D4-c1",
+      "version_group": "D4-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "学术论文 D4-c1 新版本 pdf 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d4-003",
+      "title": "澈澜论文审稿意见逐条回应与修订说明（v1.0→v2.0）",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "docx",
+      "source": "sources/d4-003.md",
+      "output": "files/d4-003.docx",
+      "chunk_count": 14,
+      "cluster": "D4-c1",
+      "version_group": "D4-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "学术论文 D4-c1 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d4-005",
+      "title": "澈澜 v2.0 结果工作簿：基线、主实验、消融与延迟明细",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "xlsx",
+      "source": "sources/d4-005.json",
+      "output": "files/d4-005.xlsx",
+      "chunk_count": 10,
+      "cluster": "D4-c1",
+      "version_group": "D4-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "学术论文 D4-c1 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d4-008",
+      "title": "纹叠v2.0技术附录与复现说明：模块设计、延迟测量与消融细节",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "format": "docx",
+      "source": "sources/d4-008.md",
+      "output": "files/d4-008.docx",
+      "chunk_count": 14,
+      "cluster": "D4-c2",
+      "version_group": "D4-c2",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group"
+      ],
+      "selection_reason": "学术论文 D4-c2 新版本 docx 文档；新版值；同簇跨文档组；补充格式/同域素材。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d4-010",
+      "title": "纹叠实验结果明细表（v2.0，xlsx）：主实验、消融与延迟基准逐格数据",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "xlsx",
+      "source": "sources/d4-010.json",
+      "output": "files/d4-010.xlsx",
+      "chunk_count": 10,
+      "cluster": "D4-c2",
+      "version_group": "D4-c2",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group"
+      ],
+      "selection_reason": "学术论文 D4-c2 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组；补充格式/同域素材。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d4-011",
+      "title": "《衍证：多跳问答证据图构建方法（预印本 v1.0）》",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.1 信息检索与问答",
+      "format": "pdf",
+      "source": "sources/d4-011.md",
+      "output": "files/d4-011.pdf",
+      "chunk_count": 11,
+      "cluster": "D4-c3",
+      "version_group": "D4-c3",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "学术论文 D4-c3 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d4-013",
+      "title": "衍证方法 v2.0 消融实验补充材料：完整消融、延迟与增益复算",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.2 机器学习与数据系统",
+      "format": "md",
+      "source": "sources/d4-013.md",
+      "output": "files/d4-013.md",
+      "chunk_count": 15,
+      "cluster": "D4-c3",
+      "version_group": "D4-c3",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "学术论文 D4-c3 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d4-018",
+      "title": "数枢方法 v2.0 消融实验报告（按格算问答测试集复算）",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "md",
+      "source": "sources/d4-018.md",
+      "output": "files/d4-018.md",
+      "chunk_count": 14,
+      "cluster": "D4-c4",
+      "version_group": "D4-c4",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "学术论文 D4-c4 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d4-019",
+      "title": "格算问答评测数据集附录（v1.0 论文配套版本）",
+      "domain": "D4",
+      "domain_name": "学术论文",
+      "sub_domain": "D4.3 评测方法与基准",
+      "format": "md",
+      "source": "sources/d4-019.md",
+      "output": "files/d4-019.md",
+      "chunk_count": 13,
+      "cluster": "D4-c4",
+      "version_group": "D4-c4",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "学术论文 D4-c4 旧版本 md 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d5-001",
+      "title": "《雾港旧信》（初版 v1.0）全文",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "pdf",
+      "source": "sources/d5-001.md",
+      "output": "files/d5-001.pdf",
+      "chunk_count": 11,
+      "cluster": "D5-c1",
+      "version_group": "D5-c1",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "小说文学 D5-c1 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d5-002",
+      "title": "《雾港旧信》（修订版 v2.0）全文",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "docx",
+      "source": "sources/d5-002.md",
+      "output": "files/d5-002.docx",
+      "chunk_count": 10,
+      "cluster": "D5-c1",
+      "version_group": "D5-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "小说文学 D5-c1 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d5-003",
+      "title": "《雾港旧信》初版与修订版对照表（文汇社，v2.0）",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "docx",
+      "source": "sources/d5-003.md",
+      "output": "files/d5-003.docx",
+      "chunk_count": 10,
+      "cluster": "D5-c1",
+      "version_group": "D5-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "小说文学 D5-c1 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d5-005",
+      "title": "作者手记：我为《雾港旧信》改了什么（v2.0）",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.2 中短篇与散文",
+      "format": "md",
+      "source": "sources/d5-005.md",
+      "output": "files/d5-005.md",
+      "chunk_count": 10,
+      "cluster": "D5-c1",
+      "version_group": "D5-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "小说文学 D5-c1 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d5-006",
+      "title": "《潮汐轨道》（初版 v1.0）全文",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "pdf",
+      "source": "sources/d5-006.md",
+      "output": "files/d5-006.pdf",
+      "chunk_count": 10,
+      "cluster": "D5-c2",
+      "version_group": "D5-c2",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "小说文学 D5-c2 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d5-008",
+      "title": "《潮汐轨道》（修订版 v2.0）修订稿全文",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "docx",
+      "source": "sources/d5-008.md",
+      "output": "files/d5-008.docx",
+      "chunk_count": 9,
+      "cluster": "D5-c2",
+      "version_group": "D5-c2",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "小说文学 D5-c2 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d5-011",
+      "title": "《铁马渡》初稿存档（v1.0 部分章节样稿 PDF）",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "pdf",
+      "source": "sources/d5-011.md",
+      "output": "files/d5-011.pdf",
+      "chunk_count": 11,
+      "cluster": "D5-c3",
+      "version_group": "D5-c3",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "小说文学 D5-c3 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d5-012",
+      "title": "《铁马渡》初版全书（v1.0，二十六章四卷）",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "docx",
+      "source": "sources/d5-012.md",
+      "output": "files/d5-012.docx",
+      "chunk_count": 9,
+      "cluster": "D5-c3",
+      "version_group": "D5-c3",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "小说文学 D5-c3 旧版本 docx 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d5-014",
+      "title": "《铁马渡》v1.0—v2.0 修订对照表（三十六条改动明细）",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.1 长篇小说",
+      "format": "md",
+      "source": "sources/d5-014.md",
+      "output": "files/d5-014.md",
+      "chunk_count": 12,
+      "cluster": "D5-c3",
+      "version_group": "D5-c3",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "小说文学 D5-c3 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d5-015",
+      "title": "作者手记：《铁马渡》从初版到修订版的三次修订（v2.0）",
+      "domain": "D5",
+      "domain_name": "小说文学",
+      "sub_domain": "D5.2 中短篇与散文",
+      "format": "md",
+      "source": "sources/d5-015.md",
+      "output": "files/d5-015.md",
+      "chunk_count": 11,
+      "cluster": "D5-c3",
+      "version_group": "D5-c3",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "小说文学 D5-c3 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d6-002",
+      "title": "NimbusLedger API v1.0 Legacy Reference (Frozen at Deprecation)",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.1 API Reference",
+      "format": "pdf",
+      "source": "sources/d6-002.md",
+      "output": "files/d6-002.pdf",
+      "chunk_count": 22,
+      "cluster": "D6-c1",
+      "version_group": "D6-c1",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "技术文档 D6-c1 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d6-003",
+      "title": "Migrating from NimbusLedger API v1.0 to v2.0: Developer Migration Guide",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.2 Developer Guides",
+      "format": "docx",
+      "source": "sources/d6-003.md",
+      "output": "files/d6-003.docx",
+      "chunk_count": 28,
+      "cluster": "D6-c1",
+      "version_group": "D6-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "技术文档 D6-c1 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d6-004",
+      "title": "NimbusLedger v2.0 Developer FAQ: Auth, Pagination, and Error Handling",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.2 Developer Guides",
+      "format": "md",
+      "source": "sources/d6-004.md",
+      "output": "files/d6-004.md",
+      "chunk_count": 29,
+      "cluster": "D6-c1",
+      "version_group": "D6-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "技术文档 D6-c1 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d6-005",
+      "title": "NimbusLedger v2.0 Release Notes and Deprecation Tracking Workbook",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "format": "xlsx",
+      "source": "sources/d6-005.json",
+      "output": "files/d6-005.xlsx",
+      "chunk_count": 22,
+      "cluster": "D6-c1",
+      "version_group": "D6-c1",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "技术文档 D6-c1 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d6-006",
+      "title": "QuartzQueue REST API v2.0 Reference Manual (Legacy)",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.1 API Reference",
+      "format": "pdf",
+      "source": "sources/d6-006.md",
+      "output": "files/d6-006.pdf",
+      "chunk_count": 23,
+      "cluster": "D6-c2",
+      "version_group": "D6-c2",
+      "version_label": "v2.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "技术文档 D6-c2 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d6-008",
+      "title": "Migrating from QuartzQueue API v2.0 to v3.0: Developer Migration Guide",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.2 Developer Guides",
+      "format": "docx",
+      "source": "sources/d6-008.md",
+      "output": "files/d6-008.docx",
+      "chunk_count": 29,
+      "cluster": "D6-c2",
+      "version_group": "D6-c2",
+      "version_label": "v3.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "技术文档 D6-c2 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d6-009",
+      "title": "QuartzQueue v3.0 Developer FAQ: Pagination, Retries and Rate Limits",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.2 Developer Guides",
+      "format": "md",
+      "source": "sources/d6-009.md",
+      "output": "files/d6-009.md",
+      "chunk_count": 22,
+      "cluster": "D6-c2",
+      "version_group": "D6-c2",
+      "version_label": "v3.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "技术文档 D6-c2 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d6-010",
+      "title": "QuartzQueue v2.0 Operations Runbook and Conformance Checklist",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.3 Operations and Release Notes",
+      "format": "xlsx",
+      "source": "sources/d6-010.json",
+      "output": "files/d6-010.xlsx",
+      "chunk_count": 27,
+      "cluster": "D6-c2",
+      "version_group": "D6-c2",
+      "version_label": "v2.0",
+      "roles": [
+        "version_old",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "技术文档 D6-c2 旧版本 xlsx 文档；表格数值/计算素材；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d6-016",
+      "title": "TerraSync Sync API v1.1 Reference (Legacy, PDF)",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.1 API Reference",
+      "format": "pdf",
+      "source": "sources/d6-016.md",
+      "output": "files/d6-016.pdf",
+      "chunk_count": 16,
+      "cluster": "D6-c4",
+      "version_group": "D6-c4",
+      "version_label": "v1.1",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "技术文档 D6-c4 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d6-018",
+      "title": "Migrating from Sync API v1.1 to v2.0: Developer Migration Guide",
+      "domain": "D6",
+      "domain_name": "技术文档",
+      "sub_domain": "D6.2 Developer Guides",
+      "format": "md",
+      "source": "sources/d6-018.md",
+      "output": "files/d6-018.md",
+      "chunk_count": 19,
+      "cluster": "D6-c4",
+      "version_group": "D6-c4",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "技术文档 D6-c4 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d7-001",
+      "title": "泓川智能仓储设备股份有限公司2024年年度主要财务数据表（更正版 v1.1）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "xlsx",
+      "source": "sources/d7-001.json",
+      "output": "files/d7-001.xlsx",
+      "chunk_count": 14,
+      "cluster": "D7-c1",
+      "version_group": "D7-c1",
+      "version_label": "v1.1",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "财务商业 D7-c1 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d7-002",
+      "title": "泓川智储2024年分季度主要财务数据表（初版 v1.0）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "xlsx",
+      "source": "sources/d7-002.json",
+      "output": "files/d7-002.xlsx",
+      "chunk_count": 14,
+      "cluster": "D7-c1",
+      "version_group": "D7-c1",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "财务商业 D7-c1 旧版本 xlsx 文档；表格数值/计算素材；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d7-003",
+      "title": "泓川智储2024年主营业务分产品收入成本与产能利用表（更正版 v1.1）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.3 成本与经营分析",
+      "format": "xlsx",
+      "source": "sources/d7-003.json",
+      "output": "files/d7-003.xlsx",
+      "chunk_count": 11,
+      "cluster": "D7-c1",
+      "version_group": "D7-c1",
+      "version_label": "v1.1",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "财务商业 D7-c1 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d7-004",
+      "title": "泓川智能仓储设备股份有限公司2024年年度报告全文（初版 v1.0，报告编号泓年报〔2025〕006号）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "pdf",
+      "source": "sources/d7-004.md",
+      "output": "files/d7-004.pdf",
+      "chunk_count": 11,
+      "cluster": "D7-c1",
+      "version_group": "D7-c1",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "财务商业 D7-c1 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d7-006",
+      "title": "曜石新材 2024 年年度报告主要财务报表（v1.0 初版）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "xlsx",
+      "source": "sources/d7-006.json",
+      "output": "files/d7-006.xlsx",
+      "chunk_count": 10,
+      "cluster": "D7-c2",
+      "version_group": "D7-c2",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "财务商业 D7-c2 旧版本 xlsx 文档；表格数值/计算素材；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d7-008",
+      "title": "曜石新材 2024 年分季度收入与分部成本毛利明细表（v1.1）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.3 成本与经营分析",
+      "format": "xlsx",
+      "source": "sources/d7-008.json",
+      "output": "files/d7-008.xlsx",
+      "chunk_count": 15,
+      "cluster": "D7-c2",
+      "version_group": "D7-c2",
+      "version_label": "v1.1",
+      "roles": [
+        "version_new",
+        "table_source",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "财务商业 D7-c2 新版本 xlsx 文档；表格数值/计算素材；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T4",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d7-009",
+      "title": "曜石新能源材料股份有限公司 2024 年年度报告（修订版 v1.1）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.1 上市公司年报",
+      "format": "pdf",
+      "source": "sources/d7-009.md",
+      "output": "files/d7-009.pdf",
+      "chunk_count": 15,
+      "cluster": "D7-c2",
+      "version_group": "D7-c2",
+      "version_label": "v1.1",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "财务商业 D7-c2 新版本 pdf 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d7-010",
+      "title": "曜石新材 2024 年度经营分析暨 2025 年度经营计划与预算报告（v1.0）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.2 预算与商业计划",
+      "format": "docx",
+      "source": "sources/d7-010.md",
+      "output": "files/d7-010.docx",
+      "chunk_count": 13,
+      "cluster": "D7-c2",
+      "version_group": "D7-c2",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "财务商业 D7-c2 旧版本 docx 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d7-023",
+      "title": "岚桥软件商业计划书（v1.0 初版，岚计〔2025〕第018号，2025-06-20）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.2 预算与商业计划",
+      "format": "docx",
+      "source": "sources/d7-023.md",
+      "output": "files/d7-023.docx",
+      "chunk_count": 11,
+      "cluster": "D7-c5",
+      "version_group": "D7-c5",
+      "version_label": "v1.0",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "财务商业 D7-c5 旧版本 docx 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d7-025",
+      "title": "岚桥软件 A 轮投资人常见问题解答（FAQ，v2.0 修订版口径，2025-09）",
+      "domain": "D7",
+      "domain_name": "财务商业",
+      "sub_domain": "D7.3 成本与经营分析",
+      "format": "md",
+      "source": "sources/d7-025.md",
+      "output": "files/d7-025.md",
+      "chunk_count": 12,
+      "cluster": "D7-c5",
+      "version_group": "D7-c5",
+      "version_label": "v2.0",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "财务商业 D7-c5 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d8-001",
+      "title": "云栖智造园开园特别报道：首批 42 家企业入驻、签约投资 68 亿元（2024）",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "pdf",
+      "source": "sources/d8-001.md",
+      "output": "files/d8-001.pdf",
+      "chunk_count": 10,
+      "cluster": "D8-c1",
+      "version_group": "D8-c1",
+      "version_label": "2024",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "新闻博客 D8-c1 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d8-002",
+      "title": "云栖智造园入驻企业扶持办法（2025 修订版）政策全文与修订说明",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "docx",
+      "source": "sources/d8-002.md",
+      "output": "files/d8-002.docx",
+      "chunk_count": 10,
+      "cluster": "D8-c1",
+      "version_group": "D8-c1",
+      "version_label": "2025",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "新闻博客 D8-c1 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "dev"
+    },
+    {
+      "doc_id": "d8-003",
+      "title": "云栖智造园 2025 年度发展综述：产值 28.3 亿元、入驻企业 87 家、就业 6400 人",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "format": "docx",
+      "source": "sources/d8-003.md",
+      "output": "files/d8-003.docx",
+      "chunk_count": 11,
+      "cluster": "D8-c1",
+      "version_group": "D8-c1",
+      "version_label": "2025",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "新闻博客 D8-c1 新版本 docx 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d8-004",
+      "title": "一家机器人公司眼中的云栖智造园：溪云机器人入驻一年记（2025）",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.3 科技文化博客",
+      "format": "md",
+      "source": "sources/d8-004.md",
+      "output": "files/d8-004.md",
+      "chunk_count": 11,
+      "cluster": "D8-c1",
+      "version_group": "D8-c1",
+      "version_label": "2025",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "新闻博客 D8-c1 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d8-006",
+      "title": "星澜智造产业园开园新闻稿（2024年版，含首批36家入驻企业与扶持办法发布通报）",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "pdf",
+      "source": "sources/d8-006.md",
+      "output": "files/d8-006.pdf",
+      "chunk_count": 10,
+      "cluster": "D8-c2",
+      "version_group": "D8-c2",
+      "version_label": "2024",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "新闻博客 D8-c2 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d8-009",
+      "title": "星澜智造产业园2025年度产业综述：扶持资金增至8500万元、入驻企业达52家与产值就业目标",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "format": "md",
+      "source": "sources/d8-009.md",
+      "output": "files/d8-009.md",
+      "chunk_count": 12,
+      "cluster": "D8-c2",
+      "version_group": "D8-c2",
+      "version_label": "2025",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "新闻博客 D8-c2 新版本 md 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "hidden"
+    },
+    {
+      "doc_id": "d8-011",
+      "title": "《清河市轨道交通3号线建设方案》（2024版）批复要点报道",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "pdf",
+      "source": "sources/d8-011.md",
+      "output": "files/d8-011.pdf",
+      "chunk_count": 9,
+      "cluster": "D8-c3",
+      "version_group": "D8-c3",
+      "version_label": "2024",
+      "roles": [
+        "version_old",
+        "cross_doc_group",
+        "similar_domain_doc",
+        "distractor_candidate"
+      ],
+      "selection_reason": "新闻博客 D8-c3 旧版本 pdf 文档；旧版值与版本干扰；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d8-012",
+      "title": "《清河市轨道交通3号线建设方案（调整版）》（2025）批复调整逐项解读",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "pdf",
+      "source": "sources/d8-012.md",
+      "output": "files/d8-012.pdf",
+      "chunk_count": 11,
+      "cluster": "D8-c3",
+      "version_group": "D8-c3",
+      "version_label": "2025",
+      "roles": [
+        "version_new",
+        "cross_doc_group",
+        "similar_domain_doc"
+      ],
+      "selection_reason": "新闻博客 D8-c3 新版本 pdf 文档；新版值；同簇跨文档组。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T3",
+        "T9"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d8-030",
+      "title": "南岬园区2025招商指标数据台账：签约、出租率与满意率（xlsx）",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.2 政策与园区报道",
+      "format": "xlsx",
+      "source": "sources/d8-030.json",
+      "output": "files/d8-030.xlsx",
+      "chunk_count": 11,
+      "cluster": "D8-c6",
+      "version_group": null,
+      "version_label": "2025",
+      "roles": [
+        "table_source"
+      ],
+      "selection_reason": "新闻博客 D8-c6 单版本 xlsx 文档；表格数值/计算素材；补充格式/同域素材。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T4"
+      ],
+      "split": "regression"
+    },
+    {
+      "doc_id": "d8-035",
+      "title": "东畴农业专业合作社2025年度生产统计表",
+      "domain": "D8",
+      "domain_name": "新闻博客",
+      "sub_domain": "D8.1 地方与产业新闻",
+      "format": "xlsx",
+      "source": "sources/d8-035.json",
+      "output": "files/d8-035.xlsx",
+      "chunk_count": 9,
+      "cluster": "D8-c7",
+      "version_group": null,
+      "version_label": "2025",
+      "roles": [
+        "table_source"
+      ],
+      "selection_reason": "新闻博客 D8-c7 单版本 xlsx 文档；表格数值/计算素材；补充格式/同域素材。",
+      "material_for_types": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T4"
+      ],
+      "split": "regression"
+    }
+  ]
+}

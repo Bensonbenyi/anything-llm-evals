@@ -1,0 +1,519 @@
+{
+  "cluster_id": "D3-c1",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "华衡制药有限公司",
+      "short_name": "华衡制药",
+      "english_name": "Huaheng Pharmaceutical Co., Ltd.",
+      "legal_name": "华衡制药有限公司",
+      "aliases": [
+        "华衡",
+        "Huaheng Pharma"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "企业概况": "位于临江市的综合性处方药生产企业，主营心血管与代谢类缓释制剂",
+        "地址": "临江市临江新区衡川路 158 号（fictional）",
+        "联系方式": "medinfo@huaheng-pharma.example",
+        "研发负责人": "张明远",
+        "质量体系要点": [
+          "符合 GMP 缓释制剂生产要求",
+          "设有独立药物警戒部",
+          "每季度发布安全性更新通讯"
+        ],
+        "变更记录要点": [
+          "2023-06 获舒衡平生产批准",
+          "2025-03 完成说明书 v3.0 修订备案"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "drug",
+      "canonical_name": "盐酸维卡地平缓释片",
+      "short_name": "舒衡平",
+      "english_name": "Vicaldipine Hydrochloride Sustained-release Tablets",
+      "legal_name": "",
+      "aliases": [
+        "舒衡平",
+        "Yansuan Weikadiping Huanshi Pian",
+        "国药准字H20231234",
+        "Vicaldipine SR"
+      ],
+      "version": "v3.0",
+      "attributes": {
+        "汉语拼音": "Yansuan Weikadiping Huanshi Pian",
+        "批准文号": "国药准字H20231234（虚构）",
+        "规格": [
+          "30mg",
+          "60mg"
+        ],
+        "适应症": "用于治疗成人轻中度原发性高血压",
+        "用法用量要点": [
+          "成人常用起始剂量 30mg 每日一次，口服",
+          "v3.0 起最大推荐剂量由 120mg/日下调为 90mg/日",
+          "肝功能不全患者起始剂量 30mg，每日一次，无需加量",
+          "老年人（≥65 岁）起始剂量 30mg，滴定间隔不少于 2 周",
+          "片剂不得掰开、咀嚼或压碎"
+        ],
+        "禁忌": [
+          "对维卡地平或任何辅料过敏者",
+          "重度肝功能不全者",
+          "妊娠期妇女",
+          "正在使用伊曲沙唑（虚构 CYP3A4 强抑制剂）者"
+        ],
+        "相互作用要点": [
+          "与辛伐他汀类似物联用时他汀类日剂量不超过 20mg",
+          "避免与葡萄柚汁同服",
+          "与 β 受体阻滞剂联用需监测心率"
+        ],
+        "常见不良反应": [
+          "外周水肿",
+          "面部潮红",
+          "头痛",
+          "轻度踝部肿胀"
+        ],
+        "儿童用药声明": "目前仅批准用于 18 岁及以上人群，儿童补充说明仅限研究者发起的临床研究背景下参考，不构成儿童用药推荐",
+        "辅料": [
+          "缓释骨架材料 HP-60（虚构型号）",
+          "乳糖",
+          "硬脂酸镁"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "张明远",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "首席医学官"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "华衡制药首席医学官，心血管临床药理方向，主持舒衡平 III 期与儿童药代动力学探索研究",
+        "章节梗概/观点主题": [
+          "主张以 90mg/日为安全上限的剂量封顶策略",
+          "强调缓释制剂不可掰开服用",
+          "在论文中论证 60mg 维持剂量的效价-安全性平衡"
+        ],
+        "引语主题": [
+          "剂量修订基于汇总安全性数据而非单一试验",
+          "儿童用药须以正式研究数据为前提"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "place",
+      "canonical_name": "临江市",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "临江"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": "虚构的华东地区医药产业城市，华衡制药总部与临江市第一中心医院所在地",
+        "相关场所": [
+          "华衡制药总部",
+          "临江新区衡川路 158 号",
+          "临江市第一中心医院（III 期主要研究中心）"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "《盐酸维卡地平缓释片治疗轻中度原发性高血压的多中心随机双盲 III 期临床研究》",
+      "short_name": "III 期研究论文",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "舒衡平 III 期研究",
+        "研究编号 HH-VC-301"
+      ],
+      "version": "v3.0",
+      "attributes": {
+        "研究设计": "多中心、随机、双盲、安慰剂对照，24 周治疗期",
+        "研究中心": "临江市第一中心医院牵头，共 12 家研究中心",
+        "论证结构": [
+          "背景与剂量依据",
+          "方法与分组",
+          "主要终点（坐位舒张压变化）",
+          "次要终点与安全性",
+          "剂量封顶 90mg/日 的讨论"
+        ],
+        "分组": [
+          "30mg 组",
+          "60mg 组",
+          "90mg 组",
+          "安慰剂组"
+        ],
+        "主要结论主题": "60mg 每日一次为效价-安全性最优维持剂量，支持 v3.0 说明书修订"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "规格 30mg 每片含活性成分",
+      "value": 30,
+      "unit": "mg",
+      "source_doc": "d3-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "规格 60mg 每片含活性成分",
+      "value": 60,
+      "unit": "mg",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "v2.0 说明书最大推荐日剂量",
+      "value": 120,
+      "unit": "mg",
+      "source_doc": "d3-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "v3.0 说明书最大推荐日剂量",
+      "value": 90,
+      "unit": "mg",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "最大日剂量下调幅度",
+      "value": 30,
+      "unit": "mg",
+      "source_doc": "d3-002",
+      "derived_from": "(120 - 90) = 30 mg"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "最大日剂量下调百分比",
+      "value": 25.0,
+      "unit": "%",
+      "source_doc": "d3-002",
+      "derived_from": "(120 - 90) / 120 * 100 = 25.0%"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "成人常用起始剂量",
+      "value": 30,
+      "unit": "mg",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "剂量滴定最小间隔",
+      "value": 14,
+      "unit": "天",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "老年人起始滴定年龄下限",
+      "value": 65,
+      "unit": "岁",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "批准上市日期",
+      "value": "2023-06-15",
+      "unit": "",
+      "source_doc": "d3-001",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "v3.0 说明书修订生效日期",
+      "value": "2025-03-01",
+      "unit": "",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "III 期研究治疗周期",
+      "value": 24,
+      "unit": "周",
+      "source_doc": "d3-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《盐酸维卡地平缓释片治疗轻中度原发性高血压的多中心随机双盲 III 期临床研究》",
+      "predicate": "入组受试者总数",
+      "value": 1020,
+      "unit": "例",
+      "source_doc": "d3-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《盐酸维卡地平缓释片治疗轻中度原发性高血压的多中心随机双盲 III 期临床研究》",
+      "predicate": "完成 24 周治疗例数",
+      "value": 960,
+      "unit": "例",
+      "source_doc": "d3-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《盐酸维卡地平缓释片治疗轻中度原发性高血压的多中心随机双盲 III 期临床研究》",
+      "predicate": "完成率",
+      "value": 94.1,
+      "unit": "%",
+      "source_doc": "d3-004",
+      "derived_from": "(960 / 1020) * 100 = 94.1%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "60mg 组坐位舒张压平均下降值",
+      "value": 11.4,
+      "unit": "mmHg",
+      "source_doc": "d3-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "安慰剂组坐位舒张压平均下降值",
+      "value": 4.8,
+      "unit": "mmHg",
+      "source_doc": "d3-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "60mg 组较安慰剂净降压效应",
+      "value": 6.6,
+      "unit": "mmHg",
+      "source_doc": "d3-004",
+      "derived_from": "(11.4 - 4.8) = 6.6 mmHg"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "外周水肿发生率（60mg 组）",
+      "value": 9.8,
+      "unit": "%",
+      "source_doc": "d3-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "外周水肿发生率（90mg 组）",
+      "value": 17.5,
+      "unit": "%",
+      "source_doc": "d3-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "90mg 组较 60mg 组水肿发生率差值",
+      "value": 7.7,
+      "unit": "%",
+      "source_doc": "d3-005",
+      "derived_from": "(17.5 - 9.8) = 7.7%"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "90mg 组外周水肿发生率相对 60mg 组的增幅",
+      "value": 78.6,
+      "unit": "%",
+      "source_doc": "d3-005",
+      "derived_from": "(17.5 - 9.8) / 9.8 * 100 = 78.6%"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "全年不良反应报告总数（2024 年）",
+      "value": 128,
+      "unit": "例",
+      "source_doc": "d3-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "其中严重不良反应报告数",
+      "value": 6,
+      "unit": "例",
+      "source_doc": "d3-005",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "严重不良反应占报告总数比例",
+      "value": 4.7,
+      "unit": "%",
+      "source_doc": "d3-005",
+      "derived_from": "(6 / 128) * 100 = 4.7%"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "每盒 60mg 装片数",
+      "value": 14,
+      "unit": "片",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "按 60mg 每日一次规格单盒可服用天数",
+      "value": 14,
+      "unit": "天",
+      "source_doc": "d3-002",
+      "derived_from": "14 片 ÷ 1 片/日 = 14 天"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "药代动力学达峰时间",
+      "value": 6.5,
+      "unit": "小时",
+      "source_doc": "d3-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "消除半衰期",
+      "value": 19.2,
+      "unit": "小时",
+      "source_doc": "d3-004",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "与伊曲沙唑（虚构）禁忌联用的 CYP3A4 抑制倍数阈值",
+      "value": 5,
+      "unit": "倍",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "说明书中辅料乳糖含量（60mg 规格）",
+      "value": 88,
+      "unit": "mg",
+      "source_doc": "d3-002",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "盐酸维卡地平缓释片",
+      "predicate": "药物警戒季度通讯发布频率间隔",
+      "value": 90,
+      "unit": "天",
+      "source_doc": "d3-003",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "用法用量-最大推荐日剂量",
+      "old_value": "120mg 每日一次",
+      "new_value": "90mg 每日一次"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "不良反应-90mg 剂量段外周水肿警示",
+      "old_value": "无独立剂量段警示",
+      "new_value": "新增 90mg 剂量段外周水肿发生率 17.5% 的独立警示"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "相互作用-辛伐他汀类似物联用剂量限制",
+      "old_value": "他汀类日剂量不超过 40mg",
+      "new_value": "他汀类日剂量不超过 20mg"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v2.0",
+      "new_version": "v3.0",
+      "field": "说明书修订生效日期",
+      "old_value": "2023-06-15（批准版本）",
+      "new_value": "2025-03-01"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d3-001",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "previous_drug_label"
+    },
+    {
+      "doc_id": "d3-002",
+      "format": "pdf",
+      "version": "v3.0",
+      "role": "current_drug_label"
+    },
+    {
+      "doc_id": "d3-003",
+      "format": "docx",
+      "version": "v3.0",
+      "role": "pediatric_supplement_statement"
+    },
+    {
+      "doc_id": "d3-004",
+      "format": "md",
+      "version": "v3.0",
+      "role": "clinical_study_paper"
+    },
+    {
+      "doc_id": "d3-005",
+      "format": "xlsx",
+      "version": "v3.0",
+      "role": "adverse_event_summary_table"
+    }
+  ]
+}

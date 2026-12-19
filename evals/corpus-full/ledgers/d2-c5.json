@@ -1,0 +1,500 @@
+{
+  "cluster_id": "D2-c5",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "岚川医疗科技（杭州）有限公司",
+      "short_name": "岚川医疗",
+      "english_name": "Lanchuan Medical Technology (Hangzhou) Co., Ltd.",
+      "legal_name": "岚川医疗科技（杭州）有限公司",
+      "aliases": [
+        "委托方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "住所": "浙江省杭州市西湖区文三西路 128 号岚川大厦 9 层",
+        "统一社会信用代码": "91330106MA2LCN77XQ",
+        "法定代表人": "闻雪竹",
+        "经营范围要点": [
+          "二类、三类医疗器械软件研发与销售",
+          "医学影像数据分析服务",
+          "人工智能算法研发"
+        ],
+        "合同角色": "技术开发委托合同的委托方，享有开发成果知识产权（v2.0 约定）"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "company",
+      "canonical_name": "启衡软件（成都）有限公司",
+      "short_name": "启衡软件",
+      "english_name": "Qiheng Software (Chengdu) Co., Ltd.",
+      "legal_name": "启衡软件（成都）有限公司",
+      "aliases": [
+        "受托方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "住所": "四川省成都市高新区天府五街 200 号启衡研发中心 5 层",
+        "统一社会信用代码": "91510100MA3QHB22AB",
+        "法定代表人": "蒲砚舟",
+        "经营范围要点": [
+          "计算机软件开发",
+          "云计算服务",
+          "系统集成与运维"
+        ],
+        "合同角色": "技术开发委托合同的受托开发方，承担开发、交付与质保义务"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "person",
+      "canonical_name": "闻雪竹",
+      "short_name": "闻总",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "委托方签约代表",
+        "项目总负责人"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "岚川医疗总经理兼项目总负责人",
+        "职责": [
+          "代表委托方签署合同及变更协议",
+          "审批里程碑验收结论",
+          "主持知识产权归属条款谈判"
+        ],
+        "引语主题": [
+          "强调交付质量优先于进度",
+          "要求验收标准量化到可测试指标"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "product",
+      "canonical_name": "慧影医学影像辅助分析平台",
+      "short_name": "慧影平台",
+      "english_name": "HuiYing Medical Imaging Assistant Analysis Platform",
+      "legal_name": "",
+      "aliases": [
+        "开发标的",
+        "慧影平台 V2.0"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "开发目标": "基于深度学习的肺部 CT 影像辅助分析平台，含影像预处理、病灶检出、报告生成三大模块",
+        "交付物清单": [
+          "源代码仓库",
+          "技术设计文档",
+          "部署运维手册",
+          "测试用例集与验收报告"
+        ],
+        "验收标准要点": [
+          "肺结节检出敏感度不低于 92%",
+          "单例 CT 分析耗时不超过 180 秒",
+          "平台月度可用性不低于 99.9%（v2.0）",
+          "并发支持不少于 200 在线用户"
+        ],
+        "质保期": "终验合格后 12 个月免费缺陷修复"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "work",
+      "canonical_name": "《智能影像分析平台技术开发委托合同》",
+      "short_name": "开发委托合同",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "合同编号 QH-LC-2024-117",
+        "QH-LC-2024-117"
+      ],
+      "version": "v2.0",
+      "attributes": {
+        "v1.0 要点": [
+          "签约日 2024-06-18",
+          "合同总额 4,800,000 元",
+          "预付款比例 30%",
+          "逾期违约金每日 0.05%",
+          "开发成果知识产权由双方共有",
+          "平台可用性承诺 99.5%"
+        ],
+        "v2.0 要点": [
+          "签署日 2025-03-10",
+          "合同总额不变",
+          "预付款比例 40%",
+          "逾期违约金每日 0.08%",
+          "开发成果知识产权独家归委托方所有",
+          "平台可用性承诺提升至 99.9%"
+        ],
+        "里程碑结构": [
+          "M1 需求冻结与总体设计",
+          "M2 核心算法模块交付",
+          "M3 系统集成与试运行",
+          "M4 终验与质保启动"
+        ],
+        "争议解决": "提交杭州仲裁委员会仲裁"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "合同总额",
+      "value": 4800000,
+      "unit": "元",
+      "source_doc": "d2-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v1.0 签约日期",
+      "value": "2024-06-18",
+      "unit": "",
+      "source_doc": "d2-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v2.0 签署日期",
+      "value": "2025-03-10",
+      "unit": "",
+      "source_doc": "d2-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v1.0 预付款比例",
+      "value": 30,
+      "unit": "%",
+      "source_doc": "d2-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v2.0 预付款比例",
+      "value": 40,
+      "unit": "%",
+      "source_doc": "d2-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v1.0 预付款金额",
+      "value": 1440000,
+      "unit": "元",
+      "source_doc": "d2-021",
+      "derived_from": "(4800000 * 30 / 100) = 1440000"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v2.0 预付款金额",
+      "value": 1920000,
+      "unit": "元",
+      "source_doc": "d2-022",
+      "derived_from": "(4800000 * 40 / 100) = 1920000"
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v2.0 预付款较 v1.0 增加金额",
+      "value": 480000,
+      "unit": "元",
+      "source_doc": "d2-025",
+      "derived_from": "(1920000 - 1440000) = 480000"
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "M1 里程碑付款金额",
+      "value": 1920000,
+      "unit": "元",
+      "source_doc": "d2-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "M2 里程碑付款金额",
+      "value": 1200000,
+      "unit": "元",
+      "source_doc": "d2-024",
+      "derived_from": "(4800000 * 25 / 100) = 1200000"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "M3 里程碑付款金额",
+      "value": 1200000,
+      "unit": "元",
+      "source_doc": "d2-024",
+      "derived_from": "(4800000 * 25 / 100) = 1200000"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "M4 里程碑付款金额",
+      "value": 480000,
+      "unit": "元",
+      "source_doc": "d2-024",
+      "derived_from": "(4800000 * 10 / 100) = 480000"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "四笔里程碑付款合计",
+      "value": 4800000,
+      "unit": "元",
+      "source_doc": "d2-024",
+      "derived_from": "(1920000 + 1200000 + 1200000 + 480000) = 4800000"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "M1 约定完成日期",
+      "value": "2024-09-30",
+      "unit": "",
+      "source_doc": "d2-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "M4 约定完成日期",
+      "value": "2025-08-31",
+      "unit": "",
+      "source_doc": "d2-024",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v1.0 逾期违约金日费率",
+      "value": 0.05,
+      "unit": "%",
+      "source_doc": "d2-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v2.0 逾期违约金日费率",
+      "value": 0.08,
+      "unit": "%",
+      "source_doc": "d2-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v2.0 逾期 12 日违约金示例金额",
+      "value": 11520,
+      "unit": "元",
+      "source_doc": "d2-023",
+      "derived_from": "(1200000 * 0.0008 * 12) = 11520"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v1.0 平台月度可用性承诺",
+      "value": 99.5,
+      "unit": "%",
+      "source_doc": "d2-021",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "v2.0 平台月度可用性承诺",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d2-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "慧影医学影像辅助分析平台",
+      "predicate": "月度可用性测算（当月总分钟 43200、停机 43 分钟）",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d2-023",
+      "derived_from": "(43200 - 43) / 43200 * 100 = 99.9%"
+    },
+    {
+      "fact_id": "F22",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "可用性未达标的赔付区间下限",
+      "value": 99.5,
+      "unit": "%",
+      "source_doc": "d2-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "可用性未达标的赔付区间上限",
+      "value": 99.9,
+      "unit": "%",
+      "source_doc": "d2-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "可用性低于 99.5% 时当月服务费赔付比例",
+      "value": 20,
+      "unit": "%",
+      "source_doc": "d2-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "慧影医学影像辅助分析平台",
+      "predicate": "验收指标：肺结节检出敏感度",
+      "value": 92,
+      "unit": "%",
+      "source_doc": "d2-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "慧影医学影像辅助分析平台",
+      "predicate": "验收指标：单例 CT 分析耗时上限",
+      "value": 180,
+      "unit": "秒",
+      "source_doc": "d2-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "慧影医学影像辅助分析平台",
+      "predicate": "并发在线用户支持数下限",
+      "value": 200,
+      "unit": "个",
+      "source_doc": "d2-023",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "质保期时长",
+      "value": 12,
+      "unit": "个月",
+      "source_doc": "d2-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "违约金累计上限（占合同总额比例）",
+      "value": 10,
+      "unit": "%",
+      "source_doc": "d2-022",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "违约金累计上限金额",
+      "value": 480000,
+      "unit": "元",
+      "source_doc": "d2-022",
+      "derived_from": "(4800000 * 10 / 100) = 480000"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "《智能影像分析平台技术开发委托合同》",
+      "predicate": "开发周期（v1.0 签约至 M4 完成天数）",
+      "value": 439,
+      "unit": "天",
+      "source_doc": "d2-025",
+      "derived_from": "(2025-08-31 - 2024-06-18) = 439 天"
+    },
+    {
+      "fact_id": "F32",
+      "subject": "慧影医学影像辅助分析平台",
+      "predicate": "验收测试集规模",
+      "value": 3000,
+      "unit": "例",
+      "source_doc": "d2-023",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "预付款（M1）比例",
+      "old_value": "合同总额的 30%（1,440,000 元）",
+      "new_value": "合同总额的 40%（1,920,000 元）"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "逾期交付违约金日费率",
+      "old_value": "每逾期一日按未付里程碑款项的 0.05%",
+      "new_value": "每逾期一日按未付里程碑款项的 0.08%"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "开发成果知识产权归属",
+      "old_value": "双方按 50:50 共有，受托方可保留通用算法组件复用权",
+      "new_value": "独家归委托方岚川医疗所有，受托方仅保留书面授权后的内部教学使用"
+    },
+    {
+      "change_id": "C4",
+      "old_version": "v1.0",
+      "new_version": "v2.0",
+      "field": "平台月度可用性承诺",
+      "old_value": "不低于 99.5%，未达标赔付当月服务费的 10%",
+      "new_value": "不低于 99.9%，未达标赔付当月服务费的 20%，低于 99.5% 赔付 20% 并触发专项整改"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d2-021",
+      "format": "pdf",
+      "version": "v1.0",
+      "role": "original_signed_contract"
+    },
+    {
+      "doc_id": "d2-022",
+      "format": "pdf",
+      "version": "v2.0",
+      "role": "revised_signed_contract"
+    },
+    {
+      "doc_id": "d2-023",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "acceptance_sla_appendix"
+    },
+    {
+      "doc_id": "d2-024",
+      "format": "docx",
+      "version": "v2.0",
+      "role": "milestone_payment_schedule"
+    },
+    {
+      "doc_id": "d2-025",
+      "format": "md",
+      "version": "v2.0",
+      "role": "version_diff_memo"
+    }
+  ]
+}

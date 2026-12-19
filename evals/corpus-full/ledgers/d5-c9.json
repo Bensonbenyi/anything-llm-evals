@@ -1,0 +1,440 @@
+{
+  "cluster_id": "D5-c9",
+  "domain": "D5",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "person",
+      "canonical_name": "芮清梧",
+      "short_name": "芮先生",
+      "english_name": "Rui Qingwu",
+      "legal_name": "",
+      "aliases": [
+        "笔名'巷尾灯人'"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "小传": "虚构童话作家，1979年生于江南水乡，曾在小镇邮政所工作五年，后专注写作",
+        "创作经历": "先在地方刊物发表短篇寓言，后结集出版《狐狸邮差》",
+        "写作习惯": "习惯清晨四点半起床写作两小时，故事初稿均写在邮局退役的分拣单背面",
+        "自述主题": "'所有没寄到的信，其实都寄进了心里'"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "work",
+      "canonical_name": "《狐狸邮差》",
+      "short_name": "《狐邮》",
+      "english_name": "The Fox Postman",
+      "legal_name": "",
+      "aliases": [
+        "狐狸邮差",
+        "枫塘童话九篇"
+      ],
+      "version": "v1.0",
+      "attributes": {
+        "体裁": "童话寓言集，共九篇独立成章、人物与场景互相勾连",
+        "篇目列表": [
+          "第一篇《寄往冬天的信》",
+          "第二篇《麂皮邮包》",
+          "第三篇《雨季的信桩》",
+          "第四篇《坨伯的邮戳》",
+          "第五篇《第十三封退信》",
+          "第六篇《月光邮路》",
+          "第七篇《麦冬的账本》",
+          "第八篇《枫塘大雪》",
+          "第九篇《最后一班邮车》"
+        ],
+        "主线": "狐桧接手枫塘镇邮路，为镇上动物与人类投递信件，九篇分别对应九次投递风波与一次告别",
+        "叙事结构": "每篇以'一封信'开篇、以'一枚邮戳'收束，首尾呼应",
+        "出版说明": "由青梧巷阅读文化传媒有限公司策划，枫桥书局出版"
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "work",
+      "canonical_name": "狐桧",
+      "short_name": "桧",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "狐狸邮差",
+        "桧先生"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "枫塘镇邮差，红棕色狐狸，尾巴尖有一撮白毛",
+        "性格": "沉默、守信、怕水",
+        "习惯": "投递前会用尾巴扫净信箱，雨天把怕湿的信塞进麂皮邮包夹层",
+        "成长线": "从替补邮差成长为独当一面的正式邮差，第九篇中亲手交出邮包",
+        "口头禅": "'信在路上，就不算晚。'"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "work",
+      "canonical_name": "麦冬",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "兔先生麦冬",
+        "麦冬掌柜"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "枫塘镇杂货铺掌柜，长耳兔，狐桧的邻居与记账人",
+        "职能": "替镇民代写书信，也替狐桧保管投递账本",
+        "性格": "精细、爱唠叨、记账分毫不差",
+        "关键情节": "第七篇中账本被雨水泡坏，狐桧连夜凭记忆重录三百一十六笔投递记录"
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "枫塘镇",
+      "short_name": "枫塘",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "枫塘"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "设定": "江南水乡小镇，一条枫溪穿镇而过，镇上人与动物混居而互不点破",
+        "地标": [
+          "枫溪石桥",
+          "老邮所（灰砖两层小楼）",
+          "麦冬杂货铺",
+          "西巷信桩",
+          "镇北枫林"
+        ],
+        "邮路": "全镇共七条邮路，最难走的是雨季的西巷信桩一线"
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "work",
+      "canonical_name": "坨伯",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "老龟站长",
+        "坨站长"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "老邮所站长，一只年迈的淡水龟，背甲上刻着退休年份",
+        "职能": "掌管邮戳与邮路排班，是狐桧的前辈",
+        "性格": "缓慢、固执、把每一枚邮戳擦得锃亮",
+        "关键情节": "第四篇中传给狐桧一枚磨旧的黄铜邮戳；第九篇退休，最后一次盖戳"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "《狐狸邮差》",
+      "predicate": "出版日期",
+      "value": "2024-10-18",
+      "unit": "",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "《狐狸邮差》",
+      "predicate": "收录篇目总数",
+      "value": 9,
+      "unit": "篇",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "《狐狸邮差》",
+      "predicate": "全书总字数",
+      "value": 38000,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "《狐狸邮差》",
+      "predicate": "第一篇《寄往冬天的信》字数",
+      "value": 5200,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "《狐狸邮差》",
+      "predicate": "第二篇《麂皮邮包》字数",
+      "value": 4800,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "《狐狸邮差》",
+      "predicate": "第三篇《雨季的信桩》字数",
+      "value": 4600,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "《狐狸邮差》",
+      "predicate": "第四篇《坨伯的邮戳》字数",
+      "value": 4400,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "《狐狸邮差》",
+      "predicate": "第五篇《第十三封退信》字数",
+      "value": 4200,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "《狐狸邮差》",
+      "predicate": "第六篇《月光邮路》字数",
+      "value": 4000,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "《狐狸邮差》",
+      "predicate": "第七篇《麦冬的账本》字数",
+      "value": 3800,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "《狐狸邮差》",
+      "predicate": "第八篇《枫塘大雪》字数",
+      "value": 3600,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "《狐狸邮差》",
+      "predicate": "第九篇《最后一班邮车》字数",
+      "value": 3400,
+      "unit": "字",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "《狐狸邮差》",
+      "predicate": "全书总字数（九篇合计）",
+      "value": 38000,
+      "unit": "字",
+      "source_doc": "d5-042",
+      "derived_from": "5200+4800+4600+4400+4200+4000+3800+3600+3400 = 38000"
+    },
+    {
+      "fact_id": "F14",
+      "subject": "《狐狸邮差》",
+      "predicate": "篇均字数",
+      "value": 4222.2,
+      "unit": "字",
+      "source_doc": "d5-043",
+      "derived_from": "38000 / 9 = 4222.2"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "《狐狸邮差》",
+      "predicate": "最长篇与最短篇字数差",
+      "value": 1800,
+      "unit": "字",
+      "source_doc": "d5-043",
+      "derived_from": "5200 - 3400 = 1800"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "《狐狸邮差》",
+      "predicate": "第一篇占全书字数比例",
+      "value": 13.7,
+      "unit": "%",
+      "source_doc": "d5-043",
+      "derived_from": "5200 / 38000 * 100 = 13.7%"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "《狐狸邮差》",
+      "predicate": "创作起始日期",
+      "value": "2023-03-06",
+      "unit": "",
+      "source_doc": "d5-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "《狐狸邮差》",
+      "predicate": "定稿完成日期",
+      "value": "2024-06-30",
+      "unit": "",
+      "source_doc": "d5-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "《狐狸邮差》",
+      "predicate": "创作周期天数",
+      "value": 482,
+      "unit": "天",
+      "source_doc": "d5-042",
+      "derived_from": "2024-06-30 与 2023-03-06 之间相隔 482 天"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "麦冬",
+      "predicate": "投递账本记录笔数",
+      "value": 316,
+      "unit": "笔",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "狐桧",
+      "predicate": "全书累计投递信件总数",
+      "value": 316,
+      "unit": "封",
+      "source_doc": "d5-044",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "狐桧",
+      "predicate": "雨季延误信件数",
+      "value": 13,
+      "unit": "封",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "狐桧",
+      "predicate": "雨季投递准时率",
+      "value": 95.9,
+      "unit": "%",
+      "source_doc": "d5-044",
+      "derived_from": "(316 - 13) / 316 * 100 = 95.9%"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "枫塘镇",
+      "predicate": "邮路总数",
+      "value": 7,
+      "unit": "条",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "狐桧",
+      "predicate": "狐桧接手邮路时的年龄",
+      "value": 3,
+      "unit": "岁",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "坨伯",
+      "predicate": "坨伯担任站长的年数",
+      "value": 41,
+      "unit": "年",
+      "source_doc": "d5-041",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "坨伯",
+      "predicate": "坨伯退休时的年龄",
+      "value": 88,
+      "unit": "岁",
+      "source_doc": "d5-045",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F28",
+      "subject": "《狐狸邮差》",
+      "predicate": "首印册数",
+      "value": 6000,
+      "unit": "册",
+      "source_doc": "d5-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "芮清梧",
+      "predicate": "芮清梧在邮政所工作年数",
+      "value": 5,
+      "unit": "年",
+      "source_doc": "d5-042",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "《狐狸邮差》",
+      "predicate": "版本号",
+      "value": "v1.0",
+      "unit": "",
+      "source_doc": "d5-041",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d5-041",
+      "format": "md",
+      "version": "v1.0",
+      "role": "fairy_tale_collection_full_text"
+    },
+    {
+      "doc_id": "d5-042",
+      "format": "md",
+      "version": "v1.0",
+      "role": "author_afterword"
+    },
+    {
+      "doc_id": "d5-043",
+      "format": "md",
+      "version": "v1.0",
+      "role": "story_guide_companion"
+    },
+    {
+      "doc_id": "d5-044",
+      "format": "md",
+      "version": "v1.0",
+      "role": "literary_review"
+    },
+    {
+      "doc_id": "d5-045",
+      "format": "md",
+      "version": "v1.0",
+      "role": "character_appendix"
+    }
+  ]
+}

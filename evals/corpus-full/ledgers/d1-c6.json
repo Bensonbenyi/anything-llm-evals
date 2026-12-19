@@ -1,0 +1,406 @@
+{
+  "cluster_id": "D1-c6",
+  "domain": "D1",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "product",
+      "canonical_name": "鹿岐 M2",
+      "short_name": "M2",
+      "english_name": "Luqi M2",
+      "legal_name": "",
+      "aliases": [
+        "LQ-M2X"
+      ],
+      "version": "v1.4",
+      "attributes": {
+        "category": "半自动意式咖啡机",
+        "key_features": [
+          "十五巴泵压",
+          "研磨一体",
+          "四档奶泡",
+          "十二档研磨粗细",
+          "预浸泡",
+          "独立热水口"
+        ],
+        "included_items": [
+          "咖啡机主机一台",
+          "单杯粉碗一只",
+          "双杯粉碗一只",
+          "压粉锤一把",
+          "奶缸一个",
+          "清洁刷一把",
+          "说明书"
+        ],
+        "usage_steps": [
+          "向水箱加入清水并装回",
+          "将咖啡豆倒入豆仓",
+          "旋转研磨旋钮选择粗细",
+          "装入手柄并压粉后扣上冲煮头",
+          "按单杯或双杯键开始萃取"
+        ],
+        "maintenance": [
+          "每 7 天清洗冲煮头与蒸汽棒",
+          "每 30 天运行一次除垢程序",
+          "每 3 天倒空并清洗渣盒",
+          "每 30 天清洗豆仓与磨豆刀盘"
+        ],
+        "safety_notes": [
+          "蒸汽棒与热水口高温，操作时勿直接触碰",
+          "萃取时禁止拆卸手柄",
+          "禁止空水箱干烧",
+          "清洁前必须断电并待机器冷却",
+          "儿童不得单独操作"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "鹿岐 M2 上一代",
+      "short_name": "M2 上一代",
+      "english_name": "Luqi M2 Gen3",
+      "legal_name": "",
+      "aliases": [
+        "LQ-M2W"
+      ],
+      "version": "v1.3",
+      "attributes": {
+        "category": "半自动意式咖啡机（旧版）",
+        "key_features": [
+          "十五巴泵压",
+          "研磨一体",
+          "两档奶泡",
+          "八档研磨粗细",
+          "预浸泡"
+        ],
+        "included_items": [
+          "咖啡机主机一台",
+          "单杯粉碗一只",
+          "双杯粉碗一只",
+          "压粉锤一把",
+          "奶缸一个"
+        ],
+        "usage_steps": [
+          "加水加豆后选择粗细",
+          "扣上手柄按萃取键"
+        ],
+        "maintenance": [
+          "每周清洗冲煮头",
+          "每月除垢"
+        ],
+        "safety_notes": [
+          "蒸汽棒高温勿触碰",
+          "萃取时禁止拆卸手柄"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "奶缸 MG-M2",
+      "short_name": "MG-M2",
+      "english_name": "Milk Jug MG-M2",
+      "legal_name": "",
+      "aliases": [
+        "MG-M2"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "category": "奶泡配件",
+        "key_features": [
+          "不锈钢材质",
+          "带刻度",
+          "尖嘴倒流"
+        ],
+        "included_items": [
+          "奶缸一个"
+        ],
+        "usage_steps": [
+          "倒入牛奶后置于蒸汽棒下方打奶泡"
+        ],
+        "maintenance": [
+          "使用后立即清洗"
+        ],
+        "safety_notes": [
+          "倒出前先松开蒸汽管高温奶液"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "company",
+      "canonical_name": "鹿岐咖啡设备",
+      "short_name": "鹿岐咖啡",
+      "english_name": "Luqi Coffee",
+      "legal_name": "鹿岐咖啡设备（虚构）有限公司",
+      "aliases": [],
+      "version": "n/a",
+      "attributes": {
+        "address": "虚构市烘焙路 12 号",
+        "service_hotline": "400-800-0606",
+        "service_hours": "每日 08:30 至 20:30",
+        "website": "luqi.example",
+        "after_sales_policy": "提供上门检修与寄修服务；保修期内非人为故障免费维修。"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "鹿岐 M2",
+      "predicate": "额定泵压",
+      "value": 15,
+      "unit": "bar",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "鹿岐 M2",
+      "predicate": "额定功率（v1.4）",
+      "value": 1250,
+      "unit": "W",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "鹿岐 M2",
+      "predicate": "额定功率（v1.3）",
+      "value": 1200,
+      "unit": "W",
+      "source_doc": "d1-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "鹿岐 M2",
+      "predicate": "水箱容量",
+      "value": 1.2,
+      "unit": "L",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "鹿岐 M2",
+      "predicate": "豆仓容量",
+      "value": 200,
+      "unit": "g",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "鹿岐 M2",
+      "predicate": "研磨粗细档位（v1.4）",
+      "value": 12,
+      "unit": "档",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "鹿岐 M2",
+      "predicate": "研磨粗细档位（v1.3）",
+      "value": 8,
+      "unit": "档",
+      "source_doc": "d1-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "鹿岐 M2",
+      "predicate": "奶泡档位（v1.4）",
+      "value": 4,
+      "unit": "档",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "鹿岐 M2",
+      "predicate": "奶泡档位（v1.3）",
+      "value": 2,
+      "unit": "档",
+      "source_doc": "d1-027",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "鹿岐 M2",
+      "predicate": "单杯萃取时长",
+      "value": 25,
+      "unit": "秒",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "鹿岐 M2",
+      "predicate": "双杯萃取时长",
+      "value": 45,
+      "unit": "秒",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "鹿岐 M2",
+      "predicate": "预热时长",
+      "value": 30,
+      "unit": "秒",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "鹿岐 M2",
+      "predicate": "额定电压",
+      "value": 220,
+      "unit": "V",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "鹿岐 M2",
+      "predicate": "整机质量",
+      "value": 6.8,
+      "unit": "kg",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "鹿岐 M2",
+      "predicate": "外形尺寸",
+      "value": "280×320×380",
+      "unit": "mm",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "鹿岐 M2",
+      "predicate": "蒸汽棒清洗周期",
+      "value": 7,
+      "unit": "天",
+      "source_doc": "d1-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "鹿岐 M2",
+      "predicate": "除垢周期",
+      "value": 30,
+      "unit": "天",
+      "source_doc": "d1-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "鹿岐 M2",
+      "predicate": "渣盒清理周期",
+      "value": 3,
+      "unit": "天",
+      "source_doc": "d1-028",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F19",
+      "subject": "鹿岐 M2",
+      "predicate": "整机保修期限",
+      "value": 2,
+      "unit": "年",
+      "source_doc": "d1-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "鹿岐 M2",
+      "predicate": "泵体保修期限",
+      "value": 3,
+      "unit": "年",
+      "source_doc": "d1-030",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "鹿岐 M2",
+      "predicate": "发布日期（v1.4）",
+      "value": "2025-12",
+      "unit": "",
+      "source_doc": "d1-026",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "鹿岐 M2",
+      "predicate": "发布日期（v1.3）",
+      "value": "2024-10",
+      "unit": "",
+      "source_doc": "d1-027",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [
+    {
+      "change_id": "C1",
+      "old_version": "v1.3",
+      "new_version": "v1.4",
+      "field": "额定功率",
+      "old_value": "1200 W",
+      "new_value": "1250 W"
+    },
+    {
+      "change_id": "C2",
+      "old_version": "v1.3",
+      "new_version": "v1.4",
+      "field": "研磨粗细档位",
+      "old_value": "8 档",
+      "new_value": "12 档"
+    },
+    {
+      "change_id": "C3",
+      "old_version": "v1.3",
+      "new_version": "v1.4",
+      "field": "奶泡档位",
+      "old_value": "2 档",
+      "new_value": "4 档"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "d1-026",
+      "format": "pdf",
+      "version": "v1.4",
+      "role": "manual_new"
+    },
+    {
+      "doc_id": "d1-027",
+      "format": "docx",
+      "version": "v1.3",
+      "role": "manual_old"
+    },
+    {
+      "doc_id": "d1-028",
+      "format": "xlsx",
+      "version": "v1.4",
+      "role": "spec_table_both_versions"
+    },
+    {
+      "doc_id": "d1-029",
+      "format": "md",
+      "version": "v1.4",
+      "role": "troubleshooting"
+    },
+    {
+      "doc_id": "d1-030",
+      "format": "md",
+      "version": "v1.4",
+      "role": "cleaning_and_warranty"
+    }
+  ]
+}

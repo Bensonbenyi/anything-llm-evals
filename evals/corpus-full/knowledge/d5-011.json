@@ -1,0 +1,1030 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d5-011",
+    "title": "《铁马渡》初稿存档（v1.0 部分章节样稿 PDF）",
+    "domain": "D5",
+    "sub_domain": "D5.1 长篇小说",
+    "format": "pdf",
+    "doc_version": "v1.0",
+    "summary": "本档为长篇武侠小说《铁马渡》的初稿存档样稿（v1.0），为同簇文档序列（d5-011 至 d5-015）中最早一份。小说以架空历史笔法写作，讲述马帮少主沈孤鸿押运军粮渡河、卷入庙堂与江湖双面阴谋、最终在铁马渡口完成抉择的故事。样稿仅收录第一章、第九章与第十章全文，并附初稿批注摘录与存档人签记。",
+    "topics": [
+      "初稿存档",
+      "武侠小说",
+      "漕运",
+      "渡口",
+      "铁马渡传说",
+      "沈孤鸿",
+      "铁马渡",
+      "押粮北渡",
+      "河祠夜雨",
+      "冰面裂纹伏笔",
+      "涂墨账页",
+      "柳听澜寻故人",
+      "沉粮案",
+      "漕运总账残页",
+      "铁马渡地名由来",
+      "柳听澜身世",
+      "沈孤鸿押镖",
+      "章节样稿",
+      "批注摘录",
+      "存档签记",
+      "修订计划"
+    ],
+    "entities": [
+      {
+        "name": "《铁马渡》",
+        "type": "publication",
+        "aliases": [
+          "铁马渡"
+        ]
+      },
+      {
+        "name": "穆青崖",
+        "type": "person",
+        "aliases": [
+          "笔名穆青崖"
+        ]
+      },
+      {
+        "name": "沈孤鸿",
+        "type": "person",
+        "aliases": [
+          "鸿少爷"
+        ]
+      },
+      {
+        "name": "铁马渡",
+        "type": "location",
+        "aliases": [
+          "铁马渡口"
+        ]
+      },
+      {
+        "name": "雁回城",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "贺九阙",
+        "type": "person",
+        "aliases": [
+          "贺大人"
+        ]
+      },
+      {
+        "name": "柳听澜",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "河祠",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "老河湾",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "漕运衙门",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "听澜书肆",
+        "type": "other",
+        "aliases": []
+      },
+      {
+        "name": "沉粮案",
+        "type": "term",
+        "aliases": [
+          "二十年前沉粮案"
+        ]
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.0"
+    },
+    "sections": [
+      {
+        "heading": "存档说明与版本标记",
+        "chunk_ids": [
+          "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+          "127b6a35-b152-4e5b-a363-4b32a60b221a"
+        ]
+      },
+      {
+        "heading": "第一章 踏冰",
+        "chunk_ids": [
+          "127b6a35-b152-4e5b-a363-4b32a60b221a",
+          "db34cbd6-d00b-4f95-afbc-4c97330761f9"
+        ]
+      },
+      {
+        "heading": "第一章（末段）",
+        "chunk_ids": [
+          "efac0c50-c949-410d-8f28-acdd6e2a6f4d"
+        ]
+      },
+      {
+        "heading": "第九章 河祠夜雨（初稿）",
+        "chunk_ids": [
+          "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+          "8f98ff63-6e55-40cb-b6cc-516721bc24a9",
+          "d501bd6e-84f1-4254-af82-dac042087e49"
+        ]
+      },
+      {
+        "heading": "第九章（初稿全文，标题未在文中明示）",
+        "chunk_ids": [
+          "7cce15d5-c1ef-41b5-b447-14cac4baa11c"
+        ]
+      },
+      {
+        "heading": "第十章 灯下断简（初稿）",
+        "chunk_ids": [
+          "7cce15d5-c1ef-41b5-b447-14cac4baa11c",
+          "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+          "e71e0066-c1de-4630-ae82-5ada3b6b726a"
+        ]
+      },
+      {
+        "heading": "初稿批注摘录",
+        "chunk_ids": [
+          "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e"
+        ]
+      },
+      {
+        "heading": "存档人签记",
+        "chunk_ids": [
+          "38fc04f0-ef82-46c4-865f-6f1c10981621"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d5-011-c001",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "fact",
+      "section": "存档说明与版本标记",
+      "subject": "《铁马渡》初稿存档（文档编号 d5-011）",
+      "predicate": "版本标记",
+      "object": "v1.0",
+      "normalized": {
+        "value": "v1.0"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c002",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "relation",
+      "section": "存档说明与版本标记",
+      "subject": "《铁马渡》初稿存档 v1.0",
+      "predicate": "在同簇文档序列（d5-011 至 d5-015）中的位置",
+      "object": "最早一份",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c003",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "fact",
+      "section": "存档说明与版本标记",
+      "subject": "《铁马渡》作者署名",
+      "predicate": "作者笔名",
+      "object": "穆青崖",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c004",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "temporal",
+      "section": "存档说明与版本标记",
+      "subject": "《铁马渡》初稿",
+      "predicate": "成稿日期",
+      "object": "2022-11-08",
+      "normalized": {
+        "value": "2022-11-08"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c005",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "numeric",
+      "section": "存档说明与版本标记",
+      "subject": "《铁马渡》初稿",
+      "predicate": "总字数",
+      "object": "约 418000 字",
+      "normalized": {
+        "value": "418000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": "原文为约数"
+    },
+    {
+      "claim_id": "d5-011-c006",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "numeric",
+      "section": "存档说明与版本标记",
+      "subject": "《铁马渡》初稿",
+      "predicate": "全书章数与卷数",
+      "object": "共 26 章、分 4 卷",
+      "normalized": {
+        "value": "26",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c007",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "fact",
+      "section": "存档说明与版本标记",
+      "subject": "初稿设定中的沈孤鸿",
+      "predicate": "年龄与身份",
+      "object": "时年 29 岁，籍贯雁回城，身份为北地马帮少主，兼习刀法",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c008",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "summary",
+      "section": "存档说明与版本标记",
+      "subject": "《铁马渡》初稿",
+      "predicate": "全书主线",
+      "object": "马帮少主沈孤鸿押运军粮渡河，卷入庙堂与江湖的双面阴谋，最终在铁马渡口完成抉择",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c009",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "fact",
+      "section": "存档说明与版本标记",
+      "subject": "本样稿",
+      "predicate": "收录章节",
+      "object": "第一章、第九章与第十章全文，并附初稿批注摘录与存档人签记",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c010",
+      "doc_id": "d5-011",
+      "chunk_id": "afa1ab20-cc2f-4585-88af-12bfdd3e4f4a",
+      "claim_type": "definition",
+      "section": "存档说明与版本标记",
+      "subject": "铁马渡",
+      "predicate": "得名由来",
+      "object": "北方大河上的古老官渡，因战马踏冰渡河的旧传说得名",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c011",
+      "doc_id": "d5-011",
+      "chunk_id": "127b6a35-b152-4e5b-a363-4b32a60b221a",
+      "claim_type": "fact",
+      "section": "存档说明与版本标记",
+      "subject": "本样稿批注",
+      "predicate": "批注性质",
+      "object": "作者自批与友人旁批混录，语气不一，均照录原文",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c012",
+      "doc_id": "d5-011",
+      "chunk_id": "127b6a35-b152-4e5b-a363-4b32a60b221a",
+      "claim_type": "fact",
+      "section": "第一章 踏冰",
+      "subject": "雁回城",
+      "predicate": "地理位置与气候特点",
+      "object": "在北地三百里外，城里多风沙，少水汽",
+      "normalized": {
+        "value": "三百里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c013",
+      "doc_id": "d5-011",
+      "chunk_id": "127b6a35-b152-4e5b-a363-4b32a60b221a",
+      "claim_type": "fact",
+      "section": "第一章 踏冰",
+      "subject": "渡口老石碑上的传说",
+      "predicate": "内容",
+      "object": "百年之前，有铁甲马队踏碎河冰，救一座被围的孤城；后人遂名此渡为铁马渡",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c014",
+      "doc_id": "d5-011",
+      "chunk_id": "127b6a35-b152-4e5b-a363-4b32a60b221a",
+      "claim_type": "fact",
+      "section": "第一章 踏冰",
+      "subject": "沈孤鸿押镖记录",
+      "predicate": "押过的镖趟数及结果",
+      "object": "十七趟镖一趟也没有失手",
+      "normalized": {
+        "value": "17",
+        "unit": "趟"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c015",
+      "doc_id": "d5-011",
+      "chunk_id": "127b6a35-b152-4e5b-a363-4b32a60b221a",
+      "claim_type": "fact",
+      "section": "第一章 踏冰",
+      "subject": "沈孤鸿父亲临终前留下的话",
+      "predicate": "内容",
+      "object": "铁马渡的水，比雁回城的沙还要深",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c016",
+      "doc_id": "d5-011",
+      "chunk_id": "db34cbd6-d00b-4f95-afbc-4c97330761f9",
+      "claim_type": "fact",
+      "section": "第一章 踏冰",
+      "subject": "沈孤鸿",
+      "predicate": "师父对其刀法的评价",
+      "object": "他的刀太直，直得像这冰面上的纹路，一旦走了岔，便再收不回来",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c017",
+      "doc_id": "d5-011",
+      "chunk_id": "db34cbd6-d00b-4f95-afbc-4c97330761f9",
+      "claim_type": "fact",
+      "section": "第一章 踏冰",
+      "subject": "沈孤鸿车队上冰时南岸驿亭",
+      "predicate": "所见人物",
+      "object": "一个穿官袍的人，礼数周全地朝这边拱了拱手",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c018",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第一章（末段）",
+      "subject": "贺九阙",
+      "predicate": "身份与所属衙门",
+      "object": "漕运衙门的贺大人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c019",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第一章（末段）",
+      "subject": "贺九阙",
+      "predicate": "绰号",
+      "object": "九阙刀",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c020",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第一章（末段）",
+      "subject": "沈孤鸿",
+      "predicate": "性格特点",
+      "object": "重诺，但也多疑",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c021",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第一章（末段）",
+      "subject": "沈孤鸿",
+      "predicate": "车队改道决定",
+      "object": "车队改走老河湾",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c022",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第一章（末段）",
+      "subject": "第一章",
+      "predicate": "章末总结内容",
+      "object": "立渡口、立主角、立传说三桩，冰面之裂为全书伏笔之首",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c023",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "temporal",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "铁马渡",
+      "predicate": "入夏后连续降雨天数",
+      "object": "一连落了七日雨",
+      "normalized": {
+        "value": "7",
+        "unit": "日"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c024",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "河祠",
+      "predicate": "位置与年代来源",
+      "object": "渡口北岸的高坡上，是前朝留下的一座旧庙",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c025",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "河祠",
+      "predicate": "供奉对象",
+      "object": "供的不是河神，而是一匹铁色的马",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c026",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "河祠匾额",
+      "predicate": "朽损后尚可辨认的字",
+      "object": "只剩\"安澜\"两个字还认得出",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c027",
+      "doc_id": "d5-011",
+      "chunk_id": "efac0c50-c949-410d-8f28-acdd6e2a6f4d",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "沈孤鸿",
+      "predicate": "夜宿河祠的原因与随行人数",
+      "object": "押粮北渡，恰逢河水夜涨，官渡封了，带着两名伙计躲进河祠避雨",
+      "normalized": {
+        "value": "2",
+        "unit": "名伙计"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c028",
+      "doc_id": "d5-011",
+      "chunk_id": "8f98ff63-6e55-40cb-b6cc-516721bc24a9",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "河祠廊柱",
+      "predicate": "柱上痕迹特征",
+      "object": "密密麻麻的刻痕，不是字，是刀痕，一层叠着一层，新旧深浅不同",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c029",
+      "doc_id": "d5-011",
+      "chunk_id": "8f98ff63-6e55-40cb-b6cc-516721bc24a9",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "沈孤鸿在火堆边发现的残纸",
+      "predicate": "内容特征",
+      "object": "半页烧残的纸，是账房的格式，记着粮车的数目，末尾被人用浓墨涂死",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c030",
+      "doc_id": "d5-011",
+      "chunk_id": "8f98ff63-6e55-40cb-b6cc-516721bc24a9",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "深夜来河祠之人",
+      "predicate": "外貌与举止",
+      "object": "一张文气的脸，青衫湿了半边，先向黑暗里拱手，带一盏风灯",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c031",
+      "doc_id": "d5-011",
+      "chunk_id": "d501bd6e-84f1-4254-af82-dac042087e49",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "柳听澜",
+      "predicate": "身份",
+      "object": "在渡口开一间书肆",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c032",
+      "doc_id": "d5-011",
+      "chunk_id": "d501bd6e-84f1-4254-af82-dac042087e49",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "柳听澜",
+      "predicate": "来河祠的目的",
+      "object": "找一个二十年前的故人，他若还活着，每年落头一场大雨的夜里会到这里来刻一刀",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c033",
+      "doc_id": "d5-011",
+      "chunk_id": "d501bd6e-84f1-4254-af82-dac042087e49",
+      "claim_type": "fact",
+      "section": "第九章 河祠夜雨（初稿）",
+      "subject": "柳听澜",
+      "predicate": "形象特征",
+      "object": "书生茧的手，袖口洗得发白却没有一处泥点，是一个常年伏案、极少走夜路的人",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c034",
+      "doc_id": "d5-011",
+      "chunk_id": "7cce15d5-c1ef-41b5-b447-14cac4baa11c",
+      "claim_type": "numeric",
+      "section": "第九章（初稿全文，标题未在文中明示）",
+      "subject": "刻刀之人",
+      "predicate": "柳听澜见过他的次数",
+      "object": "三次",
+      "normalized": {
+        "value": "3",
+        "unit": "次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c035",
+      "doc_id": "d5-011",
+      "chunk_id": "7cce15d5-c1ef-41b5-b447-14cac4baa11c",
+      "claim_type": "numeric",
+      "section": "第九章（初稿全文，标题未在文中明示）",
+      "subject": "荒庙中刻刀之人",
+      "predicate": "在同一位置刻同一刀的年数",
+      "object": "二十年",
+      "normalized": {
+        "value": "20",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c036",
+      "doc_id": "d5-011",
+      "chunk_id": "7cce15d5-c1ef-41b5-b447-14cac4baa11c",
+      "claim_type": "fact",
+      "section": "第九章（初稿全文，标题未在文中明示）",
+      "subject": "沈孤鸿",
+      "predicate": "怀里所藏物品",
+      "object": "半页残账",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c037",
+      "doc_id": "d5-011",
+      "chunk_id": "7cce15d5-c1ef-41b5-b447-14cac4baa11c",
+      "claim_type": "fact",
+      "section": "第九章（初稿全文，标题未在文中明示）",
+      "subject": "本批文档所含第九章",
+      "predicate": "柳听澜自报名号但未及家世的处理",
+      "object": "柳听澜于此章先自报名号，未及家世，留待后文",
+      "confidence": "high",
+      "notes": "初稿作者注信息"
+    },
+    {
+      "claim_id": "d5-011-c038",
+      "doc_id": "d5-011",
+      "chunk_id": "7cce15d5-c1ef-41b5-b447-14cac4baa11c",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "听澜书肆",
+      "predicate": "位置",
+      "object": "渡口南岸的石阶旁",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c039",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "半页残账",
+      "predicate": "账目真伪判断",
+      "object": "是漕运总账的格式，但账目本身是假的",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c040",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "残账中'北仓收粮四千石'一笔",
+      "predicate": "真实性依据",
+      "object": "北仓那一年封仓修葺，收不了粮",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c041",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "numeric",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "残账中北仓收粮一笔",
+      "predicate": "账面数量",
+      "object": "四千石",
+      "normalized": {
+        "value": "4000",
+        "unit": "石"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c042",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "残页上涂掉的内容",
+      "predicate": "内容推测",
+      "object": "大约是船号",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c043",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "numeric",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "沉粮案",
+      "predicate": "发生年代距今",
+      "object": "二十年前",
+      "normalized": {
+        "value": "20",
+        "unit": "年前"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c044",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "沉粮案官册记载",
+      "predicate": "记载内容",
+      "object": "河汛翻船、粮沉三船",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c045",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "沉粮案疑点",
+      "predicate": "官册记载与实际矛盾",
+      "object": "官册写河汛翻船，可那一年汛期未至",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c046",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "铁马渡地名由来",
+      "predicate": "典故",
+      "object": "百年前铁甲马队踏冰救城，救的是一座断粮的城",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c047",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "numeric",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "铁甲马队踏冰救城",
+      "predicate": "距今年代",
+      "object": "百年前",
+      "normalized": {
+        "value": "100",
+        "unit": "年前"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c048",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "柳听澜祖上",
+      "predicate": "身份及经历",
+      "object": "史官，因为直笔获了罪，后人隐姓埋名，在渡口守着旧档",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c049",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "柳听澜",
+      "predicate": "向沈孤鸿说出真相的诉求",
+      "object": "只求有一日有人肯把沉粮案的真相记下来",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c050",
+      "doc_id": "d5-011",
+      "chunk_id": "2e05cb46-9790-4efd-a2b1-a9749ab2bb94",
+      "claim_type": "fact",
+      "section": "第十章 灯下断简（初稿）",
+      "subject": "沈孤鸿押镖",
+      "predicate": "货物信息",
+      "object": "军粮，押往北岸，重诺从不问货",
+      "confidence": "high",
+      "notes": "文中'你押的是军粮''把粮送到北岸'"
+    },
+    {
+      "claim_id": "d5-011-c051",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "fact",
+      "section": "初稿批注摘录",
+      "subject": "柳听澜",
+      "predicate": "家世背景首次交底的章节",
+      "object": "第十章（史官之后、直笔获罪、隐姓埋名于渡口书肆于此章首次交底）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c052",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "fact",
+      "section": "初稿批注摘录",
+      "subject": "柳听澜献残卷",
+      "predicate": "献残卷所在章节",
+      "object": "第十九章",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c053",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "numeric",
+      "section": "初稿批注摘录",
+      "subject": "沈孤鸿（初稿设定）",
+      "predicate": "时年年龄",
+      "object": "29岁",
+      "normalized": {
+        "value": "29",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c054",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "fact",
+      "section": "初稿批注摘录",
+      "subject": "沈孤鸿（初稿设定）",
+      "predicate": "籍贯",
+      "object": "雁回城",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c055",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "numeric",
+      "section": "初稿批注摘录",
+      "subject": "《铁马渡》全书",
+      "predicate": "总章数",
+      "object": "26章",
+      "normalized": {
+        "value": "26",
+        "unit": "章"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c056",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "numeric",
+      "section": "初稿批注摘录",
+      "subject": "《铁马渡》全书",
+      "predicate": "卷数",
+      "object": "4卷",
+      "normalized": {
+        "value": "4",
+        "unit": "卷"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c057",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "numeric",
+      "section": "初稿批注摘录",
+      "subject": "《铁马渡》全书",
+      "predicate": "总字数",
+      "object": "约418000字",
+      "normalized": {
+        "value": "418000",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c058",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "numeric",
+      "section": "初稿批注摘录",
+      "subject": "《铁马渡》全书",
+      "predicate": "单章平均字数",
+      "object": "约16077字",
+      "normalized": {
+        "value": "16077",
+        "unit": "字"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c059",
+      "doc_id": "d5-011",
+      "chunk_id": "08dfea07-af0c-48b0-8ea7-2e6b2616fe8e",
+      "claim_type": "fact",
+      "section": "初稿批注摘录",
+      "subject": "嫌长的章节",
+      "predicate": "集中所在卷",
+      "object": "卷三",
+      "confidence": "high",
+      "notes": "批注称修订时可先从卷三动刀"
+    },
+    {
+      "claim_id": "d5-011-c060",
+      "doc_id": "d5-011",
+      "chunk_id": "38fc04f0-ef82-46c4-865f-6f1c10981621",
+      "claim_type": "temporal",
+      "section": "存档人签记",
+      "subject": "《铁马渡》v1.0 原件",
+      "predicate": "成稿日期",
+      "object": "2022-11-08",
+      "normalized": {
+        "value": "2022-11-08",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c061",
+      "doc_id": "d5-011",
+      "chunk_id": "38fc04f0-ef82-46c4-865f-6f1c10981621",
+      "claim_type": "fact",
+      "section": "存档人签记",
+      "subject": "存档人签记",
+      "predicate": "签记人",
+      "object": "穆青崖（笔名）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c062",
+      "doc_id": "d5-011",
+      "chunk_id": "38fc04f0-ef82-46c4-865f-6f1c10981621",
+      "claim_type": "temporal",
+      "section": "存档人签记",
+      "subject": "存档人签记",
+      "predicate": "签记日期",
+      "object": "2022-11-08",
+      "normalized": {
+        "value": "2022-11-08",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c063",
+      "doc_id": "d5-011",
+      "chunk_id": "38fc04f0-ef82-46c4-865f-6f1c10981621",
+      "claim_type": "fact",
+      "section": "存档人签记",
+      "subject": "v1.0 初稿样稿所录章节",
+      "predicate": "收录内容",
+      "object": "第一章、第九章《河祠夜雨》、第十章《灯下断简》与批注摘录，均照原件誊录，涂改保留，未作任何增删润饰",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c064",
+      "doc_id": "d5-011",
+      "chunk_id": "38fc04f0-ef82-46c4-865f-6f1c10981621",
+      "claim_type": "fact",
+      "section": "存档人签记",
+      "subject": "存档缘由",
+      "predicate": "存档目的",
+      "object": "作者拟就主角年齿、籍贯及章节结构等处作通盘修订，为存其旧貌、备日后比对，故先录此样稿归档",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d5-011-c065",
+      "doc_id": "d5-011",
+      "chunk_id": "38fc04f0-ef82-46c4-865f-6f1c10981621",
+      "claim_type": "fact",
+      "section": "存档人签记",
+      "subject": "v1.0 初稿",
+      "predicate": "版本变更处理原则",
+      "object": "后版本如有变更，以变更文件为准，本存档不作追改",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

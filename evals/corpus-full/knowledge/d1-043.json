@@ -1,0 +1,1052 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d1-043",
+    "title": "檀风 D3主要技术参数对照表（v1.6）",
+    "domain": "D1",
+    "sub_domain": "D1.1 大家电说明书",
+    "format": "xlsx",
+    "doc_version": "v1.6",
+    "summary": "本文档为檀风 D3 除湿机 v1.6 版本与上一代 v1.5 的主要技术参数对照表，涵盖除湿量、额定功率、运行噪声、适用面积、湿度设定范围、水箱容量等核心性能参数，并标注两版本之间的差异，如 v1.6 除湿能力增强、功率提高、噪声降低及新增干衣模式。",
+    "topics": [
+      "檀风 D3",
+      "除湿机",
+      "技术参数",
+      "版本对照",
+      "结构与冷媒电气参数",
+      "除湿机技术参数",
+      "技术参数对照",
+      "维护周期",
+      "保修与售后",
+      "版本差异",
+      "家用压缩机除湿机",
+      "安全要求",
+      "使用步骤",
+      "湿度设定",
+      "排水方式",
+      "随机附件",
+      "新旧版本对照",
+      "滤网安装",
+      "复合滤网 AF-D3",
+      "摆放注意事项"
+    ],
+    "entities": [
+      {
+        "name": "檀风 D3",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "檀风 D3 上一代（v1.5）",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "复合滤网 AF-D3",
+        "type": "product",
+        "aliases": [
+          "Filter AF-D3"
+        ]
+      },
+      {
+        "name": "R134a",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "檀风 D3 上一代",
+        "type": "product",
+        "aliases": [
+          "檀风 D3（v1.5）"
+        ]
+      },
+      {
+        "name": "家用压缩机除湿机",
+        "type": "term",
+        "aliases": []
+      },
+      {
+        "name": "檀风环境设备（虚构）有限公司",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "服务热线",
+        "type": "other",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "not-stated",
+      "effective_date": "not-stated",
+      "supersedes": "not-stated",
+      "time_scope": "v1.6"
+    },
+    "sections": [
+      {
+        "heading": "版本信息",
+        "chunk_ids": [
+          "37a938ab-1615-4410-9374-c38500981c9c"
+        ]
+      },
+      {
+        "heading": "版本差异明细",
+        "chunk_ids": [
+          "70b26bd3-530e-433a-82e4-28e9b895a3c0"
+        ]
+      },
+      {
+        "heading": "结构与冷媒电气参数",
+        "chunk_ids": [
+          "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f"
+        ]
+      },
+      {
+        "heading": "安全安装与使用",
+        "chunk_ids": [
+          "99f34fcd-d89a-47af-a4af-763fed3e2043"
+        ]
+      },
+      {
+        "heading": "维护与售后",
+        "chunk_ids": [
+          "b084997d-4545-46df-b268-2b058e4c453f"
+        ]
+      },
+      {
+        "heading": "核心性能参数对照",
+        "chunk_ids": [
+          "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4"
+        ]
+      },
+      {
+        "heading": "维护与售后参数",
+        "chunk_ids": [
+          "189f8947-0c19-48a0-a817-63c1d52c17d0"
+        ]
+      },
+      {
+        "heading": "文档信息",
+        "chunk_ids": [
+          "2dc67a08-cba4-4884-873d-3ef77306655d"
+        ]
+      },
+      {
+        "heading": "v1.5 与 v1.6 变更对照",
+        "chunk_ids": [
+          "58b899d1-5610-4a17-aa36-1ab2b75b2231"
+        ]
+      },
+      {
+        "heading": "主要技术参数对照",
+        "chunk_ids": [
+          "c1fc1382-d239-488a-8271-2299bc16d439"
+        ]
+      },
+      {
+        "heading": "安全要求",
+        "chunk_ids": [
+          "2801afd3-63f7-408c-9f43-4c43a338496f"
+        ]
+      },
+      {
+        "heading": "关键功能与随机附件",
+        "chunk_ids": [
+          "58c2de79-a27c-49e2-8788-2052b299b51e"
+        ]
+      },
+      {
+        "heading": "滤网安装",
+        "chunk_ids": [
+          "f1acbd7d-c99d-43dd-89e9-69888bc8ea21"
+        ]
+      },
+      {
+        "heading": "摆放注意",
+        "chunk_ids": [
+          "f1acbd7d-c99d-43dd-89e9-69888bc8ea21"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d1-043-c001",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "fact",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3",
+      "predicate": "产品类别",
+      "object": "家用压缩机除湿机",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c002",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "numeric",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "外形尺寸",
+      "object": "350×280×600 mm",
+      "normalized": {
+        "value": "350×280×600",
+        "unit": "mm"
+      },
+      "confidence": "high",
+      "notes": "宽×深×高"
+    },
+    {
+      "claim_id": "d1-043-c003",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "numeric",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "整机质量",
+      "object": "13.5 kg",
+      "normalized": {
+        "value": "13.5",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c004",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "numeric",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "额定电压",
+      "object": "220 V",
+      "normalized": {
+        "value": "220",
+        "unit": "V"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c005",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "fact",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "冷媒类型",
+      "object": "R134a",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c006",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "numeric",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "冷媒充注量",
+      "object": "0.18 kg",
+      "normalized": {
+        "value": "0.18",
+        "unit": "kg"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c007",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "fact",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "进风格栅",
+      "object": "可拆卸卡扣式",
+      "confidence": "high",
+      "notes": "备注说明：可配合复合滤网 AF-D3（Filter AF-D3）使用"
+    },
+    {
+      "claim_id": "d1-043-c008",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "fact",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "滤网特性",
+      "object": "可水洗初效滤网、防霉涂层、卡扣安装",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c009",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "procedure",
+      "section": "结构与冷媒电气参数",
+      "subject": "替换滤网",
+      "predicate": "安装步骤",
+      "object": "断电后取下进风格栅并装入滤网",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c010",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "fact",
+      "section": "结构与冷媒电气参数",
+      "subject": "滤网注意事项",
+      "predicate": "晾干方式",
+      "object": "不可暴晒，清水冲洗后阴干",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c011",
+      "doc_id": "d1-043",
+      "chunk_id": "8337e002-5cb8-4ff0-ae43-efcdb1dfb82f",
+      "claim_type": "fact",
+      "section": "结构与冷媒电气参数",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "移动方式",
+      "object": "万向脚轮",
+      "confidence": "high",
+      "notes": "备注说明：两版本相同，移动时注意平稳"
+    },
+    {
+      "claim_id": "d1-043-c012",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "fact",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3",
+      "predicate": "产品类别",
+      "object": "家用压缩机除湿机",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c013",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "numeric",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "除湿量",
+      "object": "22 L/天",
+      "normalized": {
+        "value": "22",
+        "unit": "L/天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c014",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "numeric",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3 上一代（v1.5）",
+      "predicate": "除湿量",
+      "object": "18 L/天",
+      "normalized": {
+        "value": "18",
+        "unit": "L/天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c015",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "numeric",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "额定功率",
+      "object": "320 W",
+      "normalized": {
+        "value": "320",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c016",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "numeric",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3 上一代（v1.5）",
+      "predicate": "额定功率",
+      "object": "280 W",
+      "normalized": {
+        "value": "280",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c017",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "numeric",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "运行噪声",
+      "object": "42 dB(A)",
+      "normalized": {
+        "value": "42",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c018",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "numeric",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3 上一代（v1.5）",
+      "predicate": "运行噪声",
+      "object": "45 dB(A)",
+      "normalized": {
+        "value": "45",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c019",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "fact",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "适用面积",
+      "object": "40–80 平方米",
+      "normalized": {
+        "value": "40–80",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c020",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "fact",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3 上一代（v1.5）",
+      "predicate": "适用面积",
+      "object": "30–60 平方米",
+      "normalized": {
+        "value": "30–60",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c021",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "fact",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）与上一代（v1.5）",
+      "predicate": "湿度设定范围",
+      "object": "40–70 %",
+      "normalized": {
+        "value": "40–70",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "两版本相同"
+    },
+    {
+      "claim_id": "d1-043-c022",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "numeric",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）与上一代（v1.5）",
+      "predicate": "水箱容量",
+      "object": "4.2 L",
+      "normalized": {
+        "value": "4.2",
+        "unit": "L"
+      },
+      "confidence": "high",
+      "notes": "两版本相同"
+    },
+    {
+      "claim_id": "d1-043-c023",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "relation",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "干衣模式",
+      "object": "有（新增）",
+      "confidence": "high",
+      "notes": "v1.6 新增干衣模式，上一代无"
+    },
+    {
+      "claim_id": "d1-043-c024",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "fact",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）与上一代（v1.5）",
+      "predicate": "连续排水",
+      "object": "支持",
+      "confidence": "high",
+      "notes": "连接排水软管即可连续排水"
+    },
+    {
+      "claim_id": "d1-043-c025",
+      "doc_id": "d1-043",
+      "chunk_id": "c36d1c36-8ad5-454f-a41a-1e5f92cc51a4",
+      "claim_type": "fact",
+      "section": "核心性能参数对照",
+      "subject": "檀风 D3（v1.6）与上一代（v1.5）",
+      "predicate": "万向脚轮",
+      "object": "有",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c026",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "numeric",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）进风滤网清洗周期",
+      "predicate": "进风滤网清洗周期",
+      "object": "14 天（每两周清洗进风滤网）",
+      "normalized": {
+        "value": "14",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": "v1.5 未规定具体周期"
+    },
+    {
+      "claim_id": "d1-043-c027",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "numeric",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）水箱倒空周期",
+      "predicate": "水箱倒空周期",
+      "object": "14 天（每两周倒空水箱并擦干）",
+      "normalized": {
+        "value": "14",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c028",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "fact",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）排水管检查",
+      "predicate": "排水管检查频率",
+      "object": "每季度检查排水管是否弯折",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c029",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "fact",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）长期停用处理",
+      "predicate": "长期停用处理方式",
+      "object": "开启送风吹干内部",
+      "confidence": "high",
+      "notes": "v1.6 明确处理方式"
+    },
+    {
+      "claim_id": "d1-043-c030",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "fact",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）滤网维护",
+      "predicate": "滤网维护方式",
+      "object": "每两周清水冲洗并阴干，复合滤网 AF-D3 要求，不可暴晒",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c031",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "numeric",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）整机保修",
+      "predicate": "整机保修期",
+      "object": "2 年",
+      "normalized": {
+        "value": "2",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c032",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "numeric",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）压缩机保修",
+      "predicate": "压缩机保修期",
+      "object": "3 年",
+      "normalized": {
+        "value": "3",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": "压缩机保修期长于整机保修期"
+    },
+    {
+      "claim_id": "d1-043-c033",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "fact",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）售后方式",
+      "predicate": "售后方式",
+      "object": "提供上门检修与寄修服务",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c034",
+      "doc_id": "d1-043",
+      "chunk_id": "189f8947-0c19-48a0-a817-63c1d52c17d0",
+      "claim_type": "fact",
+      "section": "维护与售后参数",
+      "subject": "檀风 D3（v1.6）服务热线",
+      "predicate": "服务热线及服务时间",
+      "object": "400-800-0909，服务时间每日 08:30 至 20:30",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c035",
+      "doc_id": "d1-043",
+      "chunk_id": "2dc67a08-cba4-4884-873d-3ef77306655d",
+      "claim_type": "relation",
+      "section": "文档信息",
+      "subject": "檀风 D3",
+      "predicate": "适用机型及型号别名",
+      "object": "檀风 D3（英文：Tanfeng D3，型号别名 TF-D3H）及檀风 D3 上一代（英文：Tanfeng D3 Gen5，型号别名 TF-D3G）",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c036",
+      "doc_id": "d1-043",
+      "chunk_id": "2dc67a08-cba4-4884-873d-3ef77306655d",
+      "claim_type": "temporal",
+      "section": "文档信息",
+      "subject": "檀风 D3 主要技术参数对照表 v1.6",
+      "predicate": "发布日期",
+      "object": "2025-08",
+      "normalized": {
+        "value": "2025-08"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c037",
+      "doc_id": "d1-043",
+      "chunk_id": "2dc67a08-cba4-4884-873d-3ef77306655d",
+      "claim_type": "temporal",
+      "section": "文档信息",
+      "subject": "檀风 D3 主要技术参数对照表 v1.5",
+      "predicate": "发布日期",
+      "object": "2024-05",
+      "normalized": {
+        "value": "2024-05"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c038",
+      "doc_id": "d1-043",
+      "chunk_id": "58b899d1-5610-4a17-aa36-1ab2b75b2231",
+      "claim_type": "numeric",
+      "section": "v1.5 与 v1.6 变更对照",
+      "subject": "檀风 D3 v1.6 除湿量",
+      "predicate": "除湿量（v1.6 新值）",
+      "object": "22 L/天",
+      "normalized": {
+        "value": "22",
+        "unit": "L/天"
+      },
+      "confidence": "high",
+      "notes": "v1.5 旧值为 18 L/天，v1.6 除湿能力增强"
+    },
+    {
+      "claim_id": "d1-043-c039",
+      "doc_id": "d1-043",
+      "chunk_id": "58b899d1-5610-4a17-aa36-1ab2b75b2231",
+      "claim_type": "numeric",
+      "section": "v1.5 与 v1.6 变更对照",
+      "subject": "檀风 D3 v1.5 除湿量",
+      "predicate": "除湿量（v1.5 旧值）",
+      "object": "18 L/天",
+      "normalized": {
+        "value": "18",
+        "unit": "L/天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c040",
+      "doc_id": "d1-043",
+      "chunk_id": "58b899d1-5610-4a17-aa36-1ab2b75b2231",
+      "claim_type": "numeric",
+      "section": "v1.5 与 v1.6 变更对照",
+      "subject": "檀风 D3 v1.6 额定功率",
+      "predicate": "额定功率（v1.6 新值）",
+      "object": "320 W",
+      "normalized": {
+        "value": "320",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": "v1.5 旧值为 280 W"
+    },
+    {
+      "claim_id": "d1-043-c041",
+      "doc_id": "d1-043",
+      "chunk_id": "58b899d1-5610-4a17-aa36-1ab2b75b2231",
+      "claim_type": "numeric",
+      "section": "v1.5 与 v1.6 变更对照",
+      "subject": "檀风 D3 v1.5 额定功率",
+      "predicate": "额定功率（v1.5 旧值）",
+      "object": "280 W",
+      "normalized": {
+        "value": "280",
+        "unit": "W"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c042",
+      "doc_id": "d1-043",
+      "chunk_id": "58b899d1-5610-4a17-aa36-1ab2b75b2231",
+      "claim_type": "numeric",
+      "section": "v1.5 与 v1.6 变更对照",
+      "subject": "檀风 D3 v1.6 运行噪声",
+      "predicate": "运行噪声（v1.6 新值）",
+      "object": "42 dB(A)",
+      "normalized": {
+        "value": "42",
+        "unit": "dB(A)"
+      },
+      "confidence": "high",
+      "notes": "v1.5 旧值为 45 dB(A)，v1.6 运行噪声降低"
+    },
+    {
+      "claim_id": "d1-043-c043",
+      "doc_id": "d1-043",
+      "chunk_id": "58b899d1-5610-4a17-aa36-1ab2b75b2231",
+      "claim_type": "numeric",
+      "section": "v1.5 与 v1.6 变更对照",
+      "subject": "檀风 D3 v1.6 适用面积",
+      "predicate": "适用面积（v1.6 新值）",
+      "object": "40–80 平方米",
+      "normalized": {
+        "value": "40–80",
+        "unit": "平方米"
+      },
+      "confidence": "high",
+      "notes": "v1.5 旧值为 30–60 平方米，上下限均上调"
+    },
+    {
+      "claim_id": "d1-043-c044",
+      "doc_id": "d1-043",
+      "chunk_id": "58b899d1-5610-4a17-aa36-1ab2b75b2231",
+      "claim_type": "relation",
+      "section": "v1.5 与 v1.6 变更对照",
+      "subject": "檀风 D3 v1.6 随机附件",
+      "predicate": "随机附件（v1.6 新值）",
+      "object": "主机、排水软管、说明书、保修卡",
+      "confidence": "high",
+      "notes": "v1.6 包装内增加保修卡；v1.5 为主机、排水软管、说明书"
+    },
+    {
+      "claim_id": "d1-043-c045",
+      "doc_id": "d1-043",
+      "chunk_id": "58b899d1-5610-4a17-aa36-1ab2b75b2231",
+      "claim_type": "fact",
+      "section": "v1.5 与 v1.6 变更对照",
+      "subject": "檀风 D3 v1.6 干衣模式",
+      "predicate": "干衣模式（v1.6 新值）",
+      "object": "有",
+      "confidence": "high",
+      "notes": "v1.5 无干衣模式；其余关键功能两版本一致"
+    },
+    {
+      "claim_id": "d1-043-c046",
+      "doc_id": "d1-043",
+      "chunk_id": "c1fc1382-d239-488a-8271-2299bc16d439",
+      "claim_type": "numeric",
+      "section": "主要技术参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "倾斜后静置时长",
+      "object": "2 小时",
+      "normalized": {
+        "value": "2",
+        "unit": "小时"
+      },
+      "confidence": "high",
+      "notes": "v1.6 说明书明确：机器倾斜后需静置两小时再通电，避免压缩机受损"
+    },
+    {
+      "claim_id": "d1-043-c047",
+      "doc_id": "d1-043",
+      "chunk_id": "c1fc1382-d239-488a-8271-2299bc16d439",
+      "claim_type": "fact",
+      "section": "主要技术参数对照",
+      "subject": "檀风 D3 上一代（v1.5）",
+      "predicate": "倾斜后静置时长要求",
+      "object": "未作专门要求",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c048",
+      "doc_id": "d1-043",
+      "chunk_id": "c1fc1382-d239-488a-8271-2299bc16d439",
+      "claim_type": "fact",
+      "section": "主要技术参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "倒水操作要求",
+      "object": "倒水前必须先关闭电源",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c049",
+      "doc_id": "d1-043",
+      "chunk_id": "c1fc1382-d239-488a-8271-2299bc16d439",
+      "claim_type": "fact",
+      "section": "主要技术参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "压缩机舱拆卸要求",
+      "object": "禁止擅自拆卸压缩机舱，压缩机维修请联系售后",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c050",
+      "doc_id": "d1-043",
+      "chunk_id": "c1fc1382-d239-488a-8271-2299bc16d439",
+      "claim_type": "numeric",
+      "section": "主要技术参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "湿度设定范围",
+      "object": "40–70%",
+      "normalized": {
+        "value": "40–70",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "两版本设定范围相同"
+    },
+    {
+      "claim_id": "d1-043-c051",
+      "doc_id": "d1-043",
+      "chunk_id": "c1fc1382-d239-488a-8271-2299bc16d439",
+      "claim_type": "procedure",
+      "section": "主要技术参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "基本使用步骤",
+      "object": "将机器放置在平稳地面；接通电源按电源键开机；按湿度键设定目标湿度；选择除湿或干衣模式；水箱满水后倒空或连接连续排水管",
+      "confidence": "high",
+      "notes": "v1.6 步骤更完整，包含干衣模式选择"
+    },
+    {
+      "claim_id": "d1-043-c052",
+      "doc_id": "d1-043",
+      "chunk_id": "c1fc1382-d239-488a-8271-2299bc16d439",
+      "claim_type": "fact",
+      "section": "主要技术参数对照",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "排水方式",
+      "object": "水箱满水后满水停机，倒空水箱或连接连续排水管",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c053",
+      "doc_id": "d1-043",
+      "chunk_id": "2801afd3-63f7-408c-9f43-4c43a338496f",
+      "claim_type": "fact",
+      "section": "安全要求",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "安全要求",
+      "object": "倒水前必须先关闭电源、进出风口不得遮挡、倾斜后需静置两小时再通电、禁止在密闭无通风环境长时间连续运行、禁止擅自拆卸压缩机舱",
+      "confidence": "high",
+      "notes": "v1.6 安全要求更全面"
+    },
+    {
+      "claim_id": "d1-043-c054",
+      "doc_id": "d1-043",
+      "chunk_id": "58c2de79-a27c-49e2-8788-2052b299b51e",
+      "claim_type": "fact",
+      "section": "关键功能与随机附件",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "关键功能",
+      "object": "压缩机除湿、湿度自动控制、满水停机、连续排水、万向脚轮；另有干衣模式",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c055",
+      "doc_id": "d1-043",
+      "chunk_id": "58c2de79-a27c-49e2-8788-2052b299b51e",
+      "claim_type": "fact",
+      "section": "关键功能与随机附件",
+      "subject": "檀风 D3（v1.6）",
+      "predicate": "随机附件",
+      "object": "除湿机主机一台、排水软管一条、说明书、保修卡",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c056",
+      "doc_id": "d1-043",
+      "chunk_id": "58c2de79-a27c-49e2-8788-2052b299b51e",
+      "claim_type": "fact",
+      "section": "关键功能与随机附件",
+      "subject": "檀风 D3 上一代（v1.5）",
+      "predicate": "随机附件",
+      "object": "除湿机主机一台、排水软管一条、说明书",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c057",
+      "doc_id": "d1-043",
+      "chunk_id": "58c2de79-a27c-49e2-8788-2052b299b51e",
+      "claim_type": "fact",
+      "section": "关键功能与随机附件",
+      "subject": "檀风 D3 选配滤网",
+      "predicate": "滤网型号",
+      "object": "复合滤网 AF-D3（英文：Filter AF-D3），替换滤网，含滤网一片",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c058",
+      "doc_id": "d1-043",
+      "chunk_id": "58c2de79-a27c-49e2-8788-2052b299b51e",
+      "claim_type": "fact",
+      "section": "关键功能与随机附件",
+      "subject": "本表",
+      "predicate": "填表说明",
+      "object": "参数以 v1.6 现行版本为准，v1.5 数据仅用于新旧版本对照；实际使用请以随机附带说明书与保修卡为准，如两处不一致请致电服务热线确认",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c059",
+      "doc_id": "d1-043",
+      "chunk_id": "58c2de79-a27c-49e2-8788-2052b299b51e",
+      "claim_type": "fact",
+      "section": "关键功能与随机附件",
+      "subject": "本表",
+      "predicate": "虚构声明",
+      "object": "本表为虚构语料，人物、机构与产品数据均为虚构，仅用于 RAG 评测，不构成任何建议",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c060",
+      "doc_id": "d1-043",
+      "chunk_id": "f1acbd7d-c99d-43dd-89e9-69888bc8ea21",
+      "claim_type": "fact",
+      "section": "滤网安装",
+      "subject": "檀风 D3 滤网安装",
+      "predicate": "配合使用的复合滤网型号",
+      "object": "AF-D3",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c061",
+      "doc_id": "d1-043",
+      "chunk_id": "f1acbd7d-c99d-43dd-89e9-69888bc8ea21",
+      "claim_type": "procedure",
+      "section": "滤网安装",
+      "subject": "檀风 D3 滤网安装步骤",
+      "predicate": "安装操作",
+      "object": "断电后取下进风格栅并装入滤网",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c062",
+      "doc_id": "d1-043",
+      "chunk_id": "f1acbd7d-c99d-43dd-89e9-69888bc8ea21",
+      "claim_type": "fact",
+      "section": "滤网安装",
+      "subject": "檀风 D3 滤网",
+      "predicate": "滤网特性",
+      "object": "滤网可水洗初效、带防霉涂层、卡扣安装，不可暴晒",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c063",
+      "doc_id": "d1-043",
+      "chunk_id": "f1acbd7d-c99d-43dd-89e9-69888bc8ea21",
+      "claim_type": "fact",
+      "section": "摆放注意",
+      "subject": "檀风 D3 摆放",
+      "predicate": "摆放与移动要求",
+      "object": "放置在平稳地面，配合万向脚轮移动",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d1-043-c064",
+      "doc_id": "d1-043",
+      "chunk_id": "f1acbd7d-c99d-43dd-89e9-69888bc8ea21",
+      "claim_type": "fact",
+      "section": "摆放注意",
+      "subject": "檀风 D3 摆放",
+      "predicate": "避免情形及原因",
+      "object": "避免地面不平导致机器倾斜",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

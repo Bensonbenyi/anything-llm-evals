@@ -1,0 +1,390 @@
+{
+  "cluster_id": "D2-c10",
+  "domain": "D2",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "宸晖生物医药（苏州）有限公司",
+      "short_name": "宸晖生物",
+      "english_name": "Chenhui Biopharma (Suzhou) Co., Ltd.",
+      "legal_name": "宸晖生物医药（苏州）有限公司",
+      "aliases": [
+        "披露方",
+        "用人单位",
+        "协议签约方之一"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "注册地址": "苏州工业园区星湖街218号宸晖研发大厦",
+        "统一社会信用代码占位": "91320594MA-EXAMPLE-01",
+        "主营业务": "小分子创新药研发、临床阶段化合物筛选与工艺开发",
+        "核心保密资产": [
+          "在研化合物CX-217的合成工艺数据",
+          "临床前毒理试验报告",
+          "原料药供应商定价清单",
+          "研发人员绩效考评体系"
+        ],
+        "保密管理组织": "设信息安全与合规部，由合规总监直管，年度保密审计每年2次（上半年/下半年各1次）",
+        "协议立场": "作为披露方与用人单位，主张保密期5年、竞业限制期24个月",
+        "联系方式": "legal@chenhui-bio.example"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "person",
+      "canonical_name": "裴松延",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "保密义务人",
+        "高级工艺研究员",
+        "协议签约方之一"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "身份": "宸晖生物工艺研发部高级研究员，接触CX-217核心工艺数据",
+        "履历要点": [
+          "2021-07-01入职宸晖生物",
+          "2023年起担任原料药工艺小组负责人",
+          "2025-04-30因个人原因离职"
+        ],
+        "离职后去向申报义务": [
+          "离职后每季度提交就业情况合规报告",
+          "入职新单位前10个工作日内书面报备"
+        ],
+        "竞业禁止范围": "不得加入苏州、上海、杭州三市范围内从事小分子创新药研发的竞争企业，不得自营同类业务",
+        "违约后果": [
+          "返还已领取的全部竞业补偿金",
+          "支付相当于3个月补偿金的违约金",
+          "继续履行竞业义务至期限届满"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "company",
+      "canonical_name": "澄泊律师事务所（上海）",
+      "short_name": "澄泊律所",
+      "english_name": "Chengbo Law Offices (Shanghai)",
+      "legal_name": "澄泊律师事务所（上海）",
+      "aliases": [
+        "见证机构",
+        "法律顾问方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "角色": "受宸晖生物委托，对协议签署过程进行见证并出具合规审查意见",
+        "审查要点": [
+          "补偿金标准不低于离职前12个月平均工资的30%",
+          "竞业范围、地域、期限与保护利益相匹配",
+          "违约金与补偿金数额比例适当"
+        ],
+        "见证流程": [
+          "核验双方身份与授权文件",
+          "现场见证签署并留存影像",
+          "出具见证意见书并归档"
+        ],
+        "联系人": "简知微律师 jian.zhiwei@chengbo-law.example"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "work",
+      "canonical_name": "《保密与竞业限制协议（2025版）》",
+      "short_name": "保密竞业协议",
+      "english_name": "Confidentiality and Non-Compete Agreement (2025 Edition)",
+      "legal_name": "",
+      "aliases": [
+        "协议编号CH-NDA-2025-009",
+        "主协议文本"
+      ],
+      "version": "2025",
+      "attributes": {
+        "文件体系": [
+          "主协议（d2-046）",
+          "附件一：保密信息清单（d2-047）",
+          "附件二：补偿金支付与核算说明（d2-048）",
+          "附件三：竞业限制义务履行指引（d2-049）",
+          "签署与生效流程纪要（d2-050）"
+        ],
+        "条款结构": [
+          "第一条 定义与保密信息范围",
+          "第二条 保密期限与例外",
+          "第三条 竞业限制范围、地域与期限",
+          "第四条 经济补偿与支付方式",
+          "第五条 违约责任",
+          "第六条 争议解决与适用法律"
+        ],
+        "关键机制": [
+          "补偿金按月支付于每月15日",
+          "逾期支付超过15日且经催告仍未支付的，签约员工方有权书面解除竞业义务",
+          "一次性买断按剩余补偿金总额的80%折算",
+          "违约后返还已领取补偿金100%并另付违约金"
+        ],
+        "适用法律": "中华人民共和国法律，争议提交苏州仲裁委员会仲裁"
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "宸晖生物医药（苏州）有限公司",
+      "predicate": "协议签署日",
+      "value": "2025-03-14",
+      "unit": "",
+      "source_doc": "d2-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "宸晖生物医药（苏州）有限公司",
+      "predicate": "协议生效日",
+      "value": "2025-03-15",
+      "unit": "",
+      "source_doc": "d2-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "宸晖生物医药（苏州）有限公司",
+      "predicate": "保密信息类别数",
+      "value": 6,
+      "unit": "类",
+      "source_doc": "d2-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "宸晖生物医药（苏州）有限公司",
+      "predicate": "保密期限",
+      "value": 60,
+      "unit": "个月",
+      "source_doc": "d2-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "宸晖生物医药（苏州）有限公司",
+      "predicate": "保密期截止日",
+      "value": "2030-03-14",
+      "unit": "",
+      "source_doc": "d2-046",
+      "derived_from": "签署日2025-03-14起5年，即60个月届满日"
+    },
+    {
+      "fact_id": "F6",
+      "subject": "宸晖生物医药（苏州）有限公司",
+      "predicate": "年度保密审计次数",
+      "value": 2,
+      "unit": "次",
+      "source_doc": "d2-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "宸晖生物医药（苏州）有限公司",
+      "predicate": "补偿金逾期支付宽限期",
+      "value": 15,
+      "unit": "日",
+      "source_doc": "d2-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "裴松延",
+      "predicate": "入职日期",
+      "value": "2021-07-01",
+      "unit": "",
+      "source_doc": "d2-050",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "裴松延",
+      "predicate": "离职日期",
+      "value": "2025-04-30",
+      "unit": "",
+      "source_doc": "d2-050",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "裴松延",
+      "predicate": "离职前12个月平均月薪",
+      "value": 42000,
+      "unit": "元",
+      "source_doc": "d2-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "裴松延",
+      "predicate": "月度竞业补偿金",
+      "value": 12600,
+      "unit": "元",
+      "source_doc": "d2-048",
+      "derived_from": "42000 * 30% = 12600"
+    },
+    {
+      "fact_id": "F12",
+      "subject": "裴松延",
+      "predicate": "补偿金占平均月薪比例",
+      "value": 30.0,
+      "unit": "%",
+      "source_doc": "d2-048",
+      "derived_from": "12600 / 42000 * 100 = 30.0%"
+    },
+    {
+      "fact_id": "F13",
+      "subject": "裴松延",
+      "predicate": "竞业限制期限",
+      "value": 24,
+      "unit": "个月",
+      "source_doc": "d2-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "裴松延",
+      "predicate": "竞业限制起始日",
+      "value": "2025-05-01",
+      "unit": "",
+      "source_doc": "d2-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "裴松延",
+      "predicate": "竞业限制截止日",
+      "value": "2027-04-30",
+      "unit": "",
+      "source_doc": "d2-049",
+      "derived_from": "起始日2025-05-01起24个月届满日"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "裴松延",
+      "predicate": "竞业补偿金总额",
+      "value": 302400,
+      "unit": "元",
+      "source_doc": "d2-048",
+      "derived_from": "12600 * 24 = 302400"
+    },
+    {
+      "fact_id": "F17",
+      "subject": "裴松延",
+      "predicate": "年度竞业补偿金",
+      "value": 151200,
+      "unit": "元",
+      "source_doc": "d2-048",
+      "derived_from": "12600 * 12 = 151200"
+    },
+    {
+      "fact_id": "F18",
+      "subject": "裴松延",
+      "predicate": "竞业违约金",
+      "value": 37800,
+      "unit": "元",
+      "source_doc": "d2-046",
+      "derived_from": "12600 * 3 = 37800"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "裴松延",
+      "predicate": "一次性买断折算比例",
+      "value": 80.0,
+      "unit": "%",
+      "source_doc": "d2-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "裴松延",
+      "predicate": "一次性买断金额",
+      "value": 241920,
+      "unit": "元",
+      "source_doc": "d2-048",
+      "derived_from": "302400 * 0.8 = 241920"
+    },
+    {
+      "fact_id": "F21",
+      "subject": "裴松延",
+      "predicate": "违约后返还已领补偿金比例",
+      "value": 100,
+      "unit": "%",
+      "source_doc": "d2-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "裴松延",
+      "predicate": "竞业地域范围城市数",
+      "value": 3,
+      "unit": "个城市",
+      "source_doc": "d2-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "裴松延",
+      "predicate": "月度补偿金支付日",
+      "value": 15,
+      "unit": "日",
+      "source_doc": "d2-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "裴松延",
+      "predicate": "季度合规报告提交时限",
+      "value": 10,
+      "unit": "个工作日",
+      "source_doc": "d2-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "裴松延",
+      "predicate": "入职新单位前报备提前期",
+      "value": 10,
+      "unit": "个工作日",
+      "source_doc": "d2-049",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d2-046",
+      "format": "pdf",
+      "version": "2025",
+      "role": "master_agreement"
+    },
+    {
+      "doc_id": "d2-047",
+      "format": "pdf",
+      "version": "2025",
+      "role": "confidential_schedule"
+    },
+    {
+      "doc_id": "d2-048",
+      "format": "docx",
+      "version": "2025",
+      "role": "compensation_annex"
+    },
+    {
+      "doc_id": "d2-049",
+      "format": "docx",
+      "version": "2025",
+      "role": "compliance_guide"
+    },
+    {
+      "doc_id": "d2-050",
+      "format": "md",
+      "version": "2025",
+      "role": "signing_minutes"
+    }
+  ]
+}

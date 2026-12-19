@@ -1,0 +1,456 @@
+{
+  "cluster_id": "D3-c10",
+  "domain": "D3",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "澄明呼吸医疗器械有限公司",
+      "short_name": "澄明呼吸",
+      "english_name": "Chengming Respiratory Medical Device Co., Ltd.",
+      "legal_name": "澄明呼吸医疗器械有限公司",
+      "aliases": [
+        "澄明"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "成立时间": "2016年",
+        "业务板块": [
+          "家用呼吸类医疗器械研发",
+          "雾化设备生产",
+          "耗材配件供应",
+          "售后与随访服务"
+        ],
+        "质量体系": "通过医疗器械质量管理体系认证（虚构编号CM-QMS-2023-118）",
+        "总部": "清岚市明溪医疗器械产业园",
+        "售后热线": "400-000-0000.example"
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "澄悦便携式网式雾化器",
+      "short_name": "澄悦雾化器",
+      "english_name": "Chengyue Portable Mesh Nebulizer",
+      "legal_name": "",
+      "aliases": [
+        "CM-NE30型",
+        "CM-NE30",
+        "澄悦CM-NE30"
+      ],
+      "version": "2025",
+      "attributes": {
+        "注册证号": "苏械注准20252080466（虚构）",
+        "工作原理": "网式微孔振动雾化",
+        "核心要点": [
+          "药杯容量8mL，最大注入量6mL",
+          "雾化速率标称0.25mL/min（生理盐水，标准模式）",
+          "空气动力学中位粒径（MMAD）3.2μm",
+          "两种模式：标准模式与轻音模式",
+          "配套药杯、咬嘴、面罩（儿童型与成人型）",
+          "整机防水等级IP22"
+        ],
+        "适用人群": "2岁及以上儿童与成人（儿童须在成人监护下使用）",
+        "禁忌要点": [
+          "禁止对油性或黏稠悬浊液直接雾化",
+          "禁止在氧气浓度高于40%的环境附近使用",
+          "禁止浸泡主机清洗"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "product",
+      "canonical_name": "澄悦专用雾化药杯组件",
+      "short_name": "澄悦药杯",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "CM-CUP-B1型药杯",
+        "CM-CUP-B1"
+      ],
+      "version": "2025",
+      "attributes": {
+        "耗材属性": "一次性关键部件，属易损耗材",
+        "更换周期要点": [
+          "正常家庭使用：累计雾化约100次或使用6个月，以先到者为准更换",
+          "高频机构使用：累计雾化约200次更换",
+          "出现裂痕、密封圈老化、网片破损立即停用更换"
+        ],
+        "配套": "仅与CM-NE30型主机配套，不与其他品牌通用",
+        "清洗要点": "每次使用后以温水冲洗并倒扣晾干，不得刷洗网片正面"
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "闻清和",
+      "short_name": "闻工程师",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "闻清和高级工程师"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "职务": "澄明呼吸医疗器械有限公司研发部高级工程师",
+        "背景": [
+          "呼吸类器械研发从业11年",
+          "主持CM-NE30型整机设计与网片工艺改进",
+          "撰写清洁消毒技术指南并主持用户随访研究"
+        ],
+        "章节梗概": [
+          "第一部分说明网式与射流式差异",
+          "第二部分给出清洁消毒周期依据",
+          "第三部分分析常见误用案例"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "place",
+      "canonical_name": "清岚市明溪医疗器械产业园",
+      "short_name": "明溪园区",
+      "english_name": "Mingxi Medical Device Industrial Park, Qinglan",
+      "legal_name": "",
+      "aliases": [
+        "明溪产业园"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "定位": [
+          "家用医疗器械制造集聚区",
+          "设可靠性实验室与用户培训中心"
+        ],
+        "园区服务": [
+          "注册检验协作",
+          "售后维修备件仓",
+          "用户操作培训课堂"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "雾化速率（标准模式，生理盐水标称值）",
+      "value": 0.25,
+      "unit": "mL/min",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "空气动力学中位粒径MMAD",
+      "value": 3.2,
+      "unit": "μm",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "药杯容量",
+      "value": 8,
+      "unit": "mL",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F4",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "单次最大注入药液量",
+      "value": 6,
+      "unit": "mL",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "整机运行噪声（标准模式）",
+      "value": 38,
+      "unit": "dB(A)",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "轻音模式运行噪声",
+      "value": 32,
+      "unit": "dB(A)",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F7",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "锂电池容量",
+      "value": 2600,
+      "unit": "mAh",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "满电续航时间（标准模式）",
+      "value": 150,
+      "unit": "min",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "整机质量（含药杯）",
+      "value": 235,
+      "unit": "g",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F10",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "网片孔径",
+      "value": 4.5,
+      "unit": "μm",
+      "source_doc": "d3-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F11",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "日常清洁频次要求",
+      "value": 1,
+      "unit": "次/次使用后",
+      "source_doc": "d3-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "深度消毒周期",
+      "value": 7,
+      "unit": "天",
+      "source_doc": "d3-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "沸腾消毒时长上限",
+      "value": 5,
+      "unit": "min",
+      "source_doc": "d3-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "澄悦专用雾化药杯组件",
+      "predicate": "家庭使用更换周期",
+      "value": 6,
+      "unit": "个月",
+      "source_doc": "d3-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F15",
+      "subject": "澄悦专用雾化药杯组件",
+      "predicate": "家庭使用累计雾化次数更换阈值",
+      "value": 100,
+      "unit": "次",
+      "source_doc": "d3-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F16",
+      "subject": "澄悦专用雾化药杯组件",
+      "predicate": "机构高频使用累计雾化次数更换阈值",
+      "value": 200,
+      "unit": "次",
+      "source_doc": "d3-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "药杯残留液体积上限",
+      "value": 0.5,
+      "unit": "mL",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "残留液占最大注入量比例",
+      "value": 8.3,
+      "unit": "%",
+      "source_doc": "d3-046",
+      "derived_from": "0.5 / 6 * 100 = 8.3%"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "3μm以下颗粒占比",
+      "value": 68,
+      "unit": "%",
+      "source_doc": "d3-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F20",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "随访用户雾化完成依从性",
+      "value": 92.4,
+      "unit": "%",
+      "source_doc": "d3-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "随访样本量",
+      "value": 360,
+      "unit": "例",
+      "source_doc": "d3-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "整机保修期",
+      "value": 2,
+      "unit": "年",
+      "source_doc": "d3-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F23",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "药杯组件保修期",
+      "value": 3,
+      "unit": "个月",
+      "source_doc": "d3-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F24",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "充电完成时间",
+      "value": 3.5,
+      "unit": "h",
+      "source_doc": "d3-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "儿童适用最低年龄",
+      "value": 2,
+      "unit": "岁",
+      "source_doc": "d3-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F26",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "常见雾化单次时长",
+      "value": 12,
+      "unit": "min",
+      "source_doc": "d3-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "单次雾化6mL所需时间（标准模式）",
+      "value": 24,
+      "unit": "min",
+      "source_doc": "d3-048",
+      "derived_from": "6 / 0.25 = 24"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "满电续航时间与常见单次雾化时长之比",
+      "value": 12.5,
+      "unit": "次",
+      "source_doc": "d3-046",
+      "derived_from": "150 / 12 = 12.5"
+    },
+    {
+      "fact_id": "F29",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "工作环境温度范围下限",
+      "value": 5,
+      "unit": "℃",
+      "source_doc": "d3-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F30",
+      "subject": "澄悦便携式网式雾化器",
+      "predicate": "工作环境温度范围上限",
+      "value": 40,
+      "unit": "℃",
+      "source_doc": "d3-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F31",
+      "subject": "澄明呼吸医疗器械有限公司",
+      "predicate": "产品上市时间",
+      "value": "2025-03-15",
+      "unit": "",
+      "source_doc": "d3-050",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "澄明呼吸医疗器械有限公司",
+      "predicate": "售后维修平均响应时长",
+      "value": 48,
+      "unit": "h",
+      "source_doc": "d3-049",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d3-046",
+      "format": "pdf",
+      "version": "2025",
+      "role": "device_manual"
+    },
+    {
+      "doc_id": "d3-047",
+      "format": "pdf",
+      "version": "2025",
+      "role": "cleaning_disinfection_guide"
+    },
+    {
+      "doc_id": "d3-048",
+      "format": "docx",
+      "version": "2025",
+      "role": "clinical_usage_assessment_report"
+    },
+    {
+      "doc_id": "d3-049",
+      "format": "docx",
+      "version": "2025",
+      "role": "consumable_replacement_service_guide"
+    },
+    {
+      "doc_id": "d3-050",
+      "format": "md",
+      "version": "2025",
+      "role": "quick_start_faq"
+    }
+  ]
+}

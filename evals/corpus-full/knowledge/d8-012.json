@@ -1,0 +1,1219 @@
+{
+  "schema_version": "knowledge-v1",
+  "doc": {
+    "doc_id": "d8-012",
+    "title": "《清河市轨道交通3号线建设方案（调整版）》（2025）批复调整逐项解读",
+    "domain": "D8",
+    "sub_domain": "D8.2 政策与园区报道",
+    "format": "pdf",
+    "doc_version": "2025",
+    "summary": "本文档是对《清河市轨道交通3号线建设方案（调整版）》（2025）批复调整的逐项解读，说明东延段新增带来的正线全长、车站数量、总投资、总工期及计划开通日期等核心修订差异，并介绍三阶段实施计划与公众意见采纳情况。文档由沈既明就工期延长作出专门说明，明确两版方案中不变的事项。",
+    "topics": [
+      "轨道交通3号线",
+      "建设方案调整",
+      "东延段",
+      "东港新区",
+      "清轨集团",
+      "轨道交通3号线建设方案调整",
+      "客流测算",
+      "总投资增列",
+      "总工期延长",
+      "东延段新增车站",
+      "总投资与工期调整",
+      "实施计划三阶段",
+      "公众意见支持比例",
+      "投资规模",
+      "施工期交通组织",
+      "开通时间"
+    ],
+    "entities": [
+      {
+        "name": "清河市轨道交通3号线",
+        "type": "product",
+        "aliases": [
+          "青蓝色线路"
+        ]
+      },
+      {
+        "name": "清河市轨道交通集团有限公司",
+        "type": "organization",
+        "aliases": [
+          "清轨集团",
+          "Qinghe Metro Group Co., Ltd."
+        ]
+      },
+      {
+        "name": "清河市发改委",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "沈既明",
+        "type": "person",
+        "aliases": []
+      },
+      {
+        "name": "东港科技园站",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "盐仓街站",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "清轨集团",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "发改委",
+        "type": "organization",
+        "aliases": []
+      },
+      {
+        "name": "西岭湖站",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "东港新城站",
+        "type": "location",
+        "aliases": []
+      },
+      {
+        "name": "《清河市轨道交通3号线建设方案（调整版）》",
+        "type": "publication",
+        "aliases": [
+          "调整版方案"
+        ]
+      },
+      {
+        "name": "1号线",
+        "type": "product",
+        "aliases": []
+      },
+      {
+        "name": "2号线",
+        "type": "product",
+        "aliases": []
+      }
+    ],
+    "temporal": {
+      "publish_date": "2025",
+      "effective_date": "not-stated",
+      "supersedes": "2024版方案",
+      "time_scope": "2025"
+    },
+    "sections": [
+      {
+        "heading": "一、调整方案批复与调整背景",
+        "chunk_ids": [
+          "6ca235bf-3579-46c0-a95e-c292846260ea",
+          "ed63e6ba-ccb2-4d78-be8e-c9230a86480c"
+        ]
+      },
+      {
+        "heading": "二、东延段2.2公里与新增2座车站说明",
+        "chunk_ids": [
+          "3d3ca70c-73e5-46a6-9c63-4bcb667e5188"
+        ]
+      },
+      {
+        "heading": "车站密度与客流测算",
+        "chunk_ids": [
+          "41aabbdc-ead0-4c8f-a1a2-0f80869a305b"
+        ]
+      },
+      {
+        "heading": "三、总投资增至186.2亿元的增列明细",
+        "chunk_ids": [
+          "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+          "c8ea50c6-751a-405a-a714-1e2c84812450"
+        ]
+      },
+      {
+        "heading": "四、总工期由54个月延长至60个月的实施计划",
+        "chunk_ids": [
+          "c8ea50c6-751a-405a-a714-1e2c84812450"
+        ]
+      },
+      {
+        "heading": "五、调整前后逐项对照表",
+        "chunk_ids": [
+          "f6818bc7-212d-439a-9db3-7bb04a93ea78",
+          "59363fc2-612d-49f1-825a-e68a21293ed3"
+        ]
+      },
+      {
+        "heading": "六、公众意见采纳情况与回应",
+        "chunk_ids": [
+          "59363fc2-612d-49f1-825a-e68a21293ed3"
+        ]
+      },
+      {
+        "heading": "公众诉求采纳与回应说明",
+        "chunk_ids": [
+          "b4cb7109-1f68-4793-8855-3561514fd046"
+        ]
+      },
+      {
+        "heading": "结尾声明",
+        "chunk_ids": [
+          "11b9b8e3-005d-4204-9b3a-9f816e7bc7dd"
+        ]
+      }
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "d8-012-c001",
+      "doc_id": "d8-012",
+      "chunk_id": "6ca235bf-3579-46c0-a95e-c292846260ea",
+      "claim_type": "temporal",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "《清河市轨道交通3号线建设方案（调整版）》（2025）",
+      "predicate": "批复日期",
+      "object": "2025-03-14",
+      "normalized": {
+        "value": "2025-03-14",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c002",
+      "doc_id": "d8-012",
+      "chunk_id": "6ca235bf-3579-46c0-a95e-c292846260ea",
+      "claim_type": "temporal",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "《清河市轨道交通3号线建设方案》（原版）",
+      "predicate": "批复日期",
+      "object": "2024-04-26",
+      "normalized": {
+        "value": "2024-04-26",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c003",
+      "doc_id": "d8-012",
+      "chunk_id": "6ca235bf-3579-46c0-a95e-c292846260ea",
+      "claim_type": "relation",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "投融资、建设与运营主体",
+      "object": "清河市轨道交通集团有限公司（清轨集团）",
+      "normalized": {
+        "value": "清河市轨道交通集团有限公司",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c004",
+      "doc_id": "d8-012",
+      "chunk_id": "6ca235bf-3579-46c0-a95e-c292846260ea",
+      "claim_type": "temporal",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "清轨集团",
+      "predicate": "成立日期",
+      "object": "2009年6月18日",
+      "normalized": {
+        "value": "2009-06-18",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c005",
+      "doc_id": "d8-012",
+      "chunk_id": "6ca235bf-3579-46c0-a95e-c292846260ea",
+      "claim_type": "fact",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "清轨集团",
+      "predicate": "业务板块",
+      "object": "线路建设、运营调度、票务清分与车辆维保四个板块",
+      "normalized": {
+        "value": "线路建设、运营调度、票务清分与车辆维保",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c006",
+      "doc_id": "d8-012",
+      "chunk_id": "6ca235bf-3579-46c0-a95e-c292846260ea",
+      "claim_type": "fact",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "清轨集团",
+      "predicate": "企业性质",
+      "object": "清河市属国有轨道交通建设与运营主体",
+      "normalized": {
+        "value": "市属国有企业",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c007",
+      "doc_id": "d8-012",
+      "chunk_id": "ed63e6ba-ccb2-4d78-be8e-c9230a86480c",
+      "claim_type": "fact",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "清河市规划轨道交通网络",
+      "predicate": "线路总数",
+      "object": "共6条线",
+      "normalized": {
+        "value": "6",
+        "unit": "条"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c008",
+      "doc_id": "d8-012",
+      "chunk_id": "ed63e6ba-ccb2-4d78-be8e-c9230a86480c",
+      "claim_type": "numeric",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "3号线开通后清河市轨道交通线网",
+      "predicate": "总里程",
+      "object": "91.4公里",
+      "normalized": {
+        "value": "91.4",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c009",
+      "doc_id": "d8-012",
+      "chunk_id": "ed63e6ba-ccb2-4d78-be8e-c9230a86480c",
+      "claim_type": "fact",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "线路走向与标识色",
+      "object": "起于西岭湖站，经老城区核心，跨清河大桥段，至东港新城站，标识色为青蓝色",
+      "normalized": {
+        "value": "西岭湖站至东港新城站",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c010",
+      "doc_id": "d8-012",
+      "chunk_id": "ed63e6ba-ccb2-4d78-be8e-c9230a86480c",
+      "claim_type": "numeric",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "列车编组",
+      "object": "6节B型编组",
+      "normalized": {
+        "value": "6",
+        "unit": "节"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c011",
+      "doc_id": "d8-012",
+      "chunk_id": "ed63e6ba-ccb2-4d78-be8e-c9230a86480c",
+      "claim_type": "numeric",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "最高运行时速",
+      "object": "80公里/小时",
+      "normalized": {
+        "value": "80",
+        "unit": "公里/小时"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c012",
+      "doc_id": "d8-012",
+      "chunk_id": "ed63e6ba-ccb2-4d78-be8e-c9230a86480c",
+      "claim_type": "fact",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "沈既明",
+      "predicate": "职务",
+      "object": "清轨集团副总裁、3号线建设指挥部常务副总指挥",
+      "normalized": {
+        "value": "清轨集团副总裁、3号线建设指挥部常务副总指挥",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c013",
+      "doc_id": "d8-012",
+      "chunk_id": "ed63e6ba-ccb2-4d78-be8e-c9230a86480c",
+      "claim_type": "numeric",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "沈既明",
+      "predicate": "年龄",
+      "object": "54岁",
+      "normalized": {
+        "value": "54",
+        "unit": "岁"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c014",
+      "doc_id": "d8-012",
+      "chunk_id": "ed63e6ba-ccb2-4d78-be8e-c9230a86480c",
+      "claim_type": "numeric",
+      "section": "一、调整方案批复与调整背景",
+      "subject": "2024版方案",
+      "predicate": "原方案（西岭湖站至东港新城站）长度",
+      "object": "24.6公里",
+      "normalized": {
+        "value": "24.6",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": "support_chunk_ids",
+      "support_chunk_ids": [
+        "3d3ca70c-73e5-46a6-9c63-4bcb667e5188"
+      ]
+    },
+    {
+      "claim_id": "d8-012-c015",
+      "doc_id": "d8-012",
+      "chunk_id": "3d3ca70c-73e5-46a6-9c63-4bcb667e5188",
+      "claim_type": "numeric",
+      "section": "二、东延段2.2公里与新增2座车站说明",
+      "subject": "2025调整版方案",
+      "predicate": "3号线正线全长",
+      "object": "26.8公里",
+      "normalized": {
+        "value": "26.8",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c016",
+      "doc_id": "d8-012",
+      "chunk_id": "3d3ca70c-73e5-46a6-9c63-4bcb667e5188",
+      "claim_type": "numeric",
+      "section": "二、东延段2.2公里与新增2座车站说明",
+      "subject": "2025调整版方案",
+      "predicate": "新增东延段长度",
+      "object": "2.2公里",
+      "normalized": {
+        "value": "2.2",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c017",
+      "doc_id": "d8-012",
+      "chunk_id": "3d3ca70c-73e5-46a6-9c63-4bcb667e5188",
+      "claim_type": "fact",
+      "section": "二、东延段2.2公里与新增2座车站说明",
+      "subject": "2025调整版方案",
+      "predicate": "新增车站",
+      "object": "东港科技园站与盐仓街站",
+      "normalized": {
+        "value": "2座车站",
+        "unit": "座"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c018",
+      "doc_id": "d8-012",
+      "chunk_id": "3d3ca70c-73e5-46a6-9c63-4bcb667e5188",
+      "claim_type": "numeric",
+      "section": "二、东延段2.2公里与新增2座车站说明",
+      "subject": "2025调整版方案",
+      "predicate": "全线设站数量",
+      "object": "21座",
+      "normalized": {
+        "value": "21",
+        "unit": "座"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c019",
+      "doc_id": "d8-012",
+      "chunk_id": "3d3ca70c-73e5-46a6-9c63-4bcb667e5188",
+      "claim_type": "numeric",
+      "section": "二、东延段2.2公里与新增2座车站说明",
+      "subject": "2025调整版方案",
+      "predicate": "全线地下线路长度",
+      "object": "25.9公里",
+      "normalized": {
+        "value": "25.9",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c020",
+      "doc_id": "d8-012",
+      "chunk_id": "3d3ca70c-73e5-46a6-9c63-4bcb667e5188",
+      "claim_type": "fact",
+      "section": "二、东延段2.2公里与新增2座车站说明",
+      "subject": "2024规划版",
+      "predicate": "敷设方式",
+      "object": "全地下敷设",
+      "normalized": {
+        "value": "全地下",
+        "unit": "not-stated"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c021",
+      "doc_id": "d8-012",
+      "chunk_id": "690cde64-08d5-4341-acf9-3e23f36970e6",
+      "claim_type": "fact",
+      "section": "n/a",
+      "subject": "整版线路",
+      "predicate": "敷设方式主体",
+      "object": "以地下敷设为绝对主体，仅东延段的少量段落采用非地下方式",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c022",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "车站密度与客流测算",
+      "subject": "调整后线路",
+      "predicate": "平均站间距",
+      "object": "1.28公里",
+      "normalized": {
+        "value": "1.28",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c023",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "车站密度与客流测算",
+      "subject": "线路",
+      "predicate": "正线全长",
+      "object": "26.8公里",
+      "normalized": {
+        "value": "26.8",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c024",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "车站密度与客流测算",
+      "subject": "线路",
+      "predicate": "车站数量",
+      "object": "21座",
+      "normalized": {
+        "value": "21",
+        "unit": "座"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c025",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "车站密度与客流测算",
+      "subject": "2024规划版",
+      "predicate": "预期日均客流",
+      "object": "28.6万人次",
+      "normalized": {
+        "value": "28.6",
+        "unit": "万人次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c026",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "车站密度与客流测算",
+      "subject": "2025调整版",
+      "predicate": "预期日均客流",
+      "object": "32.5万人次",
+      "normalized": {
+        "value": "32.5",
+        "unit": "万人次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c027",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "车站密度与客流测算",
+      "subject": "东延段",
+      "predicate": "客流贡献",
+      "object": "3.9万人次",
+      "normalized": {
+        "value": "3.9",
+        "unit": "万人次"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c028",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "车站密度与客流测算",
+      "subject": "东延段",
+      "predicate": "长度及占全线长度比例",
+      "object": "2.2公里，占8.21%",
+      "normalized": {
+        "value": "2.2",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c029",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "fact",
+      "section": "车站密度与客流测算",
+      "subject": "列车制式",
+      "predicate": "本次调整中的变化",
+      "object": "保持不变，仍采用6节B型编组，最高运行时速为80公里/小时",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c030",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "三、总投资增至186.2亿元的增列明细",
+      "subject": "2024规划版",
+      "predicate": "总投资",
+      "object": "173.5亿元",
+      "normalized": {
+        "value": "173.5",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c031",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "三、总投资增至186.2亿元的增列明细",
+      "subject": "2025调整版",
+      "predicate": "总投资",
+      "object": "186.2亿元",
+      "normalized": {
+        "value": "186.2",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c032",
+      "doc_id": "d8-012",
+      "chunk_id": "41aabbdc-ead0-4c8f-a1a2-0f80869a305b",
+      "claim_type": "numeric",
+      "section": "三、总投资增至186.2亿元的增列明细",
+      "subject": "总投资",
+      "predicate": "增加金额及投资增幅",
+      "object": "增加12.7亿元，增幅7.32%",
+      "normalized": {
+        "value": "12.7",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c033",
+      "doc_id": "d8-012",
+      "chunk_id": "c8ea50c6-751a-405a-a714-1e2c84812450",
+      "claim_type": "fact",
+      "section": "三、总投资增至186.2亿元的增列明细",
+      "subject": "增列的12.7亿元",
+      "predicate": "用途",
+      "object": "逐项明确，全部对应东延段建设内容，包括东延段2.2公里土建工程、东港科技园站与盐仓街站2座车站的结构装修与出入口布设、区间机电系统延伸及东港新区一侧接驳配套工程",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c034",
+      "doc_id": "d8-012",
+      "chunk_id": "c8ea50c6-751a-405a-a714-1e2c84812450",
+      "claim_type": "fact",
+      "section": "三、总投资增至186.2亿元的增列明细",
+      "subject": "资金来源",
+      "predicate": "调整后的安排",
+      "object": "延续原版方案确定的渠道，由清轨集团按批复口径统筹安排，不额外扩大融资规模",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c035",
+      "doc_id": "d8-012",
+      "chunk_id": "c8ea50c6-751a-405a-a714-1e2c84812450",
+      "claim_type": "temporal",
+      "section": "三、总投资增至186.2亿元的增列明细",
+      "subject": "发改委",
+      "predicate": "批复日期",
+      "object": "2025-03-14",
+      "normalized": {
+        "value": "2025-03-14"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c036",
+      "doc_id": "d8-012",
+      "chunk_id": "c8ea50c6-751a-405a-a714-1e2c84812450",
+      "claim_type": "numeric",
+      "section": "四、总工期由54个月延长至60个月的实施计划",
+      "subject": "2024规划版",
+      "predicate": "总工期",
+      "object": "54个月",
+      "normalized": {
+        "value": "54",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c037",
+      "doc_id": "d8-012",
+      "chunk_id": "c8ea50c6-751a-405a-a714-1e2c84812450",
+      "claim_type": "numeric",
+      "section": "四、总工期由54个月延长至60个月的实施计划",
+      "subject": "2025调整版",
+      "predicate": "总工期",
+      "object": "60个月（延长6个月）",
+      "normalized": {
+        "value": "60",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c038",
+      "doc_id": "d8-012",
+      "chunk_id": "d058e244-79b1-43bb-b822-39c11be18ccc",
+      "claim_type": "temporal",
+      "section": "工期与实施计划",
+      "subject": "清河市轨道交通3号线建设方案（调整版）计划开通日期",
+      "predicate": "由原计划日期调整为",
+      "object": "2029-11-30",
+      "normalized": {
+        "value": "2029-11-30",
+        "unit": "日期"
+      },
+      "confidence": "high",
+      "notes": "原计划开通日期为2028-11-30"
+    },
+    {
+      "claim_id": "d8-012-c039",
+      "doc_id": "d8-012",
+      "chunk_id": "d058e244-79b1-43bb-b822-39c11be18ccc",
+      "claim_type": "temporal",
+      "section": "工期与实施计划",
+      "subject": "清河市轨道交通3号线建设方案（调整版）原计划开通日期",
+      "predicate": "原值为",
+      "object": "2028-11-30",
+      "normalized": {
+        "value": "2028-11-30",
+        "unit": "日期"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c040",
+      "doc_id": "d8-012",
+      "chunk_id": "d058e244-79b1-43bb-b822-39c11be18ccc",
+      "claim_type": "numeric",
+      "section": "工期与实施计划",
+      "subject": "调整版方案确定的总体实施窗口",
+      "predicate": "从2025-03-14批复日至2029-11-30计划开通日的间隔天数",
+      "object": "1726天",
+      "normalized": {
+        "value": "1726",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c041",
+      "doc_id": "d8-012",
+      "chunk_id": "d058e244-79b1-43bb-b822-39c11be18ccc",
+      "claim_type": "fact",
+      "section": "工期与实施计划",
+      "subject": "调整版方案实施计划第一阶段",
+      "predicate": "阶段定位为",
+      "object": "土建并行阶段",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "东延段与在建段土建同步推进，东港科技园站、盐仓街站2座新增车站随东延段同步开工"
+    },
+    {
+      "claim_id": "d8-012-c042",
+      "doc_id": "d8-012",
+      "chunk_id": "d058e244-79b1-43bb-b822-39c11be18ccc",
+      "claim_type": "fact",
+      "section": "工期与实施计划",
+      "subject": "调整版方案实施计划第二阶段",
+      "predicate": "阶段定位为",
+      "object": "铺轨与机电阶段",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "全线11个参建施工标段按界面依次移交"
+    },
+    {
+      "claim_id": "d8-012-c043",
+      "doc_id": "d8-012",
+      "chunk_id": "d058e244-79b1-43bb-b822-39c11be18ccc",
+      "claim_type": "fact",
+      "section": "工期与实施计划",
+      "subject": "调整版方案实施计划第三阶段",
+      "predicate": "阶段定位为",
+      "object": "开通前安全评估与试运行阶段",
+      "normalized": {},
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c044",
+      "doc_id": "d8-012",
+      "chunk_id": "d058e244-79b1-43bb-b822-39c11be18ccc",
+      "claim_type": "numeric",
+      "section": "工期与实施计划",
+      "subject": "开通前安全评估与试运行阶段的试运行空载演练",
+      "predicate": "安排时长为",
+      "object": "90天",
+      "normalized": {
+        "value": "90",
+        "unit": "天"
+      },
+      "confidence": "high",
+      "notes": "由清轨集团运营事业部组织"
+    },
+    {
+      "claim_id": "d8-012-c045",
+      "doc_id": "d8-012",
+      "chunk_id": "f6818bc7-212d-439a-9db3-7bb04a93ea78",
+      "claim_type": "fact",
+      "section": "工期与实施计划",
+      "subject": "调整版方案总工期",
+      "predicate": "由原54个月调整为",
+      "object": "60个月",
+      "normalized": {
+        "value": "60",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": "延长6个月；沈既明就工期延长作出专门说明"
+    },
+    {
+      "claim_id": "d8-012-c046",
+      "doc_id": "d8-012",
+      "chunk_id": "f6818bc7-212d-439a-9db3-7bb04a93ea78",
+      "claim_type": "numeric",
+      "section": "五、调整前后逐项对照表",
+      "subject": "调整版方案正线全长",
+      "predicate": "由原24.6公里调整为",
+      "object": "26.8公里",
+      "normalized": {
+        "value": "26.8",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": "新增东延段2.2公里",
+      "support_chunk_ids": [
+        "59363fc2-612d-49f1-825a-e68a21293ed3"
+      ]
+    },
+    {
+      "claim_id": "d8-012-c047",
+      "doc_id": "d8-012",
+      "chunk_id": "f6818bc7-212d-439a-9db3-7bb04a93ea78",
+      "claim_type": "numeric",
+      "section": "五、调整前后逐项对照表",
+      "subject": "调整版方案车站数量",
+      "predicate": "由原19座调整为",
+      "object": "21座",
+      "normalized": {
+        "value": "21",
+        "unit": "座"
+      },
+      "confidence": "high",
+      "notes": "新增东港科技园站、盐仓街站2座",
+      "support_chunk_ids": [
+        "59363fc2-612d-49f1-825a-e68a21293ed3"
+      ]
+    },
+    {
+      "claim_id": "d8-012-c048",
+      "doc_id": "d8-012",
+      "chunk_id": "f6818bc7-212d-439a-9db3-7bb04a93ea78",
+      "claim_type": "numeric",
+      "section": "五、调整前后逐项对照表",
+      "subject": "调整版方案总投资",
+      "predicate": "由原173.5亿元调整为",
+      "object": "186.2亿元",
+      "normalized": {
+        "value": "186.2",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": "增加12.7亿元用于东延段，增幅7.32%",
+      "support_chunk_ids": [
+        "59363fc2-612d-49f1-825a-e68a21293ed3"
+      ]
+    },
+    {
+      "claim_id": "d8-012-c049",
+      "doc_id": "d8-012",
+      "chunk_id": "f6818bc7-212d-439a-9db3-7bb04a93ea78",
+      "claim_type": "numeric",
+      "section": "五、调整前后逐项对照表",
+      "subject": "调整版方案总投资增幅",
+      "predicate": "增幅为",
+      "object": "7.32%",
+      "normalized": {
+        "value": "7.32",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c050",
+      "doc_id": "d8-012",
+      "chunk_id": "f6818bc7-212d-439a-9db3-7bb04a93ea78",
+      "claim_type": "fact",
+      "section": "工期与实施计划",
+      "subject": "调整版方案列车采购与到货计划",
+      "predicate": "列车编组与最高时速为",
+      "object": "6节B型编组、最高时速80公里/小时",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "沈既明确认该采购与到货计划不变"
+    },
+    {
+      "claim_id": "d8-012-c051",
+      "doc_id": "d8-012",
+      "chunk_id": "59363fc2-612d-49f1-825a-e68a21293ed3",
+      "claim_type": "fact",
+      "section": "五、调整前后逐项对照表",
+      "subject": "调整版方案线路起止点框架与线路标识色",
+      "predicate": "与原版方案保持一致的内容为",
+      "object": "青蓝色线路标识色与起止点框架（西岭湖站至东港新城站并继续延伸）",
+      "normalized": {},
+      "confidence": "high",
+      "notes": "未列入对照表的事项不构成版本变更"
+    },
+    {
+      "claim_id": "d8-012-c052",
+      "doc_id": "d8-012",
+      "chunk_id": "59363fc2-612d-49f1-825a-e68a21293ed3",
+      "claim_type": "numeric",
+      "section": "六、公众意见采纳情况与回应",
+      "subject": "方案调整公示期间回收的意见调查问卷",
+      "predicate": "共回收数量为",
+      "object": "12800份",
+      "normalized": {
+        "value": "12800",
+        "unit": "份"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c053",
+      "doc_id": "d8-012",
+      "chunk_id": "59363fc2-612d-49f1-825a-e68a21293ed3",
+      "claim_type": "numeric",
+      "section": "六、公众意见采纳情况与回应",
+      "subject": "调整方案支持比例",
+      "predicate": "支持比例约为",
+      "object": "86.4%",
+      "normalized": {
+        "value": "86.4",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": "支持调整方案的问卷为11059份，占12800份约86.4%"
+    },
+    {
+      "claim_id": "d8-012-c054",
+      "doc_id": "d8-012",
+      "chunk_id": "59363fc2-612d-49f1-825a-e68a21293ed3",
+      "claim_type": "numeric",
+      "section": "六、公众意见采纳情况与回应",
+      "subject": "支持调整方案的意见调查问卷",
+      "predicate": "数量为",
+      "object": "11059份",
+      "normalized": {
+        "value": "11059",
+        "unit": "份"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c055",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "fact",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "东港科技园站",
+      "predicate": "作用",
+      "object": "显著改善新区产业组团的通勤接驳条件",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c056",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "fact",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "盐仓街站",
+      "predicate": "作用",
+      "object": "覆盖既有居住组团，服务日常出行",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c057",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "fact",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "清轨集团",
+      "predicate": "对三类诉求的处理方式",
+      "object": "逐条予以采纳，并落实到车站选址与线路走向的最终方案中",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c058",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "numeric",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "施工期交通组织方案",
+      "predicate": "纳入交通疏解分册的施工标段数量",
+      "object": "11个参建施工标段",
+      "normalized": {
+        "value": "11",
+        "unit": "个"
+      },
+      "confidence": "high",
+      "notes": "按标段属地化执行"
+    },
+    {
+      "claim_id": "d8-012-c059",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "numeric",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "3号线建设方案（调整版）总投资",
+      "predicate": "增列金额对应的工程内容",
+      "object": "增列的12.7亿元全部对应东延段2.2公里与2座车站的直接工程内容",
+      "normalized": {
+        "value": "12.7",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c060",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "numeric",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "3号线建设方案（调整版）",
+      "predicate": "总投资",
+      "object": "186.2亿元",
+      "normalized": {
+        "value": "186.2",
+        "unit": "亿元"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c061",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "numeric",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "3号线建设方案（调整版）",
+      "predicate": "投资增幅",
+      "object": "7.32%",
+      "normalized": {
+        "value": "7.32",
+        "unit": "%"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c062",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "numeric",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "清轨集团",
+      "predicate": "总工期安排",
+      "object": "按60个月总工期倒排节点、挂图作战",
+      "normalized": {
+        "value": "60",
+        "unit": "个月"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c063",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "temporal",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "计划开通日期",
+      "object": "2029-11-30",
+      "normalized": {
+        "value": "2029-11-30",
+        "unit": ""
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c064",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "fact",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "清河市轨道交通3号线",
+      "predicate": "开通序位",
+      "object": "清河市第三条开通的轨道交通线路",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c065",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "numeric",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "清河市轨道交通线网",
+      "predicate": "3号线开通后的总里程",
+      "object": "91.4公里",
+      "normalized": {
+        "value": "91.4",
+        "unit": "公里"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c066",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "temporal",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "清河市轨道交通1号线",
+      "predicate": "开通年份",
+      "object": "2016年",
+      "normalized": {
+        "value": "2016",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c067",
+      "doc_id": "d8-012",
+      "chunk_id": "b4cb7109-1f68-4793-8855-3561514fd046",
+      "claim_type": "temporal",
+      "section": "公众诉求采纳与回应说明",
+      "subject": "清河市轨道交通2号线",
+      "predicate": "开通年份",
+      "object": "2021年",
+      "normalized": {
+        "value": "2021",
+        "unit": "年"
+      },
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "claim_id": "d8-012-c068",
+      "doc_id": "d8-012",
+      "chunk_id": "11b9b8e3-005d-4204-9b3a-9f816e7bc7dd",
+      "claim_type": "fact",
+      "section": "结尾声明",
+      "subject": "本文解读",
+      "predicate": "解读依据与数据性质",
+      "object": "以批复文件为准，相关机构、人物与数据均为虚构，仅用于评测用途",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

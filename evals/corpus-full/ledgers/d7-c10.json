@@ -1,0 +1,488 @@
+{
+  "cluster_id": "D7-c10",
+  "domain": "D7",
+  "entities": [
+    {
+      "entity_id": "E1",
+      "kind": "company",
+      "canonical_name": "禾杉生物基材料股份有限公司",
+      "short_name": "禾杉新材",
+      "english_name": "Heshan Biobased Materials Co., Ltd.",
+      "legal_name": "禾杉生物基材料股份有限公司",
+      "aliases": [
+        "禾杉",
+        "Heshan Biobased"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "公司概况": [
+          "成立于2019年3月，注册地临泽市青竹湖生物基材料产业园",
+          "主营聚乳酸基生物可降解薄膜材料的研发、生产与销售",
+          "拟申报科创板，融资前尚未上市，无证券代码",
+          "融资计划书出具日：2025-06-20"
+        ],
+        "业务板块": [
+          "生物基薄膜材料（核心板块，面向食品包装与农用地膜）",
+          "生物基改性助剂（配套板块，自用并外售）",
+          "技术授权与服务（轻资产板块，向下游加工企业授权工艺）"
+        ],
+        "治理结构": [
+          "董事长：顾清让",
+          "财务总监：陆映秋",
+          "董事会下设战略委员会与审计委员会"
+        ],
+        "融资安排要点": [
+          "本轮拟融资15000万元，投前估值60000万元",
+          "拟引入领投方沄和资本",
+          "募资用途：一期产线建设21000万元资金缺口中由本轮融资覆盖主要部分，其余用于研发与营运资金"
+        ]
+      }
+    },
+    {
+      "entity_id": "E2",
+      "kind": "product",
+      "canonical_name": "HS-BF60 生物基薄膜材料",
+      "short_name": "HS-BF60",
+      "english_name": "HS-BF60 Biobased Film Resin",
+      "legal_name": "",
+      "aliases": [
+        "HS-BF60薄膜级树脂",
+        "BF60"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "产品要点": [
+          "以玉米秸秆糖化发酵来源的聚乳酸为基体，复配生物基增韧改性剂",
+          "可完全工业堆肥降解，适用于食品接触级包装与功能性地膜",
+          "2024年通过下游三家头部包装客户的工艺验证",
+          "是公司营收的核心载体，2026—2028年预测销量与均价均以该产品口径统计"
+        ],
+        "定价逻辑": [
+          "2026年预计均价1.88万元/吨，随规模化与原材料自供比例提升逐年小幅上行",
+          "单位成本随产能利用率提升而摊薄，支撑毛利率改善"
+        ]
+      }
+    },
+    {
+      "entity_id": "E3",
+      "kind": "place",
+      "canonical_name": "青竹湖生物基材料产业园",
+      "short_name": "青竹湖园区",
+      "english_name": "Qingzhuhu Biobased Materials Industrial Park",
+      "legal_name": "",
+      "aliases": [
+        "青竹湖基地"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "园区要点": [
+          "公司注册地与生产基地所在地，提供蒸汽、污水处理等公用工程配套",
+          "园区规划分两期建设：一期设计产能6000吨/年，二期设计产能6000吨/年",
+          "一期产线对应投资21000万元，二期产线投资17000万元，合计38000万元总投资",
+          "一期计划于2026年投产，产能爬坡期内产能利用率按86.7%测算"
+        ]
+      }
+    },
+    {
+      "entity_id": "E4",
+      "kind": "person",
+      "canonical_name": "顾清让",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "顾董事长"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "人物小传": [
+          "禾杉生物基材料股份有限公司创始人兼董事长，高分子材料专业背景",
+          "曾在国内某大型石化企业从事可降解材料研发十余年（该企业名称不在本簇披露）",
+          "在融资计划书中负责战略愿景与募资用途陈述",
+          "在风险披露部分就技术路线替代风险作书面确认"
+        ]
+      }
+    },
+    {
+      "entity_id": "E5",
+      "kind": "person",
+      "canonical_name": "陆映秋",
+      "short_name": "",
+      "english_name": "",
+      "legal_name": "",
+      "aliases": [
+        "陆总监"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "人物小传": [
+          "禾杉生物基材料股份有限公司财务总监，注册会计师",
+          "主导编制2026—2028年财务预测模型与投资回收期测算",
+          "负责与沄和资本的财务尽调对接",
+          "对营收、净利率、研发投入占比等指标的可复算口径负责"
+        ]
+      }
+    },
+    {
+      "entity_id": "E6",
+      "kind": "company",
+      "canonical_name": "沄和资本",
+      "short_name": "",
+      "english_name": "Yunhe Capital",
+      "legal_name": "沄和资本管理有限公司",
+      "aliases": [
+        "领投方"
+      ],
+      "version": "n/a",
+      "attributes": {
+        "投资方要点": [
+          "本轮拟融资的领投机构，拟按投后估值75000万元认购20.0%股权",
+          "关注生物可降解材料赛道，已对HS-BF60完成技术尽调初稿",
+          "在融资备忘录中提出分两期出资的交割安排",
+          "联系邮箱 yunhe-capital.example"
+        ]
+      }
+    }
+  ],
+  "numeric_facts": [
+    {
+      "fact_id": "F1",
+      "subject": "青竹湖生物基材料产业园",
+      "predicate": "整体设计产能",
+      "value": 12000,
+      "unit": "吨/年",
+      "source_doc": "d7-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F2",
+      "subject": "青竹湖生物基材料产业园",
+      "predicate": "一期设计产能",
+      "value": 6000,
+      "unit": "吨/年",
+      "source_doc": "d7-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F3",
+      "subject": "青竹湖生物基材料产业园",
+      "predicate": "二期设计产能",
+      "value": 6000,
+      "unit": "吨/年",
+      "source_doc": "d7-046",
+      "derived_from": "(12000 - 6000)"
+    },
+    {
+      "fact_id": "F4",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "项目总投资",
+      "value": 38000,
+      "unit": "万元",
+      "source_doc": "d7-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F5",
+      "subject": "青竹湖生物基材料产业园",
+      "predicate": "一期产线投资",
+      "value": 21000,
+      "unit": "万元",
+      "source_doc": "d7-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F6",
+      "subject": "青竹湖生物基材料产业园",
+      "predicate": "二期产线投资",
+      "value": 17000,
+      "unit": "万元",
+      "source_doc": "d7-049",
+      "derived_from": "(38000 - 21000)"
+    },
+    {
+      "fact_id": "F7",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "本轮拟融资金额",
+      "value": 15000,
+      "unit": "万元",
+      "source_doc": "d7-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F8",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "本轮投前估值",
+      "value": 60000,
+      "unit": "万元",
+      "source_doc": "d7-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F9",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "本轮投后估值",
+      "value": 75000,
+      "unit": "万元",
+      "source_doc": "d7-046",
+      "derived_from": "(60000 + 15000)"
+    },
+    {
+      "fact_id": "F10",
+      "subject": "沄和资本",
+      "predicate": "本轮认购股权比例",
+      "value": 20.0,
+      "unit": "%",
+      "source_doc": "d7-046",
+      "derived_from": "(15000 / 75000) * 100 = 20.0%"
+    },
+    {
+      "fact_id": "F11",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2025年度基准营业收入",
+      "value": 4200,
+      "unit": "万元",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F12",
+      "subject": "HS-BF60 生物基薄膜材料",
+      "predicate": "2026年预计销量",
+      "value": 5200,
+      "unit": "吨",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F13",
+      "subject": "HS-BF60 生物基薄膜材料",
+      "predicate": "2026年预计销售均价",
+      "value": 1.88,
+      "unit": "万元/吨",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F14",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年预计营业收入",
+      "value": 9776,
+      "unit": "万元",
+      "source_doc": "d7-048",
+      "derived_from": "(5200 * 1.88) = 9776万元"
+    },
+    {
+      "fact_id": "F15",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年产能利用率",
+      "value": 86.7,
+      "unit": "%",
+      "source_doc": "d7-049",
+      "derived_from": "(5200 / 6000) * 100 = 86.7%"
+    },
+    {
+      "fact_id": "F16",
+      "subject": "HS-BF60 生物基薄膜材料",
+      "predicate": "2027年预计销量",
+      "value": 7800,
+      "unit": "吨",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F17",
+      "subject": "HS-BF60 生物基薄膜材料",
+      "predicate": "2027年预计销售均价",
+      "value": 2.04,
+      "unit": "万元/吨",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F18",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2027年预计营业收入",
+      "value": 15912,
+      "unit": "万元",
+      "source_doc": "d7-048",
+      "derived_from": "(7800 * 2.04) = 15912万元"
+    },
+    {
+      "fact_id": "F19",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2027年营收增长率",
+      "value": 62.8,
+      "unit": "%",
+      "source_doc": "d7-048",
+      "derived_from": "(15912 - 9776) / 9776 * 100 = 62.8%"
+    },
+    {
+      "fact_id": "F20",
+      "subject": "HS-BF60 生物基薄膜材料",
+      "predicate": "2028年预计销量",
+      "value": 10500,
+      "unit": "吨",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F21",
+      "subject": "HS-BF60 生物基薄膜材料",
+      "predicate": "2028年预计销售均价",
+      "value": 2.12,
+      "unit": "万元/吨",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F22",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2028年预计营业收入",
+      "value": 22260,
+      "unit": "万元",
+      "source_doc": "d7-048",
+      "derived_from": "(10500 * 2.12) = 22260万元"
+    },
+    {
+      "fact_id": "F23",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2028年营收增长率",
+      "value": 39.9,
+      "unit": "%",
+      "source_doc": "d7-048",
+      "derived_from": "(22260 - 15912) / 15912 * 100 = 39.9%"
+    },
+    {
+      "fact_id": "F24",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年预计毛利率",
+      "value": 34.5,
+      "unit": "%",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F25",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年预计单位销售成本",
+      "value": 1.23,
+      "unit": "万元/吨",
+      "source_doc": "d7-048",
+      "derived_from": "(1.88 * (1 - 34.5%)) = 1.23万元/吨"
+    },
+    {
+      "fact_id": "F26",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年预计净利润",
+      "value": 1150,
+      "unit": "万元",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F27",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年预计净利率",
+      "value": 11.8,
+      "unit": "%",
+      "source_doc": "d7-048",
+      "derived_from": "(1150 / 9776) * 100 = 11.8%"
+    },
+    {
+      "fact_id": "F28",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年研发投入",
+      "value": 636,
+      "unit": "万元",
+      "source_doc": "d7-048",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F29",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年研发投入占营收比例",
+      "value": 6.5,
+      "unit": "%",
+      "source_doc": "d7-048",
+      "derived_from": "(636 / 9776) * 100 = 6.5%"
+    },
+    {
+      "fact_id": "F30",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "项目投资回收期",
+      "value": 5.8,
+      "unit": "年",
+      "source_doc": "d7-048",
+      "derived_from": "按38000万元总投资的累计净现金流测算，第5.8年累计转正"
+    },
+    {
+      "fact_id": "F31",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "2026年预计合作客户数量",
+      "value": 37,
+      "unit": "家",
+      "source_doc": "d7-047",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F32",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "融资计划书出具日期",
+      "value": "2025-06-20",
+      "unit": "",
+      "source_doc": "d7-046",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F33",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "一期产线计划投产时间",
+      "value": "2026-03-01",
+      "unit": "",
+      "source_doc": "d7-049",
+      "derived_from": null
+    },
+    {
+      "fact_id": "F34",
+      "subject": "禾杉生物基材料股份有限公司",
+      "predicate": "公司成立日期",
+      "value": "2019-03-15",
+      "unit": "",
+      "source_doc": "d7-046",
+      "derived_from": null
+    }
+  ],
+  "version_changes": [],
+  "documents": [
+    {
+      "doc_id": "d7-046",
+      "format": "pdf",
+      "version": "2025",
+      "role": "business_plan"
+    },
+    {
+      "doc_id": "d7-047",
+      "format": "pdf",
+      "version": "2025",
+      "role": "market_analysis"
+    },
+    {
+      "doc_id": "d7-048",
+      "format": "pdf",
+      "version": "2025",
+      "role": "financial_forecast"
+    },
+    {
+      "doc_id": "d7-049",
+      "format": "pdf",
+      "version": "2025",
+      "role": "capacity_investment_plan"
+    },
+    {
+      "doc_id": "d7-050",
+      "format": "pdf",
+      "version": "2025",
+      "role": "risk_disclosure"
+    }
+  ]
+}
