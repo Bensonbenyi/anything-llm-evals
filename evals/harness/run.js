@@ -21,7 +21,8 @@ const { execFileSync } = require("child_process");
 const E = require("../evaluators");
 const { resolveRefusalWithJudge } = require("../evaluators/refusal-judge");
 const { SUCCESS_WEIGHTS, successScore, summarizeMetric, mean, percentile } = require("../evaluators/stats");
-const { loadQuestions, loadChunkMap, loadDatasetVersion, buildRobustnessGoldMap, ROOT } = require("./lib/dataset");
+const { loadQuestions, loadChunkMap, loadDatasetVersion, buildRobustnessGoldMap, ROOT, CORPUS_ID } = require("./lib/dataset");
+const { buildGoldRemap, remapQuestions, augmentChunkMapWithRemap } = require("./lib/goldmap");
 const {
   envValues,
   ping,
@@ -1065,7 +1066,7 @@ async function main() {
     questions = questions.filter((q) => wanted.has(q.id));
   }
   if (args.limit != null) questions = questions.slice(0, args.limit);
-  const questionsById = new Map(allQuestions.map((q) => [q.id, q]));
+  let questionsById = new Map(allQuestions.map((q) => [q.id, q]));
   const orderIds = questions.map((q) => q.id);
 
   // 仅重算聚合/报告/快照（复用已完成的 runs.jsonl 与 Phoenix 绑定，不重新调用被测系统/judge）
@@ -1138,6 +1139,28 @@ async function main() {
   const serverOk = await ping(args.baseUrl);
   if (!serverOk) throw new Error(`AnythingLLM 服务不可用: ${args.baseUrl}/api/ping`);
   const integrity = workspaceIntegrity(spec.workspaceSlug, chunkMap.size > 0 ? spec.expectedChunks : spec.expectedChunks);
+  // 阶段 06：冻结 gold_chunk_ids 记录的是原始灌库的 vectorId；重灌后 vectorId 会变化，
+  // 这里按“语料文档 + chunk 文本”把 gold id 重映射到当前 workspace，并同步扩展 chunk 文本索引。
+  let goldRemap = null;
+  const shouldRemap =
+    spec.corpusId === CORPUS_ID && !String(args.suite).includes("robustness") && !robustnessGoldMap;
+  if (shouldRemap) {
+    goldRemap = buildGoldRemap({
+      chunksPath: spec.chunksPath,
+      workspaceSlug: spec.workspaceSlug,
+      expectedChunks: spec.expectedChunks,
+    });
+    if (goldRemap.applied) {
+      const remappedAll = remapQuestions(allQuestions, goldRemap);
+      const remappedById = new Map(remappedAll.map((q) => [q.id, q]));
+      questions = questions.map((q) => remappedById.get(q.id));
+      questionsById = new Map(remappedAll.map((q) => [q.id, q]));
+      augmentChunkMapWithRemap(chunkMap, goldRemap);
+    }
+    console.log(
+      `[goldmap] applied=${goldRemap.applied} reason=${goldRemap.reason} mapped=${goldRemap.stats.mapped}/${goldRemap.stats.frozen_chunks}`
+    );
+  }
   const targetInfo = computeTarget({ variant: variantDef, integrity });
   const variantInfo = variantInfoForRecord(variantDef, targetInfo);
   const preflightReport = preflight({
@@ -1151,6 +1174,9 @@ async function main() {
     variantDef,
     targetInfo,
   });
+  preflightReport.gold_remap = goldRemap
+    ? { applied: goldRemap.applied, reason: goldRemap.reason, stats: goldRemap.stats }
+    : null;
   preflightReport.workspace.known_vector_ids = undefined;
   preflightReport.questions_in_run = questions.length;
   preflightReport.git = git;
@@ -1349,7 +1375,7 @@ async function main() {
         config: { ...integrity.config, ...preflightReport.workspace.config },
       };
       const det = computeDeterministic({ question: qForEval, res, trace, chunkMap, integrity: effectiveIntegrityForEval });
-      baseRecord.gold_chunk_ids_original = q.gold_chunk_ids || [];
+      baseRecord.gold_chunk_ids_original = q._frozen_gold_chunk_ids || q.gold_chunk_ids || [];
       baseRecord.gold_chunk_ids = resolvedGoldIds;
       Object.assign(baseRecord, det);
       baseRecord.retrieval_trace_available = Boolean(trace);
@@ -1491,6 +1517,9 @@ async function main() {
     git,
     hardware,
     preflight: preflightReport,
+    gold_remap: goldRemap
+      ? { applied: goldRemap.applied, reason: goldRemap.reason, stats: goldRemap.stats }
+      : null,
     warmup: warmups,
     server_rss_mb: { after_warmup: rssAfterWarmupMb, after_run: rssAfterRunMb },
     judge: args.judge

@@ -12,6 +12,30 @@ const ROBUSTNESS_CHUNKS = path.join(ROOT, "evals/datasets", ROBUSTNESS_CORPUS_ID
 const FORMAL_CHUNKS = path.join(ROOT, "evals/datasets", CORPUS_ID, "chunks.jsonl");
 
 const SUITES = {
+  // 阶段 06 门禁套件（与 evals/baselines/baseline-{quick,full}.json 对齐）
+  quick: {
+    files: [path.join(FORMAL_DIR, "regression-smoke.jsonl")],
+    phoenixDataset: "formal-v3-regression-smoke",
+    workspaceSlug: "rag-eval-corpus-full-v2",
+    corpusId: CORPUS_ID,
+    chunksPath: FORMAL_CHUNKS,
+    expectedChunks: 5378,
+    split: "quick",
+    gateSuite: "quick",
+  },
+  full: {
+    files: [
+      path.join(FORMAL_DIR, "hidden.jsonl"),
+      path.join(FORMAL_DIR, "regression-full.jsonl"),
+    ],
+    phoenixDataset: "formal-v3-full",
+    workspaceSlug: "rag-eval-corpus-full-v2",
+    corpusId: CORPUS_ID,
+    chunksPath: FORMAL_CHUNKS,
+    expectedChunks: 5378,
+    split: "full",
+    gateSuite: "full",
+  },
   "formal-v3-dev": {
     file: path.join(FORMAL_DIR, "dev.jsonl"),
     phoenixDataset: "formal-v3-dev",
@@ -84,7 +108,18 @@ function loadQuestions(suiteName) {
   if (!spec) {
     throw new Error(`未知 suite: ${suiteName}（可选: ${Object.keys(SUITES).join(", ")}）`);
   }
-  return { spec, questions: readJsonl(spec.file) };
+  const files = Array.isArray(spec.files) ? spec.files : [spec.file];
+  const seen = new Set();
+  const questions = [];
+  for (const file of files) {
+    for (const q of readJsonl(file)) {
+      const id = q.id || q.question_id;
+      if (id && seen.has(id)) throw new Error(`suite ${suiteName} 题号重复: ${id}`);
+      if (id) seen.add(id);
+      questions.push(q);
+    }
+  }
+  return { spec, questions };
 }
 
 function stripDocumentMetadata(text) {

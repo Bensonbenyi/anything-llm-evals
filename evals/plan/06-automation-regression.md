@@ -31,15 +31,35 @@
    - 发版 `full`：**写回 Experiment**（需持久化 Phoenix，供发版前查看与留档）。
 5. **数据规模**：`quick` = regression-smoke 20 题（不跑 200 题）；`full` = 160 题；200 题基线作为冻结参照，其逐题记录按题号切片得到 quick/full 基线（smoke 20 题在基线中全为 ok）。
 
+### 2026-12-19 补充决策（PR quick 云端 + full 本地发布）
+
+> 与上文冲突处，以本节为准。
+
+6. **语料入库**：改为冻结语料/数据集直接提交进 git（调整 `.gitignore`）：`evals/corpus-full/` 的 sources/files/ledgers/knowledge/manifest/source-sha256，`evals/corpus-robustness/`，`evals/datasets/`（corpus-full-v2 与 corpus-robustness 的 chunks/题集/指纹）。仅 `evals/artifacts/` 等临时产物继续忽略。CI 不再需要外部数据源。
+7. **全量灌库 + 缓存复用**：quick 与 full 都使用 corpus-full-v2 全量 400 篇（5378 chunk）。CI 用 GitHub Actions cache 缓存灌好的 workspace 状态（`server/storage/{lancedb,anythingllm.db,documents,vector-cache}`）和本地模型（`server/storage/models`）；缓存 key 绑定语料指纹 + 分块/embedding 参数 + 灌库相关被测代码（TextSplitter / EmbeddingEngines / files / vectorDbProviders / collector 解析），不绑定 `evals/` harness。种子 workflow 在 main 分支灌库并保存缓存，PR quick 只还原缓存；未命中时自动灌库兜底。
+8. **vectorId 重映射**：灌库每次生成新的随机 `vectorId`，冻结题集的 `gold_chunk_ids` 与之解耦。harness 新增通用重映射：按语料文档 + chunk 文本把冻结 chunk id 映射到当前 workspace 的真实 vectorId，同时扩展 chunk 文本索引供检索/上下文/judge 使用；若分块结果与冻结 `chunks.jsonl` 不一致（如 TextSplitter 改动）则明确报错提示需重建数据集/基线。
+9. **full 全量回归改在本地执行，不再跑云端 full**：
+   - 云端 CI 只保留 **PR quick 门禁**（`.github/workflows/rag-eval.yaml`，确定性指标硬门槛，judge 关闭，临时 Phoenix 仅采 trace、不回写 Experiment，报告作为 artifact 并自动评论 PR）+ 种子缓存 workflow（`.github/workflows/seed-eval-workspace.yaml`）；
+   - 新增本地发布流程 `evals/harness/release.js`：校验工作区干净且绑定发布 commit → 本地跑 full（hidden 40 + regression-full 120，全量 judge）→ 跑 gate → 通过后把报告/门禁结论写入 `evals/reports/releases/<version>/` 留档（趋势按发版记录，不设云端 full、不做 nightly）；
+   - 不再需要云端持久 Phoenix；本地直接用已有持久 Phoenix 采 trace/可选回写 Experiment。
+10. **性能类指标只记录 WARN**：full 门禁里时延（TTFT P95 / E2E P95 等）与 token/成本类指标只输出 WARN，不参与 FAIL；确定性/语义/拒答指标按容差 + 配对显著性双判据判定。
+11. **Judge 模型不更换**：继续使用 `glm-4-flash`（`judge-rag.v1` / `rag-semantic-v1`），基线无需重判。
+12. **清理上游遗留 workflow**：删除 `sponsors.yaml`、`build-and-push-image.yaml`、`build-and-push-image-semver.yaml`、`build-qa-tag.yaml`、`cleanup-qa-tag.yaml`；保留 `run-tests.yaml`、`lint.yaml`、`check-package-versions.yaml`、`check-translations.yaml`。
+
 ### 已完成的前置准备（2026-12-19）
 
 - **refusal-v2 已实现并离线重算**：`evals/evaluators/refusal.js` 按句判断回答主体，规则拿不准时由 `evals/evaluators/refusal-judge.js` + `prompts/refusal-judge.v1.md` 兜底；`evals/harness/recalc-refusal.js` 对基线 200、鲁棒性 40、repro-smoke 与阶段 05 全部 runs 离线重算（旧结果保留在记录 `refusal_v1` 字段）；基线/阶段 05 报告已重生成。记录见 [refusal-v2-recompute.md](../reports/refusal-v2-recompute.md)、`evals/artifacts/refusal-v2-recalc-summary.json`。基线 `snapshot_id` 更新为 `baseline-20261218-refusal-v2`（过度拒答率 0.3552→0.2787，pending=0）。
 - **quick / full 基线切片已生成**：`evals/harness/build-suite-baselines.js` 从 200 题基线切片，产出 [baseline-quick.json](../baselines/baseline-quick.json)（regression-smoke 20 题，全部 ok）与 [baseline-full.json](../baselines/baseline-full.json)（hidden 40 + regression-full 120 = 160 题，159 ok + 1 error）；已验证 `quick ⊂ full ⊂ formal-200`。
 
-### 待确认项
+### 待确认项（2026-12-19 已全部拍板，见上节补充决策）
 
-- **quick 语料灌库方式**：不建议只灌 20 题涉及的金标文档（16 篇 / 225 chunk，仅占 4.2%，会去掉干扰项、令检索指标失真）；优先“全量 corpus 预构建 workspace 并缓存/复用”，或退而求其次做保留干扰项的代表性子集（需新建 corpus/基线）。待实测缓存方案后拍板。
-- **judge 模型是否更换**：如需更换，先在本地用 `calibrate.js` + 20 题金标比较候选 judge 的 κ / Spearman / MAE / JSON 合法率 / 稳定性 / 成本，选定后须升 judge 版本并用新 judge 重判基线已存回答、重建基线快照，不能静默替换。另：`refusal-judge.v1` 兜底 prompt 尚未做校准集评估（待本项一并处理；存量 579 条记录未触发该兜底）。
+- ~~**quick 语料灌库方式**~~ → 已定：全量 400 篇灌库 + workspace 缓存复用。
+- ~~**judge 模型是否更换**~~ → 已定：不更换，继续 `glm-4-flash`。遗留小项：`refusal-judge.v1` 兜底 prompt 尚未做校准集评估（存量 579 条记录未触发该兜底，优先级低，后续单独处理）。
+
+### 实施进展（2026-12-19）
+
+- 已落地：T1 单测 `server/__tests__/evals/`；quick/full suite；`gate.js` + 逐题基线 `per-question-{quick,full}.json`；gold chunk 重映射 `lib/goldmap.js`；`bootstrap-workspace.js`（全量灌库+幂等）；本地发版流程 `release.js`；CI workflow `rag-eval.yaml`（PR quick）与 `seed-eval-workspace.yaml`（缓存种子）；语料/数据集入库；旧 workflow 清理。
+- 待本地环境复验（依赖本地已启动 AnythingLLM + Phoenix + `server/.env.development` API key，当前工作区未配置）：① 人为制造退化跑 quick+gate 确认 FAIL、恢复后 PASS 并留存两次记录；② 首次本地 `release.js --version <v>` 全量回归并生成 `evals/reports/releases/<v>/` 留档；③ GitHub Actions 首次运行种子 workflow 与 PR quick 门禁（需配置仓库 secret `GENERIC_OPEN_AI_API_KEY`）。
 
 ## 任务指令
 

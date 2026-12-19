@@ -13,9 +13,14 @@
 | `build-calibration-bundle.js` | 生成紧凑校准审核材料包（题干/预期/key_facts/gold 证据/回答）供代理审核标注 |
 | `recalc-refusal.js` | refusal-v2 离线重算：读取已存 `runs.jsonl` 重算拒答判定与三指标，同步不可答题 `success` 与 aggregate/results，旧结果保留在 `refusal_v1` |
 | `build-suite-baselines.js` | 从冻结 200 题基线按题号切片生成 `baseline-quick.json`（smoke 20 题）与 `baseline-full.json`（hidden 40 + regression-full 120 = 160 题） |
+| `build-per-question-baselines.js` | 从基线 runs.jsonl 抽取逐题指标生成 `per-question-quick.json` / `per-question-full.json`，供 gate 配对显著性检验 |
+| `lib/goldmap.js` | workspace vectorId 重映射：重灌后按语料文档+chunk 文本把冻结 gold_chunk_ids 映射到当前 vectorId，并扩展 chunk 文本索引 |
+| `gate.js` | 质量门禁：容差 ε + 配对 bootstrap 显著性双判据；quick 只把确定性指标作硬门槛，full 含语义/拒答；性能/token 仅 WARN；硬错误零容忍（相对基线新增）；小样本切片仅 WARN |
+| `bootstrap-workspace.js` | 幂等准备评测 workspace：创建 workspace/API key、基线配置、通过真实上传链路全量灌入 corpus-full-v2 400 篇（5378 chunk） |
+| `release.js` | 本地发版全量回归流程：检查 git 干净 → 跑 full → 跑 gate → PASS 后留档到 `evals/reports/releases/<version>/` 并更新趋势索引 |
 | `lib/anythingllm.js` | AnythingLLM SSE 调用、SQLite workspace 完整性/历史清空/T6 history 预置 |
 | `lib/phoenix.js` | Phoenix REST：Dataset/Example、Experiment、Run、Evaluation、trace/span 回查 |
-| `lib/dataset.js` | 套件定义（formal-v3-dev/regression-full/regression-smoke/hidden/formal-200/robustness）、chunk 映射 |
+| `lib/dataset.js` | 套件定义（`quick` = regression-smoke 20；`full` = hidden 40 + regression-full 120；formal-v3-* 分集；robustness）、chunk 映射 |
 | `lib/aggregate.js` | 整体/切片聚合、失败样例分类、误差与错误分开统计 |
 
 ## 运行前置
@@ -66,6 +71,18 @@ node evals/harness/run.js --suite <suite> --variant concise-prompt \
   --judge-model glm-4-flash --judge-concurrency 8 --warmup 2 \
   --experiment-name concise-prompt__<suite>__<run-id>
 
+# 阶段 06：本地门禁（quick 示例；full 用 baseline-full / per-question-full）
+node evals/harness/run.js --suite quick --variant baseline --run-id local-quick \
+  --out-dir evals/artifacts/ci/quick --base-url http://localhost:3002 --no-judge --skip-phoenix-sync
+node evals/harness/gate.js --suite quick \
+  --baseline evals/baselines/baseline-quick.json \
+  --per-question-baseline evals/baselines/per-question-quick.json \
+  --current evals/artifacts/ci/quick/results.json \
+  --out evals/artifacts/ci/quick/gate.json --markdown evals/artifacts/ci/quick/gate.md
+
+# 阶段 06：本地发版前全量回归（工作区必须干净；gate PASS 后写入 evals/reports/releases/<version>/）
+node evals/harness/release.js --version v0.2.0
+
 # 与 baseline 同题配对对比（variant 结果生成后执行）
 node evals/harness/compare-variants.js \
   --baseline evals/artifacts/p4/p4-baseline-200/runs.jsonl \
@@ -85,3 +102,10 @@ node evals/harness/compare-variants.js \
 - **报告产物**：`runs.jsonl`（逐题完整记录）、`results.json`、`aggregate.json`、`failure-samples.json`、`preflight-report.json`、`phoenix-sync.json`、`run-manifest.json`、`report.md`（或 `--report-out` 指定位置）。
 - **基线快照**：`--snapshot-out evals/baselines/baseline.json`，绑定 corpus 指纹、dataset/qset 版本、配置、模型/embedding/reranker 标识、git commit、硬件、评分器/judge 版本、Phoenix experiment id、整体指标 + CI + 切片。
 - **样本量提示**：切片 `n < 30` 自动标注“样本量不足30，仅供参考”。
+
+## 阶段 06 CI 口径（2026-12-19）
+
+- 云端只跑 PR quick 门禁（`.github/workflows/rag-eval.yaml`）：20 题、judge 关闭、确定性指标硬门槛、临时 Phoenix 只采 trace、不写回 Experiment；报告上传 artifact 并自动评论 PR。
+- workspace 灌库状态与本地模型走 GitHub Actions 缓存：`.github/workflows/seed-eval-workspace.yaml` 在 main 分支灌库并保存缓存；cache key 绑定语料文件 + TextSplitter/EmbeddingEngines/files/vectorDbProviders/lance/collector 解析相关代码，不绑定 `evals/` harness。
+- full 全量回归不在云端跑：发版前本地执行 `release.js`，依赖本地 AnythingLLM（env 见上）+ 本地 Phoenix（trace API 6006）。
+- 重灌后 vectorId 变化由 `lib/goldmap.js` 自动重映射；若分块结果与冻结 chunks.jsonl 不一致（如 TextSplitter/embedding 改动），会明确报错要求重建数据集/基线。

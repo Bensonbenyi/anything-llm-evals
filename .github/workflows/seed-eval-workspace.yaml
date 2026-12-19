@@ -1,0 +1,154 @@
+name: Seed eval workspace cache
+
+# 阶段 06：在 main 分支把 corpus-full-v2（400 篇 / 5378 chunk）灌入评测 workspace 并保存 Actions 缓存。
+# PR quick 门禁只还原缓存（缓存未命中时会在 PR 任务里自动灌库兜底）。
+# 缓存 key 绑定：语料文件 + 分块/embedding 相关被测代码；不绑定 evals harness 脚本。
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "evals/corpus-full/files/**"
+      - "evals/corpus-full/manifest.json"
+      - "evals/corpus-full/source-sha256.json"
+      - "evals/datasets/corpus-full-v2-0dea63bde9bc/**"
+      - "evals/harness/bootstrap-workspace.js"
+      - "evals/corpus-full/tools/ingest_corpus.mjs"
+      - "server/utils/TextSplitter/**"
+      - "server/utils/EmbeddingEngines/**"
+      - "server/utils/files/**"
+      - "server/utils/vectorDbProviders/lance/**"
+      - "collector/processSingleFile/**"
+      - "collector/utils/files/**"
+      - "collector/utils/tokenizer/**"
+      - ".github/workflows/seed-eval-workspace.yaml"
+
+concurrency:
+  group: seed-eval-workspace-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Cache server dependencies
+        id: cache-server
+        uses: actions/cache@v4
+        with:
+          path: server/node_modules
+          key: ${{ runner.os }}-yarn-server-${{ hashFiles('server/yarn.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-yarn-server-
+
+      - name: Cache collector dependencies
+        id: cache-collector
+        uses: actions/cache@v4
+        with:
+          path: collector/node_modules
+          key: ${{ runner.os }}-yarn-collector-${{ hashFiles('collector/yarn.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-yarn-collector-
+
+      - name: Install server dependencies
+        if: steps.cache-server.outputs.cache-hit != 'true'
+        run: cd server && yarn install --frozen-lockfile
+
+      - name: Install collector dependencies
+        if: steps.cache-collector.outputs.cache-hit != 'true'
+        run: cd collector && yarn install --frozen-lockfile
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: "true"
+          SHARP_IGNORE_GLOBAL_LIBVIPS: "true"
+
+      - name: Setup env and Prisma
+        run: yarn setup:envs && yarn prisma:setup
+
+      - name: Restore workspace cache
+        id: ws-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            server/storage/lancedb
+            server/storage/anythingllm.db
+            server/storage/documents
+            server/storage/vector-cache
+          key: eval-workspace-v1-${{ hashFiles('evals/corpus-full/manifest.json', 'evals/corpus-full/source-sha256.json', 'evals/datasets/corpus-full-v2-0dea63bde9bc/chunks.jsonl', 'server/utils/TextSplitter/**', 'server/utils/EmbeddingEngines/**', 'server/utils/files/**', 'server/utils/vectorDbProviders/lance/**', 'collector/processSingleFile/**', 'collector/utils/files/**', 'collector/utils/tokenizer/**') }}
+
+      - name: Restore local models cache
+        id: models-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: server/storage/models
+          key: eval-models-v1-bge-small-zh-ms-marco
+
+      - name: Configure local env
+        if: steps.ws-cache.outputs.cache-hit != 'true'
+        env:
+          GENERIC_OPEN_AI_API_KEY: ${{ secrets.GENERIC_OPEN_AI_API_KEY }}
+        run: |
+          {
+            echo "LLM_PROVIDER='generic-openai'"
+            echo "GENERIC_OPEN_AI_BASE_PATH='https://open.bigmodel.cn/api/paas/v4'"
+            echo "GENERIC_OPEN_AI_MODEL_PREF='glm-5.3-flash'"
+            echo "GENERIC_OPEN_AI_MAX_TOKENS=8192"
+            echo "GENERIC_OPEN_AI_API_KEY='${GENERIC_OPEN_AI_API_KEY:-dummy-for-ingest}'"
+            echo "EMBEDDING_ENGINE='native'"
+            echo "EMBEDDING_MODEL_PREF='Xenova/bge-small-zh-v1.5'"
+            echo "VECTOR_DB='lancedb'"
+            echo "DISABLE_TELEMETRY='true'"
+            echo "SERVER_PORT=3002"
+          } >> server/.env.development
+
+      - name: Start collector and server
+        if: steps.ws-cache.outputs.cache-hit != 'true'
+        run: |
+          (cd collector && NODE_ENV=development nohup node index.js > ../collector.log 2>&1 &)
+          (cd server && NODE_ENV=development SERVER_PORT=3002 nohup node index.js > ../server.log 2>&1 &)
+          for i in $(seq 1 60); do
+            if curl -sf http://127.0.0.1:3002/api/ping | grep -q '"online":true'; then echo "server ready"; break; fi
+            sleep 2
+          done
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:8888/accepts >/dev/null; then echo "collector ready"; break; fi
+            sleep 1
+          done
+          curl -sf http://127.0.0.1:3002/api/ping | grep -q '"online":true' || { tail -100 server.log; tail -50 collector.log; exit 1; }
+
+      - name: Ingest corpus into workspace
+        if: steps.ws-cache.outputs.cache-hit != 'true'
+        run: node evals/harness/bootstrap-workspace.js --base-url http://localhost:3002 --workspace rag-eval-corpus-full-v2
+
+      - name: Stop server and checkpoint SQLite
+        if: steps.ws-cache.outputs.cache-hit != 'true'
+        run: |
+          pkill -f "node index.js" || true
+          sleep 2
+          node -e "const {DatabaseSync}=require('node:sqlite');const db=new DatabaseSync('server/storage/anythingllm.db');db.exec('PRAGMA wal_checkpoint(TRUNCATE)');db.close();"
+
+      - name: Save workspace cache
+        if: steps.ws-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            server/storage/lancedb
+            server/storage/anythingllm.db
+            server/storage/documents
+            server/storage/vector-cache
+          key: eval-workspace-v1-${{ hashFiles('evals/corpus-full/manifest.json', 'evals/corpus-full/source-sha256.json', 'evals/datasets/corpus-full-v2-0dea63bde9bc/chunks.jsonl', 'server/utils/TextSplitter/**', 'server/utils/EmbeddingEngines/**', 'server/utils/files/**', 'server/utils/vectorDbProviders/lance/**', 'collector/processSingleFile/**', 'collector/utils/files/**', 'collector/utils/tokenizer/**') }}
+
+      - name: Save local models cache
+        if: steps.ws-cache.outputs.cache-hit != 'true' && steps.models-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: server/storage/models
+          key: eval-models-v1-bge-small-zh-ms-marco

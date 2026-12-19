@@ -1,7 +1,7 @@
 # AnythingLLM RAG 评测资产索引
 
 > 评测对象：AnythingLLM RAG 检索 / 生成 / 拒答 / 版本链路 ｜ 平台：Arize Phoenix + OpenTelemetry（OpenInference）
-> 当前状态（2026-12-19）：阶段 03（corpus-full-v2 400 篇 + formal-v3.0 200 正式题 + 40 鲁棒性题）、阶段 04（评分器全集、judge 校准、harness、基线快照与 Phoenix Experiment）与阶段 05（四个样板对比实验：rerank on/off、topN 扫描、代码优化 E1、提示词优化 concise-prompt）已完成。阶段 06 前置准备已完成：拒答评分器升级 `refusal-v2` 并离线重算基线/阶段 05（[refusal-v2-recompute.md](reports/refusal-v2-recompute.md)，基线 snapshot `baseline-20261218-refusal-v2`），quick/full 门禁基线切片 [baseline-quick.json](baselines/baseline-quick.json)（smoke 20 题）与 [baseline-full.json](baselines/baseline-full.json)（hidden+regression-full 160 题）已生成。基线快照 `evals/baselines/baseline.json`；阶段 05 总览 `evals/reports/p5-summary.md`；Phoenix 评测页 http://localhost:6006/datasets/RGF0YXNldDo3/experiments/RXhwZXJpbWVudDox 。
+> 当前状态（2026-12-19）：阶段 03/04/05 已完成；阶段 06 已实现：T1 评分器/埋点契约单测（`server/__tests__/evals/`）、`quick`/`full` 门禁套件、gold chunk 重映射（`evals/harness/lib/goldmap.js`）、`gate.js`（容差+配对显著性双判据，性能类仅 WARN）、`bootstrap-workspace.js`（全量 400 篇灌库 + 缓存复用）、本地发版全量回归 `release.js`、云端 PR quick 门禁 workflow `.github/workflows/rag-eval.yaml` 与缓存种子 `.github/workflows/seed-eval-workspace.yaml`。冻结语料/数据集已提交进仓库；quick/full 门禁基线 [baseline-quick.json](baselines/baseline-quick.json)/[baseline-full.json](baselines/baseline-full.json) 与逐题基线 `per-question-*.json` 已生成。
 
 ## 核心文档
 
@@ -26,18 +26,18 @@ evals/
 ├── README.md / ENVIRONMENT.md / package.json
 ├── plan/                     # 分阶段实施计划（00–07）
 ├── schema/                   # schema-v3.md + validate_questions_v3.py + samples/v3/（含 fixture-corpus）
-├── corpus-full/              # 逻辑与规则（语料数据本地生成、gitignore）
+├── corpus-full/              # 语料逻辑与规则 + 冻结语料源/成品/账本/知识卡（已入库）
 │   ├── planning/             # corpus-generation-rules.md、difficulty-rubric.md
 │   ├── prompts/              # 语料生成/审计 prompt + V3 知识卡/出题/judge prompt
 │   ├── tools/                # 生成/校验/渲染/灌库/知识卡/出题/judge/实测/分析/导入/冻结工具
 │   ├── reports/              # 历史 pilot 经验报告（旧数据已删除，仅作经验记录）
 │   └── ledgers/ sources/ files/ knowledge/ manifest.json source-sha256.json   # 语料 v2 重建后本地数据（❌ git）
-├── datasets/                 # 本地数据集（❌ gitignore；语料 v2 重建后重新生成）
+├── datasets/                 # 冻结数据集：chunks / qset / 指纹（已入库）
 ├── evaluators/               # 阶段 04 评分器：确定性 + LLM-judge（prompt/版本/校准）
 ├── harness/                  # 阶段 04 执行器：run.js / calibrate.js / lib
 ├── baselines/                # 基线快照 baseline.json（阶段 04，入库）
 ├── reports/                  # 阶段 04 基线报告与 judge 校准记录（入库）
-└── artifacts/                # 本地实验产物（❌ gitignore）
+└── artifacts/                # 本地实验产物/灌库日志（❌ gitignore，不入库）
 ```
 
 ## 当前口径要点
@@ -46,7 +46,8 @@ evals/
 - **正式题量**：200 正式题（8 领域 × 25；T1 32/T2 28/T3 40/T4 22/T5 20/T6 18/T7 16/T8 14/T9 10）+ 40 鲁棒性题 = 240；出题文档池 80 篇（8×10）；分集 Dev 40 / Regression-full 120 / Hidden 40（smoke 约 20）。
 - **V3 证据口径**：无 `claim.quote` / `evidence_quotes`；证据以 chunk 原文为准；`key_facts` 结构化并与 `expected_answer` 双向一致；judge-answer v2 拆分 gold evidence 与 retrieved context。
 - **旧资产已清理**：corpus-small/168 题/420 题/1,000 题旧计划、qset-v1/v2、Schema v1/v2、旧语料/旧数据/旧 artifacts/旧 workspace 均已删除。
-- **数据不进 git**：语料源/成品/ledger/manifest/知识卡/数据集/artifacts 本地保留并 gitignore；仓库只提交规则、prompt、脚本、计划与 report/schema。
+- **语料/数据集入库（2026-12-19 调整）**：冻结语料源/成品/ledger/manifest/知识卡/数据集提交进 git，供云端 PR quick 与本地 full 直接复用；仅 `evals/artifacts/` 等临时产物继续 gitignore。
+- **阶段 06 自动化口径**：云端 CI 只跑 PR quick 门禁（regression-smoke 20 题，确定性指标硬门槛，judge 关闭，临时 Phoenix 仅采 trace，不写回 Experiment）；full 全量回归（hidden 40 + regression-full 120）在本地发版前用 `node evals/harness/release.js --version <v>` 执行并留档到 `evals/reports/releases/`；workspace 灌库走 Actions 缓存复用（种子 workflow 在 main 上灌库保存缓存，缓存 key 绑定语料+分块/embedding 相关代码）。
 
 ## 复现入口
 
@@ -73,4 +74,22 @@ node evals/harness/run.js --suite formal-v3-formal-200 --variant baseline \
   --run-id p4-baseline-200-20261218 --out-dir evals/artifacts/p4/p4-baseline-200 \
   --reaggregate --snapshot-out evals/baselines/baseline.json \
   --report-out evals/reports/baseline-formal-200.md
+
+# 阶段 06：评分器/埋点契约单测（随 yarn test）
+yarn test server/__tests__/evals
+
+# 阶段 06：本地起 AnythingLLM + Phoenix 后，首次灌库（幂等；CI 缓存未命中时自动执行）
+node evals/harness/bootstrap-workspace.js --base-url http://localhost:3002
+
+# 阶段 06：PR quick 等价命令（确定性指标硬门槛，judge 关闭）
+node evals/harness/run.js --suite quick --variant baseline --run-id local-quick \
+  --out-dir evals/artifacts/ci/quick --base-url http://localhost:3002 --no-judge --skip-phoenix-sync
+node evals/harness/gate.js --suite quick \
+  --baseline evals/baselines/baseline-quick.json \
+  --per-question-baseline evals/baselines/per-question-quick.json \
+  --current evals/artifacts/ci/quick/results.json \
+  --out evals/artifacts/ci/quick/gate.json --markdown evals/artifacts/ci/quick/gate.md
+
+# 阶段 06：本地发版前全量回归（工作区必须干净；通过后留档到 evals/reports/releases/<version>/）
+node evals/harness/release.js --version v0.2.0
 ```
