@@ -84,18 +84,38 @@ jobs:
         env:
           GENERIC_OPEN_AI_API_KEY: ${{ secrets.GENERIC_OPEN_AI_API_KEY }}
         run: |
+          # 清洗 secret：去掉换行/空白/首尾引号，避免写入非法 HTTP header 值
+          SAFE_KEY="$(KEY="$GENERIC_OPEN_AI_API_KEY" python3 - <<'PY'
+          import os, re
+          s = re.sub(r"\s+", "", os.environ.get("KEY", ""))
+          if len(s) >= 2 and s[0] == s[-1] and s[0] in "\"'":
+              s = s[1:-1]
+          print(s, end="")
+          PY
+          )"
+          if [ -z "$SAFE_KEY" ]; then SAFE_KEY="dummy-for-ingest"; fi
           {
             echo "LLM_PROVIDER='generic-openai'"
             echo "GENERIC_OPEN_AI_BASE_PATH='https://open.bigmodel.cn/api/paas/v4'"
             echo "GENERIC_OPEN_AI_MODEL_PREF='glm-5.3-flash'"
             echo "GENERIC_OPEN_AI_MAX_TOKENS=8192"
-            echo "GENERIC_OPEN_AI_API_KEY='${GENERIC_OPEN_AI_API_KEY}'"
+            echo "GENERIC_OPEN_AI_API_KEY='${SAFE_KEY}'"
             echo "EMBEDDING_ENGINE='native'"
             echo "EMBEDDING_MODEL_PREF='Xenova/bge-small-zh-v1.5'"
             echo "VECTOR_DB='lancedb'"
             echo "DISABLE_TELEMETRY='true'"
             echo "SERVER_PORT=3002"
           } >> server/.env.development
+
+      - name: Validate API key format
+        run: |
+          node -e '
+            const { envValues } = require("./evals/harness/lib/anythingllm");
+            const k = envValues().GENERIC_OPEN_AI_API_KEY || "";
+            const bad = [...k].filter((c) => c.charCodeAt(0) < 33 || c.charCodeAt(0) > 126).length;
+            console.log("api key length=" + k.length + " invalid_chars=" + bad);
+            if (!k || bad > 0) { console.error("GENERIC_OPEN_AI_API_KEY 格式异常，请检查仓库 secret"); process.exit(1); }
+          '
 
       - name: Restore local models cache
         uses: actions/cache/restore@v4
