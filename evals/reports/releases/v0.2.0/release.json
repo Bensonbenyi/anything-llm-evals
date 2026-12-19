@@ -1,0 +1,50 @@
+{
+  "version": "v0.2.0",
+  "released_at": "2026-12-19T15:06:15.246Z",
+  "commit": "036a68aafdf50fa1ec4b6344bce74160df07f460",
+  "branch": "main",
+  "run_id": "release-v0.2.0-8397739",
+  "suite": "full",
+  "gate_pass": true,
+  "baseline_snapshot_id": "baseline-20261218-refusal-v2-full",
+  "failed_count": 0,
+  "warning_count": 17,
+  "question_count": 160,
+  "ok_count": 160,
+  "error_count": 0,
+  "judge_error_count": 0,
+  "metrics": {
+    "success_rate": 0.675,
+    "correctness": 0.6674999999999999,
+    "faithfulness": 0.7415624999999999,
+    "answer_relevance": 0.694375,
+    "context_recall": 0.6737268518518519,
+    "retrieval_recall_at_k": 0.2820601851851851,
+    "retrieval_ndcg_at_k": 0.25045136023447145
+  },
+  "refusal": {
+    "refusal_accuracy": 0.9375,
+    "false_answer_rate": 0.0625,
+    "over_refusal_rate": 0.3402777777777778
+  },
+  "phoenix": {
+    "project": "anythingllm-rag-eval",
+    "dataset_name": "formal-v3-full",
+    "dataset_id": "RGF0YXNldDo4",
+    "experiment_id": "RXhwZXJpbWVudDoxMQ==",
+    "experiment_name": "baseline__formal-v3-full__release-v0.2.0-8397739",
+    "sample_ids_synced": 160,
+    "created_evaluations": 4160,
+    "failed_evaluations": 0,
+    "ui_urls": [
+      "http://localhost:6006/datasets/RGF0YXNldDo4/experiments/RXhwZXJpbWVudDoxMQ==",
+      "http://localhost:6006/experiments/RXhwZXJpbWVudDoxMQ==",
+      "http://localhost:6006/datasets/RGF0YXNldDo4"
+    ]
+  },
+  "notes": "首次全量发版回归：RAG 生成在 8397739d4 执行；judge 长输出截断重试修复（036a68aaf）后补评 1 题 v3-t5-d2-0004；160/160 ok，judge_error=0，gate PASS（17 条小样本/性能 WARN）；结果已写回 Phoenix Experiment。",
+  "artifacts": {
+    "archive": "evals/reports/releases/v0.2.0",
+    "run_dir": "evals/artifacts/releases/v0.2.0"
+  }
+}

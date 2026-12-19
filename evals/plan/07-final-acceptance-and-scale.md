@@ -42,11 +42,19 @@
 
 ## 完成标准（DoD）
 
-- [ ] 六条总验收标准全部有证据支撑，无"口头达标"。
-- [ ] 交付物清单清点完毕，无缺项；局限与合规声明已写入最终文档。
-- [ ] （可选）第三人按 SOP 成功复现一次历史实验。
+- [x] 六条总验收标准全部有证据支撑，无"口头达标"（逐条证据见 [reports/final-acceptance.md](../reports/final-acceptance.md)）。
+- [x] 交付物清单清点完毕，无缺项；局限与合规声明已写入最终文档（见 [reports/final-acceptance.md](../reports/final-acceptance.md) §2–§4）。
+- [ ] （可选）第三人按 SOP 成功复现一次历史实验（当前由项目作者按文档在干净 commit 上完成 quick/full 实测；独立第三方复现待后续邀请验证）。
 
 ## 防坑提示
 
 - 总验收最常见的失败点是"数字追溯链断裂"：报告里的提升幅度找不到对应 Experiment——发现即回补记录，不许含糊带过。
 - 规模化不是目标本身：若扩展语料上结论与 corpus-full 不一致，应如实报告差异并分析原因，而不是只保留好看的数字。
+
+---
+
+## 实施状态与验收记录（2026-12-19）
+
+- **总验收记录**：[reports/final-acceptance.md](../reports/final-acceptance.md)（六条总验收标准逐项证据 + 第 9.2 节交付物清单清点 + 诚实声明 + 合规底线确认）。
+- **首次本地发版全量回归 v0.2.0**：160 题（Hidden 40 + Regression-full 120），ok 160 / error 0 / judge_error 0，门禁 **PASS**（0 FAIL / 17 WARN）；结果写回 Phoenix Experiment `baseline__formal-v3-full__release-v0.2.0-8397739`（dataset `RGF0YXNldDo4` / experiment `RXhwZXJpbWVudDoxMQ==`，160 runs / 4,160 evaluations）；留档 [reports/releases/v0.2.0/](../reports/releases/v0.2.0/) 与趋势索引 [reports/releases/index.md](../reports/releases/index.md)。
+- **可选 Phase 5 未实施**：Agent 任务/跨 workspace 安全/corpus-large/失败样例库/SOP 一键脚本等留作后续；后续优化与在线评测规划见 [08](08-reranker-diagnosis-and-optimization.md)、[09](09-hybrid-retrieval-bm25.md)、[10](10-online-evaluation.md)。

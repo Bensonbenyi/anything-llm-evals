@@ -1,7 +1,7 @@
 # AnythingLLM RAG 评测资产索引
 
 > 评测对象：AnythingLLM RAG 检索 / 生成 / 拒答 / 版本链路 ｜ 平台：Arize Phoenix + OpenTelemetry（OpenInference）
-> 当前状态（2026-12-19）：阶段 03/04/05 已完成；阶段 06 已实现（并完成本地人为退化拦截/恢复放行验证，见 [reports/gate-validation/README.md](reports/gate-validation/README.md)）：T1 评分器/埋点契约单测（`server/__tests__/evals/`）、`quick`/`full` 门禁套件、gold chunk 重映射（`evals/harness/lib/goldmap.js`）、`gate.js`（容差+配对显著性双判据，性能类仅 WARN）、`bootstrap-workspace.js`（全量 400 篇灌库 + 缓存复用）、本地发版全量回归 `release.js`、云端 PR quick 门禁 workflow `.github/workflows/rag-eval.yaml` 与缓存种子 `.github/workflows/seed-eval-workspace.yaml`。冻结语料/数据集已提交进仓库；quick/full 门禁基线 [baseline-quick.json](baselines/baseline-quick.json)/[baseline-full.json](baselines/baseline-full.json) 与逐题基线 `per-question-*.json` 已生成。后续优化与在线评测规划（reranker 诊断与优化、BM25 混合检索、在线评测）已写入 `plan/08–10`，排在阶段 07 总验收之后，不阻塞主线收尾。
+> 当前状态（2026-12-19）：**阶段 01–07 主线已完成**（总验收记录见 [reports/final-acceptance.md](reports/final-acceptance.md)）：阶段 01 环境、02 埋点、03 数据集、04 评分器与基线、05 四组对比实验、06 自动化回归（含门禁退化/恢复验证 [reports/gate-validation/README.md](reports/gate-validation/README.md)、PR quick 云端门禁与缓存种子 workflow、T1 单测 `server/__tests__/evals/` 4 套件 40 用例）均已完成并留档；阶段 07 总验收完成六条标准逐项证据、交付物清点与诚实声明。首次本地发版全量回归 **v0.2.0 PASS**（160 题 ok 160 / error 0 / judge_error 0，0 FAIL / 17 WARN，Phoenix Experiment `baseline__formal-v3-full__release-v0.2.0-8397739`，留档 [reports/releases/v0.2.0/](reports/releases/v0.2.0/) 与 [releases/index.md](reports/releases/index.md)）。冻结语料/数据集已入库；quick/full 基线 [baseline-quick.json](baselines/baseline-quick.json)/[baseline-full.json](baselines/baseline-full.json) 与逐题基线 `per-question-*.json` 已生成。后续优化与在线评测规划（reranker 诊断与优化、BM25 混合检索、在线评测）已写入 `plan/08–10`，排在阶段 07 之后，不阻塞主线。
 
 ## 核心文档
 
