@@ -59,7 +59,8 @@
 ### 实施进展（2026-12-19）
 
 - 已落地：T1 单测 `server/__tests__/evals/`；quick/full suite；`gate.js` + 逐题基线 `per-question-{quick,full}.json`；gold chunk 重映射 `lib/goldmap.js`；`bootstrap-workspace.js`（全量灌库+幂等）；本地发版流程 `release.js`；CI workflow `rag-eval.yaml`（PR quick）与 `seed-eval-workspace.yaml`（缓存种子）；语料/数据集入库；旧 workflow 清理。
-- 待本地环境复验（依赖本地已启动 AnythingLLM + Phoenix + `server/.env.development` API key，当前工作区未配置）：① 人为制造退化跑 quick+gate 确认 FAIL、恢复后 PASS 并留存两次记录；② 首次本地 `release.js --version <v>` 全量回归并生成 `evals/reports/releases/<v>/` 留档；③ GitHub Actions 首次运行种子 workflow 与 PR quick 门禁（需配置仓库 secret `GENERIC_OPEN_AI_API_KEY`）。
+- 本地环境已从原项目 `/Users/zhengbenyi/Downloads/anything-llm` 迁回（`.env.development`、`server/storage` 的 DB/LanceDB/文档/vector-cache/模型、`node_modules`），workspace `rag-eval-corpus-full-v2` 5378 chunk 与冻结 `chunks.jsonl` 完全对齐；已本地跑通 20 题 quick + gate（确定性指标与基线完全一致，PASS，artifacts 见 `evals/artifacts/env-check-quick/`）。
+- 待验收：① 人为制造退化跑 quick+gate 确认 FAIL、恢复后 PASS 并留存两次记录；② 首次本地 `release.js --version <v>` 全量回归并生成 `evals/reports/releases/<v>/` 留档；③ GitHub Actions 首次运行种子 workflow 与 PR quick 门禁（需配置仓库 secret `GENERIC_OPEN_AI_API_KEY`）。
 
 ## 任务指令
 
