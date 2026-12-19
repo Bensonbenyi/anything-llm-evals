@@ -1,14 +1,17 @@
 # AnythingLLM RAG 评测资产索引
 
 > 评测对象：AnythingLLM RAG 检索 / 生成 / 拒答 / 版本链路 ｜ 平台：Arize Phoenix + OpenTelemetry（OpenInference）
-> 当前状态（2026-12-19）：阶段 03/04/05 已完成；阶段 06 已实现（并完成本地人为退化拦截/恢复放行验证，见 [reports/gate-validation/README.md](reports/gate-validation/README.md)）：T1 评分器/埋点契约单测（`server/__tests__/evals/`）、`quick`/`full` 门禁套件、gold chunk 重映射（`evals/harness/lib/goldmap.js`）、`gate.js`（容差+配对显著性双判据，性能类仅 WARN）、`bootstrap-workspace.js`（全量 400 篇灌库 + 缓存复用）、本地发版全量回归 `release.js`、云端 PR quick 门禁 workflow `.github/workflows/rag-eval.yaml` 与缓存种子 `.github/workflows/seed-eval-workspace.yaml`。冻结语料/数据集已提交进仓库；quick/full 门禁基线 [baseline-quick.json](baselines/baseline-quick.json)/[baseline-full.json](baselines/baseline-full.json) 与逐题基线 `per-question-*.json` 已生成。
+> 当前状态（2026-12-19）：阶段 03/04/05 已完成；阶段 06 已实现（并完成本地人为退化拦截/恢复放行验证，见 [reports/gate-validation/README.md](reports/gate-validation/README.md)）：T1 评分器/埋点契约单测（`server/__tests__/evals/`）、`quick`/`full` 门禁套件、gold chunk 重映射（`evals/harness/lib/goldmap.js`）、`gate.js`（容差+配对显著性双判据，性能类仅 WARN）、`bootstrap-workspace.js`（全量 400 篇灌库 + 缓存复用）、本地发版全量回归 `release.js`、云端 PR quick 门禁 workflow `.github/workflows/rag-eval.yaml` 与缓存种子 `.github/workflows/seed-eval-workspace.yaml`。冻结语料/数据集已提交进仓库；quick/full 门禁基线 [baseline-quick.json](baselines/baseline-quick.json)/[baseline-full.json](baselines/baseline-full.json) 与逐题基线 `per-question-*.json` 已生成。后续优化与在线评测规划（reranker 诊断与优化、BM25 混合检索、在线评测）已写入 `plan/08–10`，排在阶段 07 总验收之后，不阻塞主线收尾。
 
 ## 核心文档
 
 | 文档 | 说明 |
 |---|---|
 | [RAG_EVAL_PLAN.md](../RAG_EVAL_PLAN.md) | 完整评测方案（v2.1：语料库 v2 重建 + V3 题集口径 + 指标/trace/评分器/实验/自动化/路线图） |
-| [plan/00-README.md](plan/00-README.md) | 分阶段实施计划索引（01 环境 → 02 埋点 → 03 数据集 → 04 评分器 → 05 对比实验 → 06 自动化 → 07 总验收） |
+| [plan/00-README.md](plan/00-README.md) | 分阶段实施计划索引（01 环境 → 02 埋点 → 03 数据集 → 04 评分器 → 05 对比实验 → 06 自动化 → 07 总验收；08–10 为总验收后的后续规划） |
+| [plan/08-reranker-diagnosis-and-optimization.md](plan/08-reranker-diagnosis-and-optimization.md) | 后续规划：reranker 失效诊断（H1–H6 假设）与中文/多语言 reranker 对比实验（排在阶段 07 之后） |
+| [plan/09-hybrid-retrieval-bm25.md](plan/09-hybrid-retrieval-bm25.md) | 后续规划：BM25 多路召回 + RRF 融合的离线验证、真实链路集成与对比实验（排在阶段 07 之后） |
+| [plan/10-online-evaluation.md](plan/10-online-evaluation.md) | 后续规划：在线评测设计（无参考指标、采样/脱敏/judge 校准、告警、A/B 实验，排在阶段 07 之后） |
 | [plan/03-dataset-construction.md](plan/03-dataset-construction.md) | 当前正式数据集计划（语料库 v2 重建 + 200 正式 + 40 鲁棒性 + 出题 80 篇池 + 防坑） |
 | [corpus-full/planning/corpus-generation-rules.md](corpus-full/planning/corpus-generation-rules.md) | 语料库 v2 生成规则：Cluster Ledger、通用/分领域约束、质量门（来自旧语料审计教训） |
 | [corpus-full/prompts/corpus-doc-generate.v1.md](corpus-full/prompts/corpus-doc-generate.v1.md) | 单篇语料生成 AI prompt（账本驱动输出契约） |

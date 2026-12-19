@@ -36,8 +36,11 @@
 | 5 | [05-version-comparison-experiments.md](05-version-comparison-experiments.md) | Phase 3 | 三个样板实验的对比报告（三表一图 + 显著性 + traceId 索引） | 第 7 章 |
 | 6 | [06-automation-regression.md](06-automation-regression.md) | Phase 4 | T1 单测、quick/full suite、gate 门禁、`rag-eval.yaml` CI、PR 自动评论 | 第 8 章 |
 | 7 | [07-final-acceptance-and-scale.md](07-final-acceptance-and-scale.md) | 总验收 + Phase 5（可选） | 六条总验收逐项核验记录；可选的规模化与 SOP 固化 | 第 9.2/9.4 节 |
+| 后续 8 | [08-reranker-diagnosis-and-optimization.md](08-reranker-diagnosis-and-optimization.md) | 后续优化实验（阶段 07 之后） | reranker 失效根因诊断 + 中文/多语言 reranker 对比实验（正负面结论均留档） | 第 7 章 |
+| 后续 9 | [09-hybrid-retrieval-bm25.md](09-hybrid-retrieval-bm25.md) | 后续优化实验（阶段 07 之后） | BM25 多路召回 + RRF 融合离线验证、真实链路集成与对比实验 | 第 2/4/7 章 |
+| 后续 10 | [10-online-evaluation.md](10-online-evaluation.md) | 后续在线评测（阶段 07 之后，体量较大） | 在线无参考评测指标、采样/脱敏/judge 校准、告警与 A/B 实验设计 | 第 4/5/7 章、10.3 节 |
 
-主线（1→6）即构成"从环境构建到自动化回归测试"的完整闭环；第 7 份用于总验收与后续可选扩展。
+主线（1→6）即构成"从环境构建到自动化回归测试"的完整闭环；第 7 份用于总验收与后续可选扩展。**第 8–10 份是排在阶段 07 总验收之后的后续优化/扩展规划，不阻塞主线收尾**，建议实施顺序 08 → 09 → 10（08/09 互相独立，10 体量最大，可先在 08/09 有结论后再启动）。
 
 ## 四、依赖关系
 
@@ -46,6 +49,10 @@
                   ▲                  │              │
                   │                  └── 03 依赖 02 的灌库与 trace 能力（语料指纹、chunk id 对齐）
                   └── 04/05 的一切指标都依赖 02 打进 trace 的原始数据（第 4.7 节接口契约）
+
+07 总验收 ──┬──► 08 Reranker 诊断与优化（后续，可选）
+            ├──► 09 BM25 混合检索（后续，可选）
+            └──► 10 在线评测设计与实施（后续，可选，体量最大）
 ```
 
 ## 五、交付物总清单（验收时对照）
