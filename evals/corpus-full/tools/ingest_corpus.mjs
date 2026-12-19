@@ -36,7 +36,11 @@ function parseArgs(argv) {
     if (name === "only") args.only = argv[++i];
     else if (name === "corpus-dir") args.corpusDir = argv[++i];
     else if (name in args) args[name] = argv[++i];
-    else throw new Error(`Unknown argument: ${key}`);
+    else {
+      const camel = name.replace(/-([a-z])/g, (_, ch) => ch.toUpperCase());
+      if (camel !== name && camel in args) args[camel] = argv[++i];
+      else throw new Error(`Unknown argument: ${key}`);
+    }
   }
   return args;
 }
