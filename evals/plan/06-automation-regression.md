@@ -61,7 +61,8 @@
 - 已落地：T1 单测 `server/__tests__/evals/`；quick/full suite；`gate.js` + 逐题基线 `per-question-{quick,full}.json`；gold chunk 重映射 `lib/goldmap.js`；`bootstrap-workspace.js`（全量灌库+幂等）；本地发版流程 `release.js`；CI workflow `rag-eval.yaml`（PR quick）与 `seed-eval-workspace.yaml`（缓存种子）；语料/数据集入库；旧 workflow 清理。
 - 本地环境已从原项目 `/Users/zhengbenyi/Downloads/anything-llm` 迁回（`.env.development`、`server/storage` 的 DB/LanceDB/文档/vector-cache/模型、`node_modules`），workspace `rag-eval-corpus-full-v2` 5378 chunk 与冻结 `chunks.jsonl` 完全对齐；已本地跑通 20 题 quick + gate（确定性指标与基线完全一致，PASS，artifacts 见 `evals/artifacts/env-check-quick/`）。
 - 已完成门禁有效性验证（2026-12-19 本地）：人为退化（检索丢弃排序前 2 个结果）被 quick+gate 拦截（6 项硬门槛 FAIL、exit=1、0 error），恢复代码后重跑 PASS（Δ=0、exit=0）；两次报告与 PR 评论预览留档于 [gate-validation](../reports/gate-validation/README.md)。
-- 待验收：① 首次本地 `release.js --version <v>` 全量回归并生成 `evals/reports/releases/<v>/` 留档；② GitHub Actions 首次运行种子 workflow 与 PR quick 门禁（需配置仓库 secret `GENERIC_OPEN_AI_API_KEY`）。
+- GitHub Actions 缓存种子 workflow 首次运行成功（run `50457542304`，2026-12-19）：400 篇全量灌库 5378 chunk，已保存 workspace 缓存与本地模型缓存；goldmap 已适配重灌后 `<document_metadata>` 时间戳差异（剥离 metadata 头后按 chunk 文本匹配）。
+- 待验收：① 首次本地 `release.js --version <v>` 全量回归并生成 `evals/reports/releases/<v>/` 留档；② PR quick 门禁首次实跑（当前 PR 验证中）。
 
 ## 任务指令
 
