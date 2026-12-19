@@ -1,7 +1,7 @@
 # AnythingLLM RAG 评测资产索引
 
 > 评测对象：AnythingLLM RAG 检索 / 生成 / 拒答 / 版本链路 ｜ 平台：Arize Phoenix + OpenTelemetry（OpenInference）
-> 当前状态（2026-12-18）：阶段 03（corpus-full-v2 400 篇 + formal-v3.0 200 正式题 + 40 鲁棒性题）、阶段 04（评分器全集、judge 校准、harness、基线快照与 Phoenix Experiment）与阶段 05（四个样板对比实验：rerank on/off、topN 扫描、代码优化 E1、提示词优化 concise-prompt）已完成。基线快照 `evals/baselines/baseline.json`；阶段 05 总览 `evals/reports/p5-summary.md`，分实验报告 `p5-exp1-rerank-on-off.md` / `p5-exp2-topn-sweep.md` / `p5-exp3-code-opt-e1.md` / `p5-exp4-prompt-opt.md`；Phoenix 评测页 http://localhost:6006/datasets/RGF0YXNldDo3/experiments/RXhwZXJpbWVudDox 。
+> 当前状态（2026-12-19）：阶段 03（corpus-full-v2 400 篇 + formal-v3.0 200 正式题 + 40 鲁棒性题）、阶段 04（评分器全集、judge 校准、harness、基线快照与 Phoenix Experiment）与阶段 05（四个样板对比实验：rerank on/off、topN 扫描、代码优化 E1、提示词优化 concise-prompt）已完成。阶段 06 前置准备已完成：拒答评分器升级 `refusal-v2` 并离线重算基线/阶段 05（[refusal-v2-recompute.md](reports/refusal-v2-recompute.md)，基线 snapshot `baseline-20261218-refusal-v2`），quick/full 门禁基线切片 [baseline-quick.json](baselines/baseline-quick.json)（smoke 20 题）与 [baseline-full.json](baselines/baseline-full.json)（hidden+regression-full 160 题）已生成。基线快照 `evals/baselines/baseline.json`；阶段 05 总览 `evals/reports/p5-summary.md`；Phoenix 评测页 http://localhost:6006/datasets/RGF0YXNldDo3/experiments/RXhwZXJpbWVudDox 。
 
 ## 核心文档
 

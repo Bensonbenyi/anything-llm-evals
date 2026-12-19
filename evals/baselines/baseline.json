@@ -1,7 +1,8 @@
 {
-  "snapshot_id": "baseline-20261218",
-  "created_at": "2026-12-18T06:26:03.716Z",
+  "snapshot_id": "baseline-20261218-refusal-v2",
+  "created_at": "2026-12-19T02:37:39.488Z",
   "variant": "baseline",
+  "variant_definition": null,
   "suite": "formal-v3-formal-200",
   "dataset_name": "formal-v3-formal-200",
   "corpus_id": "corpus-full-v2-0dea63bde9bc",
@@ -41,7 +42,7 @@
   },
   "evaluator_versions": {
     "retrieval": "retrieval-v1",
-    "refusal": "refusal-v1",
+    "refusal": "refusal-v2",
     "answer_metrics": "answer-metrics-v1",
     "performance": "performance-v1",
     "stats": "stats-v1",
@@ -61,8 +62,8 @@
     }
   },
   "git": {
-    "commit": "6daa18bd4a4a292389459666b7d1e4d96da6e44f",
-    "branch": "feat/eval"
+    "commit": "cc791d181652f05942994dae96d01120a27bd810",
+    "branch": "main"
   },
   "hardware": {
     "platform": "darwin",
@@ -290,10 +291,10 @@
       "small_sample": false
     },
     "success_rate": {
-      "mean": 0.678391959798995,
+      "mean": 0.6733668341708543,
       "ci95": [
-        0.6130653266331658,
-        0.7386934673366834
+        0.6080402010050251,
+        0.7336683417085427
       ],
       "n": 199,
       "small_sample": false
@@ -309,16 +310,22 @@
     }
   },
   "refusal": {
-    "refusal_accuracy": 1,
-    "false_answer_rate": 0,
-    "over_refusal_rate": 0.3551912568306011,
+    "refusal_accuracy": 0.9375,
+    "false_answer_rate": 0.0625,
+    "over_refusal_rate": 0.2786885245901639,
     "counts": {
       "should_refuse": 16,
-      "correct_refusal": 16,
-      "false_answer": 0,
+      "correct_refusal": 15,
+      "false_answer": 1,
       "answerable": 183,
-      "over_refusal": 65
-    }
+      "over_refusal": 51,
+      "needs_judge_review": 0
+    },
+    "decided_by": {
+      "rule": 199,
+      "judge": 0
+    },
+    "evaluator_version": "refusal-v2"
   },
   "performance": {
     "latencies": {
@@ -930,7 +937,7 @@
           "metrics": {
             "success_rate": {
               "n": 16,
-              "mean": 1,
+              "mean": 0.9375,
               "ci95": null,
               "small_sample": true,
               "note": "样本量不足30，仅供参考"
@@ -1289,7 +1296,7 @@
           "metrics": {
             "success_rate": {
               "n": 24,
-              "mean": 0.6666666666666666,
+              "mean": 0.625,
               "ci95": null,
               "small_sample": true,
               "note": "样本量不足30，仅供参考"
@@ -1882,7 +1889,7 @@
           "metrics": {
             "success_rate": {
               "n": 60,
-              "mean": 0.7666666666666667,
+              "mean": 0.75,
               "ci95": null,
               "small_sample": false,
               "note": null
@@ -2223,7 +2230,7 @@
           "metrics": {
             "success_rate": {
               "n": 181,
-              "mean": 0.6906077348066298,
+              "mean": 0.6850828729281768,
               "ci95": null,
               "small_sample": false,
               "note": null
@@ -2347,7 +2354,7 @@
           "metrics": {
             "success_rate": {
               "n": 36,
-              "mean": 0.6388888888888888,
+              "mean": 0.6111111111111112,
               "ci95": null,
               "small_sample": false,
               "note": null
@@ -3801,7 +3808,7 @@
           "metrics": {
             "success_rate": {
               "n": 8,
-              "mean": 1,
+              "mean": 0.875,
               "ci95": null,
               "small_sample": true,
               "note": "样本量不足30，仅供参考"
@@ -4337,5 +4344,5 @@
       }
     }
   },
-  "failure_sample_count": 127
+  "failure_sample_count": 123
 }

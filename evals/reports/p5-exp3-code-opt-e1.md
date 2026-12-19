@@ -1,13 +1,13 @@
 # 阶段 05 样板实验 3：代码级优化 E1（rerank 候选上限 50 → 20）
 
-> 日期：2026-12-18 ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 对照：`rerank-on`（searchLimit 上界 50） ｜ 优化版：`rerank-opt-e1`（`EVAL_RERANK_SEARCH_LIMIT_CAP=20`，其余均与 rerank-on 一致）
+> 日期：2026-12-18（2026-12-19 refusal-v2 离线重算拒答口径） ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 对照：`rerank-on`（searchLimit 上界 50） ｜ 优化版：`rerank-opt-e1`（`EVAL_RERANK_SEARCH_LIMIT_CAP=20`，其余均与 rerank-on 一致）
 > Phoenix：优化版 http://localhost:6006/datasets/RGF0YXNldDo1/experiments/RXhwZXJpbWVudDoxMA== ｜ 对照的 rerank-on：http://localhost:6006/datasets/RGF0YXNldDo1/experiments/RXhwZXJpbWVudDoz
 
 ## 1. 优化内容与结论
 
 - **改动**：`server/utils/vectorDbProviders/lance/index.js` 的 `rerankedSimilarityResponse` 中候选上限由固定 50 改为读取 `EVAL_RERANK_SEARCH_LIMIT_CAP`（默认 50 保持原行为），优化版设为 **20**；即精排前只把 top-20 向量候选送去 CrossEncoder。补丁留档：[p5-exp3-e1-search-limit-cap.patch](p5-exp3-e1-search-limit-cap.patch)；按“被测变更在独立分支”的要求，实验结束后已从 `feat/eval` 工作区还原该文件，默认行为仍为 50。
 - **结果**：rerank 阶段耗时均值 3668.7 → 1588.4 ms（**下降 56.7%**，平均 Δ=-2080.2 ms，p=0.0002）；端到端 P50 18438 → 14808 ms（-19.7%）；检索指标略升（Recall@4 0.1966 → 0.2009，nDCG@4 0.1569→0.1747）。
-- **质量判定**：优化版 1 题 judge error（`v3-t5-d4-0008`，judge 返回非法 JSON 重试仍失败）按 error 单列，因此语义配对 n=39：success_rate 0.641→0.5641（Δ=-0.0769，p=0.581 不显著）、correctness 0.6462→0.5692（p=0.475 不显著）、faithfulness 0.6667→0.5983（p=0.504 不显著）、过度拒答率 0.4615→0.3846（下降）；**没有证据表明优化导致质量显著下降，且检索指标略好**。
+- **质量判定**：优化版 1 题 judge error（`v3-t5-d4-0008`，judge 返回非法 JSON 重试仍失败）按 error 单列，因此语义配对 n=39：success_rate 0.641→0.5641（Δ=-0.0769，p=0.581 不显著）、correctness 0.6462→0.5692（p=0.475 不显著）、faithfulness 0.6667→0.5983（p=0.504 不显著）、过度拒答率（refusal-v2）0.4359→0.3333（p=0.2925，不显著）；**没有证据表明优化导致质量显著下降，且检索指标略好**。
 - **重要背景**：对照组 `rerank-on` 本身的检索质量低于默认 baseline（Recall@4 0.1966 vs 0.3654），因此本优化解决的是“rerank 已开启时的耗时/候选上限问题”，并不改变“当前 rerank 模型对中文语料整体不划算”的实验 1 结论；不建议仅凭本实验把 rerank 作为默认配置。
 
 ## 2. 表 A：效果对比（同题配对）
@@ -44,7 +44,7 @@
 
 ## 4. 表 C：拒答与判定
 
-- 拒答正确率：1 → 1；误答率：0 → 0；过度拒答率：0.4615 → 0.3846。
+- 拒答正确率：1 → 1；误答率：0 → 0；过度拒答率：0.4359 → 0.3333。
 - judge 错误：优化版 1/40（error 与 wrong 分开；语义均值分母 39），如实记录。
 
 ## 5. 图：优化前后质量-时延帕累托

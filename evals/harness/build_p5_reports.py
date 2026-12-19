@@ -362,7 +362,7 @@ def main():
     e1, c1 = comparison_tables(exp1_comp)
     exp1_md = f"""# 阶段 05 样板实验 1：rerank on/off（效果 vs 成本）
 
-> 日期：2026-12-18 ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 基线：`formal-v3-formal-200` 中同 40 题（topN=4、similarityThreshold=0.25、vectorSearchMode=default） ｜ variant：`rerank-on`（vectorSearchMode=rerank，`rerank-on-v1`）
+> 日期：2026-12-18（2026-12-19 refusal-v2 离线重算拒答口径） ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 基线：`formal-v3-formal-200` 中同 40 题（topN=4、similarityThreshold=0.25、vectorSearchMode=default） ｜ variant：`rerank-on`（vectorSearchMode=rerank，`rerank-on-v1`）
 > 模型：glm-5.3-flash（temperature=1.0）｜ judge：glm-4-flash（temperature=0，judge-rag.v1）｜ Phoenix：http://localhost:6006/datasets/RGF0YXNldDo1/experiments/RXhwZXJpbWVudDoz
 
 ## 1. 结论（先看这里）
@@ -413,7 +413,7 @@ def main():
     h2, c2 = comparison_tables(exp2_comp)
     exp2_md = f"""# 阶段 05 样板实验 2：topN 参数扫描（质量-成本拐点）
 
-> 日期：2026-12-18 ｜ 扫描集：formal-v3-dev（Dev 40；topN=4 基线取自 `formal-v3-formal-200` 的 Dev 40 子集） ｜ 确认集：formal-v3-hidden（Hidden 40）
+> 日期：2026-12-18（2026-12-19 refusal-v2 离线重算拒答口径） ｜ 扫描集：formal-v3-dev（Dev 40；topN=4 基线取自 `formal-v3-formal-200` 的 Dev 40 子集） ｜ 确认集：formal-v3-hidden（Hidden 40）
 > 工作点选择只看 Dev，结论数字看 Hidden ｜ Phoenix：Dev `RXhwZXJpbWVudDoz~4,1,2,7`（formal-v3-dev）；Hidden 确认 http://localhost:6006/datasets/RGF0YXNldDo1/experiments/RXhwZXJpbWVudDo0
 
 ## 1. 结论
@@ -465,14 +465,14 @@ def main():
     rerank_ci_text = f"平均 Δ={fmt(rerank_metric['delta'],1)} ms，p={fmt(rerank_metric['p'])}" if rerank_metric else "—"
     exp3_md = f"""# 阶段 05 样板实验 3：代码级优化 E1（rerank 候选上限 50 → 20）
 
-> 日期：2026-12-18 ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 对照：`rerank-on`（searchLimit 上界 50） ｜ 优化版：`rerank-opt-e1`（`EVAL_RERANK_SEARCH_LIMIT_CAP=20`，其余均与 rerank-on 一致）
+> 日期：2026-12-18（2026-12-19 refusal-v2 离线重算拒答口径） ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 对照：`rerank-on`（searchLimit 上界 50） ｜ 优化版：`rerank-opt-e1`（`EVAL_RERANK_SEARCH_LIMIT_CAP=20`，其余均与 rerank-on 一致）
 > Phoenix：优化版 http://localhost:6006/datasets/RGF0YXNldDo1/experiments/RXhwZXJpbWVudDoxMA== ｜ 对照的 rerank-on：http://localhost:6006/datasets/RGF0YXNldDo1/experiments/RXhwZXJpbWVudDoz
 
 ## 1. 优化内容与结论
 
 - **改动**：`server/utils/vectorDbProviders/lance/index.js` 的 `rerankedSimilarityResponse` 中候选上限由固定 50 改为读取 `EVAL_RERANK_SEARCH_LIMIT_CAP`（默认 50 保持原行为），优化版设为 **20**；即精排前只把 top-20 向量候选送去 CrossEncoder。补丁留档：[p5-exp3-e1-search-limit-cap.patch](p5-exp3-e1-search-limit-cap.patch)；按“被测变更在独立分支”的要求，实验结束后已从 `feat/eval` 工作区还原该文件，默认行为仍为 50。
 - **结果**：rerank 阶段耗时均值 {rerank_metric['baseline']:.1f} → {rerank_metric['variant']:.1f} ms（**下降 {(1 - rerank_metric['variant']/rerank_metric['baseline'])*100:.1f}%**，{rerank_ci_text}）；端到端 P50 {exp3_a['e2e_p50']:.0f} → {exp3_b['e2e_p50']:.0f} ms（-{(1-exp3_b['e2e_p50']/exp3_a['e2e_p50'])*100:.1f}%）；检索指标略升（Recall@4 {fmt(exp3_a['recall'])} → {fmt(exp3_b['recall'])}，nDCG@4 {fmt(exp3_a['ndcg'])}→{fmt(exp3_b['ndcg'])}）。
-- **质量判定**：优化版 1 题 judge error（`v3-t5-d4-0008`，judge 返回非法 JSON 重试仍失败）按 error 单列，因此语义配对 n=39：success_rate 0.641→0.5641（Δ=-0.0769，p=0.581 不显著）、correctness 0.6462→0.5692（p=0.475 不显著）、faithfulness 0.6667→0.5983（p=0.504 不显著）、过度拒答率 0.4615→0.3846（下降）；**没有证据表明优化导致质量显著下降，且检索指标略好**。
+- **质量判定**：优化版 1 题 judge error（`v3-t5-d4-0008`，judge 返回非法 JSON 重试仍失败）按 error 单列，因此语义配对 n=39：success_rate 0.641→0.5641（Δ=-0.0769，p=0.581 不显著）、correctness 0.6462→0.5692（p=0.475 不显著）、faithfulness 0.6667→0.5983（p=0.504 不显著）、过度拒答率（refusal-v2）{fmt(exp3_comp['refusal']['baseline']['over_refusal_rate'])}→{fmt(exp3_comp['refusal']['variant']['over_refusal_rate'])}（p={fmt(exp3_comp['refusal']['paired']['over_refusal_rate']['p_value'])}，不显著）；**没有证据表明优化导致质量显著下降，且检索指标略好**。
 - **重要背景**：对照组 `rerank-on` 本身的检索质量低于默认 baseline（Recall@4 0.1966 vs 0.3654），因此本优化解决的是“rerank 已开启时的耗时/候选上限问题”，并不改变“当前 rerank 模型对中文语料整体不划算”的实验 1 结论；不建议仅凭本实验把 rerank 作为默认配置。
 
 ## 2. 表 A：效果对比（同题配对）
@@ -510,14 +510,14 @@ def main():
     e4, c4 = comparison_tables(exp4_comp)
     exp4_md = f"""# 阶段 05 样板实验 4：提示词优化（concise-prompt）
 
-> 日期：2026-12-18 ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 基线：冻结 baseline（默认 System Prompt） ｜ variant：`concise-prompt`（`concise-prompt-v1`，只追加简洁作答约束，其余冻结）
+> 日期：2026-12-18（2026-12-19 refusal-v2 离线重算拒答口径） ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 基线：冻结 baseline（默认 System Prompt） ｜ variant：`concise-prompt`（`concise-prompt-v1`，只追加简洁作答约束，其余冻结）
 > Prompt 文件：[concise-prompt.v1.txt](../harness/variants/concise-prompt.v1.txt) ｜ 最终 System Prompt SHA-256：`{json.loads((P5/'exp4-concise-prompt-hidden/preflight-report.json').read_text())['variant']['final_prompt_sha256']}` ｜ Phoenix：http://localhost:6006/datasets/RGF0YXNldDo1/experiments/RXhwZXJpbWVudDo5
 
 ## 1. 结论
 
 - **质量基本持平**：success_rate {fmt(exp4_comp['metrics']['success_rate']['baseline_mean'])} → {fmt(exp4_comp['metrics']['success_rate']['variant_mean'])}（Δ=0，p=1.0）；correctness {fmt(exp4_comp['metrics']['correctness']['baseline_mean'])} → {fmt(exp4_comp['metrics']['correctness']['variant_mean'])}（Δ=-0.01，p=1.0，不显著）；faithfulness {fmt(exp4_comp['metrics']['faithfulness']['baseline_mean'])} → {fmt(exp4_comp['metrics']['faithfulness']['variant_mean'])}（+0.0042，p=1.0）；key_fact_coverage 0.7 → 0.6917（p=0.491，不显著）。
 - **成本显著下降**：平均回答字数 {exp4_base['answer_chars']:.1f} → {exp4_var['answer_chars']:.1f}（**-{(1-exp4_var['answer_chars']/exp4_base['answer_chars'])*100:.1f}%**，p=0.0002）；completion_tokens（含思考）{exp4_base['total_tokens'] and exp4_comp['metrics']['completion_tokens']['baseline_mean']:.1f} → {exp4_comp['metrics']['completion_tokens']['variant_mean']:.1f}（**-{(1-exp4_comp['metrics']['completion_tokens']['variant_mean']/exp4_comp['metrics']['completion_tokens']['baseline_mean'])*100:.1f}%**，p=0.0002）；端到端时延均值 {exp4_comp['metrics']['e2e_ms']['baseline_mean']:.0f} → {exp4_comp['metrics']['e2e_ms']['variant_mean']:.0f} ms（**-39.7%**，p=0.0002）。
-- **风险/负面信号（如实记录）**：按当前确定性拒答规则口径，过度拒答率 {fmt(exp4_base['over_refusal_rate'])} → {fmt(exp4_var['over_refusal_rate'])}，拒答正确率保持 {fmt(exp4_var['refusal_accuracy'])}、误答率保持 {fmt(exp4_var['false_answer_rate'])}。逐题核对发现增加的“over_refusal”标记多数来自 concise 回答末尾保留的限定/缺失说明（如“无法确认/未说明”），触发了现有规则的全句关键词匹配，并非回答未作答；但按冻结口径必须如实报出，后续若要采纳建议升级拒答识别规则（需升评分器版本并重校准/重算）。
+- **风险/负面信号（如实记录）**：按 refusal-v2 规则口径（2026-12-19 离线重算），过度拒答率 {fmt(exp4_comp['refusal']['baseline']['over_refusal_rate'])} → {fmt(exp4_comp['refusal']['variant']['over_refusal_rate'])}（配对 Δ p={fmt(exp4_comp['refusal']['paired']['over_refusal_rate']['p_value'])}，不显著），拒答正确率保持 {fmt(exp4_var['refusal_accuracy'])}、误答率保持 {fmt(exp4_var['false_answer_rate'])}。说明：v1 全句关键词口径曾把 concise 回答末尾的限定/缺失说明误判为拒答（v1 口径下 0.3077→0.4359，已失真）；refusal-v2 改为按句判断回答主体（是否真正拒答）后误判大幅减少，但 concise 仍有小幅上升（+0.0513，统计不显著），发版回归时继续观察。
 
 ## 2. 表 A：效果对比（同题配对 n=40）
 
@@ -552,7 +552,7 @@ def main():
     # ---------------- summary report ----------------
     summary = f"""# 阶段 05 版本对比实验总结（四份样板实验）
 
-> 日期：2026-12-18 ｜ 语料：corpus-full-v2-0dea63bde9bc ｜ 题集：formal-v3.0（Dev 40 / Hidden 40） ｜ 生成模型：glm-5.3-flash（temperature=1.0）｜ judge：glm-4-flash（temperature=0，judge-rag.v1）
+> 日期：2026-12-18（2026-12-19 refusal-v2 离线重算拒答口径） ｜ 语料：corpus-full-v2-0dea63bde9bc ｜ 题集：formal-v3.0（Dev 40 / Hidden 40） ｜ 生成模型：glm-5.3-flash（temperature=1.0）｜ judge：glm-4-flash（temperature=0，judge-rag.v1）
 > 基线快照：[baseline.json](../baselines/baseline.json)（`baseline-20261218`）
 
 ## 1. 四份实验一览
@@ -560,16 +560,16 @@ def main():
 | 实验 | 变量 | 题集 | 结果摘要 | 产物 |
 |---|---|---|---|---|
 | 样板实验 1 | rerank on/off（vectorSearchMode default→rerank） | Hidden 40 | **负面结果**：Recall@4 {fmt(exp1_sum_base['recall'])}→{fmt(exp1_sum_var['recall'])}，nDCG@4 {fmt(exp1_sum_base['ndcg'])}→{fmt(exp1_sum_var['ndcg'])}，E2E 均值 {exp1_comp['metrics']['e2e_ms']['baseline_mean']:.0f}→{exp1_comp['metrics']['e2e_ms']['variant_mean']:.0f} ms、中位数 {exp1_sum_base['e2e_p50']:.0f}→{exp1_sum_var['e2e_p50']:.0f} ms（均上升）；不建议默认开启 | [p5-exp1-rerank-on-off.md](p5-exp1-rerank-on-off.md) |
-| 样板实验 2 | topN 扫描 {2,4,6,8,10} | Dev 40 选点 + Hidden 40 确认 | Dev 推荐 **topN=6**（success {fmt(best['success_rate'])}、correctness {fmt(best['correctness'])}）；Hidden 确认 correctness 0.665→0.76（p=0.0316 显著），success 0.675→0.75，过度拒答 0.3077→0.2564 | [p5-exp2-topn-sweep.md](p5-exp2-topn-sweep.md) |
+| 样板实验 2 | topN 扫描 {2,4,6,8,10} | Dev 40 选点 + Hidden 40 确认 | Dev 推荐 **topN=6**（success {fmt(best['success_rate'])}、correctness {fmt(best['correctness'])}）；Hidden 确认 correctness 0.665→0.76（p=0.0316 显著），success 0.675→0.75，过度拒答 0.3077→0.2308 | [p5-exp2-topn-sweep.md](p5-exp2-topn-sweep.md) |
 | 样板实验 3 | 代码优化 E1：rerank 候选上限 50→20 | Hidden 40（对照 rerank-on） | rerank 耗时均值 {rerank_metric['baseline']:.0f}→{rerank_metric['variant']:.0f} ms（-57%），E2E P50 {exp3_a['e2e_p50']:.0f}→{exp3_b['e2e_p50']:.0f} ms；质量无显著下降（correctness p=0.475）；但 rerank-on 本身低于 baseline，不改变实验 1 结论 | [p5-exp3-code-opt-e1.md](p5-exp3-code-opt-e1.md) |
-| 样板实验 4 | 提示词优化 concise-prompt | Hidden 40 | 质量持平（success 0.675→0.675，correctness p=1.0）；回答字数 -45.2%，completion tokens -42.1%，E2E -39.7%（均 p=0.0002）；过度拒答规则口径需关注（见报告） | [p5-exp4-prompt-opt.md](p5-exp4-prompt-opt.md) |
+| 样板实验 4 | 提示词优化 concise-prompt | Hidden 40 | 质量持平（success 0.675→0.675，correctness p=1.0）；回答字数 -45.2%，completion tokens -42.1%，E2E -39.7%（均 p=0.0002）；过度拒答（refusal-v2）{fmt(exp4_comp['refusal']['baseline']['over_refusal_rate'])}→{fmt(exp4_comp['refusal']['variant']['over_refusal_rate'])}（p={fmt(exp4_comp['refusal']['paired']['over_refusal_rate']['p_value'])}，不显著） | [p5-exp4-prompt-opt.md](p5-exp4-prompt-opt.md) |
 
 ## 2. 统计口径与显著性
 
 - 全部比较为**同题配对**：baseline 取自冻结基线 `formal-v3-formal-200` 的同 split 子集（Dev/Hidden 各 40 题），variant 为新跑 Experiment；每个对比给出 Δ、95% bootstrap CI、配对置换检验 p 值（success_rate 用 McNemar 精确检验）。
 - 质量结论：
   - **实验 2（topN=6）** 在 Hidden 40 上 correctness 有统计显著提升（Δ=+0.095，p=0.0316），成功率提升 7.5 个百分点但样本量 40、p=0.25 未达显著，需后续扩大样本确认；
-  - **实验 4（concise-prompt）** 质量指标统计上无差异，而成本（字数/token/E2E）显著下降；但过度拒答规则口径上升（逐题核对为限定说明触发规则，已如实报告并建议升级拒答规则）；
+  - **实验 4（concise-prompt）** 质量指标统计上无差异，而成本（字数/token/E2E）显著下降；拒答维度按 refusal-v2 口径过度拒答率小幅上升（{fmt(exp4_comp['refusal']['baseline']['over_refusal_rate'])}→{fmt(exp4_comp['refusal']['variant']['over_refusal_rate'])}，p={fmt(exp4_comp['refusal']['paired']['over_refusal_rate']['p_value'])}，不显著），发版回归时继续观察；
   - **实验 1（rerank-on）** 质量与成本均未显示正向，作为负面结果保留；
   - **实验 3（E1）** 相对 rerank-on 质量无显著下降且 rerank 耗时显著下降；因 rerank-on 自身质量低于默认 baseline，不构成“推荐开启 rerank”的结论。
 - 错误与 judge error 分开：topN-8（1 条 judge error）、exp3（1 条 judge error）均单列，不混入 wrong。
@@ -590,7 +590,7 @@ def main():
 - 预热 2 条已执行；每轮为**单轮运行**（未做 3 次重复取中位数），时延数据受网络/机器负载波动影响，显著性结论仅针对本次实测；
 - 实验 3 代码优化补丁未合入 `feat/eval` 默认分支，已保存到 `evals/reports/p5-exp3-e1-search-limit-cap.patch`；复现时需在独立被测分支应用并设置 `EVAL_RERANK_SEARCH_LIMIT_CAP=20`；
 - judge error 2 条（topn-8、exp3 各 1 条 T5 摘要题）如实单列，未伪装成答错；
-- 实验 4 的过度拒答率变化由当前拒答规则关键词匹配引起，逐题核对主要是限定说明触发规则；本阶段不改冻结评分器，后续如需修正须升版本并重校准/重算。
+- 2026-12-19 已按阶段 06 决策将拒答评分器升版为 **refusal-v2**（按句判断回避答主体，规则拿不准时 judge 兜底），并用本地已存 `runs.jsonl` 离线重算基线 200 题与阶段 05 全部实验（未重跑 RAG/生成；旧口径保留在各记录 `refusal_v1` 字段，重算明细见 `evals/artifacts/refusal-v2-recalc-summary.json` 与 `evals/reports/refusal-v2-recompute.md`）。v1 全句关键词口径曾把 concise 回答末尾的限定说明误判为过度拒答（0.3077→0.4359），v2 口径下该数字为 0.3077→0.359（p=0.6291，不显著）。
 
 ## 5. DoD 对照
 

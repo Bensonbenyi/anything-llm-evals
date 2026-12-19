@@ -1,11 +1,11 @@
 # 阶段 05 样板实验 1：rerank on/off（效果 vs 成本）
 
-> 日期：2026-12-18 ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 基线：`formal-v3-formal-200` 中同 40 题（topN=4、similarityThreshold=0.25、vectorSearchMode=default） ｜ variant：`rerank-on`（vectorSearchMode=rerank，`rerank-on-v1`）
+> 日期：2026-12-18（2026-12-19 refusal-v2 离线重算拒答口径） ｜ 题集：formal-v3-hidden（Hidden 40） ｜ 基线：`formal-v3-formal-200` 中同 40 题（topN=4、similarityThreshold=0.25、vectorSearchMode=default） ｜ variant：`rerank-on`（vectorSearchMode=rerank，`rerank-on-v1`）
 > 模型：glm-5.3-flash（temperature=1.0）｜ judge：glm-4-flash（temperature=0，judge-rag.v1）｜ Phoenix：http://localhost:6006/datasets/RGF0YXNldDo1/experiments/RXhwZXJpbWVudDoz
 
 ## 1. 结论（先看这里）
 
-**在当前 Hidden 40 上，开启 rerank（`Xenova/ms-marco-MiniLM-L-6-v2`）没有带来质量提升，反而检索指标下降、时延上升，属于负面结果，不建议直接上线。** 具体：Recall@4 从 0.3654 降到 0.1966，nDCG@4 从 0.3087 降到 0.1569；过度拒答率从 0.3077 升到 0.4615；端到端均值 17722→22379 ms（+26%），中位数 12767→18438 ms（+44%），P95 50410→48386 ms（长尾波动，非单调），rerank 阶段平均耗时 3669 ms。语义 judge 指标差异（成功率 0.675→0.65，correctness 0.665→0.655）在统计上不显著（p=1.0），但成本增加是实打实的。可能原因：英文 rerank 模型在中文学术/技术语料上的排序迁移不足，且 rerank 改变了最终 top4 进入上下文的内容。
+**在当前 Hidden 40 上，开启 rerank（`Xenova/ms-marco-MiniLM-L-6-v2`）没有带来质量提升，反而检索指标下降、时延上升，属于负面结果，不建议直接上线。** 具体：Recall@4 从 0.3654 降到 0.1966，nDCG@4 从 0.3087 降到 0.1569；过度拒答率从 0.3077 升到 0.4359；端到端均值 17722→22379 ms（+26%），中位数 12767→18438 ms（+44%），P95 50410→48386 ms（长尾波动，非单调），rerank 阶段平均耗时 3669 ms。语义 judge 指标差异（成功率 0.675→0.65，correctness 0.665→0.655）在统计上不显著（p=1.0），但成本增加是实打实的。可能原因：英文 rerank 模型在中文学术/技术语料上的排序迁移不足，且 rerank 改变了最终 top4 进入上下文的内容。
 
 ## 2. 表 A：效果对比（同题配对，n=40）
 
@@ -42,7 +42,7 @@
 
 ## 4. 表 C：拒答与质量判定
 
-- 拒答正确率：1 → 1；误答率：0 → 0；过度拒答率：0.3077 → 0.4615
+- 拒答正确率：1 → 1；误答率：0 → 0；过度拒答率：0.3077 → 0.4359
 - 成功率翻转题（traceId 可追溯）：11 题；明细见 [p5-trace-index.json](p5-trace-index.json) 与 `evals/artifacts/p5/exp1-rerank-on-hidden/comparison.json`。
 
 ## 5. 图：质量-时延帕累托

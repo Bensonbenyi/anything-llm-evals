@@ -19,6 +19,7 @@ const crypto = require("crypto");
 const { execFileSync } = require("child_process");
 
 const E = require("../evaluators");
+const { resolveRefusalWithJudge } = require("../evaluators/refusal-judge");
 const { SUCCESS_WEIGHTS, successScore, summarizeMetric, mean, percentile } = require("../evaluators/stats");
 const { loadQuestions, loadChunkMap, loadDatasetVersion, buildRobustnessGoldMap, ROOT } = require("./lib/dataset");
 const {
@@ -57,6 +58,7 @@ function parseArgs(argv) {
     limit: null,
     resume: false,
     judge: true,
+    refusalJudge: true,
     judgeModel: process.env.EVAL_JUDGE_MODEL || "glm-4-flash",
     judgeConcurrency: 4,
     judgeCacheDir: null,
@@ -91,6 +93,7 @@ function parseArgs(argv) {
       case "--limit": args.limit = Number(next()); break;
       case "--resume": args.resume = true; break;
       case "--no-judge": args.judge = false; break;
+      case "--no-refusal-judge": args.refusalJudge = false; break;
       case "--judge-model": args.judgeModel = next(); break;
       case "--judge-concurrency": args.judgeConcurrency = Number(next()); break;
       case "--judge-cache-dir": args.judgeCacheDir = next(); break;
@@ -127,6 +130,7 @@ function printHelp() {
   --ids a,b,c                 只跑指定题号
   --limit N                   只跑前 N 题（冒烟）
   --no-judge                  跳过 LLM judge（仅确定性评分）
+  --no-refusal-judge          拒答规则 needs_judge_review 时不调用 judge 兜底（保持待定）
   --judge-model <model>       judge 模型（默认 glm-4-flash，必须 ≠ 被测模型）
   --judge-concurrency N       judge 并发（默认 4）
   --resume                    从 runs.jsonl 断点续跑
@@ -1171,6 +1175,7 @@ async function main() {
   let rssAfterRunMb = null;
   const records = new Map();
   const saveRuns = () => writeJsonl(runsPath, [...records.values()], orderIds);
+  let refusalJudgeClient = null;
   let variantApplied = null;
   let variantRestore = null;
   try {
@@ -1352,6 +1357,41 @@ async function main() {
       baseRecord.semantic = null;
       baseRecord.success = null;
       baseRecord.success_score = null;
+      // refusal-v2 规则拿不准的边界题：可选 judge 兜底（不额外影响语义 judge 流程）
+      if (baseRecord.refusal && baseRecord.refusal.needs_judge_review && args.judge && args.refusalJudge) {
+        try {
+          if (!refusalJudgeClient) {
+            const { JudgeClient } = require("../evaluators/judge/client");
+            refusalJudgeClient = new JudgeClient({
+              model: args.judgeModel,
+              cacheDir: path.join(args.outDir, "refusal-judge-cache"),
+            });
+          }
+          const { judgment, judgeResult } = await resolveRefusalWithJudge({
+            question: {
+              question: q.question,
+              primary_task: q.primary_task,
+              answerable: q.answerable,
+              expected_behavior: q.expected_behavior || null,
+            },
+            answer: res.answer || "",
+            ruleJudgment: baseRecord.refusal,
+            client: refusalJudgeClient,
+          });
+          baseRecord.refusal = judgment;
+          const detailDir = path.join(args.outDir, "refusal-judge");
+          fs.mkdirSync(detailDir, { recursive: true });
+          fs.writeFileSync(
+            path.join(detailDir, `${qid}.json`),
+            JSON.stringify({ question_id: qid, ...judgeResult }, null, 2)
+          );
+        } catch (err) {
+          baseRecord.refusal = {
+            ...baseRecord.refusal,
+            judge_error: String(err.message || err).slice(0, 500),
+          };
+        }
+      }
     } else {
       baseRecord.judge_status = "skipped_error";
     }

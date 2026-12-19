@@ -11,6 +11,8 @@
 | `compare-variants.js` | 同题配对对比：baseline vs variant 的均值/Δ/配对 bootstrap 95% CI/置换检验或 McNemar p 值、拒答指标、按题型切片、成功翻转 trace 索引 |
 | `calibrate.js` | judge 校准：在 20 题校准集上运行 judge，对照人工/代理金标计算 Cohen's κ / Spearman / MAE，输出 `calibration-report.json` |
 | `build-calibration-bundle.js` | 生成紧凑校准审核材料包（题干/预期/key_facts/gold 证据/回答）供代理审核标注 |
+| `recalc-refusal.js` | refusal-v2 离线重算：读取已存 `runs.jsonl` 重算拒答判定与三指标，同步不可答题 `success` 与 aggregate/results，旧结果保留在 `refusal_v1` |
+| `build-suite-baselines.js` | 从冻结 200 题基线按题号切片生成 `baseline-quick.json`（smoke 20 题）与 `baseline-full.json`（hidden 40 + regression-full 120 = 160 题） |
 | `lib/anythingllm.js` | AnythingLLM SSE 调用、SQLite workspace 完整性/历史清空/T6 history 预置 |
 | `lib/phoenix.js` | Phoenix REST：Dataset/Example、Experiment、Run、Evaluation、trace/span 回查 |
 | `lib/dataset.js` | 套件定义（formal-v3-dev/regression-full/regression-smoke/hidden/formal-200/robustness）、chunk 映射 |

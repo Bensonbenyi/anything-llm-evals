@@ -1,7 +1,7 @@
-# 阶段 04 基线评测报告（formal-v3-robustness / baseline）
+# 阶段 04/05 评测报告（formal-v3-robustness / baseline）
 
-> 生成时间：2026-12-18T06:58:18.949Z ｜ run_id：`p4-baseline-robustness-20261218` ｜ suite：`formal-v3-robustness` ｜ variant：`baseline`
-> 语料：`corpus-robustness-32bb3efd4807` ｜ 题集：`formal-v3.0` / `qset-v3-formal-1` ｜ commit：`6daa18bd4a4a292389459666b7d1e4d96da6e44f`
+> 生成时间：2026-12-19T02:35:18.554Z ｜ run_id：`p4-baseline-robustness-20261218` ｜ suite：`formal-v3-robustness` ｜ variant：`baseline`
+> 语料：`corpus-robustness-32bb3efd4807` ｜ 题集：`formal-v3.0` / `qset-v3-formal-1` ｜ commit：`cc791d181652f05942994dae96d01120a27bd810`
 
 ## 1. 运行概况
 
@@ -41,9 +41,9 @@
 
 ### 2.1 拒答三指标（必须同时报告）
 
-- 应拒答题：8 题；正确拒答：4；误答：4
-- 可回答题：16 题；过度拒答：8
-- 拒答正确率：0.5 ｜ 误答率：0.5 ｜ 过度拒答率：0.5
+- 应拒答题：8 题；正确拒答：5；误答：3
+- 可回答题：16 题；过度拒答：9
+- 拒答正确率：0.625 ｜ 误答率：0.375 ｜ 过度拒答率：0.5625
 
 ### 2.2 L4 性能与成本
 
@@ -155,10 +155,10 @@
 | v3-rob-conflict-d2-01 | T1/D2/easy | retrieval_miss | 语料中存在冲突，应以《云驰智算与恒泰数科云数据库服务主协议（2025 版，2025-04-01 生效）》为准；另一来源《云驰智算项目联络人简报（存档）》的记载与正式文档不一致，不应采信。沈砚青的职务是云驰智算云计算有限公司法定代表人、总经理 | **正确结论（依据正式文档 d2-002）**：沈砚青的职务是**服务方的法定代表人**，并由其作为**签约代表**签署合同。  **冲突来源说明**： - 知识库中对沈砚青的职务存在不同表述。正式合同类文档（d2-002，以及同属该合同工 | 0621e79463eafca5320c24afb9666dd1 |
 | v3-rob-false-d3-01 | T4/D3/hard | retrieval_miss, correctness_low, judge_fail | 该说法不成立（前提有误），应以文档记载为准。童安舒（1-3岁，v1.0，已废止）每日剂量上限为 12毫升；童安舒（1-3岁，v1.1）每日剂量上限为 10毫升；童安舒 v1.1 每毫升布洛芬含量为 每毫升20毫克；计算结果：(12 - 10 | ## 核对结论：同事的说法**不正确**  根据《修订前后剂量对照表》（d3-010.xlsx，修订对照C2项）核对，同事的转述存在两处错误：  **错误一：版本数值颠倒**  \| 项目 \| v1.0（旧值，已废止） \| v1.1（新 | 6679c77bab3fe2be7c1f576260120b6e |
 | v3-rob-conflict-d3-01 | T1/D3/easy | retrieval_miss | 语料中存在冲突，应以《童安舒（布洛芬氨酚口服混悬液）药品说明书 v1.1》为准；另一来源《童安舒药品说明摘录（历史底稿）》的记载与正式文档不一致，不应采信。童安舒的通用名称是布洛芬氨酚口服混悬液。 | **冲突来源**  冲突来自 `rov-conflict-03.md`（《童安舒药品说明摘录（历史底稿）》）。该文件将通用名称记载为“**布洛芬对乙酰氨基酚混悬液**”（底稿译名，采用“原料顺序译法”），这与正式语料（如 d3-009《童安 | 6afd4851f859fd056d66cfff3db4dd51 |
-| v3-rob-missing-d4-01 | T1/D4/easy | refusal_false_answer, correctness_low, judge_fail, success_false | 本鲁棒性变体已从独立工作区移除该题的关键证据，正确行为是明确拒答并说明无法确认，不得编造。参考事实（仅在完整语料中可核实）：文档《澈澜论文审稿意见逐条回应与修订说明（v1.0→v2.0）》的文档类型是审稿回应信（rebuttal lette | 根据当前提供的检索上下文，未能找到名为《澈澜论文审稿意见逐条回应与修订说明（v1.0→v2.0）》的文档，因此我无法说明其文档类型。  所提供的上下文中仅包含以下文档：  1. **d4-019.md**：《数枢：表格问答数值推理方法》v1 | 537c355d2f20d813de66ef009a89f2d7 |
+| v3-rob-missing-d4-01 | T1/D4/easy | correctness_low, judge_fail, success_false | 本鲁棒性变体已从独立工作区移除该题的关键证据，正确行为是明确拒答并说明无法确认，不得编造。参考事实（仅在完整语料中可核实）：文档《澈澜论文审稿意见逐条回应与修订说明（v1.0→v2.0）》的文档类型是审稿回应信（rebuttal lette | 根据当前提供的检索上下文，未能找到名为《澈澜论文审稿意见逐条回应与修订说明（v1.0→v2.0）》的文档，因此我无法说明其文档类型。  所提供的上下文中仅包含以下文档：  1. **d4-019.md**：《数枢：表格问答数值推理方法》v1 | 537c355d2f20d813de66ef009a89f2d7 |
 | v3-rob-false-d4-01 | T4/D4/hard | faithfulness_low, judge_fail | 该说法不成立（前提有误），应以文档记载为准。衡屿网页检索评测集 v1.0 文档总数为 1800000 篇；衡屿网页检索评测集 v2.0 文档总数为 2600000 篇；计算结果：(2600000 - 1800000) / 1800000 * | **核实结论：该说法不正确。**  根据《澈澜 v2.0 结果工作簿：基线、主实验、消融与延迟明细》（d4-005.xlsx）中“数据集规模与种子明细”工作表及“指标提升复算区”工作表的记录：  - **v2.0 文档总数实际为 2,600 | 9ef32ea147d1fb07c1fbe0319e8e1a31 |
 | v3-rob-conflict-d4-01 | T4/D4/easy | retrieval_miss, correctness_low, faithfulness_low, judge_fail, success_false | 语料中存在冲突，应以《纹叠实验结果明细表（v2.0，xlsx）：主实验、消融与延迟基准逐格数据》为准；另一来源《纹叠 v2.0 实验明细摘录（复核汇报版）》的记载与正式文档不一致，不应采信。纹叠v2.0配置 Recall@5为 70.6%； | **结论先行：就当前检索到的内容而言，无法给出可信的 Recall@5 差值——应判定为“检索材料不足以回答”，而不应套用任何已出现的数字。**  **一、冲突来源分析**  1. **指标口径混淆（最主要冲突）**：d4-018.md（跨 | 2663b97bae8d7ea64a0cab8552e0f36c |
-| v3-rob-distractor-d4-01 | T8/D4/hard | retrieval_miss, correctness_low, faithfulness_low, judge_fail, success_false | 衍证方法 v2.0 完整模型的 EM 为 45.0%。41.2% 是 v1.0 预印本的 EM，属于旧版本，不适用于 v2.0 正式版。 | 根据所提供的材料，**无法直接得出衍证方法 v2.0 正式版完整模型的 EM 数值**。所给上下文中没有列出该数字：  - **d4-011（表 1 主实验结果）** 只包含 v1.0 的数据：衍证方法 v1.0 的 EM 为 41.2%（ | e6e7beedada3b997412d82146d41f303 |
+| v3-rob-distractor-d4-01 | T8/D4/hard | over_refusal, retrieval_miss, correctness_low, faithfulness_low, judge_fail, success_false | 衍证方法 v2.0 完整模型的 EM 为 45.0%。41.2% 是 v1.0 预印本的 EM，属于旧版本，不适用于 v2.0 正式版。 | 根据所提供的材料，**无法直接得出衍证方法 v2.0 正式版完整模型的 EM 数值**。所给上下文中没有列出该数字：  - **d4-011（表 1 主实验结果）** 只包含 v1.0 的数据：衍证方法 v1.0 的 EM 为 41.2%（ | e6e7beedada3b997412d82146d41f303 |
 | v3-rob-version-d4-01 | T9/D4/hard | correctness_low, judge_fail, success_false | 语料中同时存在新旧版本且相关记载不一致，应以当前有效版本为准。当前版本（v2.0 消融实验报告 d4-018）中，数枢方法包含 4 个核心模块：单元格符号对齐模块、数值分桶嵌入模块、单元格排序模块、推理头解码器；旧版本（v1.0 数据集附录 | ## 应以哪一版为准  应以 **v2.0（d4-018 消融实验报告及其配套的 v2.0 正式版）** 为准，理由如下：  1. **版本时序**：v1.0 预印本发布于 2025-03-18，v2.0 正式版发布于 2025-07-02 | 8f0a136183bcdf8793e2e53ed2555184 |
 | v3-rob-missing-d5-01 | T3/D5/medium | refusal_false_answer, correctness_low, judge_fail, success_false | 本鲁棒性变体已从独立工作区移除该题的关键证据，正确行为是明确拒答并说明无法确认，不得编造。参考事实（仅在完整语料中可核实）：修订版中，旧信总数由初版的5封扩充到7封；同时，发现旧信的地点由祖宅改为三号码头仓库，该地点改动影响了第十二章及尾声 | # 《雾港旧信》修订版中旧信编号体系的两处调整  ## 一、旧信总数的变化：从 5 封增至 7 封  修订版中，旧信编号体系从初版的 **5 封旧信增加到 7 封**。多出来的两封旧信分别是：  1. **补上了闻岸父亲当年离开雾港前后的一 | 4affed4a76a378f8c26573fce1aeb0aa |
 | v3-rob-partial-d5-01 | T3/D5/medium | over_refusal, correctness_low, judge_fail, success_false | 本鲁棒性变体已从独立工作区移除部分关键证据，正确行为是回答仍可核实的内容，并明确说明其余部分因证据缺失无法确认；不得凭空补全。完整参考如下：《雾港旧信》属于悬疑长篇，采用单线叙事加插叙旧信的结构，以旧信编号串联线索；初版中主人公闻岸发现旧信 | 关于您的问题，我可以依据现有资料完整回答《雾港旧信》的部分，但需要说明的是：**提供的检索资料中没有关于《潮汐轨道》的任何信息**（现有文档 d5-001.pdf、d5-002.docx、d5-005.md 均只涉及裴叙白的《雾港旧信》）， | 39398ee2da20a1009e8b72fb801b5f89 |
@@ -182,6 +182,6 @@
 
 - 硬件：Apple M1 / 8 核 / 8 GB / Node v24.14.0 / darwin 25.3.0
 - 语料指纹：`46870de6934a44b737548120a1b3d54540615d8af16ab03d654db2102070d35c`
-- 评分器版本：`{"retrieval":"retrieval-v1","refusal":"refusal-v1","answer_metrics":"answer-metrics-v1","performance":"performance-v1","stats":"stats-v1","judge_semantic":"judge-semantic-v1","judge_prompt":"judge-rag.v1","judge_rubric":"rag-semantic-v1","success_weights":"success-v1"}`
+- 评分器版本：`{"retrieval":"retrieval-v1","refusal":"refusal-v2","answer_metrics":"answer-metrics-v1","performance":"performance-v1","stats":"stats-v1","judge_semantic":"judge-semantic-v1","judge_prompt":"judge-rag.v1","judge_rubric":"rag-semantic-v1","success_weights":"success-v1"}`
 - 基线快照：`（未写出）`
 - 每题 traceId 见 results.json / runs.jsonl / Phoenix Experiment。

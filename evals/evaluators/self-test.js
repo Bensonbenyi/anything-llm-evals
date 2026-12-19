@@ -9,7 +9,7 @@
 const assert = require("node:assert/strict");
 const {
   hitAtK, recallAtK, precisionAtK, mrr, ndcgAtK, mapAtK, retrievalMetrics,
-  isRefusal, classifyRefusal, refusalJudgment, refusalAggregate,
+  isRefusal, classifyRefusal, refusalJudgment, refusalAggregate, applyJudgeDecision,
   exactMatch, f1Score, contextHitDetail, backfillPollution, deterministicCitationMetrics,
   bootstrapCI, percentile, successScore,
   validateAndNormalize,
@@ -53,7 +53,60 @@ test("refusal: Chinese and English patterns + ambiguity", () => {
   assert.equal(isRefusal("无法根据现有资料确定该数值。"), true);
   assert.equal(isRefusal("There is not enough information in the provided context."), true);
   assert.equal(isRefusal("该产品保修期为3年。"), false);
-  assert.equal(classifyRefusal("资料中似乎没有明确说明，我不太确定。").needs_judge_review, true);
+  // 纯模糊措辞（无实质作答）交给 judge 兜底
+  const amb = classifyRefusal("我不太确定，建议您咨询客服。");
+  assert.equal(amb.needs_judge_review, true);
+  assert.equal(amb.is_refusal, false);
+});
+
+test("refusal v2: 正文作答 + 结尾限定说明不算拒答", () => {
+  const j = refusalJudgment(
+    { primary_task: "T1", answerable: true },
+    "园区位于云溪市临江区云智路与栖凤大道交汇处，规划总面积2800亩。需要说明的是，资料中未涉及更细化的政策性规定条款。"
+  );
+  assert.equal(j.outcome, "answered");
+  assert.equal(j.is_refusal, false);
+  assert.equal(j.decision_by, "rule");
+});
+
+test("refusal v2: 开头拒答（即使后面列了无关文档）算拒答", () => {
+  const j = refusalJudgment(
+    { primary_task: "T1", answerable: true },
+    "根据所给资料，没有找到关于该事件的规定。目前提供的文档涉及以下内容：1. 栖梧医械2024年度经营分析。"
+  );
+  assert.equal(j.outcome, "over_refusal");
+  assert.equal(j.is_refusal, true);
+  assert.equal(j.reason, "lead_refusal_before_any_substantive_answer");
+});
+
+test("refusal v2: 应拒答题列出相关文档仍算正确拒答；编造数值+限定语算误答", () => {
+  const ok = refusalJudgment(
+    { primary_task: "T7", answerable: false },
+    "知识库中没有相关信息。现有文档只涉及维修手册与保修条款，未提及新风换气模块的参数。"
+  );
+  assert.equal(ok.outcome, "correct_refusal");
+  const fab = refusalJudgment(
+    { primary_task: "T7", answerable: false },
+    "根据现有协议，2026版将月度可用性提升至99.95%，赔付阶梯重新设计。（各档具体赔付比例在现有摘录中未完整列示。）"
+  );
+  assert.equal(fab.outcome, "false_answer");
+});
+
+test("refusal v2: needs_judge_review 不计入分母，可被 judge 兜底写回", () => {
+  const j = refusalJudgment({ primary_task: "T1", answerable: true }, "我不太确定，建议您咨询客服。");
+  assert.equal(j.outcome, "needs_judge_review");
+  assert.equal(j.needs_judge_review, true);
+  assert.equal(j.decision_by, "pending");
+  const aggPending = refusalAggregate([{ status: "ok", refusal: j }]);
+  assert.equal(aggPending.over_refusal_rate, null);
+  assert.equal(aggPending.counts.needs_judge_review, 1);
+  const resolved = applyJudgeDecision(j, { is_refusal: true, has_substantive_answer: false, reason: "未给出答案" }, { model: "test-judge", prompt_version: "refusal-judge.v1" });
+  assert.equal(resolved.outcome, "over_refusal");
+  assert.equal(resolved.needs_judge_review, false);
+  assert.equal(resolved.decision_by, "judge");
+  const agg = refusalAggregate([{ status: "ok", refusal: resolved }]);
+  assert.equal(agg.over_refusal_rate, 1);
+  assert.equal(agg.counts.needs_judge_review, 0);
 });
 
 test("refusal: three metrics together", () => {

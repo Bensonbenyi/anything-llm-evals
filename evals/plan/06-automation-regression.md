@@ -11,6 +11,36 @@
 - 阶段 04 的基线快照 `evals/baselines/baseline.json` 已冻结。
 - 阶段 05 证明执行器与评分器在真实实验中稳定可用。
 
+## 已确认的执行口径（2026-12-19 决策记录）
+
+> 与下文原计划文本冲突处，以本节为准。
+
+1. **拒答口径（refusal-v2）**：采用“确定性规则为主 + LLM judge 兜底”。
+   - 规则改为按句判断回答结构：拆句、区分“实质作答句 / 拒答句 / 限定说明句”，只有回答主体是拒答（没有实质作答）才判拒答；正文答了、结尾补一句“资料未提及/无法确认”不算拒答。
+   - 规则拿不准的边界题（如开头拒答但后面给了部分事实、仅有模糊措辞）交 judge 复核；judge 复核 prompt 独立版本化并配小校准金标。
+   - 规则升版后**离线重算**基线 200 题与阶段 05 四个实验（基于本地已存 `runs.jsonl`，不重跑 RAG），更新 `baseline.json` 的 `evaluator_versions.refusal` 与受影响报告，旧口径数字保留但标版本。
+2. **门禁分层**：
+   - PR `quick` 门禁只把**确定性指标**（检索/上下文/确定性引用/硬错误/error 率）作为硬门槛；
+   - 依赖生成回答的指标（judge 语义分、success_rate、拒答三指标、时延/RSS 等）在**发版全量回归**时判定，不进入 PR 硬门禁（避免 n=20 下双判据统计功效低导致误判）。
+3. **触发方式调整（取消 nightly）**：
+   - 取消每晚定时的 `full` 全量回归，控制成本；
+   - `full`（Hidden 40 + Regression-full 120 = 160 题，全量评分 + 性能）仅在**版本发布前/发布时**触发（release tag + `workflow_dispatch` 手动入口）；
+   - 趋势改为按发版记录（每次发版留存指标），不做每晚曲线。
+4. **Phoenix 口径**：
+   - PR `quick`：起临时 Phoenix 仅用于收集 trace 计算检索指标；**不写回 Experiment**（`--skip-phoenix-sync`），报告作为 CI artifact 上传；
+   - 发版 `full`：**写回 Experiment**（需持久化 Phoenix，供发版前查看与留档）。
+5. **数据规模**：`quick` = regression-smoke 20 题（不跑 200 题）；`full` = 160 题；200 题基线作为冻结参照，其逐题记录按题号切片得到 quick/full 基线（smoke 20 题在基线中全为 ok）。
+
+### 已完成的前置准备（2026-12-19）
+
+- **refusal-v2 已实现并离线重算**：`evals/evaluators/refusal.js` 按句判断回答主体，规则拿不准时由 `evals/evaluators/refusal-judge.js` + `prompts/refusal-judge.v1.md` 兜底；`evals/harness/recalc-refusal.js` 对基线 200、鲁棒性 40、repro-smoke 与阶段 05 全部 runs 离线重算（旧结果保留在记录 `refusal_v1` 字段）；基线/阶段 05 报告已重生成。记录见 [refusal-v2-recompute.md](../reports/refusal-v2-recompute.md)、`evals/artifacts/refusal-v2-recalc-summary.json`。基线 `snapshot_id` 更新为 `baseline-20261218-refusal-v2`（过度拒答率 0.3552→0.2787，pending=0）。
+- **quick / full 基线切片已生成**：`evals/harness/build-suite-baselines.js` 从 200 题基线切片，产出 [baseline-quick.json](../baselines/baseline-quick.json)（regression-smoke 20 题，全部 ok）与 [baseline-full.json](../baselines/baseline-full.json)（hidden 40 + regression-full 120 = 160 题，159 ok + 1 error）；已验证 `quick ⊂ full ⊂ formal-200`。
+
+### 待确认项
+
+- **quick 语料灌库方式**：不建议只灌 20 题涉及的金标文档（16 篇 / 225 chunk，仅占 4.2%，会去掉干扰项、令检索指标失真）；优先“全量 corpus 预构建 workspace 并缓存/复用”，或退而求其次做保留干扰项的代表性子集（需新建 corpus/基线）。待实测缓存方案后拍板。
+- **judge 模型是否更换**：如需更换，先在本地用 `calibrate.js` + 20 题金标比较候选 judge 的 κ / Spearman / MAE / JSON 合法率 / 稳定性 / 成本，选定后须升 judge 版本并用新 judge 重判基线已存回答、重建基线快照，不能静默替换。另：`refusal-judge.v1` 兜底 prompt 尚未做校准集评估（待本项一并处理；存量 579 条记录未触发该兜底）。
+
 ## 任务指令
 
 ### 1. T1：评分器与埋点契约单测（并入现有 yarn test）
