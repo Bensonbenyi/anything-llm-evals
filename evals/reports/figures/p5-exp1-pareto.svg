@@ -26,7 +26,7 @@
 <text x="338.0" y="346" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#666666">端到端时延 P95 (ms)</text>
 <text x="16" y="175.0" text-anchor="middle" transform="rotate(-90 16 175.0)" font-family="system-ui, sans-serif" font-size="12" fill="#666666">nDCG@4（Hidden 40 均值）</text>
 <circle cx="539.5" cy="89.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<text x="549.5" y="81.0" font-family="system-ui, sans-serif" font-size="12" fill="#191919">baseline (50410, 0.309)</text>
+<text x="529.5" y="81.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#191919">baseline (50410, 0.309)</text>
 <circle cx="136.5" cy="261.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
 <text x="146.5" y="253.0" font-family="system-ui, sans-serif" font-size="12" fill="#191919">rerank-on (48386, 0.157)</text>
 <rect x="72" y="32" width="10" height="10" rx="2" fill="#257de0"/>

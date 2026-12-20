@@ -143,7 +143,11 @@ def svg_scatter(points, x_label, y_label, title, path, width=640, height=360):
     for p in points:
         cx, cy = sx(p["x"]), sy(p["y"])
         parts.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="6" fill="{p.get("color","#257de0")}" stroke="#ffffff" stroke-width="2"/>')
-        parts.append(f'<text x="{cx+10:.1f}" y="{cy-8:.1f}" font-family="system-ui, sans-serif" font-size="12" fill="#191919">{p["name"]} ({p["x"]:.0f}, {p["y"]:.3f})</text>')
+        label = f'{p["name"]} ({p["x"]:.0f}, {p["y"]:.3f})'
+        if cx > w - mr - 190:
+            parts.append(f'<text x="{cx-10:.1f}" y="{cy-8:.1f}" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#191919">{label}</text>')
+        else:
+            parts.append(f'<text x="{cx+10:.1f}" y="{cy-8:.1f}" font-family="system-ui, sans-serif" font-size="12" fill="#191919">{label}</text>')
     if len(points) >= 2:
         lx = ml + 8
         for p in points:

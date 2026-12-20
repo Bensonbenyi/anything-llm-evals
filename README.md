@@ -2,7 +2,7 @@
 
 > 为 AnythingLLM 的 RAG 链路搭建的一套**可复现、可追溯、可自动挡回归**的评测与优化实验体系：覆盖自建评测语料/题库、五层指标体系、确定性评分器 + 校准 LLM-judge、OpenTelemetry/Arize Phoenix 全链路 Trace、单变量配对显著性实验、以及 GitHub Actions PR 门禁与本地发版全量回归。
 
-[评测资产总览](evals/README.md) ｜ [完整评测方案](RAG_EVAL_PLAN.md) ｜ [分阶段实施计划](evals/plan/00-README.md) ｜ [基线报告](evals/reports/baseline-formal-200.md) ｜ [实验总结](evals/reports/p5-summary.md) ｜ [门禁有效性验证](evals/reports/gate-validation/README.md)
+[实测截图](#实测截图) ｜ [评测资产总览](evals/README.md) ｜ [完整评测方案](RAG_EVAL_PLAN.md) ｜ [分阶段实施计划](evals/plan/00-README.md) ｜ [基线报告](evals/reports/baseline-formal-200.md) ｜ [实验总结](evals/reports/p5-summary.md) ｜ [门禁有效性验证](evals/reports/gate-validation/README.md)
 
 > 仓库中的 `server/`、`frontend/`、`collector/` 为被测系统 AnythingLLM 的快照（MIT），本项目的核心产出在 `evals/`、`server/utils/eval/`、`server/__tests__/evals/` 与 `.github/workflows/rag-eval.yaml`。
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 核心亮点（面试官关注点）
+## 评测体系设计
 
 1. **先建"可信的尺子"，再测系统**
    - 确定性评分器优先：检索 Hit/Recall/nDCG/MRR/MAP、Context Hit、EM/F1、拒答规则、时延/token 全部零成本、零随机性；
@@ -42,6 +42,46 @@
    - GitHub Actions PR quick 门禁：corpus 已入库，Actions 缓存灌好的 workspace 与本地模型；临时 Phoenix 只采 trace，报告作为 artifact 上传并自动评论 PR 指标 diff；
    - 本地发版 full 回归：`release.js` 绑定干净 commit，跑 160 题全量 judge → gate → 通过后留档到 `evals/reports/releases/<version>/` 形成趋势；
    - 评分器/埋点契约单测并入既有 `yarn test`：4 个套件 40 个用例，0.8s 全绿。
+
+---
+
+## 实测截图
+
+> 截图均采自本机 Phoenix 实例（project `anythingllm-rag-eval`）里的真实运行记录，不是示意图；对应数据与 `evals/artifacts/`、各报告为同源产物。
+
+### 一条评测 Trace 的完整链路
+
+题目 `v3-t9-d8-0010`（v0.2.0 发版全量回归中的一道 T9 版本冲突题，run `release-v0.2.0-8397739`）的 Trace 详情：一次 `rag.chat` 下展开 8 个 span（`rag.routing` → `retrieval.similarity_search`（含 `embedding.query` / `retrieval.vector_search`）→ `context.backfill` → `context.assemble` → `llm.generate`），耗时 8.8s。
+
+![Phoenix Trace 详情](evals/reports/figures/screenshots/phoenix-trace-overview.png)
+
+根 span 的评测属性（`eval.variant` / `eval.corpus_id` / `eval.case_id` / `eval.run_id`），把每次调用与冻结语料、题集、运行批次绑定：
+
+![Phoenix Trace 评测属性](evals/reports/figures/screenshots/phoenix-trace-eval-attributes.png)
+
+`llm.generate` span 的模型与用量属性（`glm-5.3-flash`、prompt 1,332 tokens、completion 667 tokens、TTFT 29 ms，以及返回的 sources chunk 列表）：
+
+![Phoenix llm.generate span 属性](evals/reports/figures/screenshots/phoenix-span-llm-generate.png)
+
+### Phoenix Experiment：发版全量回归（v0.2.0，160 题）
+
+release v0.2.0 全量 160 题回归的 Experiment（`baseline__formal-v3-full__release-v0.2.0-8397739`）：顶部是各指标均值图表，下方逐题对照输入 / 参考要点 / 模型回答（示例为 T1 事实检索题）。
+
+![Phoenix Experiment：release v0.2.0](evals/reports/figures/screenshots/phoenix-experiment-release-v0.2.0.png)
+
+### 四组对比实验图表
+
+topN 参数扫描（Dev 40）：检索召回随 topN 上升，但上下文 token 成本同步增长，用于选拐点：
+
+![topN 参数扫描](evals/reports/figures/p5-exp2-topn-sweep.svg)
+
+各实验质量 vs 时延（帕累托图，左上更优；完整数据与 p 值见 [实验总结](evals/reports/p5-summary.md)）：
+
+| 实验 1：rerank on/off（负面结果） | 实验 2 确认：topN=6（Hidden 40） |
+|---|---|
+| ![实验 1 帕累托图](evals/reports/figures/p5-exp1-pareto.svg) | ![实验 2 确认帕累托图](evals/reports/figures/p5-exp2-hidden-pareto.svg) |
+| **实验 3：rerank 候选上限 50→20** | **实验 4：concise-prompt** |
+| ![实验 3 帕累托图](evals/reports/figures/p5-exp3-pareto.svg) | ![实验 4 帕累托图](evals/reports/figures/p5-exp4-pareto.svg) |
 
 ---
 
